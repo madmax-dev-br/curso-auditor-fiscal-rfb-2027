@@ -7,7 +7,9 @@
   'use strict';
 
   const STORAGE_KEY = 'AFRFB2027_PORTAL_STATE_V1';
+  const SIM_KEY = 'AFRFB2027_SIM_ATIVO_V1';
   const EXAM_DATE_ISO = '2027-03-21T08:00:00-03:00';
+  const DEFAULT_START_DATE = '2027-01-20'; // Dia 60 = 20/03/2027, véspera da prova
 
   // Fallback seguro caso course-data.js ainda esteja vazio ou ausente
   const DATA = window.COURSE_DATA || {
@@ -57,7 +59,8 @@
 
   function defaultState() {
     return {
-      theme: 'light',
+      theme: 'auto',           // 'auto' (segue o sistema) | 'light' | 'dark'
+      startDate: DEFAULT_START_DATE, // data do Dia 1 do plano
       track: '6h',
       completedDays: {},      // { [dia]: ISOString }
       completedBlocks: {},    // { ["d1-b0"]: true }
@@ -106,6 +109,7 @@
     } catch (err) {
       showToast('Aviso: não foi possível salvar no localStorage.', 'error');
     }
+    window.dispatchEvent(new CustomEvent('afrfb:saved'));
     updateSidebarBadges();
   }
 
@@ -175,25 +179,7 @@
       .replace(/'/g, '&#39;');
   }
 
-  function slugify(text) {
-    return String(text || '')
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-+|-+$/g, '') || 'sec';
-  }
-
-  function stripMdInline(str) {
-    return String(str || '')
-      .replace(/`([^`]+)`/g, '$1')
-      .replace(/\*\*([^*]+)\*\*/g, '$1')
-      .replace(/__([^_]+)__/g, '$1')
-      .replace(/\*([^*]+)\*/g, '$1')
-      .replace(/_([^_]+)_/g, '$1')
-      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
-      .trim();
-  }
+  const { slugify } = window.AFRFB_MD;
 
   function formatMMSS(sec) {
     const s = Math.max(0, Math.floor(sec));
@@ -257,227 +243,13 @@
     });
   }
 
-  function renderInlineMd(rawText) {
-    let s = escHtml(rawText);
-    const codeSlots = [];
-    s = s.replace(/`([^`]+)`/g, (_, code) => {
-      const idx = codeSlots.length;
-      codeSlots.push(`<code>${code}</code>`);
-      return `\u0001${idx}\u0001`;
-    });
-
-    // Links seguros [label](url)
-    s = s.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, url) => {
-      const trimmed = url.trim();
-      if (/^(https?:\/\/|#|mailto:)/i.test(trimmed)) {
-        const external = /^https?:\/\//i.test(trimmed) ? ' target="_blank" rel="noopener noreferrer"' : '';
-        return `<a href="${trimmed}"${external}>${label}</a>`;
-      }
-      return label;
-    });
-
-    s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
-    s = s.replace(/__([^_]+)__/g, '<strong>$1</strong>');
-    s = s.replace(/~~([^~]+)~~/g, '<del>$1</del>');
-    s = s.replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>');
-    s = s.replace(/\u0001(\d+)\u0001/g, (_, idx) => codeSlots[Number(idx)]);
-    return s;
-  }
-
-  function renderMarkdown(md) {
-    if (!md) return '';
-    const lines = String(md).replace(/\r\n/g, '\n').split('\n');
-    const out = [];
-    const usedIds = new Map();
-    let i = 0;
-
-    function nextHeadingId(text) {
-      const base = slugify(stripMdInline(text));
-      const c = usedIds.get(base) || 0;
-      usedIds.set(base, c + 1);
-      return c === 0 ? base : `${base}-${c}`;
-    }
-
-    while (i < lines.length) {
-      const line = lines[i];
-
-      // Linha em branco
-      if (!line.trim()) {
-        i++;
-        continue;
-      }
-
-      // Bloco de código cercado ```
-      const fenceMatch = line.match(/^\s*```([\w+-]*)\s*$/);
-      if (fenceMatch) {
-        const lang = fenceMatch[1] || 'texto';
-        const codeLines = [];
-        i++;
-        while (i < lines.length && !/^\s*```\s*$/.test(lines[i])) {
-          codeLines.push(lines[i]);
-          i++;
-        }
-        i++; // fecha fence
-        const rawCode = codeLines.join('\n');
-        const highlighted = highlightCode(rawCode, lang);
-        out.push(
-          `<div class="md-code-block">` +
-            `<div class="md-code-head"><span>${escHtml(lang)}</span><button type="button" class="md-code-copy" data-copy-code="${escHtml(encodeURIComponent(rawCode))}">Copiar</button></div>` +
-            `<pre><code>${highlighted}</code></pre>` +
-          `</div>`
-        );
-        continue;
-      }
-
-      // Linha horizontal --- ou ***
-      if (/^\s*(?:[-*_]\s*){3,}$/.test(line)) {
-        out.push('<hr>');
-        i++;
-        continue;
-      }
-
-      // Cabeçalho # a ######
-      const hMatch = line.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-      if (hMatch) {
-        const lvl = hMatch[1].length;
-        const text = hMatch[2];
-        const idAttr = (lvl === 2 || lvl === 3) ? ` id="${nextHeadingId(text)}"` : '';
-        out.push(`<h${lvl}${idAttr}>${renderInlineMd(text)}</h${lvl}>`);
-        i++;
-        continue;
-      }
-
-      // Blockquote / Callout Radar FGV
-      if (/^\s*>\s?/.test(line)) {
-        const qLines = [];
-        while (i < lines.length && /^\s*>\s?/.test(lines[i])) {
-          qLines.push(lines[i].replace(/^\s*>\s?/, ''));
-          i++;
-        }
-        const firstLine = (qLines[0] || '').trim();
-        const combined = qLines.join('\n').trim();
-
-        // Detecta Callouts especiais (Radar FGV, GitHub Alerts, Pegadinhas, Feynman)
-        let calloutType = null;
-        let calloutTitle = null;
-        let bodyLines = qLines.slice();
-
-        const ghAlert = firstLine.match(/^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*(.*)$/i);
-        if (ghAlert) {
-          const kind = ghAlert[1].toUpperCase();
-          if (kind === 'WARNING' || kind === 'CAUTION') { calloutType = 'danger'; calloutTitle = '⚠️ Atenção / Alerta FGV'; }
-          else if (kind === 'IMPORTANT') { calloutType = 'radar'; calloutTitle = '🎯 Ponto Crítico FGV'; }
-          else if (kind === 'TIP') { calloutType = 'tip'; calloutTitle = '💡 Dica Estratégica'; }
-          else { calloutType = 'info'; calloutTitle = '📌 Nota Técnica'; }
-          bodyLines = ghAlert[2] ? [ghAlert[2], ...qLines.slice(1)] : qLines.slice(1);
-        } else if (/radar\s+(?:de\s+pegadinhas\s+)?fgv|pegadinha|armadilha|aten[cç][aã]o\s+fgv|alerta\s+fgv/i.test(firstLine)) {
-          calloutType = 'radar';
-          calloutTitle = '🎯 Radar de Pegadinhas FGV';
-        } else if (/feynman|resumo\s+r[aá]pido|em\s+1\s+minuto|dica\s+de\s+ouro|mnem[oô]nico/i.test(firstLine)) {
-          calloutType = 'tip';
-          calloutTitle = '💡 Síntese & Fixação';
-        } else if (/erro\s+fatal|cuidado\s+m[aá]ximo|n[aã]o\s+confunda/i.test(firstLine)) {
-          calloutType = 'danger';
-          calloutTitle = '⚠️ Não Confunda na Prova';
-        }
-
-        const innerHtml = bodyLines
-          .join('\n')
-          .split(/\n{2,}/)
-          .map((p) => `<p>${p.split('\n').map(renderInlineMd).join('<br>')}</p>`)
-          .join('');
-
-        if (calloutType) {
-          out.push(
-            `<div class="md-callout ${calloutType}">` +
-              `<div class="md-callout-title">${calloutTitle}</div>` +
-              `<div>${innerHtml}</div>` +
-            `</div>`
-          );
-        } else {
-          out.push(`<blockquote>${innerHtml || `<p>${renderInlineMd(combined)}</p>`}</blockquote>`);
-        }
-        continue;
-      }
-
-      // Tabela Markdown
-      if (
-        line.includes('|') &&
-        i + 1 < lines.length &&
-        /^\s*\|?\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)+\|?\s*$/.test(lines[i + 1])
-      ) {
-        const parseRow = (rowStr) => {
-          let r = rowStr.trim();
-          if (r.startsWith('|')) r = r.slice(1);
-          if (r.endsWith('|')) r = r.slice(0, -1);
-          return r.split('|').map((c) => c.trim());
-        };
-        const headers = parseRow(line);
-        i += 2; // pula header e separador
-        const bodyRows = [];
-        while (i < lines.length && lines[i].trim() && lines[i].includes('|')) {
-          bodyRows.push(parseRow(lines[i]));
-          i++;
-        }
-        const ths = headers.map((h) => `<th>${renderInlineMd(h)}</th>`).join('');
-        const trs = bodyRows
-          .map((row) => `<tr>${headers.map((_, idx) => `<td>${renderInlineMd(row[idx] || '')}</td>`).join('')}</tr>`)
-          .join('');
-        out.push(`<div class="md-table-wrap"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
-        continue;
-      }
-
-      // Lista não ordenada
-      if (/^\s*[-*+]\s+/.test(line)) {
-        const items = [];
-        while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) {
-          let itemText = lines[i].replace(/^\s*[-*+]\s+/, '');
-          const taskMatch = itemText.match(/^\[( |x|X)\]\s+(.*)$/);
-          if (taskMatch) {
-            const checked = taskMatch[1].toLowerCase() === 'x' ? 'checked' : '';
-            items.push(`<li style="list-style:none;margin-left:-1.1em;"><input type="checkbox" disabled ${checked}> ${renderInlineMd(taskMatch[2])}</li>`);
-          } else {
-            items.push(`<li>${renderInlineMd(itemText)}</li>`);
-          }
-          i++;
-        }
-        out.push(`<ul>${items.join('')}</ul>`);
-        continue;
-      }
-
-      // Lista ordenada
-      if (/^\s*\d+\.\s+/.test(line)) {
-        const items = [];
-        while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) {
-          const itemText = lines[i].replace(/^\s*\d+\.\s+/, '');
-          items.push(`<li>${renderInlineMd(itemText)}</li>`);
-          i++;
-        }
-        out.push(`<ol>${items.join('')}</ol>`);
-        continue;
-      }
-
-      // Parágrafo normal (agrupa linhas consecutivas de texto)
-      const pLines = [];
-      while (
-        i < lines.length &&
-        lines[i].trim() &&
-        !/^\s*```/.test(lines[i]) &&
-        !/^#{1,6}\s+/.test(lines[i]) &&
-        !/^\s*>\s?/.test(lines[i]) &&
-        !/^\s*[-*+]\s+/.test(lines[i]) &&
-        !/^\s*\d+\.\s+/.test(lines[i]) &&
-        !/^\s*(?:[-*_]\s*){3,}$/.test(lines[i]) &&
-        !(lines[i].includes('|') && i + 1 < lines.length && /^\s*\|?\s*:?-{2,}:?\s*\|/.test(lines[i + 1]))
-      ) {
-        pLines.push(lines[i]);
-        i++;
-      }
-      out.push(`<p>${pLines.map(renderInlineMd).join('<br>')}</p>`);
-    }
-
-    return out.join('\n');
-  }
+  // Renderizador em markdown.js (Markdown + LaTeX offline)
+  const renderInlineMd = (text) => window.AFRFB_MD.renderInlineMd(text);
+  const renderMarkdown = (md, basePath = '') => window.AFRFB_MD.renderMarkdown(md, {
+    basePath,
+    highlight: highlightCode,
+    hasLesson: (path) => LESSON_MAP.has(path),
+  });
 
   // =========================================================================
   // Toast & Modal Helpers
@@ -575,8 +347,10 @@
       return;
     }
     UI.pomoRunning = true;
+    // Conta pelo relógio: o navegador desacelera setInterval em abas em segundo plano
+    const deadline = Date.now() + UI.pomoRemainingSec * 1000;
     UI.pomoHandle = setInterval(() => {
-      UI.pomoRemainingSec -= 1;
+      UI.pomoRemainingSec = Math.max(0, Math.round((deadline - Date.now()) / 1000));
       if (UI.pomoRemainingSec <= 0) {
         stopPomodoroInterval();
         UI.pomoRunning = false;
@@ -678,7 +452,7 @@
     } else if (rating === 2) {
       nextRep = Math.max(1, repetitions);
       nextInterval = repetitions === 0 ? 1 : Math.max(1, Math.round(interval * 1.2));
-      nextEf = Math.max(1.3, +(nextEf - 0.15).toFixed(2));
+      nextEf = Math.max(1.3, +(nextEf - 0.14).toFixed(2));
     } else if (rating === 3) {
       nextRep = repetitions + 1;
       if (repetitions === 0) nextInterval = 1;
@@ -691,7 +465,7 @@
       if (repetitions === 0) nextInterval = 4;
       else if (repetitions === 1) nextInterval = 10;
       else nextInterval = Math.max(2, Math.round(interval * nextEf * 1.3));
-      nextEf = Math.min(3.0, +(nextEf + 0.15).toFixed(2));
+      nextEf = Math.min(3.0, +(nextEf + 0.1).toFixed(2));
     }
 
     return {
@@ -940,7 +714,7 @@
     cronograma: { title: 'Cronograma Interativo de 60 Dias', sub: '4 Fases Táticas • Trilhas adaptáveis 4h / 6h / 8h+ • Links diretos para aulas e treino' },
     biblioteca: { title: 'Biblioteca & Leitor de Aulas', sub: 'Manuais completos em Markdown • Busca full-text instantânea • Anotações Feynman' },
     flashcards: { title: 'Flashcards SM-2 (Anki no Navegador)', sub: 'Repetição espaçada real • Atalhos Espaço e 1–4 • Exportação direta para Anki (.tsv)' },
-    questoes: { title: 'Banco de Questões & Simulador FGV', sub: 'Modo Treino + Caderno de Erros + Simulador Cronometrado com Boletim Oficial FGV' },
+    questoes: { title: 'Banco de Questões & Simulador FGV', sub: 'Modo Treino + Caderno de Erros + Simulador Cronometrado com boletim no padrão FGV' },
     discursiva: { title: 'Oficina Discursiva & Espelho FGV', sub: 'Estudos de Caso (Direito Tributário & Aduaneiro) • Folha 20–30 linhas • Autoavaliação 30 pts' },
   };
 
@@ -1064,7 +838,7 @@
         <div class="alert-item urgent">
           <div>
             <strong>${m.dueCards} flashcards SM-2 pendentes hoje</strong>
-            <div class="text-xs muted">Revisão ativa mantém retenção acima de 85% nos 60 dias.</div>
+            <div class="text-xs muted">Comece o dia por eles, antes de abrir aula nova.</div>
           </div>
           <button class="btn-xs primary" id="alertGoCards">Revisar</button>
         </div>
@@ -1141,8 +915,8 @@
               <div class="countdown-cell"><span class="countdown-num mono" id="cdMins">${String(cd.minutes).padStart(2, '0')}</span><span class="countdown-unit">Min</span></div>
             </div>
             <div class="flex-row" style="justify-content:center;margin-top:14px;">
-              <button class="btn-sm" style="background:#fff;color:#0f294a;" id="heroGoCrono">📅 Abrir Cronograma</button>
-              <button class="btn-sm" style="background:rgba(255,255,255,0.16);color:#fff;border-color:rgba(255,255,255,0.28);" id="heroGoSim">⏱ Rodar Simulado FGV</button>
+              <button class="btn-sm hero-btn-solid" id="heroGoCrono">📅 Abrir Cronograma</button>
+              <button class="btn-sm hero-btn-ghost" id="heroGoSim">⏱ Rodar Simulado FGV</button>
             </div>
           </div>
         </div>
@@ -1340,10 +1114,22 @@
   // VISÃO 2 — CRONOGRAMA INTERATIVO DE 60 DIAS
   // =========================================================================
   const TRACK_CONFIG = {
-    '4h': { label: '4h/dia (Trabalha)', scale: 0.72, qScale: 0.75, fcScale: 0.8, targetMin: 240 },
+    '4h': { label: '4h/dia (Trabalha)', scale: 2 / 3, qScale: 2 / 3, fcScale: 0.8, targetMin: 240 },
     '6h': { label: '6h/dia (Padrão)', scale: 1.0, qScale: 1.0, fcScale: 1.0, targetMin: 360 },
     '8h': { label: '8h+/dia (Exclusiva)', scale: 1.32, qScale: 1.35, fcScale: 1.3, targetMin: 480 },
   };
+
+  const scaleMeta = (meta, scale) => (meta > 0 ? Math.max(5, Math.round(meta * scale)) : 0);
+
+  function dateForDay(dia) {
+    return addDaysYMD(STATE.startDate || DEFAULT_START_DATE, Number(dia) - 1);
+  }
+
+  function formatDayDate(ymd) {
+    const [y, m, d] = ymd.split('-').map(Number);
+    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'][new Date(y, m - 1, d).getDay()];
+    return `${wd} ${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')}`;
+  }
 
   function tipoBadgeClass(tipo) {
     const t = String(tipo || '').toLowerCase();
@@ -1413,6 +1199,10 @@
             <option value="DONE" ${UI.cronoStatus === 'DONE' ? 'selected' : ''}>Concluídos (${doneCount})</option>
           </select>
 
+          <label class="text-xs muted" style="font-weight:700;">DIA 1 EM
+            <input type="date" class="input" id="cronoStartDate" value="${escHtml(STATE.startDate || DEFAULT_START_DATE)}" style="display:block;margin-top:4px;">
+          </label>
+
           <input type="search" class="input" id="cronoSearchInput" placeholder="Buscar disciplina ou tema..." value="${escHtml(UI.cronoSearch)}" style="min-width:210px;flex:1;">
         </div>
 
@@ -1420,7 +1210,7 @@
         <div class="card" style="padding:14px 18px;">
           <div class="flex-row" style="justify-content:space-between;margin-bottom:8px;">
             <span class="text-sm"><strong>${doneCount} de ${days.length} dias concluídos</strong> (${pct}%) • Exibindo ${filtered.length} dia(s)</span>
-            <span class="text-xs muted">Tempos ajustados automaticamente para a trilha <strong>${track.label}</strong></span>
+            <span class="text-xs muted">Dia 1 em ${formatDayDate(dateForDay(1))} • Dia ${days.length} em ${formatDayDate(dateForDay(days.length))} • Trilha <strong>${track.label}</strong></span>
           </div>
           <div class="progress-track"><div class="progress-fill green" style="width:${pct}%"></div></div>
         </div>
@@ -1432,17 +1222,17 @@
             const blocos = d.blocos || [];
             const totalMinScaled = blocos.reduce((acc, b) => acc + Math.max(15, Math.round((b.duracaoMin || 60) * track.scale / 5) * 5), 0);
             const hStr = `${Math.floor(totalMinScaled / 60)}h${String(totalMinScaled % 60).padStart(2, '0')}`;
-            const metaQ = Math.max(5, Math.round((d.metaQuestoes || 30) * track.qScale));
-            const metaFc = Math.max(10, Math.round((d.metaFlashcards || 25) * track.fcScale));
+            const metaQ = scaleMeta(d.metaQuestoes ?? 30, track.qScale);
+            const metaFc = scaleMeta(d.metaFlashcards ?? 25, track.fcScale);
 
             return `
-              <article class="day-card ${isDone ? 'done' : ''}">
+              <article class="day-card ${isDone ? 'done' : ''} ${dateForDay(d.dia) === todayYMD() ? 'today' : ''}">
                 <div class="day-card-head">
                   <input type="checkbox" class="day-check" data-toggle-day="${d.dia}" ${isDone ? 'checked' : ''} aria-label="Marcar Dia ${d.dia} como concluído">
                   <span class="day-num-badge">DIA ${String(d.dia).padStart(2, '0')}</span>
                   <div style="flex:1;min-width:0;">
                     <h3 class="day-title">${escHtml(d.titulo)}</h3>
-                    <div class="day-meta">Sem ${d.semana} • ${escHtml(d.fase)} • <strong class="mono">${hStr}</strong></div>
+                    <div class="day-meta"><strong>${formatDayDate(dateForDay(d.dia))}</strong> • Sem ${d.semana} • ${escHtml(d.fase)} • <strong class="mono">${hStr}</strong></div>
                   </div>
                 </div>
 
@@ -1507,6 +1297,13 @@
     el.querySelector('#cronoFaseSel')?.addEventListener('change', (e) => { UI.cronoFase = e.target.value; renderCronograma(); });
     el.querySelector('#cronoSemSel')?.addEventListener('change', (e) => { UI.cronoSemana = e.target.value; renderCronograma(); });
     el.querySelector('#cronoStatusSel')?.addEventListener('change', (e) => { UI.cronoStatus = e.target.value; renderCronograma(); });
+    el.querySelector('#cronoStartDate')?.addEventListener('change', (e) => {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(e.target.value)) return;
+      STATE.startDate = e.target.value;
+      saveState();
+      renderCronograma();
+      if (dateForDay(60) >= '2027-03-21') showToast('Atenção: com esse início, o plano termina depois da véspera da prova (20/03/2027).', 'error');
+    });
     bindSearchWithFocus(el, 'cronoSearchInput', (val) => { UI.cronoSearch = val; renderCronograma(); });
 
     el.querySelectorAll('[data-toggle-day]').forEach((chk) => {
@@ -1573,6 +1370,17 @@
       }
     }
     return results.sort((a, b) => b.count - a.count);
+  }
+
+  function bindLessonLinks(el) {
+    el.querySelectorAll('[data-lesson-link]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        openLesson(a.dataset.lessonLink);
+        const anchor = a.dataset.lessonAnchor;
+        if (anchor) setTimeout(() => document.getElementById(anchor)?.scrollIntoView(), 60);
+      });
+    });
   }
 
   function renderBiblioteca() {
@@ -1674,7 +1482,7 @@
           </div>
 
           <div class="md-body" id="lessonMdBody">
-            ${renderMarkdown(lesson.content)}
+            ${renderMarkdown(lesson.content, lesson.path)}
           </div>
 
           <!-- Painel de Anotações Feynman Pessoais -->
@@ -1727,6 +1535,8 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     });
+
+    bindLessonLinks(el);
 
     el.querySelector('#btnToggleLessonDone')?.addEventListener('click', () => {
       if (STATE.completedLessons[lesson.path]) {
@@ -1905,7 +1715,7 @@
             ${UI.fcFlipped
               ? `
                 <div class="fc-answer-box">
-                  <div class="text-xs muted" style="text-transform:uppercase;letter-spacing:0.05em;font-weight:700;">Resposta Oficial</div>
+                  <div class="text-xs muted" style="text-transform:uppercase;letter-spacing:0.05em;font-weight:700;">Resposta</div>
                   <div class="fc-back-text">${renderInlineMd(activeCard.verso)}</div>
                   <div class="fc-dica-fgv"><strong>🎯 Radar FGV:</strong> ${renderInlineMd(activeCard.dica_fgv)}</div>
                   ${(activeCard.tags || []).length > 0 ? `<div class="flex-row">${activeCard.tags.map((t) => `<span class="pill">#${escHtml(t)}</span>`).join('')}</div>` : ''}
@@ -1939,7 +1749,7 @@
           <div class="kpi-card"><span class="kpi-label">Revisados Hoje</span><span class="kpi-value mono">${reviewedToday}</span><span class="kpi-sub">${totalReviews} revisões acumuladas</span></div>
           <div class="kpi-card"><span class="kpi-label">Retenção SM-2</span><span class="kpi-value mono">${retentionPct}%</span><span class="kpi-sub">Fator de facilidade médio: ${avgEf}</span></div>
           <div class="kpi-card" style="justify-content:center;gap:8px;">
-            <button class="btn-sm primary" id="btnExportAnkiAll">⬇ Baixar Anki Completo (.tsv)</button>
+            <button class="btn-sm primary" id="btnExportAnkiAll">⬇ Anki completo (.tsv)</button>
             <button class="btn-sm ghost" id="btnExportAnkiFiltered">⬇ Baixar Filtro Atual (${filtered.length})</button>
           </div>
         </div>
@@ -2349,23 +2159,58 @@
       paused: false,
       startedAt: new Date().toISOString(),
     };
-    UI.simTimerHandle = setInterval(() => {
-      if (!UI.simActive || UI.simActive.paused) return;
-      UI.simActive.remainingSec -= 1;
-      const clockEl = document.getElementById('simClockDisplay');
-      if (clockEl) clockEl.textContent = formatHHMMSS(UI.simActive.remainingSec);
-      if (UI.simActive.remainingSec <= 0) {
-        finishSimulado(true);
-      }
-    }, 1000);
+    startSimTimer();
+    saveSimActive();
     renderQuestoes();
+  }
+
+  function startSimTimer() {
+    stopSimTimer();
+    let last = Date.now();
+    UI.simTimerHandle = setInterval(() => {
+      const now = Date.now();
+      const sim = UI.simActive;
+      if (!sim || sim.paused) { last = now; return; }
+      // Desconta o tempo real decorrido, mesmo com a aba em segundo plano
+      sim.remainingSec = Math.max(0, sim.remainingSec - (now - last) / 1000);
+      last = now;
+      const clockEl = document.getElementById('simClockDisplay');
+      if (clockEl) clockEl.textContent = formatHHMMSS(Math.ceil(sim.remainingSec));
+      if (sim.remainingSec <= 0) { finishSimulado(true); return; }
+      saveSimActive();
+    }, 1000);
+  }
+
+  // Guarda o simulado em andamento para sobreviver a recarga ou fechamento da aba
+  function saveSimActive() {
+    try {
+      if (!UI.simActive) { localStorage.removeItem(SIM_KEY); return; }
+      const { questions, ...rest } = UI.simActive;
+      localStorage.setItem(SIM_KEY, JSON.stringify({ ...rest, questionIds: questions.map((q) => q.id) }));
+    } catch (_) { /* sem espaço: o simulado segue só em memória */ }
+  }
+
+  function restoreSimActive() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(SIM_KEY) || 'null');
+      if (!saved || !Array.isArray(saved.questionIds) || !(saved.remainingSec > 0)) return;
+      const questions = saved.questionIds.map((id) => QUESTION_MAP.get(id));
+      if (questions.some((q) => !q)) { localStorage.removeItem(SIM_KEY); return; }
+      const { questionIds, ...rest } = saved;
+      UI.simActive = { ...rest, questions, paused: true };
+      UI.qSubtab = 'simulado';
+      startSimTimer();
+      showToast(`Simulado "${saved.nome}" recuperado e pausado. Abra Questões & Simulador para continuar.`, 'info');
+    } catch (_) {
+      localStorage.removeItem(SIM_KEY);
+    }
   }
 
   function finishSimulado(byTimeout = false) {
     if (!UI.simActive) return;
     stopSimTimer();
     const sim = UI.simActive;
-    const elapsedSec = Math.max(1, sim.totalSec - sim.remainingSec);
+    const elapsedSec = Math.max(1, Math.round(sim.totalSec - sim.remainingSec));
 
     let m1Correct = 0, m1Total = 0, m1Points = 0, m1Max = 0;
     let m2Correct = 0, m2Total = 0, m2Points = 0, m2Max = 0;
@@ -2448,10 +2293,11 @@
     STATE.simuladoHistory.unshift(report);
     if (STATE.simuladoHistory.length > 20) STATE.simuladoHistory.pop();
     UI.simActive = null;
+    saveSimActive();
     UI.simReport = report;
     UI.simReportExpanded = false;
     saveState();
-    showToast(byTimeout ? 'Tempo esgotado! Simulado corrigido automaticamente.' : 'Simulado corrigido! Confira seu Boletim Oficial FGV.', approved ? 'success' : 'info');
+    showToast(byTimeout ? 'Tempo esgotado! Simulado corrigido automaticamente.' : 'Simulado corrigido! Confira seu boletim.', approved ? 'success' : 'info');
     renderQuestoes();
   }
 
@@ -2576,7 +2422,7 @@
       `;
     }
 
-    // Caso 2: Boletim Oficial FGV de um simulado finalizado
+    // Caso 2: boletim de um simulado finalizado
     if (UI.simReport) {
       const r = UI.simReport;
       const reasons = [];
@@ -2588,7 +2434,7 @@
         <div class="stack-20">
           <div class="boletim-banner ${r.approved ? 'pass' : 'fail'}">
             <div>
-              <div class="text-xs" style="text-transform:uppercase;letter-spacing:0.06em;opacity:0.85;">Boletim Oficial Estilo FGV • ${escHtml(r.nome)}</div>
+              <div class="text-xs" style="text-transform:uppercase;letter-spacing:0.06em;opacity:0.85;">Boletim no padrão FGV • ${escHtml(r.nome)}</div>
               <h2 style="margin:4px 0;">${r.approved ? '✔ CLASSIFICADO NOS CRITÉRIOS DE CORTE FGV' : '✖ ELIMINADO PELAS REGRAS DO EDITAL'}</h2>
               <p style="margin:0;opacity:0.9;font-size:14px;">
                 ${r.approved ? 'Você cumpriu ≥ 50% em ambos os módulos e não zerou nenhuma disciplina!' : `Motivo(s): ${escHtml(reasons.join(' • '))}`}
@@ -2723,7 +2569,7 @@
                 <span class="pill gold mono">${maxPts} pts máx</span>
               </div>
               <h3 class="card-title" style="margin-bottom:6px;">${escHtml(nome)}</h3>
-              <p class="text-sm muted" style="margin:0 0 14px;">${qs.length} questões objetivas (${m1} Módulo I Peso 1 + ${m2} Módulo II Peso 2) • Tempo oficial sugerido: <strong>${sugMin} min</strong>.</p>
+              <p class="text-sm muted" style="margin:0 0 14px;">${qs.length} questões objetivas (${m1} Módulo I Peso 1 + ${m2} Módulo II Peso 2) • Tempo sugerido: <strong>${sugMin} min</strong>.</p>
               <button class="btn primary" data-launch-sim="${escHtml(nome)}" data-launch-min="${sugMin}">▶ Iniciar ${escHtml(nome)}</button>
             </div>
           `;
@@ -2829,7 +2675,7 @@
           bodyHtml: '<p>O progresso deste simulado em andamento será descartado.</p>',
           buttons: [
             { label: 'Voltar à Prova', variant: 'ghost' },
-            { label: 'Descartar', variant: 'danger', onClick: () => { stopSimTimer(); UI.simActive = null; renderQuestoes(); } },
+            { label: 'Descartar', variant: 'danger', onClick: () => { stopSimTimer(); UI.simActive = null; saveSimActive(); renderQuestoes(); } },
           ],
         });
       });
@@ -2877,12 +2723,12 @@
   }
 
   // =========================================================================
-  // VISÃO 6 — OFICINA DISCURSIVA & ESPELHO OFICIAL (20–30 LINHAS)
+  // VISÃO 6 — OFICINA DISCURSIVA & ESPELHO SIMULADO (20–30 LINHAS)
   // =========================================================================
   function estimateHandwrittenLines(text) {
     const trimmed = String(text || '');
     if (!trimmed.trim()) return { lines: 0, paragraphs: 0, words: 0, chars: 0 };
-    const CHARS_PER_LINE = 92; // calibrado com os modelos oficiais 22–28 linhas FGV (~350-370 palavras)
+    const CHARS_PER_LINE = 75; // letra manuscrita média; confira a sua contando uma folha escrita à mão
     const rawLines = trimmed.split('\n');
     let estimated = 0;
     let nonEmptyParas = 0;
@@ -2902,10 +2748,11 @@
       UI.discTimerRunning = false;
     } else {
       UI.discTimerRunning = true;
+      const deadline = Date.now() + UI.discTimerSec * 1000;
       UI.discTimerHandle = setInterval(() => {
-        UI.discTimerSec -= 1;
+        UI.discTimerSec = Math.max(0, Math.round((deadline - Date.now()) / 1000));
         const clock = document.getElementById('discTimerClock');
-        if (clock) clock.textContent = formatMMSS(UI.discTimerSec);
+        if (clock) clock.textContent = `⏱ ${formatMMSS(UI.discTimerSec)}`;
         if (UI.discTimerSec <= 0) {
           clearInterval(UI.discTimerHandle);
           UI.discTimerHandle = null;
@@ -2943,7 +2790,7 @@
           ${topSwitch}
           <div class="card">
             ${manualLesson
-              ? `<div class="md-body">${renderMarkdown(manualLesson.content)}</div>`
+              ? `<div class="md-body">${renderMarkdown(manualLesson.content, manualLesson.path)}</div>`
               : `<div class="empty-state"><h3>Manual da Oficina Discursiva ainda não compilado</h3><p>Será carregado automaticamente de <code>06-discursiva-e-simulados/01-oficina-discursiva-fgv.md</code>.</p></div>`
             }
           </div>
@@ -3022,7 +2869,7 @@
             <div class="flex-row" style="justify-content:space-between;">
               <div>
                 <h3 class="card-title">Folha de Resposta Definitiva</h3>
-                <p class="card-sub">Salvo automaticamente • Estimativa calibrada (~92 caracteres/linha manuscrita FGV)</p>
+                <p class="card-sub">Salvo automaticamente • Estimativa calibrada (~75 caracteres por linha manuscrita)</p>
               </div>
               <div class="flex-row">
                 <button class="btn-xs ghost" id="btnCopyDraft">Copiar</button>
@@ -3042,22 +2889,22 @@
           </div>
         </div>
 
-        <!-- Espelho Oficial FGV e Modelo Nota 30/30 -->
+        <!-- Espelho Simulado (padrão FGV) e Modelo Nota 30/30 -->
         <div class="card">
           ${!isRevealed
             ? `
               <div class="espelho-locked">
                 <div style="font-size:28px;">🔒</div>
-                <h3 style="margin:0;">Espelho Oficial FGV &amp; Modelo Nota 30/30 Ocultos</h3>
+                <h3 style="margin:0;">Espelho Simulado (padrão FGV) &amp; Modelo Nota 30/30 Ocultos</h3>
                 <p class="text-sm muted" style="max-width:540px;margin:0;">Redija primeiro seu rascunho completo entre 20 e 30 linhas para treinar recuperação ativa (Active Recall). Quando terminar, revele o espelho pontuado para autoavaliação rigorosa.</p>
-                <button class="btn primary" id="btnRevealEspelho">🔓 Revelar Espelho Oficial FGV e Modelo Nota 30/30</button>
+                <button class="btn primary" id="btnRevealEspelho">🔓 Revelar Espelho Simulado (padrão FGV) e Modelo Nota 30/30</button>
               </div>
             `
             : `
               <div class="stack-20">
                 <div class="flex-row" style="justify-content:space-between;">
                   <div>
-                    <h3 class="card-title">Espelho Oficial FGV &amp; Modelo Nota 30/30</h3>
+                    <h3 class="card-title">Espelho Simulado (padrão FGV) &amp; Modelo Nota 30/30</h3>
                     <p class="card-sub">Compare sua resposta item a item com os critérios objetivos da banca.</p>
                   </div>
                   <button class="btn-sm ghost" id="btnHideEspelho">🔒 Ocultar Espelho</button>
@@ -3090,7 +2937,7 @@
 
                 ${activeCase.espelho ? `
                   <div>
-                    <h4 style="margin:0 0 8px;">📋 Espelho Oficial de Correção Pontuado</h4>
+                    <h4 style="margin:0 0 8px;">📋 Espelho de Correção Pontuado (simulado)</h4>
                     <div class="md-body">${renderMarkdown(activeCase.espelho)}</div>
                   </div>
                 ` : ''}
@@ -3216,6 +3063,7 @@
   }
 
   function bindDiscursivaCommonEvents(el) {
+    bindLessonLinks(el);
     el.querySelectorAll('[data-disc-mode]').forEach((b) => {
       b.addEventListener('click', () => {
         UI.discMode = b.dataset.discMode;
@@ -3235,13 +3083,23 @@
   // =========================================================================
   // Tema, Backup JSON, Sidebar Mobile e Atalhos de Teclado
   // =========================================================================
+  const systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  const isDark = () => STATE.theme === 'dark' || (STATE.theme !== 'light' && Boolean(systemDark && systemDark.matches));
+
   function applyTheme(theme) {
-    STATE.theme = theme === 'dark' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', STATE.theme);
-    const icon = document.getElementById('themeIcon');
-    const lbl = document.getElementById('themeLabel');
-    if (icon) icon.textContent = STATE.theme === 'dark' ? '☀️' : '🌙';
-    if (lbl) lbl.textContent = STATE.theme === 'dark' ? 'Modo Claro' : 'Modo Escuro';
+    STATE.theme = theme === 'dark' || theme === 'light' ? theme : 'auto';
+    const dark = isDark();
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0b1120' : '#f5f7fa');
+    const next = dark ? 'Modo Claro' : 'Modo Escuro';
+    document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+      btn.setAttribute('aria-label', `Ativar ${next}`);
+      btn.title = `Ativar ${next}`;
+      const icon = btn.querySelector('.theme-icon');
+      const lbl = btn.querySelector('.theme-label');
+      if (icon) icon.textContent = dark ? '☀️' : '🌙';
+      if (lbl) lbl.textContent = next;
+    });
   }
 
   function openMobileSidebar() {
@@ -3312,10 +3170,11 @@
     document.getElementById('miniPomoReset')?.addEventListener('click', resetPomodoro);
 
     // Theme toggle
-    document.getElementById('btnThemeToggle')?.addEventListener('click', () => {
-      applyTheme(STATE.theme === 'dark' ? 'light' : 'dark');
+    document.querySelectorAll('[data-theme-toggle]').forEach((btn) => btn.addEventListener('click', () => {
+      applyTheme(isDark() ? 'light' : 'dark');
       saveState();
-    });
+    }));
+    systemDark?.addEventListener?.('change', () => applyTheme(STATE.theme));
 
     // Quick Search button
     document.getElementById('btnQuickSearch')?.addEventListener('click', () => {
@@ -3381,8 +3240,34 @@
     setInterval(updateCountdownDisplay, 30000);
     syncPomodoroUI();
     updateSidebarBadges();
+    restoreSimActive();
     navigateTo('dashboard');
   }
+
+  // Ponte usada por firebase-sync.js (login e sincronização opcionais)
+  window.AFRFB_PORTAL = {
+    getState: () => STATE,
+    // Troca o progresso preservando preferências deste aparelho
+    applyRemoteState(next) {
+      const base = defaultState();
+      STATE = {
+        ...base,
+        ...next,
+        theme: STATE.theme,
+        pomodoro: { ...base.pomodoro, ...(next.pomodoro || {}), soundEnabled: STATE.pomodoro.soundEnabled },
+      };
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE)); } catch (_) { /* segue em memória */ }
+      updateSidebarBadges();
+      const ae = document.activeElement;
+      const typing = ae && /^(input|textarea|select)$/i.test(ae.tagName);
+      if (!typing && !UI.simActive) renderActiveView();
+    },
+    defaultState,
+    showToast,
+    openModal,
+    closeModal,
+    escHtml,
+  };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', boot);

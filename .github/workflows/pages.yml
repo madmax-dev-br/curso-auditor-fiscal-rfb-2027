@@ -30,7 +30,9 @@ jobs:
           mkdir -p _site/flashcards
           cp portal-interativo/index.html _site/
           cp portal-interativo/styles.css _site/
+          cp portal-interativo/markdown.js _site/
           cp portal-interativo/app.js _site/
+          cp portal-interativo/firebase-sync.js _site/
           cp portal-interativo/course-data.js _site/
           cp flashcards/anki-completo-afrfb-2027.tsv _site/flashcards/
           cp flashcards/flashcards-consolidado.json _site/flashcards/

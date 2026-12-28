@@ -18,7 +18,7 @@ Segundo Celso Antônio Bandeira de Mello, o Regime Jurídico Administrativo asse
 | :--- | :--- | :--- |
 | **Legalidade** | Art. 37 caput CF | Ao particular é lícito tudo que a lei não proíbe; à Administração só é permitido fazer o que a lei autoriza ou determina (**juridicidade**: submissão à lei e ao bloco de constitucionalidade). |
 | **Impessoalidade** | Art. 37 caput e §1º CF | 4 sentidos: (1) finalidade pública; (2) isonomia/igualdade; (3) vedação à promoção pessoal em publicidade institucional (art. 37 §1º); (4) **Teoria do Órgão/Imputação Volitiva** (o ato é do Estado, não da pessoa física do agente). |
-| **Moralidade** | Art. 37 caput CF | Probidade, boa-fé, honestidade. **Súmula Vinculante 13 (Nepotismo):** veda nomeação de cônjuge, companheiro ou parente até **3º grau** (linha reta, colateral ou afinidade) para cargo em comissão/confiança/função gratificada, inclusive nepotismo cruzado; **exceção STF:** cargos políticos (ex.: Ministro, Secretário), salvo fraude, troca de favores ou manifesta inaptidão técnica! |
+| **Moralidade** | Art. 37 caput CF | Probidade, boa-fé, honestidade. **Súmula Vinculante 13 (Nepotismo):** veda nomeação de cônjuge, companheiro ou parente até **3º grau** (linha reta, colateral ou afinidade) para cargo em comissão/confiança/função gratificada, inclusive nepotismo cruzado; **exceção STF:** cargos políticos (ex.: Ministro, Secretário), salvo fraude, troca de favores ou manifesta inaptidão técnica! *(Tema 1.000, RE 1.133.118: o Plenário rediscute essa exceção; julgamento **não concluído** até nov/2026. Na prova, siga a exceção atual, salvo tese nova.)* |
 | **Publicidade** | Art. 37 caput CF | Transparência e condição de **eficácia** (não de validade!) de atos externos; exceções: segurança da sociedade/Estado e intimidade (sigilo fiscal!). |
 | **Eficiência** | Art. 37 caput (EC 19/98) | Produtividade, economicidade, presteza e foco em resultados (Administração Gerencial). |
 | **Autotutela** | Súmulas 346 e 473 STF + art. 53 Lei 9.784/99 | A Administração pode **anular** seus próprios atos ilegais (e deve fazê-lo, respeitada a decadência de 5 anos) e **revogar** os inconvenientes/inoportunos (respeitados direitos adquiridos), sem precisar ir ao Judiciário. |
@@ -45,6 +45,14 @@ Altamente cobrada pela FGV! Impõe **consequencialismo, pragmatismo e segurança
   - *Por outorga (técnica / funcional / por serviços):* transfere **titularidade + execução** por meio de **lei** (cria Administração Indireta: autarquias, fundações, EP, SEM).
   - *Por delegação (por colaboração):* transfere apenas a **execução** (o Estado mantém a titularidade) por **contrato** (concessão/permissão) ou **ato unilateral** (autorização) a particulares.
 
+**Órgãos públicos:** centros de competência **sem personalidade jurídica** (Hely; Lei 9.784, art. 1º §2º I). Natureza explicada pela **teoria do órgão** (Otto Gierke — *imputação volitiva*), que superou as teorias do mandato e da representação. Criação e extinção por **lei** (art. 48 XI CF). Em regra não têm capacidade processual; exceção: órgãos **independentes e autônomos** na defesa de suas **prerrogativas** (Súmula 525 STJ, Câmara de Vereadores).
+
+| Critério | Classificação (Hely Lopes Meirelles) |
+| :--- | :--- |
+| Posição estatal | **Independentes** (previstos na CF: Presidência, Casas, Tribunais) · **Autônomos** (Ministérios, AGU) · **Superiores** (direção e decisão, sem autonomia: Secretarias, Gabinetes) · **Subalternos** (execução: portarias, seções) |
+| Estrutura | **Simples** (um só centro) · **Compostos** (reúnem outros órgãos) |
+| Atuação funcional | **Singulares** (um agente decide) · **Colegiados** (vontade majoritária: CARF, tribunais) |
+
 ### 2.2 Administração Indireta — Quadro Comparativo Definitivo
 
 | Característica | Autarquia | Fundação Pública | Empresa Pública (EP) | Sociedade de Economia Mista (SEM) |
@@ -56,15 +64,15 @@ Altamente cobrada pela FGV! Impõe **consequencialismo, pragmatismo e segurança
 | **Regime de Pessoal** | Estatutário (RJU) ou CLT (após STF ADI 2.135/2024 que validou fim do RJU obrigatório!) | Estatutário ou CLT | **Celetista (CLT)** — empregados públicos via concurso | **Celetista (CLT)** — empregados públicos via concurso |
 | **Bens** | Públicos (inalienáveis, impenhoráveis, imprescritíveis) | Públicos (se DP) ou Privados (penhoráveis se não afetados a serviço público) | Privados (impenhoráveis apenas os diretamente afetados a serviço público essencial!) | Privados (mesma regra das EP) |
 | **Falência** | Não se submete | Não se submete (se DP) | **Não se submetem** à Lei de Falências (art. 2º, I, Lei 11.101/2005) | **Não se submetem** à Lei de Falências |
-| **Foro (Ente Federal)** | Justiça Federal | Justiça Federal | **Justiça Federal** | **Justiça Estadual** (SV/Súmula 556 STF!) |
+| **Foro (Ente Federal)** | Justiça Federal | Justiça Federal | **Justiça Federal** | **Justiça Estadual** (Súmula 556 STF!) |
 | **Licitação** | Lei nº 14.133/2021 | Lei nº 14.133/2021 | **Lei nº 13.303/2016** (Estatuto das Estatais) | **Lei nº 13.303/2016** (Estatuto das Estatais) |
 
 - **Agências Reguladoras (Lei nº 13.848/2019):** Autarquias sob regime especial com autonomia reforçada, **mandato fixo de 5 anos** (vedada recondução!) para dirigentes, estabilidade dos dirigentes (perda só por renúncia, condenação transitada em julgado, improbidade ou PAD) e quarentena de 6 meses após saída.
-- **Consórcios Públicos (Lei nº 11.107/2005):** União de entes federados por contrato precedido de protocolo de intenções ratificado por lei; pode ser **associação pública** (autarquia interfederativa de direito público, integra Adm Indireta de todos os entes consorciados!) ou PJ de direito privado.
+- **Consórcios Públicos (Lei nº 11.107/2005):** União de entes federados por contrato precedido de protocolo de intenções ratificado por lei; pode ser **associação pública** (autarquia interfederativa de direito público, integra Adm Indireta de todos os entes consorciados!) ou PJ de direito privado (pessoal sempre **celetista**, Lei 13.822/2019). A União só participa se também participarem os **Estados** em cujos territórios estejam os Municípios. **Contrato de rateio:** entrega de recursos, em regra a cada exercício financeiro. **Contrato de programa:** obrigações da gestão associada de serviços. Valores de dispensa em **dobro**.
 - **Terceiro Setor (NÃO integra a Administração Pública!):**
   - **Serviços Sociais Autônomos (Sistema "S": SESI, SENAI, SEBRAE):** PJ de direito privado sem fins lucrativos, criadas por autorização legal, recebem contribuições parafiscais, não fazem concurso nem seguem a Lei 14.133 (têm regulamentos próprios, sob controle do TCU).
-  - **Organizações Sociais — OS (Lei nº 9.637/98):** Qualificação dada a associações/fundações privadas que atuam em ensino, pesquisa, meio ambiente, cultura e saúde; vínculo por **Contrato de Gestão** (dispensa de licitação art. 75 XV Lei 14.133; podem receber servidores e bens públicos).
-  - **OSCIPs (Lei nº 9.790/99):** Qualificação vinculada pelo Ministério da Justiça; vínculo por **Termo de Parceria** (vedada participação de servidores no conselho de direção, diferentemente das OS).
+  - **Organizações Sociais — OS (Lei nº 9.637/98):** Qualificação dada a associações/fundações privadas que atuam em ensino, pesquisa, meio ambiente, cultura e saúde; vínculo por **Contrato de Gestão**; qualificação **discricionária**; podem receber servidores cedidos e bens públicos. A Lei 14.133 **não repetiu** a dispensa expressa da antiga Lei 8.666 (art. 24 XXIV); segundo a **ADI 1.923**, a escolha da OS e as contratações com verba pública devem seguir procedimento **público, impessoal e por critérios objetivos**.
+  - **OSCIPs (Lei nº 9.790/99):** Qualificação vinculada pelo Ministério da Justiça; vínculo por **Termo de Parceria**. Servidor público **pode** integrar conselho ou diretoria (art. 4º par. único, redação da Lei 13.019/2014). Nas OS, a presença de representantes do Poder Público no conselho de administração é **obrigatória**.
   - **MROSC (Lei nº 13.019/2014):** Parcerias com OSCs mediante chamamento público: **Termo de Colaboração** (proposto pela Adm com transferência de recursos), **Termo de Fomento** (proposto pela OSC com transferência de recursos) e **Acordo de Cooperação** (sem transferência de recursos financeiros).
 
 ---
@@ -128,6 +136,10 @@ Os poderes administrativos são **poderes-deveres** (irrenunciáveis e instrumen
 
 ## 5. Agentes Públicos e Estatuto Federal (Lei nº 8.112/1990)
 
+### 5.0 Cargo, Emprego e Função
+- **Cargo público:** conjunto de atribuições e responsabilidades, criado por **lei**, com denominação própria e vencimento, provido em caráter efetivo ou em comissão (Lei 8.112, art. 3º); vínculo **estatutário**. **Emprego público:** vínculo **contratual** (CLT). **Função:** atribuições sem cargo — *função de confiança* (só servidor **efetivo**) e *função temporária* (art. 37 IX, processo seletivo simplificado).
+- **Agentes públicos:** políticos · servidores estatais (estatutários, empregados, temporários) · particulares em colaboração (jurados, mesários, notários) · militares.
+
 ### 5.1 Provimento e Vacância (Arts. 8º e 33)
 - **Provimento Originário:** **Nomeação** (única forma originária!). Prazo para **Posse:** **30 dias** da publicação do ato de provimento (não tomou posse → ato tornado **sem efeito**!). Prazo para **Exercício:** **15 dias** da posse (não entrou em exercício → **exoneração de ofício**!).
 - **Formas de Provimento Derivado (Mnemônico 4R + PA):**
@@ -142,8 +154,29 @@ Os poderes administrativos são **poderes-deveres** (irrenunciáveis e instrumen
 - **Remoção (deslocamento do servidor no mesmo quadro) vs Redistribuição (deslocamento do CARGO efetivo para outro órgão/entidade do mesmo Poder!).**
 - **Estágio Probatório:** **3 anos** (STF e STJ uniformizaram com o prazo de estabilidade da EC 19/98, superando os 24 meses literais do art. 20!). Critérios (**RAPID**): **R**esponsabilidade, **A**ssiduidade, **P**rodutividade, **I**niciativa, **D**isciplina.
 - **Vantagens:** **Indenizações** (ajuda de custo, diárias, transporte, auxílio-moradia) **NUNCA se incorporam** ao vencimento ou provento! Gratificações e adicionais incorporam-se nos casos e condições indicados em lei.
+- **Remoção (art. 36):** (I) de ofício; (II) a pedido, a critério da Administração; (III) a pedido, **independentemente do interesse** da Administração: acompanhar cônjuge ou companheiro **também servidor, deslocado no interesse da Administração**; motivo de saúde do servidor, cônjuge ou dependente (junta oficial); processo seletivo. **Redistribuição (art. 37):** sempre **de ofício**, no interesse da Administração. **Substituição (art. 38):** automática para função de direção ou chefia; o substituto **opta** pela remuneração de um dos cargos nos primeiros 30 dias e, no que exceder 30 dias consecutivos, recebe a do cargo substituído.
+
+### 5.1-A Direitos, Vantagens, Licenças e Afastamentos (Arts. 40–115)
+- **Vencimento** = retribuição pelo exercício do cargo, fixada em lei. **Remuneração** = vencimento + vantagens **permanentes**. **Subsídio** = parcela única (é o regime do AFRFB, sem prejuízo das parcelas legalmente admitidas). Reposição ao erário pode ser parcelada, com parcela mínima de **10%** da remuneração (art. 46). Verba recebida de boa-fé por **erro de interpretação da lei** não se devolve (STJ Tema 531); por erro **operacional ou de cálculo**, devolve-se, salvo boa-fé comprovada (Tema 1.009).
+- **Férias (art. 77):** 30 dias, acumuláveis até **2 períodos** por necessidade do serviço, parceláveis em até **3 etapas**. O primeiro período aquisitivo exige 12 meses de exercício. Interrupção só por calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou necessidade do serviço declarada pela autoridade **máxima** (art. 80).
+
+| Licença / afastamento | Regra-chave | Estágio probatório? |
+| :--- | :--- | :--- |
+| Doença em pessoa da família (83) | A cada 12 meses: até **60 dias com** remuneração + até **90 sem** | Sim (suspende o estágio) |
+| Afastamento do cônjuge (84) | Prazo indeterminado, **sem** remuneração | Sim (suspende) |
+| Atividade política (86) | Da convenção à véspera do registro: sem remuneração; do registro ao **10º dia seguinte** ao pleito: vencimentos por até 3 meses | Sim (suspende) |
+| Capacitação (87) | A cada **quinquênio**, até **3 meses**, com remuneração, não acumulável | Não |
+| Interesses particulares (91) | Até **3 anos**, sem remuneração, **discricionária** | **Não** |
+| Mandato classista (92) | Sem remuneração | **Não** |
+| Mandato eletivo (94) | Federal, estadual ou distrital: afasta-se. **Prefeito:** afasta-se e **opta** pela remuneração. **Vereador:** acumula se houver compatibilidade de horários; se não, afasta-se e opta | Sim |
+| Estudo ou missão no exterior (95) | Até **4 anos**, autorização da autoridade máxima do Poder | Sim |
+
+- **Concessões (art. 97):** doação de sangue, 1 dia; alistamento eleitoral, até 2 dias; casamento ou falecimento de familiar próximo, **8 dias consecutivos**.
+- **Direito de petição (arts. 104–115):** reconsideração e recurso em **30 dias**. Prescreve em **5 anos** quanto a demissão, cassação e créditos patrimoniais; em **120 dias** nos demais casos. Prazos fatais, salvo força maior.
 
 ### 5.2 Regime Disciplinar, PAD e Prescrição (Arts. 116–182)
+- **Deveres (art. 116) e proibições (art. 117) — a penalidade correspondente é o que cai:** *advertência* — ausentar-se sem autorização, recusar fé a documento público, manter cônjuge ou parente até 2º grau sob chefia imediata em função de confiança; *suspensão* — cometer a outro servidor atribuição estranha ao cargo, exercer atividade incompatível, reincidência em falta punida com advertência; *demissão* — valer-se do cargo para proveito próprio, **gerência ou administração de sociedade privada** (ser acionista, cotista ou comanditário **é permitido**), atuar como procurador perante repartições (salvo benefício previdenciário ou assistencial de parente até 2º grau, cônjuge ou companheiro), receber propina, proceder de forma desidiosa.
+- **Acumulação (arts. 118–120; art. 37 XVI CF):** desde a **EC 138/2025**, um cargo de professor acumula com **outro de qualquer natureza**. Detectada acumulação ilegal, o servidor tem **10 dias** para optar; a opção até o último dia da defesa configura **boa-fé** e converte-se em exoneração do outro cargo (art. 133).
 - **Responsabilidades Civil, Penal e Administrativa:** Independentes entre si (cumuláveis). **Exceção de vinculação (art. 126):** a responsabilidade administrativa será afastada no caso de **absolvição criminal que negue a existência do fato ou sua autoria**! *(Absolvição penal por falta de provas ou atipicidade NÃO impede punição administrativa — Súmula 18 STF: falta residual!)*
 - **Penalidades (Art. 127):** (1) **Advertência** (por escrito; cancelamento do registro após **3 anos** sem nova infração); (2) **Suspensão** (até **90 dias**; conversível em multa de 50% por dia de remuneração por conveniência do serviço; cancelamento após **5 anos**); (3) **Demissão** (ex.: crime contra adm, abandono de cargo > 30 dias consecutivos, inassiduidade habitual = 60 dias interpolados em 12 meses, improbidade, corrupção, acumulação ilegal); (4) **Cassação de aposentadoria ou disponibilidade** (falta punível com demissão praticada na atividade — constitucional segundo STF!); (5) **Destituição de cargo em comissão**; (6) **Destituição de função comissionada**.
 - **Procedimentos:**
@@ -151,7 +184,8 @@ Os poderes administrativos são **poderes-deveres** (irrenunciáveis e instrumen
   - **PAD Ordinário:** comissão de **3 servidores estáveis** (presidente de cargo efetivo superior ou mesmo nível, ou escolaridade igual ou superior ao indiciado); prazo **60 + 60 dias** (+ 20 dias para julgamento = **140 dias** no total!).
   - **PAD Sumário (art. 133 e 140):** apenas para **acumulação ilegal**, **abandono de cargo** e **inassiduidade habitual**; 2 servidores estáveis; prazo **30 + 15 dias**.
   - **Afastamento Preventivo (art. 147):** até **60 + 60 dias**, **sem prejuízo da remuneração**.
-- **Prescrição Disciplinar (Art. 142 — Súmulas 635 e 641 STJ!):**
+- **Súmula 641 STJ:** a portaria de instauração do PAD **não** precisa expor detalhadamente os fatos. **Súmula 650 STJ:** configurada hipótese do art. 132, a demissão é ato **vinculado**.
+- **Prescrição Disciplinar (Art. 142 — Súmula 635 STJ!):**
   - **5 anos:** demissão, cassação de aposentadoria/disponibilidade, destituição.
   - **2 anos:** suspensão.
   - **180 dias:** advertência.
@@ -165,16 +199,17 @@ Os poderes administrativos são **poderes-deveres** (irrenunciáveis e instrumen
 
 > [!WARNING]
 > **Radar FGV — Tema Campeão Absoluto de Pegadinhas Pós-2021!**
-> A Lei nº 14.230/2021 revolucionou a LIA, e o STF modulou pontos cruciais em **2022–2024** (Tema 1.199, ADIs 7.042/7.043 e ADI 7.236). A FGV cobra o texto reformado **JUNTAMENTE** com o que o STF julgou inconstitucional!
+> A Lei nº 14.230/2021 revolucionou a LIA, e o STF ajustou pontos cruciais entre **2022 e 2026** (Tema 1.199, ADIs 7.042/7.043 e, em **1º/07/2026**, o julgamento de mérito das **ADIs 7.236 e 7.156**). A FGV cobra o texto reformado **JUNTAMENTE** com o que o STF julgou inconstitucional!
 
 | Ponto-Chave | Regra Vigente Pós-Lei 14.230/2021 + STF | Pegadinha Clássica FGV |
 | :--- | :--- | :--- |
-| **Elemento Subjetivo** | Exige **DOLO ESPECÍFICO** em TODAS as modalidades (arts. 9º, 10 e 11): vontade livre e consciente de alcançar o resultado ilícito. **Mero exercício da função ou voluntariedade NÃO bastam!** | **EXTINTA** a modalidade culposa (inclusive no art. 10 — lesão ao erário!). Divergência interpretativa de lei baseada em jurisprudência (mesmo não pacificada) não configura improbidade (art. 1º §8º — STF ADI 7.236 conferiu interpretação conforme). |
+| **Elemento Subjetivo** | Exige **DOLO ESPECÍFICO** em TODAS as modalidades (arts. 9º, 10 e 11): vontade livre e consciente de alcançar o resultado ilícito. **Mero exercício da função ou voluntariedade NÃO bastam!** | **EXTINTA** a modalidade culposa (inclusive no art. 10 — lesão ao erário!). Divergência interpretativa de lei baseada em jurisprudência (mesmo não pacificada) não configura improbidade (art. 1º §8º — STF ADI 7.236 conferiu interpretação conforme, ressalvando dolo ou erro grosseiro). |
 | **Retroatividade (STF Tema 1.199)** | A revogação da modalidade culposa **RETROAGE** para processos em curso **sem trânsito em julgado**, mas **NÃO rescinde coisa julgada**. Os novos prazos prescricionais são **IRRETROATIVOS** (não alcançam fatos anteriores à Lei 14.230/2021!). | A FGV mistura os dois! Lembre: fim da culpa = retroage (sem coisa julgada); prescrição nova = **NÃO retroage**! |
 | **Legitimidade Ativa e ANPC (STF ADIs 7.042 e 7.043)** | A Lei 14.230 tentou dar exclusividade ao MP, mas o **STF declarou INCONSTITUCIONAL**! A legitimidade ativa para propor Ação de Improbidade e celebrar **ANPC (art. 17-B)** é **CONCORRENTE E DISJUNTIVA** entre o **Ministério Público** e a **Pessoa Jurídica Interessada** (União/AGU, Estados, Municípios)! | Cuidado! Se a questão disser que "somente o MP pode ajuizar ação de improbidade ou celebrar ANPC", está **ERRADA** segundo o STF! |
 | **Natureza dos Róis** | **Art. 9º** (enriquecimento ilícito): **exemplificativo** ("notadamente"). **Art. 10** (prejuízo ao erário): **exemplificativo**, exige perda patrimonial efetiva e dolo. **Art. 11** (princípios): **ROL TAXATIVO** (exige lesividade relevante ao bem jurídico!). | O art. 11 deixou de ser exemplificativo e passou a ser **taxativo**! (Ex.: frustrar licitude de concurso/licitação, revelar fato sigiloso como **sigilo fiscal**, negar publicidade, nepotismo doloso). |
-| **Sanções (Art. 12)** | **Art. 9º:** perda bens + ressarcimento + perda função + suspensão direitos políticos **até 14 anos** + multa até **valor do acréscimo** + proibição contratar **até 14 anos**. **Art. 10:** perda bens + ressarcimento + perda função + suspensão direitos políticos **até 12 anos** + multa até **valor do dano** + proibição contratar **até 12 anos**. **Art. 11:** **SEM suspensão de direitos políticos e SEM perda da função pública**! Apenas multa até **24× remuneração** + proibição contratar **até 4 anos**! | **STF ADI 7.236 (MC):** suspendeu o §1º do art. 12 que limitava a perda da função pública apenas ao vínculo de mesma qualidade/natureza (assim, a perda pode atingir o novo cargo ocupado!). E no **art. 11 não há perda de função nem suspensão de direitos políticos**! |
-| **Prescrição (Art. 23)** | **8 anos** contados da **ocorrência do fato** (ou do dia em que cessou a permanência em infrações permanentes). **Prescrição intercorrente:** **4 anos** (metade do prazo) após causas interruptivas (ajuizamento da ação, sentença condenatória, acórdão)! | Antes era 5 anos após o término do mandato/cargo. Hoje é **8 anos do fato** + **4 anos intercorrente**! E o inquérito civil dura até **365 dias** (prorrogável 1 vez por igual período). |
+| **Sanções (Art. 12)** | **Art. 9º:** perda bens + ressarcimento + perda função + suspensão direitos políticos **até 14 anos** + multa **equivalente ao acréscimo** patrimonial + proibição contratar **até 14 anos**. **Art. 10:** perda bens + ressarcimento + perda função + suspensão direitos políticos **até 12 anos** + multa **equivalente ao dano** + proibição contratar **até 12 anos**. **Art. 11:** **SEM suspensão de direitos políticos e SEM perda da função pública**! Apenas multa até **24× remuneração** + proibição contratar **até 4 anos**! | **STF ADI 7.236 (mérito, 2026):** inconstitucional limitar a perda da função ao vínculo da época do fato (art. 12 §1º). **Regra:** a perda atinge também o vínculo atual; excluir outros vínculos é que exige circunstância excepcional motivada. A multa pode ser elevada até o **dobro** (§2º). E no **art. 11 não há perda de função nem suspensão de direitos políticos**! |
+| **Prescrição (Art. 23)** | **8 anos** contados da **ocorrência do fato** (ou do dia em que cessou a permanência em infrações permanentes). **Interrupção** (ajuizamento, sentença condenatória, acórdão condenatório etc.): o prazo recomeça **por inteiro — 8 anos**. O STF (ADI 7.236, 2026) declarou **inconstitucional** a expressão "pela metade do prazo" do art. 23 §5º e fixou limite máximo de **20 anos**. | A lei escrita ainda sugere **4 anos** de intercorrente: **superado pelo STF**! Se o enunciado pedir a **literalidade** da Lei 14.230, a resposta é 4; "segundo o STF", são 8. E o inquérito civil dura até **365 dias** (prorrogável 1 vez por igual período). |
+| **Outros pontos das ADIs 7.236 e 7.156 (2026)** | **Absolvição criminal** só barra a ação de improbidade por inexistência do fato, negativa de autoria ou excludente de ilicitude (art. 21 §4º, interpretação conforme). **Oitiva obrigatória do Tribunal de Contas** no ANPC (art. 17-B §3º): inconstitucional. **Indisponibilidade de bens:** afastada a exigência de demonstração concreta do perigo de dano (art. 16 §3º). | **Mantidos:** dolo obrigatório e taxatividade do art. 11. *(Resumo de fontes noticiosas; o acórdão ainda não havia sido localizado em dez/2026.)* |
 
 ---
 
@@ -213,14 +248,18 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
 | :--- | :--- | :--- |
 | **Premissa** | **Inviabilidade de competição** (impossível licitar). | Competição é **viável**, mas a lei autoriza dispensar por conveniência/eficiência. |
 | **Rol legal** | **EXEMPLIFICATIVO** (5 incisos). | **TAXATIVO** (numerus clausus). |
-| **Principais Hipóteses FGV** | **I.** Produtor/empresa/representante comercial **exclusivo** (vedada preferência de marca); **II.** Profissional do setor artístico consagrado; **III.** Serviços técnicos especializados de natureza predominantemente intelectual com profissionais de **notória especialização** *(atenção: a Lei 14.133 **retirou** o requisito de "natureza singular" do texto expresso, e **vedou** inexigibilidade para serviços de **publicidade e divulgação**!)*; **IV.** **Credenciamento** (procedimento auxiliar!); **V.** Aquisição ou locação de **imóvel** cujas características tornem necessária sua escolha. | **I.** Obras/serviços de engenharia ou manutenção de veículos até **R$ 100.000,00** *(valor original de 2021, atualizado anualmente por Decreto pelo IPCA-E — art. 182)*; **II.** Outros serviços e compras até **R$ 50.000,00** *(atualizado anualmente; valores em **dobro** para consórcios públicos e agências executivas!)*; **III.** Licitação deserta ou fracassada realizada há **menos de 1 ano**; **VIII.** Emergência ou calamidade pública — prazo máximo de **1 ano** da ocorrência, **vedadas prorrogação e recontratação** da mesma empresa!; **IX.** Aquisição de órgão/entidade da Adm Pública criado para esse fim; **XV.** Instituição brasileira de pesquisa/ensino/desenvolvimento institucional sem fins lucrativos. |
+| **Principais Hipóteses FGV** | **I.** Produtor/empresa/representante comercial **exclusivo** (vedada preferência de marca); **II.** Profissional do setor artístico consagrado; **III.** Serviços técnicos especializados de natureza predominantemente intelectual com profissionais de **notória especialização** *(atenção: a Lei 14.133 **retirou** o requisito de "natureza singular" do texto expresso, e **vedou** inexigibilidade para serviços de **publicidade e divulgação**!)*; **IV.** **Credenciamento** (procedimento auxiliar!); **V.** Aquisição ou locação de **imóvel** cujas características tornem necessária sua escolha. | **I.** Obras/serviços de engenharia ou manutenção de veículos até **R$ 130.984,20** *(valor de 2026, Decreto 12.807/2025; original: R$ 100 mil; atualização anual pelo IPCA-E — art. 182)*; **II.** Outros serviços e compras até **R$ 65.492,11** *(2026; original: R$ 50 mil; valores em **dobro** para consórcios públicos e agências executivas!)*; **III.** Licitação deserta ou fracassada realizada há **menos de 1 ano**; **VIII.** Emergência ou calamidade pública — prazo máximo de **1 ano** da ocorrência, **vedadas prorrogação e recontratação** da mesma empresa! *(STF ADI 6.890: a vedação alcança a recontratação pela **mesma emergência** que supere 1 ano; a empresa pode disputar a licitação substitutiva)*; **IX.** Aquisição de órgão/entidade da Adm Pública criado para esse fim; **XV.** Instituição brasileira de pesquisa/ensino/desenvolvimento institucional sem fins lucrativos. |
+
+> [!NOTE]
+> **Valores da Lei 14.133 em 2026 (Decreto 12.807/2025):** obra de grande vulto > **R$ 261.968.421,04**; contrato verbal (pequenas compras, art. 95 §2º) até **R$ 13.098,41**. Um novo decreto deve valer a partir de **1º/01/2027**: confira os números antes da prova. Questão que cite a "redação da lei" pode usar os valores **originais** (100 mil, 50 mil, 200 milhões).
+> **Lei 15.266/2025:** criou o **Sicx** (Sistema de Compras Expressas), comércio eletrônico de bens e serviços comuns padronizados, como nova hipótese de **credenciamento** (art. 79 IV), com pagamento em até 30 dias do recebimento.
 
 *(Atenção: não confundir com **Licitação Dispensada** do art. 76 — alienação de bens móveis e imóveis pela Administração, onde a decisão é vinculada!)*
 
 ### 7.4 Contratos Administrativos (Arts. 89–163): Garantias, Alterações, Extinção e Sanções
 - **Cláusulas Exorbitantes (Art. 104):** Alteração unilateral, extinção unilateral, fiscalização da execução, aplicação de sanções e ocupação provisória de bens/pessoal em serviços essenciais.
-- **Garantias (Arts. 96–102):** Modalidades escolhidas pelo contratado (caução em dinheiro/títulos, seguro-garantia, fiança bancária ou título de capitalização). Limite geral: **até 5%** do valor inicial (até **10%** justificada complexidade técnica/riscos). Em obras e serviços de engenharia de **grande vulto** (> R$ 200 mi atualizados), o edital pode exigir seguro-garantia com **cláusula de retomada** de até **30%**!
-- **Duração (Arts. 105–114):** Serviços e fornecimentos contínuos: até **5 anos**, prorrogáveis sucessivamente até o máximo de **10 anos**! Aluguel de equipamentos e utilização de programas de informática: até **5 anos**. Contratos que gerem receita ou contratos de eficiência: até **10 anos** (sem investimento) ou até **35 anos** (com investimento).
+- **Garantias (Arts. 96–102):** Modalidades escolhidas pelo contratado (caução em dinheiro/títulos, seguro-garantia, fiança bancária ou título de capitalização). Limite geral: **até 5%** do valor inicial (até **10%** justificada complexidade técnica/riscos). Em obras e serviços de engenharia de **grande vulto** (> R$ 200 mi na redação original; R$ 261,97 mi em 2026), o edital pode exigir seguro-garantia com **cláusula de retomada** de até **30%**!
+- **Duração (Arts. 105–114):** Serviços e fornecimentos contínuos: até **5 anos**, prorrogáveis sucessivamente até o máximo de **10 anos**! Aluguel de equipamentos e utilização de programas de informática: até **5 anos**. Contratos que gerem receita ou contratos de eficiência: até **10 anos** (sem investimento) ou até **35 anos** (com investimento). Sistemas estruturantes de TI: até **15 anos**. A Administração usuária de serviço público em **monopólio** pode contratar por prazo indeterminado (art. 109).
 - **Alteração Unilateral (Arts. 124–125):** Contratado é obrigado a aceitar, nas mesmas condições, acréscimos ou supressões de até **25%** do valor inicial atualizado (obras, serviços ou compras); no caso de **reforma de edifício ou equipamento**, acréscimos de até **50%** *(supressões continuam limitadas a 25%!)*.
 - **Extinção por Atraso de Pagamento da Administração (Art. 137 §2º IV):** O contratado tem direito à extinção (ou suspensão!) se o atraso no pagamento for superior a **2 MESES** (na antiga Lei 8.666 eram 90 dias — pegadinha clássica FGV!).
 - **Sanções Administrativas (Art. 156 — Quadro de Ouro!):**
@@ -230,7 +269,7 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
 | **Advertência** | Contrato específico | N/A | Exclusivamente para inexecução parcial sem justificativa para sanção mais grave. |
 | **Multa** | Contrato específico | **0,5% a 30%** do valor do contrato | Pode ser cumulada com todas as demais sanções! |
 | **Impedimento de licitar e contratar** | Apenas no âmbito da Adm Direta e Indireta do **ENTE FEDERATIVO** que aplicou | **Até 3 anos** | Infrações intermediárias (ex.: inexecução parcial grave, retardamento injustificado). |
-| **Declaração de inidoneidade** | No âmbito de **TODOS OS ENTES FEDERATIVOS** (União, Estados, DF e Municípios!) | **3 a 6 anos** | Infrações gravíssimas (fraude, declaração falsa, ato lesivo Lei Anticorrupção). No Poder Executivo, competência exclusiva de **Ministro de Estado / Secretário Estadual ou Municipal**! |
+| **Declaração de inidoneidade** | No âmbito de **TODOS OS ENTES FEDERATIVOS** (União, Estados, DF e Municípios!) | **3 a 6 anos** | Infrações gravíssimas (fraude, declaração falsa, ato lesivo Lei Anticorrupção). No Poder Executivo, competência exclusiva de **Ministro de Estado / Secretário Estadual ou Municipal**; em autarquia ou fundação, da **autoridade máxima** da entidade (art. 156 §6º I). |
 
 ---
 
@@ -244,7 +283,7 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
   - *Omissão Genérica:* Responsabilidade **subjetiva** (teoria da **culpa administrativa / *faute du service*** — provar que o serviço não funcionou, funcionou mal ou tardiamente, ex.: buraco na via ou assalto na rua).
   - *Omissão Específica (dever legal de custódia/garantia):* Responsabilidade **OBJETIVA**! Ex.: morte ou suicídio de detento sob custódia em presídio (STF RE 841.526 — Tema 592), aluno lesionado em escola pública, dano causado por preso foragido quando houver nexo direto e imediato (STF Tema 362 exige nexo direto!).
 - **Ação Regressiva e Teoria da Dupla Garantia (STF Tema 940 — RE 1.027.633):** A ação de indenização da vítima deve ser ajuizada **exclusivamente contra o Estado ou a PJ prestadora de serviço público**, **NÃO** podendo ser proposta diretamente contra o agente público! O agente responde apenas em **ação regressiva** movida pelo Estado, mediante prova de **dolo ou culpa** (subjetiva).
-- **Prescrição:** **5 anos** (Decreto nº 20.910/1932) contra a Fazenda Pública; já a ação regressiva do Estado contra o agente tem prescrição de 5 anos (STF RE 669.069 — ilícitos civis são **prescritíveis**; só é imprescritível o ressarcimento por **ato doloso de improbidade administrativa** — STF Tema 897!).
+- **Prescrição:** **5 anos** (Decreto nº 20.910/1932) contra a Fazenda Pública; já o ressarcimento ao erário por **ilícito civil** também é **prescritível** (STF Tema 666, RE 669.069), aplicando-se em regra o mesmo prazo quinquenal por isonomia (STJ); só é imprescritível o ressarcimento por **ato doloso de improbidade administrativa** — STF Tema 897!).
 
 ### 8.2 Processo Administrativo Federal (Lei nº 9.784/1999)
 - **Delegação e Avocação (Arts. 11–15):** **NÃO podem ser objeto de delegação (Mnemônico CE-NO-RA):** **(1)** edição de atos de caráter **NO**rmativo; **(2)** decisão de **R**ecursos **A**dministrativos; **(3)** matérias de competência **E**xclusiva do órgão ou autoridade. A delegação dispensa hierarquia (pode ser horizontal), mas a **avocação exige hierarquia**, caráter excepcional e motivos relevantes justificados.
@@ -255,8 +294,21 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
   - **Pegadinha Mortal FGV — *Reformatio in Pejus*:** No **Recurso Administrativo (art. 64 par. único)**, a autoridade **PODE agravar a situação do recorrente** (*reformatio in pejus* permitida!), desde que cientifique o interessado para formular alegações antes da decisão! Já na **Revisão de processo sancionador (art. 65 par. único)**, **NUNCA pode resultar agravamento da sanção**!
   - **Decadência (Art. 54):** O direito da Administração de anular atos de que decorram efeitos favoráveis para os destinatários decai em **5 anos**, contados da data em que foram praticados, **salvo comprovada má-fé**.
 
+- **Princípios e direitos (arts. 2º–3º):** oficialidade (impulsão de ofício), formalismo moderado, gratuidade (salvo lei), verdade material; advogado **facultativo**. **Legitimados (art. 9º)** incluem associações e organizações em direitos coletivos e difusos. **Capacidade:** maiores de 18 anos.
+- **Decisão coordenada (arts. 49-A a 49-G, Lei 14.210/2021):** instância interinstitucional quando houver **3 ou mais** setores, órgãos ou entidades, se a relevância da matéria a justificar **e** houver discordância que prejudique a celeridade. **Não se aplica** a licitação, a poder sancionador, nem quando envolver autoridades de **Poderes distintos**.
+- **Motivação obrigatória (art. 50):** atos que neguem ou limitem direitos, imponham deveres ou sanções, decidam recursos, dispensem licitação, anulem, revoguem ou convalidem. Admite-se motivação ***aliunde*** (por referência a parecer anterior).
+
 ### 8.3 Controle da Administração e Serviços Públicos (Leis 8.987/95 e 11.079/2004)
+- **Controle administrativo (autocontrole):** legalidade **e** mérito. Instrumentos: autotutela, supervisão ministerial (finalística, exige previsão em lei), pedido de reconsideração, recurso hierárquico **próprio** (mesma estrutura) e **impróprio** (outra entidade ou órgão sem hierarquia — só com previsão legal), revisão.
+- **Controle judicial:** provocado, de **legalidade e juridicidade**; não substitui o mérito. Sistema **inglês** (jurisdição una, art. 5º XXXV) × francês (contencioso administrativo). Dispensa o esgotamento da via administrativa; exceções: justiça desportiva, *habeas data* (recusa prévia), reclamação contra ato administrativo que viola SV. Meios: MS, ação popular, ACP, HC, HD, MI.
+- **Controle legislativo:** *político* (sustar atos que exorbitem do poder regulamentar, CPI, convocação de Ministro, aprovação de autoridades) e *financeiro* (com auxílio do TCU).
+- **Quanto ao momento:** prévio, concomitante, posterior. **Quanto à origem:** interno, externo, popular.
 - **Controle Externo (TCU — Arts. 70–75 CF):** Auxilia o Congresso Nacional; **julga** as contas dos administradores e responsáveis por dinheiros públicos (não julga as contas anuais do Presidente da República — sobre estas emite apenas **parecer prévio** em 60 dias, cabendo o julgamento ao CN!). Suas decisões que imputam débito ou multa têm eficácia de **título executivo** (art. 71 §3º). Pode sustar diretamente **atos administrativos** (se não atendido), mas a sustação de **contratos** cabe diretamente ao **Congresso Nacional** (art. 71 §1º — só se o CN/Executivo ficarem inertes por 90 dias o TCU decide a respeito!).
+- **Serviço público — base (art. 175 CF):** atividade material, prestada pelo Estado ou por delegado, para satisfazer necessidade coletiva, sob regime total ou parcialmente público. Critérios: *subjetivo* (quem presta), *material* (o que é), *formal* (regime); o Brasil é **formalista** (é serviço público o que a CF ou a lei define). A **titularidade é sempre do Poder Público**; delega-se só a execução.
+  - **Classificação:** *uti universi* (gerais, indivisíveis — impostos) × *uti singuli* (individuais — taxa ou tarifa); próprios × impróprios; delegáveis × indelegáveis.
+  - **Serviço adequado (art. 6º):** regularidade, **continuidade**, eficiência, segurança, atualidade, generalidade, cortesia e **modicidade** das tarifas. Não viola a continuidade a interrupção em **emergência** ou, **após aviso prévio**, por razões técnicas ou **inadimplemento** (não pode começar em sexta-feira, sábado, domingo, feriado ou véspera de feriado — Lei 14.015/2020).
+  - **Usuário (Lei 13.460/2017):** Carta de Serviços, ouvidorias (resposta em **30 dias** + 30), conselhos de usuários e avaliação continuada.
+  - **Autorização:** ato unilateral, discricionário e precário (ex.: art. 21 XI e XII CF).
 - **Serviços Públicos — Concessão vs Permissão (Lei 8.987/95):**
   - *Concessão comum:* contrato administrativo, delegada apenas a **PJ ou consórcio de empresas**, precedida de **concorrência ou diálogo competitivo**, prazo determinado, conta e risco do concessionário.
   - *Permissão:* **contrato de adesão**, delegada a **PF ou PJ**, precedida de licitação, caráter **precário** e revogabilidade unilateral.
@@ -266,12 +318,49 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
   - **Administrativa:** a Administração Pública é usuária direta ou indireta (remuneração integralmente pública, sem tarifa de usuário).
   - **Requisitos obrigatórios:** valor do contrato não inferior a **R$ 10 milhões**; período de prestação entre **5 e 35 anos** (incluindo prorrogação); vedado objeto único de fornecimento de mão de obra, fornecimento/instalação de equipamentos ou execução de obra pública; constituição obrigatória de **SPE (Sociedade de Propósito Específico)** antes da celebração do contrato; compartilhamento de riscos.
 
+### 8.4 Bens Públicos (Arts. 98–103 do Código Civil)
+- **Conceito:** bens das PJ de **direito público**. Os das estatais são privados, mas os afetados à prestação de serviço público seguem regime público (impenhorabilidade).
+- **Classificação por destinação:** **uso comum do povo** (rios, ruas, praças; o uso pode ser gratuito ou **remunerado**), **uso especial** (repartições, veículos oficiais, terras indígenas), **dominicais** (patrimônio disponível, sem destinação: terras devolutas não afetadas, imóveis desocupados).
+- **Regime jurídico:** **inalienabilidade relativa** (uso comum e especial só depois de **desafetados**), **impenhorabilidade**, **imprescritibilidade** (nenhum bem público sofre usucapião — inclusive dominical, Súmula 340 STF) e **não onerabilidade**. Ocupação irregular é **mera detenção**, sem retenção nem indenização por benfeitorias (**Súmula 619 STJ**).
+- **Aquisição:** contratos, desapropriação, acessão, usucapião em favor do Estado, herança vacante, dação em pagamento, **perdimento** (mercadorias aduaneiras).
+- **Alienação (Lei 14.133, art. 76):** interesse público justificado + **avaliação prévia** + **leilão**; para **imóveis**, também **autorização legislativa** (dispensada se o imóvel veio de procedimento judicial ou dação em pagamento).
+
+| Uso privativo por terceiro | Natureza | Traços |
+| :--- | :--- | :--- |
+| **Autorização de uso** | Ato unilateral, discricionário, **precário** | Interesse predominante do **particular**; sem licitação (ex.: fechar rua para festa) |
+| **Permissão de uso** | Ato unilateral, discricionário, precário | Interesse **público** e privado (banca de jornal); licitação em regra. Qualificada = com prazo |
+| **Concessão de uso** | **Contrato** administrativo, prazo certo | Investimentos maiores (restaurante em aeroporto); licitação; rescisão antecipada gera indenização |
+| **Concessão de direito real de uso (CDRU)** | Direito **real** resolúvel (DL 271/1967) | Urbanização, industrialização, interesse social; transmissível por ato *inter vivos* ou *causa mortis* |
+| **Cessão de uso** | Entre órgãos ou entes (ou entidade sem fins lucrativos) | Colaboração, em geral gratuita, com fim específico |
+
+### 8.5 Intervenção do Estado na Propriedade
+
+| Modalidade | Natureza e objeto | Indenização |
+| :--- | :--- | :--- |
+| **Limitação administrativa** | Geral, abstrata, gratuita (recuo, gabarito) | Em regra **não** |
+| **Servidão administrativa** | Direito **real** sobre **imóvel** específico, perpétua em regra (linha de transmissão); por acordo ou sentença | Só se houver **dano** |
+| **Requisição (art. 5º XXV)** | **Perigo público iminente**; bens móveis, imóveis e serviços; autoexecutória, transitória | **Ulterior**, se houver dano |
+| **Ocupação temporária** | Uso transitório de imóvel para apoio a obra ou serviço | Se houver dano |
+| **Tombamento (DL 25/1937)** | Valor histórico ou cultural; móveis e imóveis; de ofício, voluntário ou compulsório; provisório ou definitivo. **Não** impede alienar, mas exige autorização para reparar e proíbe destruir | Em regra não |
+| **Desapropriação** | **Supressiva**; aquisição **originária** (sem ônus reais nem débitos) | **Prévia, justa e em dinheiro**, salvo exceções |
+
+- **Desapropriação — detalhes:** competência para **legislar** é privativa da União (art. 22 II); para **declarar**, todos os entes; para **executar**, também delegatários com autorização. **Decreto expropriatório caduca** em **5 anos** (utilidade ou necessidade pública) ou **2 anos** (interesse social). Exceções ao dinheiro: *urbanística sancionatória* (Município, títulos da dívida pública, até 10 anos, art. 182 §4º) e *reforma agrária* (só a **União**, títulos da dívida agrária, até 20 anos, art. 184; benfeitorias úteis e necessárias em dinheiro). *Confisco* (art. 243): culturas ilegais de plantas psicotrópicas ou trabalho escravo, **sem indenização**.
+- União desapropria bens de Estados e Municípios, e Estados os de Municípios, com **autorização legislativa**; a via inversa é vedada. **Tredestinação lícita:** muda o destino, mas mantém finalidade pública (não gera retrocessão). **Desapropriação indireta** = esbulho estatal consumado, resolve-se em indenização.
+
+### 8.6 LGPD (Lei nº 13.709/2018) e LAI (Lei nº 12.527/2011)
+- **LGPD — conceitos:** *dado pessoal* (pessoa natural identificada ou identificável — PJ **não** é titular); *sensível* (origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, genético, biométrico); *anonimizado* (fora da lei, salvo se reversível com esforço razoável). **Controlador** decide; **operador** trata em nome dele; **encarregado** é o canal com titulares e ANPD.
+- **Não se aplica (art. 4º):** uso particular não econômico; fins jornalísticos, artísticos e acadêmicos; **segurança pública, defesa nacional, segurança do Estado e investigação penal**. A **fiscalização tributária não está excluída**: a RFB trata dados sob a LGPD.
+- **Bases legais (art. 7º):** consentimento é só **uma** delas. Poder Público: **cumprimento de obrigação legal** e **execução de políticas públicas**. Tratamento pelo Poder Público (art. 23): finalidade pública, persecução do interesse público, com transparência e indicação de encarregado.
+- **Uso compartilhado (arts. 26–27):** vedado, em regra, transferir a entidades privadas bases a que o Poder Público tenha acesso, salvo exceções legais. O STF (**ADI 6.649 e ADPF 695**) admite o compartilhamento entre órgãos com propósito legítimo, específico, compatível e limitado ao mínimo necessário.
+- **Responsabilidade e sanções:** ao Poder Público aplicam-se advertência, publicização, bloqueio, eliminação e suspensão, **mas não multa** (art. 52 §3º). Dados em geral **não** geram dano moral presumido por simples vazamento (STJ, AREsp 2.130.619). A ANPD é **Agência** Nacional de Proteção de Dados, autarquia de natureza especial (**Lei 15.352/2026**).
+- **LAI — essencial:** publicidade é a regra. Resposta **imediata** ou em **20 dias + 10**; recurso em **10 dias**; na esfera federal, CGU e depois CMRI. Não se exigem **motivos** do pedido. Sigilo: ultrassecreta **25**, secreta **15**, reservada **5** anos; informação pessoal, até **100 anos**. O **sigilo fiscal** (art. 198 CTN) subsiste (art. 22 LAI). Detalhes em `04-administracao-geral-e-publica.md`.
+
 ---
 
 ## 9. Resumo Feynman (5 Regras de Sobrevivência FGV)
 
 1. **LINDB protege o gestor honesto:** Decisões têm que olhar consequências práticas, respeitar a orientação geral da época, e o agente só paga do próprio bolso por **dolo ou erro grosseiro** (art. 28).
-2. **Improbidade hoje = Dolo + Taxatividade + 8/4 anos + Legitimidade Dupla:** Acabou improbidade culposa (retroage sem coisa julgada), art. 11 é taxativo (e sem perda de cargo ou suspensão política), prescrição é 8 anos do fato / 4 intercorrente (não retroage), e o STF devolveu à União/Estados/Municípios a legitimidade junto com o MP!
+2. **Improbidade hoje = Dolo + Taxatividade + 8 anos + Legitimidade Dupla:** Acabou improbidade culposa (retroage sem coisa julgada), art. 11 é taxativo (e sem perda de cargo ou suspensão política), prescrição é de 8 anos do fato e, interrompida, recomeça por inteiro (o STF derrubou a "metade do prazo"; teto de 20 anos), e o STF devolveu à União/Estados/Municípios a legitimidade junto com o MP!
 3. **Nova Lei de Licitações (14.133/21):** Só existem 5 modalidades (acabou convite e tomada de preços!), o julgamento vem **antes** da habilitação, atraso de pagamento para rescindir caiu para **2 meses**, impedimento vale até 3 anos no ente federativo e inidoneidade vale de 3 a 6 anos no Brasil inteiro!
 4. **Duas Teses STF que a FGV ama:** (a) **Tema 532** — Estatal não concorrencial de capital majoritariamente público pode até aplicar **multa de polícia** (só não legisla!); (b) **Tema 940** — A vítima processa o **Estado**, nunca o servidor diretamente (dupla garantia).
 5. **Pegadinha do Recurso vs Revisão na Lei 9.784/99:** Recorreu no prazo de 10 dias? Pode piorar (*reformatio in pejus* com aviso prévio!). Pediu revisão de sanção por fato novo? **Nunca** pode piorar!
@@ -285,7 +374,7 @@ A Lei nº 14.133/2021 revogou definitivamente a Lei 8.666/93, a Lei do Pregão (
 Um Auditor-Fiscal responsável pela análise de pedido administrativo de compensação tributária interpretou dispositivo legal recentemente editado e controverso, adotando posicionamento técnico razoável respaldado em doutrina majoritária, embora posteriormente reformado por instância superior. Em paralelo, o diretor de um órgão federal nomeou seu cunhado, sem qualificação técnica, para cargo em comissão de assessoramento administrativo. À luz da LINDB (arts. 20–30) e da Súmula Vinculante nº 13 do STF:
 - **A)** o Auditor-Fiscal deverá responder pessoalmente pelos danos ao erário por culpa leve, enquanto a nomeação do cunhado é lícita por se tratar de parente por afinidade de 3º grau.
 - **B)** ambos os atos são regulares, pois cargos em comissão são de livre nomeação e exoneração e agentes públicos têm imunidade absoluta por opiniões técnicas.
-- **C)** o Auditor-Fiscal não responderá pessoalmente por sua opinião técnica, pois o art. 28 da LINDB exige dolo ou erro grosseiro; já a nomeação do cunhado viola a Súmula Vinculante nº 13 (parente por afinidade de 2º grau em cargo administrativo em comissão).
+- **C)** o Auditor-Fiscal não responde pessoalmente, ausentes dolo e erro grosseiro; já a nomeação do cunhado, parente por afinidade de 2º grau, viola a Súmula Vinculante nº 13.
 - **D)** o Auditor-Fiscal só não responderá pessoalmente se demonstrar que consultou previamente o TCU; e a nomeação do cunhado só violaria a SV 13 se fosse para cargo político de Ministro de Estado.
 - **E)** o Auditor-Fiscal responderá objetivamente pelo prejuízo fiscal, e a nomeação do cunhado configura nepotismo apenas se existir lei formal específica vedando a prática no órgão.
 
@@ -305,7 +394,7 @@ Com o objetivo de descentralizar atividades administrativas, a União pretende i
 - **B)** a entidade I é uma autarquia, criada diretamente por lei específica e subordinada hierarquicamente ao Ministério supervisor; a entidade II pode adotar a forma de sociedade limitada.
 - **C)** a criação de ambas as entidades caracteriza fenômeno de desconcentração administrativa por outorga.
 - **D)** a entidade II sujeita-se ao regime falimentar comum da Lei nº 11.101/2005 e seus litígios com particulares tramitam obrigatoriamente na Justiça Federal.
-- **E)** a entidade I é criada diretamente por lei específica (autarquia), sujeita a controle finalístico (vinculação) sem subordinação hierárquica; a entidade II exige lei autorizativa + registro, deve obrigatoriamente revestir-se da forma de sociedade anônima (S/A) e sujeita-se à Lei nº 13.303/2016.
+- **E)** a entidade I é criada por lei específica e sofre controle finalístico, sem hierarquia; a entidade II depende de autorização legal e registro e deve ser sociedade anônima.
 
 **Gabarito: E**
 - **A) Incorreta:** SEM não é criada diretamente por lei (é **autorizada** por lei + registro, art. 37, XIX), e segue a **Lei nº 13.303/2016** (não a Lei 14.133/2021).
@@ -319,7 +408,7 @@ Com o objetivo de descentralizar atividades administrativas, a União pretende i
 ### Questão 03 (`da-03`) — Poder de Polícia e Delegação (STF Tema 532)
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 O Município Beta criou uma sociedade de economia mista com capital social 90% público para prestar, em regime exclusivamente não concorrencial, o serviço público de gerenciamento e fiscalização do trânsito urbano, outorgando-lhe por lei competência para emitir autos de infração e aplicar multas de trânsito (fase de sanção do poder de polícia). Inconformado com uma multa aplicada, determinado motorista impugnou judicialmente a sanção alegando indelegabilidade absoluta do poder de polícia a pessoas jurídicas de direito privado. À luz da tese vinculante do STF (Tema 532 — RE 633.782):
-- **A)** não assiste razão ao motorista, pois é constitucional a delegação do poder de polícia, inclusive nas fases de consentimento, fiscalização e sanção, a pessoas jurídicas de direito privado integrantes da Administração Indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.
+- **A)** não assiste razão ao motorista: consentimento, fiscalização e sanção são delegáveis a estatal de capital majoritariamente público que só preste, sem concorrência, serviço próprio do Estado.
 - **B)** assiste razão ao motorista, pois todas as fases do ciclo de polícia são indelegáveis a pessoas jurídicas de direito privado, ainda que integrantes da Administração Indireta.
 - **C)** a delegação das fases de fiscalização e sanção é lícita a qualquer empresa privada contratada por licitação, independentemente de integrar a Administração Indireta.
 - **D)** a sociedade de economia mista pode exercer integralmente todas as quatro fases do ciclo de polícia, incluindo a ordem de polícia (legislação restritiva de direitos).
@@ -340,7 +429,7 @@ Um chefe de repartição federal decidiu exonerar *ad nutum* o ocupante de cargo
 - **A)** o ato é plenamente válido e inatacável, visto que a exoneração de cargo em comissão é discricionária e dispensa motivação, tornando irrelevante a veracidade do motivo exposto.
 - **B)** o vício ocorrido recai sobre o elemento forma, sendo perfeitamente sanável mediante convalidação pela autoridade superior.
 - **C)** o ato é válido, mas inconveniente, cabendo exclusivamente à própria Administração revogá-lo com efeitos *ex nunc*.
-- **D)** o ato é ilegal e deve ser anulado com efeitos *ex tunc*, em aplicação da Teoria dos Motivos Determinantes, pois a Administração vinculou a validade do ato à veracidade do motivo fático expressamente enunciado.
+- **D)** o ato é ilegal e deve ser anulado com efeitos ex tunc, em aplicação da Teoria dos Motivos Determinantes, pois a Administração vinculou a validade do ato à veracidade do motivo fático expressamente enunciado.
 - **E)** o ato caracteriza extinção por caducidade, produzindo efeitos apenas após homologação pelo Tribunal de Contas da União.
 
 **Gabarito: D**
@@ -356,9 +445,9 @@ Um chefe de repartição federal decidiu exonerar *ad nutum* o ocupante de cargo
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Um servidor público federal aposentou-se em março de 2019, tendo o processo administrativo de concessão inicial de aposentadoria chegado ao Tribunal de Contas da União (TCU) em junho de 2019. Somente em agosto de 2025 — mais de 6 anos após o ingresso dos autos no TCU — a Corte de Contas apreciou o processo e julgou ilegal a concessão, determinando a imediata suspensão dos proventos. À luz da classificação dos atos administrativos e do Tema 445 do STF:
 - **A)** a aposentadoria é ato composto, razão pela qual o TCU dispõe de prazo ilimitado para revisar a legalidade da concessão inicial sem sujeição à decadência.
-- **B)** a aposentadoria é ato complexo, mas o STF (Tema 445) fixou que o TCU está sujeito ao prazo decadencial de 5 anos, contados da chegada do processo à Corte de Contas, para apreciar a legalidade da concessão inicial; transcorrido esse prazo inerte, o ato considera-se tacitamente registrado.
+- **B)** a aposentadoria é ato complexo, e o TCU dispõe de 5 anos, contados da chegada do processo à Corte, para apreciar sua legalidade, sob pena de registro tácito.
 - **C)** a decisão do TCU é válida, pois o prazo decadencial de 5 anos somente se inicia após o registro definitivo pelo Tribunal de Contas.
-- **D)** o TCU não tem competência constitucional para apreciar a legalidade de aposentadorias de servidores do Poder Executivo, limitando-se a emitir parecer opinativo.
+- **D)** o TCU não tem competência constitucional para apreciar a legalidade de aposentadorias de servidores do Poder Executivo, limitando-se a emitir parecer opinativo, sem efeito vinculante para o órgão.
 - **E)** a concessão de aposentadoria é ato simples, perfeito e acabado com a publicação pelo órgão de origem, não se sujeitando a registro pelo TCU.
 
 **Gabarito: B**
@@ -393,8 +482,8 @@ Carlos, servidor público federal estável no cargo de Analista-Tributário, foi
 Em 10 de janeiro de 2021, um servidor federal praticou infração disciplinar punível exclusivamente com pena de **suspensão** (não capitulada como crime). A autoridade competente somente tomou ciência formal do fato em 10 de março de 2022, instaurando imediatamente Processo Administrativo Disciplinar (PAD) em 20 de março de 2022. Paralelamente, o servidor alegou nulidade do PAD por não ter sido assistido por advogado durante a fase instrutória. À luz da Lei nº 8.112/90 e das Súmulas do STF e STJ:
 - **A)** a pretensão punitiva prescreveu em 10 de janeiro de 2023 (2 anos da data do fato), e a ausência de advogado gera nulidade absoluta do PAD.
 - **B)** para infração punível com suspensão de até 90 dias basta sindicância sumária, sendo dispensável o PAD e obrigatória a presença de advogado.
-- **C)** o prazo prescricional para suspensão é de 5 anos, contado da data do fato, e a instauração do PAD suspende definitivamente a contagem até a decisão final.
-- **D)** o prazo prescricional para suspensão é de 2 anos, contado da data em que o fato se tornou conhecido pela autoridade (10/03/2022), interrompido pela instauração do PAD por no máximo 140 dias (Súmula 635 STJ); ademais, a falta de defesa técnica por advogado no PAD não ofende a Constituição (Súmula Vinculante 5).
+- **C)** o prazo prescricional para suspensão é de 5 anos, contado da data do fato, e a instauração do PAD suspende a contagem até a decisão final, sendo nula a instrução realizada sem defesa técnica.
+- **D)** o prazo é de 2 anos, contado da ciência do fato pela autoridade e interrompido pela instauração do PAD por até 140 dias; a falta de advogado não acarreta nulidade.
 - **E)** o prazo prescricional para suspensão é de 180 dias a partir da ciência do fato, interrompido indefinidamente pela sindicância investigativa.
 
 **Gabarito: D**
@@ -411,9 +500,9 @@ Em 10 de janeiro de 2021, um servidor federal praticou infração disciplinar pu
 Em 2019, a União ajuizou ação de improbidade administrativa contra ex-gestor público federal imputando-lhe ato culposo que causou prejuízo ao erário (antiga redação do art. 10 da Lei nº 8.429/92). Em 2026, o processo ainda tramita em grau recursal no TRF (sem trânsito em julgado). Em ação distinta sobre fatos dolosos ocorridos em 2023, a Advocacia-Geral da União (AGU) celebrou Acordo de Não Persecução Civil (ANPC) com um agente público. Considerando a Lei nº 14.230/2021 e a jurisprudência vinculante do STF (Tema 1.199 e ADIs 7.042/7.043):
 - **A)** o ex-gestor ainda poderá ser condenado por improbidade culposa porque o fato ocorreu em 2019, e o ANPC celebrado pela AGU é nulo por ser atribuição privativa do Ministério Público.
 - **B)** o art. 10 da Lei nº 8.429/92 continua admitindo a modalidade culposa quando houver erro grosseiro comprovado em contratos acima de R$ 1 milhão.
-- **C)** a revogação da improbidade culposa retroage inclusive para rescindir sentenças condenatórias já transitadas em julgado, assim como os novos prazos prescricionais de 8 anos e 4 anos retroagem integralmente.
+- **C)** a revogação da improbidade culposa retroage inclusive para rescindir sentenças condenatórias já transitadas em julgado, assim como os novos prazos prescricionais retroagem integralmente.
 - **D)** a União não possui legitimidade para propor ação de improbidade após 2021, mas detém legitimidade exclusiva para celebrar ANPC.
-- **E)** a revogação da modalidade culposa pela Lei nº 14.230/2021 retroage para alcançar o processo de 2019 (ainda sem trânsito em julgado), impedindo condenação por improbidade culposa; e o ANPC celebrado pela AGU é válido, pois o STF reconheceu legitimidade ativa concorrente e disjuntiva entre o MP e a pessoa jurídica interessada.
+- **E)** a extinção da modalidade culposa alcança o processo de 2019, ainda sem trânsito em julgado, e o ANPC é válido, pois a AGU tem legitimidade concorrente com a do Ministério Público.
 
 **Gabarito: E**
 - **A) Incorreta:** Erra ambos os julgados do STF (Tema 1.199 e ADIs 7.042/7.043).
@@ -426,19 +515,19 @@ Em 2019, a União ajuizou ação de improbidade administrativa contra ex-gestor 
 
 ### Questão 09 (`da-09`) — Improbidade Administrativa: Art. 11 Taxativo, Sanções e Prescrição
 *(FGV — Inédita, Estilo AFRFB 2027)*
-Um servidor público federal praticou, em 15 de maio de 2023, ato doloso tipificado exclusivamente no **art. 11** da Lei nº 8.429/92 (atentado contra os princípios da Administração Pública — revelação dolosa de fato sigiloso de que teve ciência em razão do cargo, propiciando benefício indevido a terceiro, sem enriquecimento ilícito próprio nem prejuízo mensurável ao erário). De acordo com a redação vigente da Lei nº 8.429/92 (alterada pela Lei nº 14.230/2021):
-- **A)** o rol do art. 11 continua meramente exemplificativo, podendo o servidor sofrer perda da função pública e suspensão dos direitos políticos por até 8 anos.
-- **B)** o prazo prescricional para ajuizamento da ação é de 5 anos contados do término do exercício do cargo efetivo, inexistindo prescrição intercorrente.
-- **C)** o rol do art. 11 é taxativo, exige lesividade relevante ao bem jurídico, sujeita o agente a multa civil de até 24 vezes o valor da remuneração e proibição de contratar/receber benefícios por até 4 anos (sem perda da função pública nem suspensão dos direitos políticos), sendo o prazo prescricional de 8 anos contados da ocorrência do fato (com prescrição intercorrente de 4 anos).
+Um servidor público federal praticou, em 15 de maio de 2023, ato doloso tipificado exclusivamente no **art. 11** da Lei nº 8.429/92 (atentado contra os princípios da Administração Pública — revelação dolosa de fato sigiloso de que teve ciência em razão do cargo, propiciando benefício indevido a terceiro, sem enriquecimento ilícito próprio nem prejuízo mensurável ao erário). De acordo com a Lei nº 8.429/92 (alterada pela Lei nº 14.230/2021) e com o julgamento de mérito da ADI 7.236 pelo STF (2026):
+- **A)** o rol do art. 11 continua exemplificativo, admitindo condutas análogas, e o servidor pode sofrer perda da função pública e suspensão dos direitos políticos por até 8 anos, além de multa civil.
+- **B)** o prazo prescricional para o ajuizamento da ação é de 5 anos, contados do término do exercício do cargo efetivo, inexistindo causa interruptiva ou prescrição intercorrente.
+- **C)** o rol do art. 11 é taxativo, as sanções não incluem perda da função nem suspensão de direitos políticos, e a ação prescreve em 8 anos do fato, prazo que, interrompido, recomeça por inteiro.
 - **D)** o servidor sofrerá suspensão dos direitos políticos por até 12 anos e multa civil de até 100 vezes o valor da remuneração.
-- **E)** o prazo prescricional é de 8 anos contados da ciência do fato pela autoridade superior, com prescrição intercorrente de 2 anos.
+- **E)** o prazo prescricional é de 8 anos, contados da ciência do fato pela autoridade superior, e, uma vez interrompido, recomeça a correr pela metade, isto é, por 4 anos.
 
 **Gabarito: C**
 - **A) Incorreta:** Pós-Lei 14.230/2021, o art. 11 é **taxativo** e **não prevê** perda da função pública nem suspensão dos direitos políticos!
-- **B) Incorreta:** Essa era a regra antiga da prescrição; hoje são 8 anos do fato + 4 anos de prescrição intercorrente.
-- **C) Correta:** Precisão cirúrgica dos arts. 11, §4º, 12, III e 23 da LIA reformada: rol taxativo do art. 11, lesividade relevante, sanções restritas a multa até **24× remuneração** e proibição de contratar/benefícios por **até 4 anos** (sem perda da função e sem suspensão dos direitos políticos!), prescrição de **8 anos** da ocorrência do fato e intercorrente de **4 anos**.
+- **B) Incorreta:** Essa era a regra antiga da prescrição; hoje são 8 anos do fato, com marcos interruptivos (art. 23 §4º).
+- **C) Correta:** Precisão cirúrgica dos arts. 11, §4º, 12, III e 23 da LIA reformada: rol taxativo do art. 11, lesividade relevante, sanções restritas a multa até **24× remuneração** e proibição de contratar/benefícios por **até 4 anos** (sem perda da função e sem suspensão dos direitos políticos!), prescrição de **8 anos** da ocorrência do fato. Interrompido, o prazo recomeça **por inteiro**: o STF (ADI 7.236, julgamento concluído em 1º/07/2026) invalidou a expressão "pela metade do prazo" do art. 23 §5º e fixou limite máximo de **20 anos**.
 - **D) Incorreta:** Suspensão de até 12 anos é do art. 10 (prejuízo ao erário), e multa de 100× era da redação revogada!
-- **E) Incorreta:** Os 8 anos contam-se da **ocorrência do fato** (não da ciência!), e a intercorrente é metade = **4 anos** (art. 23 §5º).
+- **E) Incorreta:** Os 8 anos contam-se da **ocorrência do fato** (não da ciência!), e a recontagem pela metade (**4 anos**) é a regra literal que o STF declarou inconstitucional.
 
 ---
 
@@ -464,24 +553,24 @@ A Receita Federal do Brasil necessita realizar três procedimentos distintos sob
 *(FGV — Inédita, Estilo AFRFB 2027)*
 Acerca das hipóteses de contratação direta previstas na Lei nº 14.133/2021 (arts. 74 e 75), assinale a alternativa correta:
 - **A)** o rol de hipóteses de inexigibilidade do art. 74 é taxativo, enquanto o rol de dispensa do art. 75 é meramente exemplificativo.
-- **B)** admite-se inexigibilidade de licitação para contratação de serviços de publicidade e divulgação prestados por agências de notória especialização.
+- **B)** admite-se inexigibilidade para serviços de publicidade e divulgação prestados por agência de notória especialização, desde que demonstrada a natureza singular do objeto.
 - **C)** na Lei nº 14.133/2021, a fase de habilitação precede obrigatoriamente a fase de apresentação de propostas e julgamento, vedada a inversão.
 - **D)** o credenciamento constitui hipótese de licitação dispensável quando houver viabilidade de competição entre os interessados.
-- **E)** na dispensa por emergência ou calamidade pública (art. 75, VIII), o prazo máximo do contrato é de 1 ano contado da ocorrência da emergência ou calamidade, vedadas a prorrogação do respectivo contrato e a recontratação de empresa já contratada com base nessa mesma hipótese.
+- **E)** a contratação emergencial não pode ultrapassar 1 ano da ocorrência, vedada a recontratação da mesma empresa que, pela mesma emergência, exceda esse limite.
 
 **Gabarito: E**
 - **A) Incorreta:** Exatamente o oposto! Inexigibilidade (art. 74) = rol **exemplificativo**; Dispensa (art. 75) = rol **taxativo**.
 - **B) Incorreta:** O art. 74, III **veda expressamente** a inexigibilidade para serviços de **publicidade e divulgação**!
 - **C) Incorreta:** Na Lei 14.133/2021 (art. 17), a regra é **julgamento ANTES da habilitação** (a inversão é exceção motivada prevista no edital).
 - **D) Incorreta:** O credenciamento está previsto como hipótese de **inexigibilidade** (art. 74, IV) e procedimento auxiliar (art. 78, I).
-- **E) Correta:** Literalidade do **art. 75, VIII, Lei 14.133/2021** (aumentou o prazo máximo de 180 dias da Lei 8.666 para **1 ano** da ocorrência da emergência/calamidade, mantendo vedadas a prorrogação e a recontratação da mesma empresa!).
+- **E) Correta:** Regra do **art. 75, VIII, Lei 14.133/2021**, lida conforme a **ADI 6.890** do STF (aumentou o prazo máximo de 180 dias da Lei 8.666 para **1 ano** da ocorrência da emergência/calamidade, mantendo vedadas a prorrogação e a recontratação da mesma empresa!).
 
 ---
 
 ### Questão 12 (`da-12`) — Lei nº 14.133/2021: Contratos, Alterações, Rescisão e Sanções
 *(FGV — Inédita, Estilo AFRFB 2027)*
 No curso de contrato administrativo de reforma de um edifício da Delegacia da Receita Federal regido pela Lei nº 14.133/2021, surgiram três situações: (1) a Administração necessitou realizar acréscimo quantitativo unilateral correspondente a 40% do valor inicial atualizado; (2) posteriormente, a Administração atrasou o pagamento de faturas regulares por 70 dias consecutivos; e (3) em outra licitação, empresa concorrente apresentou declaração falsa, sofrendo declaração de inidoneidade. À luz da Lei nº 14.133/2021:
-- **A)** o acréscimo unilateral de 40% é lícito (para reforma de edifício o limite de acréscimo é até 50%); o atraso de 70 dias supera o prazo legal de 2 meses, conferindo ao contratado direito à extinção ou suspensão contratual; e a declaração de inidoneidade varia de 3 a 6 anos e impede licitar/contratar em todos os entes federativos.
+- **A)** o acréscimo de 40% é lícito, o atraso de 70 dias dá ao contratado direito à extinção do contrato, e a inidoneidade dura de 3 a 6 anos, com efeito em todos os entes federativos.
 - **B)** o acréscimo unilateral de 40% é ilegal porque o limite máximo para qualquer contrato administrativo é de 25%; o atraso de 70 dias não autoriza extinção (que exige 90 dias); e a declaração de inidoneidade dura até 3 anos.
 - **C)** o acréscimo de 40% é lícito apenas se houver concordância da contratada; e a declaração de inidoneidade produz efeitos exclusivamente no âmbito da União.
 - **D)** a declaração de inidoneidade tem prazo mínimo de 1 ano e máximo de 5 anos e pode ser aplicada diretamente pelo fiscal do contrato.
@@ -500,9 +589,9 @@ No curso de contrato administrativo de reforma de um edifício da Delegacia da R
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Durante operação aduaneira em rodovia federal, viatura oficial conduzida por agente público federal colidiu com veículo de um particular por imprudência do motorista oficial, causando graves danos materiais. Inconformada, a vítima ajuizou ação indenizatória diretamente em face do agente público causador do acidente, excluindo a União do polo passivo. Em episódio distinto, um detento morreu sob custódia dentro de presídio estadual sem que o Estado comprovasse causa excludente de responsabilidade. Segundo a jurisprudência vinculante do STF (Tema 940 e Tema 592):
 - **A)** a ação direta contra o agente público é admissível (opção da vítima), e a morte de detento em presídio gera responsabilidade subjetiva do Estado.
-- **B)** a vítima deve acionar obrigatoriamente em litisconsórcio necessário a União e o agente público, sendo a ação regressiva imprescritível em qualquer ilícito civil.
+- **B)** a vítima deve acionar, em litisconsórcio necessário, a União e o agente público, cuja responsabilidade é solidária e objetiva, sendo a ação regressiva imprescritível em qualquer ilícito civil.
 - **C)** aplica-se a teoria do risco integral a ambos os casos, não se admitindo qualquer excludente de nexo causal, nem mesmo culpa exclusiva da vítima.
-- **D)** a ação indenizatória deve ser proposta exclusivamente contra a União (ilegitimidade passiva do agente público — Teoria da Dupla Garantia, Tema 940), assegurado o direito de regresso em caso de dolo ou culpa; já a morte de detento sob custódia estatal gera responsabilidade objetiva do Estado por omissão específica (Tema 592).
+- **D)** a ação cabe apenas contra a União, que terá regresso contra o agente em caso de dolo ou culpa, e a morte do detento gera responsabilidade objetiva do Estado por omissão específica.
 - **E)** o Estado só responde pela colisão se a vítima comprovar dolo ou culpa grave do motorista oficial (responsabilidade subjetiva).
 
 **Gabarito: D**
@@ -519,7 +608,7 @@ Durante operação aduaneira em rodovia federal, viatura oficial conduzida por a
 No âmbito de processo administrativo federal regido pela Lei nº 9.784/1999, um servidor pretende delegar a decisão de um recurso administrativo a seu subordinado hierárquico. Paralelamente, determinado administrado apresentou recurso administrativo regular contra sanção pecuniária, mas a autoridade superior verificou nos autos elementos que justificavam o **agravamento** da penalidade imposta. Em outro processo sancionador já definitivamente encerrado, o interessado pediu **revisão** apresentando fatos novos. À luz da Lei nº 9.784/1999:
 - **A)** a decisão de recurso administrativo pode ser delegada livremente; e tanto no recurso administrativo quanto na revisão é absolutamente proibida a *reformatio in pejus*.
 - **B)** a delegação de recurso administrativo é válida se houver hierarquia; e a *reformatio in pejus* é proibida no recurso, mas admitida na revisão.
-- **C)** a decisão de recurso administrativo não pode ser objeto de delegação (art. 13, II); no recurso administrativo é admitida a *reformatio in pejus* desde que o recorrente seja previamente cientificado para formular alegações (art. 64, par. único); já na revisão de sanção é expressamente vedado o agravamento da penalidade (art. 65, par. único).
+- **C)** a decisão de recurso é indelegável; no recurso cabe agravamento, com prévia ciência ao recorrente para alegações; na revisão de sanção, o agravamento é vedado.
 - **D)** o prazo geral para interposição de recurso administrativo é de 15 dias úteis, com efeito suspensivo automático como regra geral.
 - **E)** o direito da Administração de anular atos favoráveis ao administrado decai em 5 anos, inclusive quando comprovada má-fé do beneficiário.
 
@@ -536,7 +625,7 @@ No âmbito de processo administrativo federal regido pela Lei nº 9.784/1999, um
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Desejando retomar antecipadamente um serviço público concedido antes do término do prazo contratual por razões supervenientes de **interesse público** (sem que haja qualquer inadimplemento por parte da concessionária), o Poder Concedente pretende extinguir a concessão. Paralelamente, a União planeja estruturar uma Parceria Público-Privada (PPP) na modalidade em que a própria Administração Pública será usuária direta do serviço, sem cobrança de tarifa dos cidadãos, com valor estimado de R$ 50 milhões e vigência de 20 anos. À luz das Leis nº 8.987/1995 e nº 11.079/2004:
 - **A)** a retomada por interesse público denomina-se caducidade e exige apenas decreto do Chefe do Executivo; a PPP descrita é patrocinada.
-- **B)** a retomada por interesse público denomina-se encampação, exigindo lei autorizativa específica e prévio pagamento da indenização; a PPP descrita é concessão administrativa (atendendo aos limites legais de valor mínimo de R$ 10 milhões e prazo entre 5 e 35 anos), devendo ser constituída SPE antes da celebração do contrato.
+- **B)** a retomada é encampação, com lei autorizativa específica e indenização prévia; a PPP é concessão administrativa e exige constituição de SPE antes da celebração do contrato.
 - **C)** a retomada por interesse público denomina-se rescisão unilateral e dispensa lei autorizativa; a PPP administrativa é proibida por exigir sempre cobrança de tarifa dos usuários.
 - **D)** a encampação exige processo administrativo de inadimplemento e indenização posterior; e o prazo máximo de uma PPP é de 10 anos.
 - **E)** o valor mínimo de uma PPP é de R$ 100 milhões, sendo dispensável a constituição de Sociedade de Propósito Específico (SPE) na modalidade administrativa.

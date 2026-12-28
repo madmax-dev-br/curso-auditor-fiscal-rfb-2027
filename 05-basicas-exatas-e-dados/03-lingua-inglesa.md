@@ -16,6 +16,8 @@ A FGV seleciona textos autênticos recentes de publicações de alto nível econ
 3. **Scanning (busca cirúrgica):** localize números, siglas (*GDP, VAT, BEPS, WTO*), nomes próprios, conectivos de virada (*however, yet, whereas*) e os termos-âncora dos enunciados.
 4. **Eliminação FGV:** elimine alternativas que distorcem modalizadores (*may/might* trocado por *always/must*), invertem causa/efeito, caem em falsos cognatos ou extrapolam o texto.
 
+*Item 1.4 do edital — relação entre ideias, no mesmo texto ou em **textos distintos**:* resuma a tese de cada texto em uma linha e classifique o par: **concordância** (*both texts argue, similarly, likewise*), **divergência** (*Text II challenges / disputes / casts doubt on Text I*), **complementação** (*expands on, builds on, adds*) ou **exemplificação** (*illustrates, provides evidence for*). Elimine a opção verdadeira só para **um** dos textos quando o comando diz *both* e a que atribui ao autor a opinião de alguém que ele cita. Distinga também **fato** (*rose by 3%, was enacted*) de **opinião** (*arguably, should, unfortunately*) e a **ideia principal** da **secundária** (exemplo, dado ou ressalva que a sustenta).
+
 ### 1.2 Cognatos Verdadeiros vs. Falsos Cognatos (*False Friends*) Perigosos em Provas FGV
 
 Cognatos verdadeiros (*taxation, fiscal, inflation, tariff, audit, legislation, economy, transparency*) aceleram a leitura, mas a FGV adora testar **falsos cognatos** em questões de vocabulário contextual e paráfrase. Memorize os 32 campeões de erro:
@@ -52,7 +54,7 @@ Cognatos verdadeiros (*taxation, fiscal, inflation, tariff, audit, legislation, 
 | **scholar** | escolar | **acadêmico, pesquisador, estudioso** |
 | **lecture** | leitura (*reading*) | **palestra, aula expositiva** |
 | **customs** | costumes cotidianos (apenas) | **alfândega, aduana** (também *customs duties* = direitos aduaneiros) |
-| **injury** | injúria moral (*insult*) | **lesão, dano** (em comex: *material injury* = dano grave à indústria doméstica!) |
+| **injury** | injúria moral (*insult*) | **lesão, dano** (em comex: *material injury* = **dano material** à indústria doméstica, em *dumping* e subsídios; *serious injury* = **prejuízo grave**, em salvaguardas!) |
 | **fabric** | fábrica (*factory / plant*) | **tecido, estrutura social** (*social fabric*) |
 
 ---
@@ -204,7 +206,7 @@ Questão certa na FGV: *"In paragraph 3, the pronoun 'their' / 'those' / 'the la
 
 ---
 
-### TEXTO I (Estilo *OECD Tax Policy Brief*) — Questões 1 a 4 (`ing-01` a `ing-04`)
+### TEXTO I (Estilo *OECD Tax Policy Brief*) — Questões 1 a 4 (ing-01 a ing-04)
 
 > **Algorithmic Tax Enforcement and the Shrinking Shadow Economy**
 >
@@ -218,8 +220,8 @@ Questão certa na FGV: *"In paragraph 3, the pronoun 'their' / 'those' / 'the la
 According to the text as a whole, which statement best captures the central argument?
 
 - **A)** Real-time electronic invoicing has permanently eliminated all forms of tax evasion and aggressive tax avoidance.
-- **B)** Although electronic invoicing and machine learning strengthen tax enforcement, automated tools require human oversight and legal safeguards to avoid unfair bias.
-- **C)** Small businesses are deliberately excluded from electronic invoicing because their cash flows cannot be analyzed by algorithms.
+- **B)** E-invoicing and machine learning strengthen enforcement, but automated tools still require human oversight and legal safeguards.
+- **C)** Small businesses are deliberately excluded from electronic invoicing because their erratic cash flows cannot be properly analyzed by algorithms.
 - **D)** Revenue authorities should abandon predictive machine learning models and return exclusively to paper-based tax audits.
 - **E)** Aggressive tax avoidance is illegal only when carried out through domestic shell companies.
 
@@ -251,16 +253,16 @@ In paragraphs 2 and 3, the words **"Whereas"** and **"albeit"** express, respect
 #### Questão 3 (`ing-03`) — *Phrasal Verbs* e Vocabulário Técnico em Contexto | Dificuldade: Média
 In paragraph 1, the phrasal verb **"rolled out"** and the noun **"liabilities"** mean, respectively, in the context of the passage:
 
-- **A)** canceled / freedoms.
-- **B)** implemented / tax obligations.
-- **C)** postponed / profits.
+- **A)** implemented / tax obligations.
+- **B)** canceled / civil freedoms.
+- **C)** postponed / undistributed profits.
 - **D)** outsourced / assets.
-- **E)** investigated / penalties.
+- **E)** investigated / late-payment penalties.
 
-> **Gabarito: B**
+> **Gabarito: A**
 > *Trecho-chave (Par. 1):* *"...revenue authorities... have **rolled out** mandatory real-time electronic invoicing systems... cross-check value-added tax credits against declared **liabilities**..."* ("...autoridades arrecadadoras... **implementaram/lançaram** sistemas obrigatórios de nota fiscal eletrônica em tempo real... cruzar créditos de IVA com **obrigações/passivos** declarados...")
-> - **A) Incorreta:** *Canceled* é o oposto de *roll out*, e *freedoms* é o falso cognato clássico de *liabilities* (confundir com *liberties*).
-> - **B) Correta:** **Roll out** = lançar/implantar gradualmente um sistema ou política; **liabilities** = passivos, obrigações (aqui, débitos tributários declarados).
+> - **A) Correta:** **Roll out** = lançar/implantar gradualmente um sistema ou política; **liabilities** = passivos, obrigações (aqui, débitos tributários declarados).
+> - **B) Incorreta:** *Canceled* é o oposto de *roll out*, e *freedoms* é o falso cognato clássico de *liabilities* (confundir com *liberties*).
 > - **C) Incorreta:** *Postponed* (adiar) e *profits* (lucros) não correspondem aos termos.
 > - **D) Incorreta:** *Outsourced* (terceirizado) e *assets* (ativos, antônimo contábil de *liabilities*).
 > - **E) Incorreta:** *Investigated* e *penalties* fogem ao sentido exato dos termos.
@@ -281,7 +283,7 @@ In paragraph 3, the relative pronoun **"whose"** (*"whose erratic cash flows mer
 
 ---
 
-### TEXTO II (Estilo *The Economist*) — Questões 5 a 8 (`ing-05` a `ing-08`)
+### TEXTO II (Estilo *The Economist*) — Questões 5 a 8 (ing-05 a ing-08)
 
 > **Tariffs, Supply Chains, and the New Architecture of Customs Control**
 >
@@ -315,22 +317,22 @@ Which sentence accurately preserves the grammatical meaning and logical sense of
 In paragraphs 2 and 3, the phrasal verbs **"stepped up"**, **"pass on to"**, and **"crack down on"** mean, respectively:
 
 - **A)** reduced / conceal from / tolerate.
-- **B)** intensified / transfer to / strictly repress.
-- **C)** suspended / refund to / negotiate with.
-- **D)** privatized / distribute to / deregulate.
+- **B)** privatized / distribute to / deregulate.
+- **C)** suspended / refund to / negotiate directly with.
+- **D)** intensified / transfer to / strictly repress.
 - **E)** automated / sell to / subsidize.
 
-> **Gabarito: B**
+> **Gabarito: D**
 > *Trechos-chave:* *"border agencies have **stepped up** physical inspections"* (intensificaram inspeções físicas); *"drive up costs that importers ultimately **pass on to** domestic consumers"* (elevam custos que importadores acabam repassando aos consumidores domésticos); *"to **crack down on** under-invoicing and origin fraud"* (reprimir rigorosamente o subfaturamento e a fraude de origem).
-> - **A), C), D) e E) Incorretas:** Apresentam antônimos ou significados desconectados do contexto.
-> - **B) Correta:** Correspondência exata dos três *phrasal verbs* de altíssima frequência na FGV.
+> - **A), B), C) e E) Incorretas:** Apresentam antônimos ou significados desconectados do contexto.
+> - **D) Correta:** Correspondência exata dos três *phrasal verbs* de altíssima frequência na FGV.
 
 #### Questão 7 (`ing-07`) — Vocabulário Aduaneiro Técnico | Dificuldade: Média
 According to the passage, what is the specific purpose of enforcing **rules of origin** in response to **transshipment**?
 
 - **A)** To calculate the exact maritime insurance cost shown on the bill of lading.
-- **B)** To prohibit the storage of imported merchandise inside bonded warehouses.
-- **C)** To confirm whether the exported product actually underwent substantial transformation in the claimed country of origin.
+- **B)** To prohibit the storage of imported merchandise in bonded warehouses until all customs duties have been paid.
+- **C)** To confirm whether the product truly underwent substantial transformation in the claimed country of origin.
 - **D)** To eliminate all preferential trade agreements among neighboring nations.
 - **E)** To force domestic consumers to purchase only locally manufactured semiconductors.
 
@@ -345,19 +347,19 @@ According to the passage, what is the specific purpose of enforcing **rules of o
 In paragraph 3, the author describes a **"twofold"** challenge faced by modern customs officers. This challenge consists of balancing:
 
 - **A)** lowering domestic interest rates while raising corporate income taxes.
-- **B)** rigorous control against customs fraud with fast, predictable clearance for compliant traders.
+- **B)** subsidizing electric vehicles while eliminating customs duties on consumer goods.
 - **C)** expanding paper documentation while reducing the number of border inspectors.
-- **D)** imposing countervailing duties on all imports while abolishing anti-dumping rules.
-- **E)** subsidizing electric vehicles while eliminating customs duties on consumer goods.
+- **D)** imposing countervailing duties on all imported goods while abolishing every existing anti-dumping rule.
+- **E)** rigorous control against customs fraud with fast, predictable clearance for compliant traders.
 
-> **Gabarito: B**
+> **Gabarito: E**
 > *Trecho-chave (Par. 3):* *"The challenge for modern customs officers is therefore twofold: to crack down on under-invoicing and origin fraud while ensuring that legitimate, compliant traders experience swift and predictable border clearance."* ("O desafio para os auditores aduaneiros modernos é, portanto, duplo: reprimir o subfaturamento e a fraude de origem, ao mesmo tempo em que asseguram que operadores legítimos e regulares tenham um desembaraço fronteiriço ágil e previsível.")
-> - **A), C), D) e E) Incorretas:** Trazem elementos estranhos ou contraditórios ao texto.
-> - **B) Correta:** Expressa com precisão o *trade-off* aduaneiro clássico (controle fiscal × facilitação do comércio).
+> - **A), B), C) e D) Incorretas:** Trazem elementos estranhos ou contraditórios ao texto.
+> - **E) Correta:** Expressa com precisão o *trade-off* aduaneiro clássico (controle fiscal × facilitação do comércio).
 
 ---
 
-### TEXTO III (Estilo *WTO / IMF Economic Review*) — Questões 9 a 12 (`ing-09` a `ing-12`)
+### TEXTO III (Estilo *WTO / IMF Economic Review*) — Questões 9 a 12 (ing-09 a ing-12)
 
 > **Cross-Border Digital Services, Pillar Two, and Sovereign Fiscal Space**
 >
@@ -370,19 +372,19 @@ In paragraph 3, the author describes a **"twofold"** challenge faced by modern c
 #### Questão 9 (`ing-09`) — Falsos Cognatos (*Compromise*, *Revenue*, *Substantial*) | Dificuldade: Difícil
 In paragraph 3, the noun **"compromise"** (*"Finding a durable settlement will require a genuine compromise"*) is closest in meaning to:
 
-- **A)** an unconditional legal obligation.
+- **A)** an unconditional and binding legal obligation.
 - **B)** a security vulnerability.
-- **C)** a mutual concession / balanced agreement.
+- **C)** a scheduled diplomatic appointment.
 - **D)** a financial loss.
-- **E)** a scheduled diplomatic appointment.
+- **E)** a mutual concession / balanced agreement.
 
-> **Gabarito: C**
+> **Gabarito: E**
 > *Trecho-chave (Par. 3):* *"Finding a durable settlement will require a genuine **compromise**—one that safeguards sovereign fiscal space without fracturing the digital economy."* ("Encontrar uma solução duradoura exigirá um **acordo equilibrado com concessões mútuas** — que proteja o espaço fiscal soberano sem fragmentar a economia digital.")
 > - **A) Incorreta:** Não significa obrigação incondicional.
 > - **B) Incorreta:** Como *verbo* ("to compromise security"), pode significar comprometer/pôr em risco, mas aqui como *substantivo* em contexto diplomático significa acordo mútuo!
-> - **C) Correta:** Falso cognato clássico cobrado pela FGV! **Compromise** (substantivo) = acordo alcançado mediante concessões recíprocas.
+> - **C) Incorreta:** Armadilha pura do falso cognato ("compromisso de agenda" em inglês é *appointment* ou *commitment*).
 > - **D) Incorreta:** *Loss* (não *compromise*).
-> - **E) Incorreta:** Armadilha pura do falso cognato ("compromisso de agenda" em inglês é *appointment* ou *commitment*).
+> - **E) Correta:** Falso cognato clássico cobrado pela FGV! **Compromise** (substantivo) = acordo alcançado mediante concessões recíprocas.
 
 #### Questão 10 (`ing-10`) — Conectivos Lógicos (*Notwithstanding*, *Unless*, *Thereby*) | Dificuldade: Difícil
 Consider the highlighted connectors in paragraphs 2 and 3:
@@ -406,8 +408,8 @@ The three terms can be accurately replaced, without loss of meaning, by:
 #### Questão 11 (`ing-11`) — Compreensão Específica e Interpretação do Pilar Dois | Dificuldade: Média
 According to paragraph 2, why do several developing nations express reservations about the OECD's Pillar Two framework?
 
-- **A)** Because it imposes a 15% tax rate exclusively on small domestic digital startups.
-- **B)** Because they argue its fiscal benefits accrue mainly to capital-exporting countries rather than market jurisdictions.
+- **A)** Because it imposes a 15% tax rate exclusively on small domestic digital startups, sparing large multinational groups.
+- **B)** Because they argue its benefits accrue mainly to capital-exporting countries rather than market jurisdictions.
 - **C)** Because fewer than 35 jurisdictions agreed to sign the original consensus.
 - **D)** Because it prohibits the collection of corporate income tax from factories with physical presence.
 - **E)** Because it forces developing nations to abolish the World Trade Organization.
@@ -424,14 +426,14 @@ In paragraph 3, the word **"one"** (*"—one that safeguards sovereign fiscal sp
 
 - **A)** trade retaliation / past obligation.
 - **B)** multilateral cooperation / absolute certainty.
-- **C)** a genuine compromise / possibility.
-- **D)** the digital economy / formal permission.
+- **C)** the digital economy / formal permission.
+- **D)** a genuine compromise / possibility.
 - **E)** a unilateral digital levy / prohibition.
 
-> **Gabarito: C**
+> **Gabarito: D**
 > *Trecho-chave (Par. 3):* *"Meanwhile, officials warn that unilateral digital levies **could** trigger trade retaliation... Finding a durable settlement will require **a genuine compromise—one** that safeguards sovereign fiscal space..."*
-> - **A), B), D) e E) Incorretas:** Erros tanto de referenciação quanto do valor modal de *could*.
-> - **C) Correta:** O pronome substitutivo **one** retoma o antecedente imediato **a genuine compromise** (um acordo genuíno que proteja o espaço fiscal soberano); e **could** indica **possibilidade** (epistêmica) de que tributos digitais unilaterais venham a desencadear retaliação comercial.
+> - **A), B), C) e E) Incorretas:** Erros tanto de referenciação quanto do valor modal de *could*.
+> - **D) Correta:** O pronome substitutivo **one** retoma o antecedente imediato **a genuine compromise** (um acordo genuíno que proteja o espaço fiscal soberano); e **could** indica **possibilidade** (epistêmica) de que tributos digitais unilaterais venham a desencadear retaliação comercial.
 
 ---
 

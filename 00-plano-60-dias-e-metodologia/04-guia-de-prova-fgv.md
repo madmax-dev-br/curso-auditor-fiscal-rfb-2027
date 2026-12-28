@@ -1,19 +1,21 @@
 # 04 — Engenharia da Prova FGV: Pegadinhas, Gestão Minuto a Minuto e Execução Tática
 
-> **A prova da Receita Federal pela FGV não premia apenas quem sabe mais teoria; ela premia quem opera com maior frieza estatística sob restrição extrema de tempo.** No dia **21 de março de 2027**, você terá **8 horas totais de combate** (4h pela manhã para 60 Básicas + 2 Discursivas; 4h à tarde para 80 Específicas Peso 2) disputando **280 pontos** sob **4 travas eliminatórias simultâneas**. Este manual codifica a engenharia exata de execução.
+> **A prova da Receita Federal pela FGV não premia apenas quem sabe mais teoria; ela premia quem opera com maior frieza estatística sob restrição extrema de tempo.** No dia **21 de março de 2027**, você terá **8 horas totais de combate** (4h pela manhã para 60 Básicas + 2 Discursivas; 4h à tarde para 80 Específicas Peso 2) disputando **280 pontos** sob **4 travas eliminatórias simultâneas**. Este manual organiza a execução.
+
+> ⚠️ **Os portões fecham às 7h30 (manhã) e às 14h30 (tarde)** — meia hora antes do início de cada prova (itens 9.4 e 10.1.1 do edital). O edital recomenda chegar **1h30 antes** do início (item 10.1): **6h30 e 13h30**. Quem chega às 7h31 ou às 14h31 está fora do concurso.
 
 ---
 
 ## 1. Taxonomia das 10 Pegadinhas Clássicas da Banca FGV (com Antídotos Reais)
 
-Baseada na autópsia sistemática de **RFB 2023, SEFAZ-MG/BA/AM/PE/MT, TCU e CGU (FGV)**, esta tabela cataloga os 10 mecanismos recorrentes pelos quais a FGV derruba candidatos bem preparados:
+Esta tabela reúne 10 mecanismos de erro frequentes em questões de múltipla escolha no estilo da FGV. É uma classificação didática do curso, não uma estatística da banca:
 
 | # | Nome da Pegadinha FGV | Mecanismo da Armadilha | Exemplo Realista (Universo AFRFB 2027) | Antídoto Cirúrgico em Prova |
 | :-: | :--- | :--- | :--- | :--- |
 | **1** | **Falsa Restrição / Extrapolação Absoluta** | A alternativa cita uma regra verdadeira, mas insere termos absolutistas (*"exclusivamente"*, *"sempre"*, *"em qualquer hipótese"*, *"independe"*, *"vedado em todo caso"*) que apagam a exceção legal. | *"A contribuição de melhoria e os impostos **sempre** obedecem à anterioridade anual e nonagesimal"* (ignora II, IE, IPI, IOF, IEG, etc.). | Circule imediatamente todo advérbio absoluto; só marque se você confirmar que a norma **não possui nenhuma exceção**. |
 | **2** | **Troca Sutil de Instituto Irmão** | A banca narra um caso que conduz a um instituto e oferece na alternativa o instituto vizinho com redação impecável. | Descreve hipótese de **suspensão** do crédito (parcelamento, art. 151 VI CTN) e diz que houve **exclusão** ou **extinção**; troca **decadência** (art. 173 I) por **prescrição** (art. 174); troca **renúncia** por **remissão** ou **anistia**. | Antes de ler as alternativas A–E, nomeie mentalmente o instituto exato (*"isso é suspensão / 173 I / perdimento"*). |
 | **3** | **Inversão de Regra Geral vs. Jurisprudência Atualizada** | A letra A traz a literalidade antiga ou o senso comum, enquanto a letra D traz a Súmula do STF/STJ ou a alteração legal recente (EC 132/2023, LC 214/2025, LC 225/2026, Lei 14.230/2021). | Dizer que o mero inadimplemento gera redirecionamento ao sócio (contra Súmula 430 STJ); ou aplicar a regra antiga de improbidade culposa (revogada pela Lei 14.230/2021); ou cobrar ICMS/CBS "por dentro" (CBS na LC 214/2025 é **por fora**!). | Quando o enunciado citar *"segundo o entendimento consolidado do STJ/STF"* ou *"à luz da legislação vigente em 2026"*, desconfie da alternativa mais intuitiva. |
-| **4** | **Enunciado Labiríntico com Dado Oculto (Datas e Valores)** | A FGV constrói um caso de 10 linhas e esconde o detalhe decisivo em uma data, em uma vírgula ou em uma condição de pagamento. | Em Contabilidade: ativo adquirido em **01/07/2025** (depreciação proporcional de 6 meses no ano, não 12!) com valor residual > 0. Em Tributário: pagamento parcial antecipado com dolo/fraude desloca a decadência do art. 150 §4º para o **art. 173 I** (Súmula 555 STJ). | Sublinhe **datas, percentuais, sujeitos (PF/PJ, porte), dolo/boa-fé e comando final** já na primeira leitura. |
+| **4** | **Enunciado Labiríntico com Dado Oculto (Datas e Valores)** | A FGV constrói um caso de 10 linhas e esconde o detalhe decisivo em uma data, em uma vírgula ou em uma condição de pagamento. | Em Contabilidade: ativo adquirido em **01/07/2025** (depreciação proporcional de 6 meses no ano, não 12!) com valor residual > 0. Em Tributário: mesmo com pagamento parcial antecipado, **dolo, fraude ou simulação** afastam a contagem do art. 150, §4º (parte final) e levam ao **art. 173, I**. Já a Súmula 555 do STJ trata de outra hipótese: a **falta de declaração** do débito. | Sublinhe **datas, percentuais, sujeitos (PF/PJ, porte), dolo/boa-fé e comando final** já na primeira leitura. |
 | **5** | **Meia Verdade Envenenada no Final** | As primeiras 3 linhas da alternativa são cópia literal e perfeita da lei/CPC/NBC TA; apenas as últimas 5 palavras invertem a consequência jurídica ou contábil. | *"Na NBC TA 705, quando o auditor conclui que há distorções relevantes e generalizadas nas demonstrações contábeis, deverá emitir opinião com **ressalva**"* (correto seria **opinião adversa**!). | Leia **100% da alternativa até o ponto final** com a mesma atenção crítica da primeira palavra. |
 | **6** | **Distrator de Cálculo Intermediário (Contabilidade / RLM / Dados)** | A FGV calcula previamente os 3 erros aritméticos mais comuns (esquecer o valor residual, inverter sinal no capital de giro da DFC, errar o denominador da Precisão vs. Recall) e coloca esses números exatos nas alternativas A, B e C! | Na DFC Indireta, **somar** um aumento de Contas a Receber em vez de **subtrair** gera exatamente o número da letra B; em ML, calcular $\frac{VP}{VP+FN}$ (Recall) quando a questão pediu Precisão ($\frac{VP}{VP+FP}$) dá exatamente a letra C. | Valide sempre o **sinal** e a **fórmula do denominador** antes de marcar; chegar a um número que está nas alternativas NÃO garante acerto na FGV. |
 | **7** | **Falsa Equivalência Semântica (Português FGV)** | Na reescrita de frases, a FGV apresenta 4 alternativas gramaticalmente corretas — o candidato escolhe pela beleza gramatical e erra porque a frase alterou o **agente**, o **tempo verbal**, a **relação lógica** (causa ↔ consequência) ou o **grau de certeza**. | Trocar *"Embora o Fisco tenha notificado, a empresa recorreu"* (concessão) por *"Como o Fisco notificou, a empresa recorreu"* (causa) — gramática impecável, sentido destruído. | Em Português FGV, pergunte primeiro: **1) O sentido lógico permaneceu idêntico?** Só depois cheque gramática. |
@@ -33,23 +35,23 @@ O turno da manhã é a **maior armadilha cronológica** do Edital nº 1/2026-RFB
 
 | Janela | Relógio | Duração | Tarefa Exata | Meta Operacional |
 | :--- | :---: | :---: | :--- | :--- |
-| **Bloco M1** | 08h00 – 08h10 | **10 min** | **Leitura Fria das 2 Discursivas + Esqueleto em Tópicos** | Leia os 2 enunciados discursivos (Direito Tributário e Legislação Aduaneira) e anote no rascunho apenas **palavras-chave, artigos, súmulas e estrutura (a, b, c)** — seu subconsciente continuará processando os casos enquanto você faz a objetiva! |
+| **Bloco M1** | 08h00 – 08h10 | **10 min** | **Leitura Fria das 2 Discursivas + Esqueleto em Tópicos** | Leia os 2 enunciados discursivos (Direito Tributário e Legislação Aduaneira) e anote no rascunho apenas **palavras-chave, artigos, súmulas e estrutura (a, b, c)** para retomar o raciocínio com rapidez depois. |
 | **Bloco M2** | 08h10 – 09h15 | **65 min** | **Objetiva Módulo I — Passada 1 (Relâmpago / Alta Certeza)** | Percorra todas as 60 questões na ordem de maior fluidez (*Constitucional → Administrativo → Economia → Administração → Inglês → Fluência em Dados → Português → RLM/Estatística*). Resolva em até **1 min** tudo que estiver claro; pule imediatamente o que travar (marque `○` para média e `△` para difícil). Alvo: **35–42 questões liquidadas**. |
-| **Bloco M3** | 09h15 – 10h25 | **70 min** | **Execução Completa das 2 Discursivas (35 min cada)** | Com a mente ainda lúcida (pico de cortisol matinal!), redija e passe a limpo **Questão 1 (Direito Tributário, 22–28 linhas)** em 35 min e **Questão 2 (Legislação Aduaneira, 22–28 linhas)** em 35 min. **Resultado:** às 10h25 seus **60 pontos da Discursiva** já estão garantidos na folha definitiva! |
+| **Bloco M3** | 09h15 – 10h25 | **70 min** | **Execução Completa das 2 Discursivas (35 min cada)** | Com a mente ainda descansada, redija e passe a limpo **Questão 1 (Direito Tributário, 22–28 linhas)** em 35 min e **Questão 2 (Legislação Aduaneira, 22–28 linhas)** em 35 min. **Resultado:** às 10h25 seus **60 pontos da Discursiva** já estão na folha definitiva. |
 | **Bloco M4** | 10h25 – 11h30 | **65 min** | **Objetiva Módulo I — Passadas 2 e 3 (Questões `○` e `△`)** | Volte às ~18–25 questões puladas (textos longos de Português, queries SQL/Python complexas, contas de RLM/Estatística). Resolva as `○` com calma e aplique eliminação estatística nas `△`. **Cheque todas as 8 disciplinas contra o risco de zero!** |
 | **Bloco M5** | 11h30 – 11h50 | **20 min** | **Transcrição Conferida para o Cartão-Resposta** | Transfira as 60 marcações em lotes de 5 (1–5, 6–10...) conferindo o número da questão a cada lote. **Nenhuma questão em branco.** |
-| **Bloco M6** | 11h50 – 12h00 | **10 min** | **Auditoria Final de Segurança (Margem Anti-Pânico)** | Confira assinatura, frase de segurança, numeração das 2 folhas definitivas da discursiva (garanta entre **20 e 30 linhas exatas**) e conferência final do cartão-resposta. |
+| **Bloco M6** | 11h50 – 12h00 | **10 min** | **Auditoria Final de Segurança (Margem Anti-Pânico)** | Confira a assinatura nos campos próprios, se cada resposta está na folha definitiva certa (entre **20 e 30 linhas**, sem nenhuma marca que identifique você) e o cartão-resposta. |
 
 ---
 
 ### 2.2. Intervalo Estratégico — 12h00 às 15h00 (180 minutos entre turnos)
 
-O intervalo decide metade da sua nota da tarde (que vale **160 pontos = 57,14% da nota final!**):
-- **PROIBIDO discutir gabarito da manhã** com colegas ou olhar grupos de WhatsApp/Telegram! Se você descobre que errou uma questão boba de manhã, gera cortisol e ruminação que destroem seu rendimento no Módulo II (onde cada questão vale o **dobro**).
-- **12h15 – 13h00:** Almoço leve, proteico e de **baixo índice glicêmico** (ex.: filé de frango/peixe grelhado, legumes, porção moderada de carboidrato complexo; **zero** frituras pesadas, excesso de massa/feijoada ou sobremesas açucaradas que provocam pico de insulina e sonolência às 15h30).
-- **13h15 – 13h50:** Descompressão sensorial (*power nap* de 20–25 min com alarme duplo ou repouso de olhos fechados em ambiente silencioso — nunca mais de 30 min para evitar inércia do sono).
-- **14h00 – 14h25:** Banho rápido/lavar o rosto + café/chá moderado (dose única — evite exagero que cause taquicardia) + leitura ultrarrápida (10 min máx.) apenas da sua folha de **Fórmulas Contábeis/Prazos Aduaneiros**.
-- **14h30:** Retorno tranquilo ao local de prova (evite chegar correndo às 14h55).
+A tarde vale **160 pontos (57,14% da nota final)**, e **o portão fecha às 14h30, não às 15h00**. Na prática, o intervalo tem cerca de **1h30 livre**, não 3 horas:
+- **PROIBIDO discutir gabarito da manhã** com colegas ou olhar grupos de WhatsApp/Telegram! Se você descobre que errou uma questão boba de manhã, leva essa preocupação para o Módulo II, em que cada questão vale o **dobro**.
+- **12h10 – 12h50:** Almoço leve, já testado nos simulados, **perto do local de prova** e combinado de véspera (domingo tem menos opções abertas). Evite refeição pesada, que dá sono.
+- **12h50 – 13h15:** Descanso de olhos fechados ou caminhada curta. Se cochilar, no máximo 20 min e **com alarme**; na dúvida, não durma.
+- **13h15 – 13h30:** Lavar o rosto, café se já for seu hábito e uma leitura de até 10 min da sua folha de **fórmulas contábeis e prazos aduaneiros**. Guarde a folha antes de entrar: material de consulta fora do envelope elimina.
+- **13h30 – 14h00:** Já dentro do local de prova. **14h30 é o fechamento do portão**, não o horário de retorno.
 
 ---
 
@@ -94,12 +96,12 @@ Como a prova da FGV **NÃO possui fator de penalização por erro** (diferente d
 - Eliminando 3 opções: $\mathbb{E} = \frac{1}{2} = +50{,}0\%$ de acerto (1,0 pt esperado no Mód. II!).
 
 **6 Regras Técnicas de Eliminação na FGV (em ordem decrescente de confiabilidade):**
-1. **Regra do Par Contraditório:** se duas alternativas afirmam proposições exatamente opostas (ex.: *"B: o prazo é decadencial de 5 anos contados do exercício seguinte"* vs. *"D: o prazo é decadencial de 5 anos contados do fato gerador"*), há altíssima probabilidade (>75%) de o gabarito estar entre essas duas — concentre sua análise nelas e descarte os ruídos.
+1. **Regra do Par Contraditório:** se duas alternativas afirmam proposições exatamente opostas (ex.: *"B: o prazo é decadencial de 5 anos contados do exercício seguinte"* vs. *"D: o prazo é decadencial de 5 anos contados do fato gerador"*), vale comparar primeiro essas duas, porque ao menos uma delas é falsa. É um ponto de partida, não uma garantia: as duas podem estar erradas.
 2. **Corte de Extremos Absolutos:** na FGV jurídica e de gestão, alternativas com *"sempre"*, *"nunca"*, *"em nenhuma hipótese"*, *"unicamente"* tendem a ser incorretas quando há exceção legal conhecida (salvo definições fechadas de lei seca como prazos e competências privativas).
 3. **Alinhamento ao Princípio Estruturante:** na dúvida real em Direito Tributário, Administrativo, Aduaneiro ou LC 225/2026, pergunte: *qual alternativa protege a legalidade estrita, a segurança jurídica, a boa-fé/conformidade ou o controle aduaneiro da União?* A FGV raramente adota teses teratológicas contra a jurisprudência pacificada do STF/STJ.
 4. **Precisão Técnica vs. Vagueza:** em Auditoria (NBC TA), Contabilidade (CPCs) e Fluência em Dados, o gabarito da FGV costuma usar a **terminologia técnica exata da norma** (*"distorção relevante e generalizada"*, *"valor realizável líquido"*, *"sobreajuste / overfitting"*), enquanto distratores usam sinônimos imprecisos do senso comum.
-5. **Regra da Primeira Impressão Informada:** estudos psicométricos mostram que, quando o candidato tem dúvida entre 2 alternativas e muda sua marcação inicial no último minuto por ansiedade (sem encontrar um erro objetivo novo), erra em ~65% das trocas. **Só troque uma resposta marcada se identificar uma falha objetiva e verificável** (erro de conta, palavra restritiva não percebida, exceção lembrada com clareza).
-6. **Balanceamento de Letras no Chute Puro (Último Recurso):** em cadernos de 60 e 80 questões, a FGV historicamente distribui as letras A, B, C, D e E de forma aproximadamente uniforme (~18% a 22% cada). Se restarem 3 a 5 questões de chute verdadeiramente cego (`△` sem nenhuma eliminação possível) ao final da Passada 3, conte quantas vezes marcou cada letra nas suas questões `✓` de alta certeza e **concentre os chutes cegos na letra menos frequente** (estatisticamente maximiza o ganho esperado sobre o chute aleatório variado).
+5. **Troque de resposta quando houver motivo:** a ideia de que "a primeira impressão é a certa" não se confirma. Em [Kruger, Wirtz e Miller (2005)](https://pubmed.ncbi.nlm.nih.gov/15898871/), as trocas do erro para o acerto foram cerca do **dobro** das trocas do acerto para o erro. Se você achou um motivo concreto (erro de conta, palavra restritiva, exceção lembrada), **troque sem medo**. O que não vale é trocar no susto, sem razão nova.
+6. **Letras no chute puro (último recurso):** se sobrarem questões sem nenhuma eliminação possível, marque qualquer letra, mas **não deixe em branco**. Nenhum dado da FGV garante distribuição igual de letras, então não perca tempo contando marcações.
 
 ---
 
@@ -115,7 +117,9 @@ Durante os Simulados (Dias 30 e 50) e na prova real, rode mentalmente este **Dia
 3. **Trava 3 — Mínimo 50% no Módulo II (≥ 80/160 pontos = 40/80 questões):**
    - Nosso alvo estratégico de vaga é **120+ pontos (60/80 questões = 75%)**, ancorado em: Direito Tributário (9–10/12), Legislação Aduaneira (9–10/12), Comércio Internacional (10/12), Legislação Tributária (9/12), Contabilidade (8–9/12), Auditoria (8/10) e Previdenciário (7–8/10).
 4. **Trava 4 — Mínimo 50% na Discursiva (≥ 30/60 pontos) + Faixa de 20 a 30 Linhas:**
-   - **Nunca escreva 19 linhas** (desconto severo ou anulação por insuficiência) e **nunca ultrapasse a linha 30** (o que excede não é lido). Mire exatamente entre **24 e 28 linhas**, respondendo **todos** os subitens `(a)`, `(b)` e `(c)` de forma explícita e numerada/paragrafa-a-parágrafo.
+   - O edital pede respostas **entre 20 e 30 linhas** (item 9.7), sem fixar desconto automático para quem sai da faixa. Abaixo de 20, porém, dificilmente se cobre tudo o que foi pedido, e a folha definitiva é o único espaço corrigido. Mire **24 a 28 linhas** e responda **todos** os subitens de forma explícita.
+   - **Zeram a questão** (item 9.7): folha em branco, letra ilegível, texto fora da folha definitiva ou sem caneta azul/preta. **Qualquer marca que identifique você elimina.** Fuga parcial ao tema e cópia do enunciado reduzem a nota.
+   - Os espelhos deste curso são **simulados**: a FGV não divulgou tabela de pontos por item para este concurso.
 
 ---
 
@@ -124,28 +128,38 @@ Durante os Simulados (Dias 30 e 50) e na prova real, rode mentalmente este **Dia
 ### 6.1. Checklist dos Últimos 7 Dias (D-7 a D-1 — Dias 54 a 60 do Cronograma)
 
 - [ ] **D-7 a D-4:** Zero matéria nova; revisão turbo dos quadros de exceções, prazos, alíquotas, CPCs, NBC TA, INCOTERMS, AVA-GATT, SQL/Python e Portaria RFB 647/2026.
-- [ ] **D-5:** Conferir o **Cartão de Confirmação de Inscrição (CCI)** no site da FGV: endereço exato do local de prova, prédio, sala, tempo real de deslocamento em manhã de domingo e opções de estacionamento/transporte.
+- [ ] **D-6 (15/03/2027):** Data prevista no edital para a divulgação dos **locais de prova**. Consulte no site da FGV endereço, prédio e sala; calcule o deslocamento num domingo de manhã e **onde almoçar a pé** dali.
 - [ ] **D-3:** Ler todos os **8 Espelhos Discursivos** (Direito Tributário e Legislação Aduaneira) revisando vocabulário técnico, citações exatas de artigos (CF/88, CTN, LC 214/2025, LC 225/2026, Decreto 6.759/09) e súmulas.
 - [ ] **D-2:** Zeramento definitivo do **Caderno de Erros** + última bateria de 50 flashcards críticos. Planejar exatamente **onde e o que almoçar** entre 12h e 15h perto do local de prova (evitar imprevistos em domingo).
 - [ ] **D-1 (Véspera — Dia 60):** Revisão ultra-leve de no máximo 2h30 pela manhã; tarde 100% livre (caminhada leve, hidratação, zero simulados, zero fóruns de concurseiros); separar todo o kit da prova até as 19h; dormir no máximo às 22h.
 
 ### 6.2. Checklist Operacional do Dia da Prova (21/03/2027)
 
-**Kit Obrigatório (conferido na véspera):**
-- [ ] Documento de identidade oficial original com foto recente (RG, CNH física, Passaporte ou Carteira Profissional válida — confira validade e estado de conservação).
-- [ ] Cartão de Confirmação de Inscrição (impresso para consulta rápida de sala/prédio).
-- [ ] **3 canetas esferográficas de tinta PRETA** em material transparente (ponta média 1.0mm para preencher bolhas rápido + ponta fina 0.7mm/0.8mm para letra legível na discursiva de 20–30 linhas — todas testadas na véspera!).
-- [ ] Garrafa transparente **sem rótulo** com água.
-- [ ] Lanches em embalagem transparente sem rótulo e silenciosos (mix de castanhas, barra de proteína/cereal sem excesso de açúcar, chocolate 70% em quadradinhos — um kit para manhã, outro para tarde).
-- [ ] Casaco leve (salas com ar-condicionado forte) e roupa confortável em camadas.
-- [ ] Remédio pessoal de uso habitual (ex.: analgésico simples) caso tenha dor de cabeça sob estresse.
+**O que levar (conferido na véspera):**
+- [ ] **Documento de identidade original com foto**, físico. Cópia, protocolo e documento digital não são aceitos. Em caso de perda ou roubo, leve o registro policial feito há no máximo 30 dias.
+- [ ] **Comprovante de inscrição ou de pagamento da taxa.**
+- [ ] **3 canetas esferográficas de tinta azul ou preta, corpo transparente**, todas testadas.
+- [ ] Água em garrafa **transparente e sem rótulo**.
+- [ ] Lanches em embalagem **transparente** (barra de cereal, chocolate e biscoito na embalagem original não podem ficar com você).
+- [ ] Agasalho leve, sem capuz ou acessório de cabeça.
+- [ ] Remédio de uso habitual, em embalagem transparente. O edital não trata de remédios: confirme com o fiscal ao entrar.
+
+**O que deixar em casa (item 10.21 — fora do envelope lacrado, elimina):**
+- [ ] **Relógio de qualquer tipo.** O controle do tempo será pelo marcador da sala ou pelos avisos do fiscal: treine sem relógio no pulso.
+- [ ] **Lápis, lapiseira, borracha, marca-texto** e **protetor auricular**. Todo rascunho é feito a caneta.
+- [ ] Óculos escuros, boné, chapéu ou gorro; celular, fone, chave com alarme e qualquer eletrônico; livros e anotações.
+
+**Regras de permanência:**
+- [ ] Permanência **mínima de 3 horas** em cada prova. Sair antes elimina (item 10.13).
+- [ ] O caderno de questões só vai com você se sair nos **30 minutos finais** (item 10.15).
+- [ ] Os **3 últimos** candidatos da sala saem juntos (item 10.13.3).
 
 **Linha do Tempo do Domingo (21/03/2027):**
-- [ ] **06h00:** Acordar sem soneca, banho morno/frio, café da manhã habitual já testado nos simulados (nada experimental!).
-- [ ] **06h45:** Sair com margem mínima de 30 minutos de folga para trânsito/estacionamento.
-- [ ] **07h15–07h30:** Chegada tranquila ao local de prova; desligar totalmente o celular (desativar alarmes!) antes de colocar no envelope porta-objetos lacrado.
+- [ ] **05h00:** Acordar, banho, café da manhã habitual já testado nos simulados (nada experimental!).
+- [ ] **Até 05h45:** Sair de casa, já com 30 minutos de folga sobre o tempo de trajeto medido.
+- [ ] **06h30:** Chegada ao local de prova. **Às 07h30 o portão fecha.** Desligar totalmente o celular (desativar alarmes!) antes de colocar no envelope porta-objetos lacrado.
 - [ ] **07h55:** Sentado na carteira; 3 ciclos de **Suspiro Fisiológico**; visualizar o plano de 6 blocos da manhã (M1 a M6).
 - [ ] **08h00–12h00:** Executar Turno da Manhã (60 Básicas + 2 Discursivas) com disciplina militar de relógio.
-- [ ] **12h00–15h00:** Intervalo blindado (zero conferência de gabarito, almoço leve, 20 min de descanso ocular/power nap, retorno calmo às 14h30).
+- [ ] **12h00–15h00:** Intervalo blindado (zero conferência de gabarito, almoço leve, 20 min de descanso ocular/power nap, de volta ao local às 13h30; **portão fecha às 14h30**).
 - [ ] **15h00–19h00:** Executar Turno da Tarde (80 Específicas Peso 2) nas 3 Passadas (T1 a T7) com máxima precisão.
-- [ ] **19h00:** Missão cumprida — saia com a certeza de ter executado um plano de engenharia de alto nível!
+- [ ] **19h00:** Fim. O gabarito preliminar sai em 23/03/2027.

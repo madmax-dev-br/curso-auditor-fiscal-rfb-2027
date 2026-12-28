@@ -1,11 +1,21 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portal AFRFB 2027 — Curso Intensivo 60 Dias (Banca FGV)</title>
   <meta name="description" content="Portal Interativo de Estudos 100% Offline para Auditor-Fiscal da Receita Federal do Brasil (Edital nº 1/2026-RFB • FGV).">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f294a'/%3E%3Cpath d='M16 5L26 9.5V16.2C26 21.6 21.8 26 16 27.8C10.2 26 6 21.6 6 16.2V9.5L16 5Z' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M11.5 16.5L14.5 19.5L21 12.8' fill='none' stroke='%2334d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="theme-color" content="#f5f7fa">
+  <script>
+    // Aplica o tema antes de desenhar a página, para não piscar em branco
+    (function () {
+      var t = 'auto';
+      try { t = JSON.parse(localStorage.getItem('AFRFB2027_PORTAL_STATE_V1') || '{}').theme || 'auto'; } catch (e) {}
+      var dark = t === 'dark' || (t !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -94,9 +104,13 @@
 
       <!-- Sidebar Footer Utilities -->
       <div class="sidebar-footer">
-        <button class="util-btn" id="btnThemeToggle" title="Alternar tema Claro/Escuro">
-          <span id="themeIcon" aria-hidden="true">🌙</span>
-          <span id="themeLabel">Modo Escuro</span>
+        <button class="util-btn" data-account data-status="fora">
+          <span class="account-dot" aria-hidden="true"></span>
+          <span class="account-label">Entrar</span>
+        </button>
+        <button class="util-btn" data-theme-toggle>
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Modo Escuro</span>
         </button>
         <div class="util-row">
           <button class="util-btn half" id="btnExportBackup" title="Exportar todo o seu progresso em JSON">
@@ -129,7 +143,12 @@
             <strong class="mono" id="topbarDaysLeft">-- d</strong>
           </div>
           <button class="btn-sm ghost" id="btnQuickSearch" title="Buscar em todas as aulas (atalho: /)">
-            🔍 Buscar Aulas
+            🔍 <span class="hide-narrow">Buscar Aulas</span>
+          </button>
+          <button class="icon-btn" data-theme-toggle aria-label="Alternar tema"><span class="theme-icon" aria-hidden="true">🌙</span></button>
+          <button class="btn-sm ghost" data-account data-status="fora">
+            <span class="account-dot" aria-hidden="true"></span>
+            <span class="account-label">Entrar</span>
           </button>
         </div>
       </header>
@@ -152,7 +171,7 @@
         <section class="view" id="view-questoes" aria-label="Banco de Questões e Simulador FGV"></section>
 
         <!-- Visão 6: Oficina Discursiva & Espelho -->
-        <section class="view" id="view-discursiva" aria-label="Oficina Discursiva e Espelho Oficial"></section>
+        <section class="view" id="view-discursiva" aria-label="Oficina Discursiva e Espelho de Correção"></section>
       </main>
     </div>
   </div>
@@ -174,6 +193,9 @@
 
   <!-- Dados compilados 100% offline (sem CORS em file://) -->
   <script src="course-data.js"></script>
+  <script src="markdown.js"></script>
   <script src="app.js"></script>
+  <!-- Login e sincronização opcionais: só acessa a internet se a pessoa entrar -->
+  <script src="firebase-sync.js"></script>
 </body>
 </html>

@@ -1,14 +1,14 @@
 # Auditoria Independente e Auditoria Fiscal — Manual Técnico Completo (AFRFB 2027 · Banca FGV)
 
 > **Peso no Edital nº 1/2026-RFB:** Módulo II — Conhecimentos Específicos | **10 questões × Peso 2 = 20 pontos** (9,09% da prova objetiva total e 12,5% do Módulo II).
-> **Perfil FGV:** A FGV cobra literalidade técnica das **NBC TAs atualizadas** (especialmente NBC TA 200, 230, 240, 315 R1, 320, 330, 500, 505, 520, 530, 560, 570, 700, 701, 705 e 706) aplicada a **casos práticos de empresas auditadas**, além de **Auditoria Fiscal/Tributária aplicada à RFB** (cruzamentos SPED, omissão de receitas, passivo fictício e presunções legais). Quem domina as matrizes de decisão (Opiniões NBC TA 705, Riscos de Amostragem NBC TA 530, Hierarquia de Evidências NBC TA 500 e Presunções Fiscais) gabarita a disciplina em menos de 15 minutos!
+> **Perfil FGV:** A FGV cobra literalidade técnica das **NBC TAs atualizadas** (especialmente NBC TA 200, 230, 240, 315 R2, 320, 330, 500, 505, 520, 530, 560, 570, 700, 701, 705 e 706) aplicada a **casos práticos de empresas auditadas**, além de **Auditoria Fiscal/Tributária aplicada à RFB** (cruzamentos SPED, omissão de receitas, passivo fictício e presunções legais). Quem domina as matrizes de decisão (Opiniões NBC TA 705, Riscos de Amostragem NBC TA 530, Hierarquia de Evidências NBC TA 500 e Presunções Fiscais) gabarita a disciplina em menos de 15 minutos!
 
 ---
 
 ## Sumário do Módulo
 
 1. [Conceitos Fundamentais, Tipos de Auditoria e Estrutura das NBCs](#1-conceitos-fundamentais-tipos-de-auditoria-e-estrutura-das-nbcs)
-2. [Princípios Gerais, Planejamento e Controle Interno (NBC TA 200, 210, 220, 230, 300, 315 R1 e 320)](#2-principios-gerais-planejamento-e-controle-interno-nbc-ta-200-210-220-230-300-315-r1-e-320)
+2. [Princípios Gerais, Planejamento e Controle Interno (NBC TA 200, 210, 220, 230, 300, 315 R2 e 320)](#2-principios-gerais-planejamento-e-controle-interno-nbc-ta-200-210-220-230-300-315-r2-e-320)
 3. [Risco de Auditoria e Respostas aos Riscos Avaliados (NBC TA 200 e 330)](#3-risco-de-auditoria-e-respostas-aos-riscos-avaliados-nbc-ta-200-e-330)
 4. [Evidência de Auditoria e Procedimentos (NBC TA 500, 505 e 520)](#4-evidencia-de-auditoria-e-procedimentos-nbc-ta-500-505-e-520)
 5. [Amostragem em Auditoria (NBC TA 530) — Campeã de Pegadinhas FGV](#5-amostragem-em-auditoria-nbc-ta-530--campea-de-pegadinhas-fgv)
@@ -36,18 +36,18 @@ O objetivo da auditoria das demonstrações contábeis é **aumentar o grau de c
 | **Objetivo Principal** | Avaliar e melhorar a eficácia dos processos de gerenciamento de riscos, controle e governança; prevenir fraudes/erros e apoiar a gestão. | Emitir **opinião** sobre a adequação das demonstrações contábeis (aumentar confiança dos usuários externos). | Verificar o cumprimento de obrigações tributárias principais e acessórias, combater a sonegação e constituir o crédito tributário pelo lançamento. |
 | **Usuários Primários** | Alta Administração, Conselho de Administração e Comitê de Auditoria (usuários **internos**). | Investidores, credores, reguladores, mercado (usuários **externos**). | Estado / Fazenda Pública (União, Estados, DF, Municípios). |
 | **Periodicidade / Volume** | Contínua (permanente); maior volume de testes operacionais. | Periódica (geralmente anual/trimestral); foco em testes seletivos com base em risco e materialidade. | Programada por malha fiscal/seleção de risco ou denúncia, dentro do prazo decadencial (5 anos — CTN). |
-| **Produto Final** | Relatório de Auditoria Interna com recomendações (uso restrito). | Relatório do Auditor Independente (público). | Termo de Encerramento / Auto de Infração e Notificação de Lançamento (AINF). |
+| **Produto Final** | Relatório de Auditoria Interna com recomendações (uso restrito). | Relatório do Auditor Independente (público). | Termo de Encerramento / Auto de Infração ou Notificação de Lançamento. |
 
 > **Regra de Ouro (NBC TA 610 — Utilização do Trabalho de Auditoria Interna):** O auditor independente pode utilizar o trabalho da auditoria interna (ou assistência direta, se não vedado) após avaliar sua **objetividade, competência técnica e abordagem sistemática e disciplinada**, **MAS** o auditor independente mantém **responsabilidade EXCLUSIVA e INTEGRAL** pela opinião expressa — **nunca** faz referência ao auditor interno no relatório para dividir responsabilidade!
 
 ### 1.3 Estrutura das Normas Brasileiras de Auditoria (CFC)
 
-- **NBC PA (Profissionais de Auditoria Independente):** controle de qualidade (NBC PA 01 / NBC PGQ 1), independência, educação continuada, exame de qualificação.
+- **NBC PA (Profissionais de Auditoria Independente):** gestão de qualidade da firma (**NBC PA 01**), revisão de qualidade do trabalho (**NBC PA 02**), revisão externa pelos pares (**NBC PA 11**), exame de qualificação técnica (**NBC PA 13**) e independência em auditoria e revisão (**NBC PA 400**). *A NBC PA disciplina **quem** audita; a NBC TA, **como** se audita.*
 - **NBC TA (Técnicas de Auditoria Independente de Informação Contábil Histórica — equivalentes às ISAs):**
   - Série **200**: Princípios Gerais e Responsabilidades (200, 210, 220, 230, 240, 250, 260, 265);
-  - Série **300–400**: Avaliação de Risco e Resposta aos Riscos Avaliados (300, 315 R1, 320, 330, 402, 450);
+  - Série **300–400**: Avaliação de Risco e Resposta aos Riscos Avaliados (300, 315 R2, 320, 330, 402, 450);
   - Série **500**: Evidência de Auditoria (500, 501, 505, 510, 520, 530, 540, 550, 560, 570, 580);
-  - Série **600**: Utilização do Trabalho de Outros (600 R1 grupos, 610 auditoria interna, 620 especialista do auditor);
+  - Série **600**: Utilização do Trabalho de Outros (600 R2 grupos, 610 auditoria interna, 620 especialista do auditor);
   - Série **700**: Conclusões e Relatórios de Auditoria (700, 701, 705, 706, 710, 720).
 - **NBC TR:** Trabalhos de Revisão (asseguração **limitada** — ex.: ITR trimestral).
 - **NBC TO:** Trabalhos de Asseguração Diferentes de Auditoria e Revisão (ex.: relatórios ESG/sustentabilidade).
@@ -55,7 +55,7 @@ O objetivo da auditoria das demonstrações contábeis é **aumentar o grau de c
 
 ---
 
-## 2. Princípios Gerais, Planejamento e Controle Interno (NBC TA 200, 210, 220, 230, 300, 315 R1 e 320)
+## 2. Princípios Gerais, Planejamento e Controle Interno (NBC TA 200, 210, 220, 230, 300, 315 R2 e 320)
 
 ### 2.1 NBC TA 200 — Pilares do Auditor Independente
 
@@ -93,9 +93,9 @@ O planejamento não é uma fase isolada, mas um **processo contínuo e iterativo
 | **Estratégia Global de Auditoria** | Define o **alcance (escopo)**, a **época** e a **direção** da auditoria, orientando o desenvolvimento do plano de auditoria (identifica características do trabalho, objetivos de relatório, recursos e fatores significativos). | Macro / Estratégico |
 | **Plano de Auditoria** | Mais detalhado que a estratégia global. Inclui a **natureza, época e extensão** dos: (1) procedimentos de avaliação de riscos (NBC TA 315); (2) procedimentos adicionais de auditoria no nível de afirmação (NBC TA 330); e (3) outros procedimentos exigidos pelas normas. | Micro / Operacional |
 
-### 2.5 NBC TA 315 (R1) — Identificação e Avaliação dos Riscos de Distorção Relevante e Controle Interno (COSO)
+### 2.5 NBC TA 315 (R2) — Identificação e Avaliação dos Riscos de Distorção Relevante e Controle Interno (COSO)
 
-> **ATUALIZAÇÃO CRÍTICA FGV:** A **NBC TA 315 (R1)** revisada trouxe conceitos novos muito cobrados desde 2023!
+> **Atenção à versão:** a vigente é a **NBC TA 315 (R2)**, correspondente à ISA 315 revisada em 2019. Dela vêm a avaliação separada de RI e RC, o espectro de risco inerente e os fatores de risco inerente.
 
 1. **Avaliação Separada de RI e RC:** O auditor deve avaliar o **Risco Inerente (RI)** e o **Risco de Controle (RC)** **separadamente** para os riscos de distorção relevante no nível da afirmação! (Se o auditor não planejar testar a eficácia operacional dos controles, avalia o risco de controle no máximo — ou seja, a avaliação do risco de distorção relevante será igual à avaliação do risco inerente!).
 2. **Espectro do Risco Inerente e Fatores de Risco Inerente:** Os riscos inerentes variam ao longo de um espectro (do mais baixo ao mais alto) conforme cinco **fatores de risco inerente**: **Complexidade, Subjetividade, Mudança, Incerteza** e **Suscetibilidade a distorção devido a viés da administração ou outros fatores de risco de fraude**.
@@ -106,7 +106,7 @@ O planejamento não é uma fase isolada, mas um **processo contínuo e iterativo
    - **Processo da Entidade para Monitorar o Sistema de Controle Interno:** avaliação contínua/periódica da eficácia dos controles e correção de deficiências (inclui auditoria interna).
    - **Sistema de Informação e Comunicação:** infraestrutura, software, pessoas, procedimentos e dados que iniciam, registram, processam e reportam transações (inclusive controles de TI).
    - **Atividades de Controle:** políticas e procedimentos que asseguram o cumprimento das diretrizes (autorizações, reconciliações, segregação de funções, controles físicos, controles gerais de TI — CGCs — e controles de processamento de informações).
-5. **Afirmações da Administração (Categorias da NBC TA 315 R1):**
+5. **Afirmações da Administração (Categorias da NBC TA 315 R2):**
    - *Sobre classes de transações e eventos (DRE):* **O**corrência, **I**ntegridade, **E**xatidão, **C**orte (cut-off), **C**lassificação, **A**presentação.
    - *Sobre saldos contábeis no fim do período (BP):* **E**xistência, **D**ireitos e Obrigações, **I**ntegridade, **E**xatidão/Valorização/Alocação, **C**lassificação, **A**presentação.
    - *Pegadinha clássica FGV:* **Ocorrência** é para transações/eventos (superavaliação de receitas/despesas); **Existência** é para saldos de ativos/passivos (superavaliação de estoques/imobilizado); **Integridade** testa **subavaliação/omissão** (tudo que deveria estar registrado foi registrado?); **Corte (Cut-off)** testa o registro no **período contábil correto** (competência!).
@@ -174,7 +174,7 @@ $$\text{RA} = \text{RDR} \times \text{RD} = (\text{RI} \times \text{RC}) \times 
 | :--- | :--- | :--- |
 | **1. Inspeção** | Exame de registros ou documentos (internos ou externos) **OU** exame físico de um ativo tangível. | Exame físico de estoque/imobilizado prova **Existência**, mas **NÃO prova** necessariamente **Direitos e Obrigações (propriedade)** nem **Valorização (obsolescência/impairment)**! |
 | **2. Observação** | Exame do processo ou procedimento executado por outros (ex.: acompanhar a contagem de inventário feita pela empresa). | Limitada ao **momento** em que ocorre e ao fato de que ser observado pode alterar o comportamento de quem executa. |
-| **3. Confirmação Externa (Circularização — NBC TA 505)** | Evidência obtida como resposta escrita direta de um terceiro (parte confirmante) ao auditor, em papel ou meio eletrônico. | Excelente para **Existência** de clientes e saldos bancários e **Direitos/Obrigações**. **Positiva** (exige resposta em qualquer caso — concordando ou discordando; pode ser *em branco/cega* ou *preta/com valor*) vs. **Negativa** (só responde se **discordar** — evidência menos persuasiva; só usar isoladamente se RDR baixo, controles testados, grande número de saldos pequenos e homogêneos, taxa baixíssima de exceções esperada e sem razão para o terceiro ignorar!). |
+| **3. Confirmação Externa (Circularização — NBC TA 505)** | Evidência obtida como resposta escrita direta de um terceiro (parte confirmante) ao auditor, em papel ou meio eletrônico. | Excelente para **Existência** de clientes e saldos bancários e **Direitos/Obrigações**. **Positiva** (exige resposta em qualquer caso — concordando ou discordando; pode ser *em branco* — sem informar o saldo — ou *com o valor* a confirmar) vs. **Negativa** (só responde se **discordar** — evidência menos persuasiva; só usar isoladamente se RDR baixo, controles testados, grande número de saldos pequenos e homogêneos, taxa baixíssima de exceções esperada e sem razão para o terceiro ignorar!). |
 | **4. Recálculo** | Verificação da **exatidão matemática** de documentos ou registros (manual ou eletronicamente). | Comprova a afirmação de **Exatidão** (ex.: recalcular depreciação, folha de pagamento, juros). |
 | **5. Reexecução** | Execução **independente**, pelo auditor, de procedimentos ou **controles** originalmente executados pela entidade (ex.: refazer a conciliação bancária ou o *aging* de duplicatas). | Usado principalmente como **teste de controle** (eficácia operacional). *Não confundir com Recálculo (só matemática)!* |
 | **6. Procedimentos Analíticos (NBC TA 520)** | Avaliações de informações contábeis por meio de análise das **relações plausíveis** entre dados financeiros e não financeiros (índices, tendências, comparações com orçamento/setor). | **Obrigatórios** no **planejamento** (avaliação de riscos — NBC TA 315) e na **conclusão** (revisão geral — NBC TA 520). **Facultativos** na execução (como procedimentos analíticos substantivos). |
@@ -242,9 +242,11 @@ $$\text{RA} = \text{RDR} \times \text{RD} = (\text{RI} \times \text{RC}) \times 
   1. Presunção de riscos de fraude no **reconhecimento de receitas** (se o auditor concluir que não é aplicável, deve documentar as razões);
   2. Risco de a **administração burlar controles** (SEMPRE tratado como risco significativo — auditor deve testar lançamentos manuais no diário, revisar estimativas quanto a vieses e avaliar operações fora do curso normal).
 
+> **NBC TA 240 (R2) — aprovada em 17/09/2026:** aplica-se às auditorias de **períodos iniciados a partir de 01/01/2027**; a auditoria das DCs de 2026 ainda segue a (R1). Mantém a responsabilidade primária da administração, a presunção de fraude em receitas (item 41) e a burla de controles como risco significativo (item 40), e reforça o ceticismo. Novidade no relatório: um PAA relacionado a fraude deve ter **subtítulo que deixe isso claro** (itens 60–62).
+
 ### 6.2 Continuidade Operacional (NBC TA 570)
 
-- **Responsabilidade da Administração:** avaliar a capacidade da entidade de manter-se em continuidade operacional (horizonte mínimo de **12 meses** a partir da data das DCs).
+- **Responsabilidade da Administração:** avaliar a capacidade da entidade de manter-se em continuidade operacional (horizonte mínimo de **12 meses** a partir da data das DCs — *na versão R1, contados da **data de aprovação** das DCs*).
 - **Responsabilidade do Auditor:** obter evidência suficiente sobre a adequação do uso do pressuposto de continuidade pela administração e concluir se existe **incerteza relevante**.
 - **Impacto no Relatório do Auditor (Tabela Decisória FGV!):**
 
@@ -255,6 +257,11 @@ $$\text{RA} = \text{RDR} \times \text{RD} = (\text{RI} \times \text{RC}) \times 
 | Uso do pressuposto de continuidade é **INADEQUADO** (entidade será liquidada), mas DCs foram elaboradas com base na continuidade | **Opinião ADVERSA** (independentemente de ter sido divulgado em notas!) |
 | Uso do pressuposto é inadequado, mas DCs foram elaboradas em **base alternativa apropriada** (ex.: liquidação) e bem divulgadas | **Opinião NÃO Modificada** + possível **Parágrafo de Ênfase** (NBC TA 706) |
 
+> **NBC TA 570 (R1) — aprovada em 17/09/2026, para períodos iniciados a partir de 01/01/2027.** Mudanças cobráveis:
+> 1. **Horizonte:** a avaliação da administração deve cobrir ao menos 12 meses da **data de aprovação** das DCs (antes: da data das DCs).
+> 2. **Relatório:** haverá seção **"Continuidade operacional" mesmo sem incerteza relevante** (item 34). Com incerteza, a seção é "Incerteza relevante relacionada com a continuidade operacional" (itens 35–36). Na **abstenção de opinião**, nenhuma delas é incluída (item 37).
+> 3. **Não muda a tabela acima:** incerteza bem divulgada → opinião não modificada; mal divulgada → ressalva ou adversa; pressuposto inadequado → **adversa** (item 38).
+
 ### 6.3 Eventos Subsequentes (NBC TA 560) — Linha do Tempo
 
 | Período | Responsabilidade do Auditor |
@@ -263,14 +270,23 @@ $$\text{RA} = \text{RDR} \times \text{RD} = (\text{RI} \times \text{RC}) \times 
 | **Tipo 2 — Após a data do relatório do auditor, mas ANTES da divulgação das DCs** | **SEM obrigação ativa** de executar procedimentos. Porém, se **chegar ao seu conhecimento** fato que poderia tê-lo levado a alterar o relatório: discute com a administração, verifica se DCs serão alteradas e, se alteradas, emite novo relatório (com nova data ou **dupla data**!). |
 | **Tipo 3 — Após a divulgação das DCs** | **SEM obrigação ativa**. Se chegar ao seu conhecimento fato que teria alterado o relatório: discute com a administração; se alteradas as DCs, revisa providências para informar usuários e emite novo relatório com **Parágrafo de Ênfase ou Outros Assuntos** explicando a reapresentação. Se a administração se recusar a avisar usuários, o auditor toma medidas para impedir a confiança no relatório antigo. |
 
-### 6.4 Estimativas (540 R1), Partes Relacionadas (550) e Representações Formais (580)
+### 6.4 Estimativas (540 R2), Partes Relacionadas (550) e Representações Formais (580)
 
-- **NBC TA 540 (R1) — Estimativas Contábeis:** O auditor deve avaliar separadamente RI e RC considerando complexidade, subjetividade e incerteza de estimativa, e revisar retrospectivamente as estimativas do período anterior para identificar **indicadores de possível viés da administração** (atenção: viés por si só não é necessariamente distorção, mas exige avaliação crítica de fraude!).
+- **NBC TA 540 (R2) — Estimativas Contábeis:** O auditor deve avaliar separadamente RI e RC considerando complexidade, subjetividade e incerteza de estimativa, e revisar retrospectivamente as estimativas do período anterior para identificar **indicadores de possível viés da administração** (atenção: viés por si só não é necessariamente distorção, mas exige avaliação crítica de fraude!).
 - **NBC TA 550 — Partes Relacionadas:** Operações significativas com partes relacionadas **fora do curso normal de negócios** são sempre tratadas como **riscos significativos**!
 - **NBC TA 580 — Representações Formais (Carta de Representação):**
   - É evidência de auditoria **NECESSÁRIA**, mas **NÃO SUFICIENTE** isoladamente sobre qualquer assunto!
   - **Data:** o mais próximo possível da data do relatório do auditor, mas **NUNCA posterior** à data do relatório!
   - **Recusa da Administração** em fornecer representações formais sobre suas responsabilidades básicas (elaboração das DCs e fornecimento de informações) ou dúvida grave sobre sua integridade $\implies$ **ABSTENÇÃO DE OPINIÃO** (obrigatória — NBC TA 580, item 20)!
+
+### 6.5 Outras NBC TAs que Fecham o Edital
+
+- **NBC TA 250 — Leis e regulamentos:** o auditor não é responsável por **prevenir** a não conformidade. Obtém evidência sobre as normas de efeito **direto** nas DCs (ex.: tributárias) e aplica procedimentos específicos quanto às demais.
+- **NBC TA 260/265 — Governança e deficiências:** deficiência **significativa** de controle interno é comunicada **por escrito** e tempestivamente aos responsáveis pela governança.
+- **NBC TA 450 — Distorções:** o auditor acumula todas as não claramente triviais, pede a correção e avalia o efeito das não corrigidas, **isoladas e em conjunto**.
+- **NBC TA 510 — Saldos iniciais:** no primeiro trabalho, verifica se os saldos de abertura contêm distorção que afete o período corrente e se as políticas são consistentes.
+- **NBC TA 600 (R2) — Grupos:** o **auditor do grupo** responde pela opinião; não divide responsabilidade com o auditor do componente nem o menciona, salvo exigência legal.
+- **NBC TA 620 — Especialista do auditor:** avalia competência, capacidade, objetividade e adequação do trabalho; em relatório **sem** modificação, não o menciona, salvo exigência legal.
 
 ---
 
@@ -328,7 +344,7 @@ Esta é a ponte direta entre a Auditoria Contábil e o trabalho diário do **Aud
 | Módulo SPED | Conteúdo Principal | Principais Cruzamentos de Malha Fiscal da RFB |
 | :--- | :--- | :--- |
 | **ECD** (Escrituração Contábil Digital) | Livros Diário, Razão, Balancetes, Balanço Patrimonial e DRE digitais. | Saldo de receitas da ECD × Receita declarada na **ECF** e na **EFD-Contribuições**; saldo de Caixa/Bancos × movimentação financeira (**e-Financeira**); distribuição de lucros isentos × **DIRPF** dos sócios. |
-| **ECF** (Escrituração Contábil Fiscal) | Recupera dados da ECD e apura **IRPJ e CSLL** (LALUR e LACS eletrônicos — adições, exclusões e compensação de prejuízos fiscais). | Débitos apurados na ECF × valores confessados na **DCTF / MIT**; despesas indedutíveis (multas punitivas, brindes, provisões não dedutíveis) × adições no LALUR; receitas financeiras × **DIRF/EFD-Reinf**. |
+| **ECF** (Escrituração Contábil Fiscal) | Recupera dados da ECD e apura **IRPJ e CSLL** (LALUR e LACS eletrônicos — adições, exclusões e compensação de prejuízos fiscais). | Débitos apurados na ECF × valores confessados na **DCTFWeb** (com o **MIT**, Módulo de Inclusão de Tributos, que substituiu a antiga DCTF desde os fatos geradores de jan/2025); despesas indedutíveis (multas punitivas, brindes, provisões não dedutíveis) × adições no LALUR; receitas financeiras × **EFD-Reinf** *(a DIRF foi extinta para fatos geradores a partir de 2025; suas informações vêm da EFD-Reinf e do eSocial)*. |
 | **EFD-Contribuições** | Apuração de **PIS/Pasep e COFINS** (e CPRB), inclusive créditos no regime não cumulativo. | Notas fiscais de saída (**NF-e / NFS-e**) × receita tributável; créditos de insumos × CFOP/NCM de aquisição na **NF-e** e estoque na EFD-ICMS/IPI. *(Em transição para a escrituração/apuração assistida da **CBS** — LC 214/2025!)* |
 | **EFD-Reinf + eSocial** | Retenções na fonte (IRRF, CSLL, PIS, COFINS, INSS sobre cessão de mão de obra), folha de pagamento e lucros/dividendos. | Folha no **eSocial** × despesa de salários na **ECD** × recolhimentos na **DCTFWeb**; retenções informadas por tomadores × créditos compensados pelos prestadores. |
 | **NF-e / CT-e / e-Financeira / DECRED** | Documentos fiscais eletrônicos em tempo real + movimentações bancárias e cartões de crédito. | Faturamento via cartão (**DECRED/DIMP**) > Receita declarada na **ECF/EFD** → indício imediato de **omissão de receita**! |
@@ -341,10 +357,10 @@ O Fisco utiliza **presunções legais relativas (*juris tantum*)** — ou seja, 
 | :--- | :--- | :--- |
 | **1. Saldo Credor de Caixa ("Estouro de Caixa")** | A conta Caixa (ativo, natureza devedora) apresenta **saldo credor (negativo)** em qualquer dia do período (após recomposição do fluxo de caixa real). Como ninguém paga com dinheiro que não existe, presume-se pagamento com **receita omitida ("caixa dois")**! | RIR/2018, art. 293, I |
 | **2. Falta de Escrituração de Pagamentos** | Contribuinte efetuou pagamentos (ex.: quitou duplicatas, pagou fornecedores ou despesas) sem contabilizar a saída do caixa — se contabilizasse, o caixa estouraria. | RIR/2018, art. 293, II |
-| **3. Manutenção no Passivo de Obrigações já Pagas ou Inexigíveis ("Passivo Fictício")** | Duplicatas ou empréstimos mantidos em aberto no Passivo (Fornecedores/Empréstimos a Pagar) que **já foram pagos** fora da contabilidade (ou cuja existência o contribuinte não comprova). Presume-se que foram quitados com recursos de **receita omitida**! | RIR/2018, art. 293, III |
-| **4. Suprimentos de Caixa Não Comprovados** | Injeção de recursos na empresa por sócios ou terceiros (empréstimos de sócios, aumentos de capital em espécie) sem comprovação **cumulativa** da **origem dos recursos** (capacidade financeira do sócio) **E** da **efetiva entrega** (transferência bancária coincidente em data e valor). | RIR/2018, art. 294 |
-| **5. Depósitos Bancários de Origem Não Comprovada** | Valores creditados em conta bancária (ou de investimento) mantida em instituição financeira em relação aos quais o titular, regularmente intimado, **não comprove** mediante documentação hábil e idônea a origem dos recursos. | Lei 9.430/96, art. 42 |
-| **6. Levantamento Quantitativo / Diferença de Estoques** | Auditoria de **Equação de Estoques** ($\text{EI} + \text{Compras} - \text{Saídas} = \text{EF}$): (a) **Subavaliação de estoque final** (contagem física > escriturado) → infla CMV e reduz lucro → omissão/redução indevida de lucro; (b) **Diferença de saídas** (estoque físico < escriturado sem justificativa de perda/furto) → venda sem nota fiscal (**omissão de saída/receita**); (c) **Omissão de compras** (vendeu mais unidades do que tinha disponível) → compra sem nota + venda sem nota! | RIR/2018, art. 295–297 |
+| **3. Manutenção no Passivo de Obrigações já Pagas ou de Exigibilidade Não Comprovada ("Passivo Fictício")** | Duplicatas ou empréstimos mantidos em aberto no Passivo (Fornecedores/Empréstimos a Pagar) que **já foram pagos** fora da contabilidade (ou cuja **exigibilidade não seja comprovada**). Presume-se que foram quitados com recursos de **receita omitida**! | RIR/2018, art. 293, III |
+| **4. Suprimentos de Caixa Não Comprovados** | Injeção de recursos na empresa por administradores, sócios, titular ou controlador (empréstimos, aumentos de capital em espécie) sem comprovação **cumulativa** da **origem dos recursos** (capacidade financeira do sócio) **E** da **efetiva entrega** (transferência bancária coincidente em data e valor). | RIR/2018, art. 294 |
+| **5. Depósitos Bancários de Origem Não Comprovada** | Valores creditados em conta bancária (ou de investimento) mantida em instituição financeira em relação aos quais o titular, regularmente intimado, **não comprove** mediante documentação hábil e idônea a origem dos recursos. | Lei 9.430/96, art. 42; RIR/2018, art. 299 |
+| **6. Levantamento Quantitativo / Diferença de Estoques** | Auditoria de **Equação de Estoques** ($\text{EI} + \text{Compras} - \text{Saídas} = \text{EF}$): (a) **Subavaliação de estoque final** (contagem física > escriturado) → infla o CMV e reduz indevidamente o lucro (e pode revelar compra sem nota); (b) **Diferença de saídas** (estoque físico < escriturado sem justificativa de perda/furto) → venda sem nota fiscal (**omissão de saída/receita**); (c) **Omissão de compras** (vendeu mais unidades do que tinha disponível) → compra sem nota + venda sem nota! | RIR/2018, art. 298 (quantidades × preço médio de venda ou de compra, por espécie) |
 | **7. Subfaturamento / Falta de Emissão de NF** | Venda registrada por valor inferior ao efetivamente recebido ou entrega de mercadoria/serviço sem emissão de documento fiscal. | RIR/2018, art. 295 |
 
 > **Pegadinha FGV — Ativo Oculto vs. Passivo Fictício:**
@@ -353,21 +369,113 @@ O Fisco utiliza **presunções legais relativas (*juris tantum*)** — ou seja, 
 > - **Ativo Fictício** = ativo **inexistente** mantido no Balanço (ex.: duplicata incobrável/recebida e desviada mantida em Clientes, ou saldo de caixa inexistente — "caixa estourado ao contrário" / maquiagem de liquidez) → superavalia o Ativo e o PL!
 > - **Passivo Oculto (Não Registrado)** = obrigação real deixada **fora** do Balanço (ex.: fornecedor ou contingência provável não contabilizada) → subavalia o Passivo e superavalia o PL/Lucro!
 
+### 8.3 Testes para Superavaliação × Testes para Subavaliação
+
+| Teste | Ponto de partida → destino | Afirmação | Onde é prioritário |
+| :--- | :--- | :--- | :--- |
+| **Superavaliação** | **Registro contábil** → documento-fonte/bem físico (*vouching*) | Existência / Ocorrência | **Ativos e despesas** (há algo registrado que não existe?) |
+| **Subavaliação** | **Documento-fonte/bem físico** → registro contábil (*tracing*) | Integridade | **Passivos e receitas** (há algo real que não foi registrado?) |
+
+- Pelas partidas dobradas, testar um lado alcança o outro: receita omitida (subavaliação) aparece como **ativo oculto**, **passivo fictício** ou **saldo credor de caixa**.
+- *O interesse muda com quem audita:* o auditor **independente** teme, em regra, lucro e ativo **inflados**; o **Fisco**, receita **subavaliada** e custo/despesa **superavaliados**.
+
+### 8.4 Ativo Circulante: Recomposição do Caixa, Suprimentos e Recebíveis
+
+**Recomposição do fluxo de caixa:** refaz-se o movimento **em ordem cronológica**, excluindo ingressos não comprovados e incluindo pagamentos não escriturados. O **maior saldo credor** do período é a base da presunção.
+
+| Data | Evento | Saldo escriturado | Saldo recomposto |
+| :--- | :--- | ---: | ---: |
+| 01/03 | Saldo inicial | 30.000 | 30.000 |
+| 05/03 | Vendas à vista: +40.000 | 70.000 | 70.000 |
+| 10/03 | "Empréstimo de sócio" sem origem/entrega comprovadas: +50.000 | 120.000 | 70.000 *(excluído)* |
+| 12/03 | Pagamento a fornecedores: −90.000 | 30.000 | **(20.000)** |
+| 20/03 | Pagamento **não escriturado**: −25.000 | 30.000 | **(45.000)** |
+| 28/03 | Vendas à vista: +35.000 | 65.000 | (10.000) |
+
+- **Omissão presumida = R$ 45.000** (maior saldo credor — não o saldo final de 10.000 nem a soma dos saldos negativos). *Cuidado com o bis in idem:* se o suprimento de R$ 50.000 for tributado pelo art. 294, ele **permanece** no caixa e não pode também ser expurgado para gerar saldo credor.
+- **Suprimentos sem comprovação da efetiva entrega (edital 2.2.3) — o que exigir em cada caso:**
+  - *Aumento de capital* e *empréstimo de sócio*: transferência coincidente em **data e valor** + capacidade financeira do sócio;
+  - *Adiantamento de cliente*: contrato/pedido, identificação do pagador e entrega ou devolução posterior (adiantamento "eterno" costuma ser **receita não oferecida à tributação**);
+  - *Empréstimo de terceiros*: contrato, crédito em conta, pagamento de juros e do principal;
+  - *Alienação de investimento/imobilizado*: existência e propriedade do bem, documento de transferência e recebimento pelo comprador.
+- **Aquisições não contabilizadas:** compra de mercadorias, bens ou serviços fora da escrita (achada por NF-e emitida contra a empresa, circularização a fornecedores, registros de veículos e imóveis) sem origem do numerário → **falta de escrituração de pagamentos** (art. 293, II).
+- **Baixa fictícia de títulos:** duplicata baixada como **incobrável**, desconto ou devolução, mas recebida "por fora"; ou "recebida" em Caixa sem ingresso real, para **cobrir** saldo credor. *Testes:* circularizar o cliente, conferir extratos e o cumprimento dos requisitos fiscais da perda.
+- **Cotejo recebíveis × receitas:** Vendas a prazo + saldo inicial de Clientes − saldo final − perdas/devoluções = recebimentos esperados. Recebimento bancário **acima** do esperado sugere venda sem nota. *Ex.:* saldo inicial 200, vendas 900, saldo final 250 → esperado 850; extratos mostram 970 → **120 a esclarecer**.
+- **Superavaliação do custo dos estoques:** ativar tributo **recuperável**, incluir frete de venda, despesa administrativa ou desperdício anormal, notas "frias" de compra ou não segregar devoluções → CMV maior e lucro tributável menor.
+
+### 8.5 Ativo Não Circulante e Passivo
+
+| Conta | Irregularidade típica | Efeito | Teste de auditoria |
+| :--- | :--- | :--- | :--- |
+| **Participações societárias** | Coligada/controlada ao custo (sem MEP) ou MEP sobre quem não tem influência; dividendo de investida pelo MEP lançado como receita | Resultado e investimento errados | Atos societários, % votante, DCs da investida, mais-valia e *goodwill* segregados |
+| **PPI** | Imóvel alugado mantido no Imobilizado; ganho de valor justo levado ao PL | Omite ganho no resultado | Contratos de locação, laudo, política contábil (custo × valor justo) |
+| **Imobilizado — ativo oculto** | Bem adquirido e não registrado | Indica recurso de origem omitida | **Do bem físico para o registro**; Detran, cartórios, seguros, contas de manutenção |
+| **Imobilizado — alienação fictícia** | "Venda" simulada para justificar ingresso de caixa, ou baixa de bem que continua em uso | Encobre receita omitida ou cria perda | Inspeção física, transferência de propriedade, recebimento, capacidade do comprador |
+| **Depreciação** | **Superestimada** (taxa alta, sem valor residual, sobre terreno, sobre bem totalmente depreciado) ou **subestimada** (começar só no uso, parar na ociosidade) | Super: lucro menor. Sub: lucro e ativo maiores | Recálculo, vida útil, data de disponibilidade para uso; diferença fiscal × contábil no Lalur |
+| **Impairment** | **Superestimado** ("reserva oculta" para reverter depois) ou **subestimado** (premissas otimistas) | Desloca lucro entre períodos | Fluxos, taxa de desconto, indícios; perda **não dedutível** antes da realização |
+| **Intangível** | Ativar pesquisa, marca ou *goodwill* gerados internamente, treinamento; amortizar vida útil indefinida | Ativo e lucro inflados (ou lucro reduzido) | Os 6 requisitos do desenvolvimento (CPC 04), contratos, impairment anual |
+| **Passivo não registrado** | Fornecedor, provisão ou encargo omitido no fim do ano | Passivo subavaliado, lucro inflado | **Pagamentos subsequentes**, circularização (inclusive saldo **zero**), advogados, corte |
+| **Passivo fictício** | Obrigação inexistente ou já paga e **não baixada** | Encobre pagamento com receita omitida (art. 293, III) | Do saldo contábil ao título, data de quitação no banco, confirmação do credor |
+
+### 8.6 Patrimônio Líquido e Contas de Resultado
+
+- **Aumento de capital sem efetiva entrega:** o registro na junta comercial **não prova** o ingresso; sem origem e entrega comprovadas, aplica-se o art. 294. Integralização em **bens**: conferir laudo, titularidade e valor.
+- **Reservas:** testar base e limites (arts. 193 a 199 da Lei 6.404/76), deliberação da assembleia, e se ganhos que deveriam passar pela **DRE** foram levados direto ao PL.
+- **Subvenção indevidamente levada à Reserva de Incentivos Fiscais — irregularidades típicas:** creditar a subvenção **direto no PL** sem transitar pelo resultado (CPC 07); tratar subvenção de **custeio** como de investimento; constituir reserva sem lucro correspondente. Desde 2024 (Lei 14.789/2023), a receita é **tributada** e o benefício é o **crédito fiscal de 25%** da pessoa jurídica **habilitada**: manter a exclusão antiga do lucro real apenas porque há reserva é **redução indevida** da base.
+- **Ocultação de receita:** venda sem nota, conta bancária fora da escrita, receita em conta de terceiros. **Subavaliação:** nota por valor menor ("meia nota"), desconto simulado, receita mantida como adiantamento, postergação de reconhecimento.
+- **Superavaliação de custos e despesas:** notas inidôneas, serviços não prestados, gasto pessoal de sócio, melhoria lançada como reparo, antecipação de despesa do ano seguinte, provisão indedutível não adicionada. *Teste:* do **registro ao documento** + prova da **efetiva prestação** e do pagamento (necessidade, usualidade e normalidade — RIR/2018, art. 311).
+
+### 8.7 Distribuição Disfarçada de Lucros (DDL — RIR/2018, art. 528 e ss.; DL 1.598/1977, arts. 60–62)
+
+Presume-se DDL no negócio pelo qual a pessoa jurídica favorece **pessoa ligada** (sócio, administrador, titular e seus cônjuges e parentes até o 3º grau):
+- **aliena** bem por valor **notoriamente inferior** ao de mercado, ou **adquire** por valor **notoriamente superior**;
+- **perde** sinal, depósito ou valor pago por opção não exercida, em benefício da pessoa ligada; ou transfere sem pagamento (ou abaixo do mercado) direito de **preferência à subscrição**;
+- paga **aluguéis, royalties ou assistência técnica** que excedam notoriamente o mercado;
+- faz **qualquer outro negócio** em condições mais vantajosas que as de mercado.
+
+- É presunção **relativa**: afasta-se provando que o negócio foi no **interesse da empresa** e em condições **estritamente comutativas**, ou nas que ela contrataria com terceiros. *Consequência:* a diferença é **adicionada** ao lucro ou **não é dedutível**.
+- **Distribuição *in natura*:** comparar o valor atribuído ao bem com o de mercado. *Ex.:* dividendo de R$ 300.000 "pago" com imóvel que vale R$ 500.000 → a empresa entrega ao sócio **R$ 200.000 a mais** que o lucro distribuído: favorecimento a apurar como DDL.
+- **Distribuição em contrapartida à liquidação de obrigações:** a empresa quita dívida **pessoal** do sócio, ou "baixa" o que ele lhe deve, à conta de lucros. *Testes:* existência de lucro apurado e de deliberação, realidade da obrigação, e se o mútuo ao sócio não era, desde o início, lucro ou remuneração disfarçados.
+
+### 8.8 Auditoria em Operações de Importação
+
+1. **Valor:** fatura × contrato de câmbio × DI/Duimp × preços de mercado e de partes ligadas. Distinga **subvaloração** (erro de método do Acordo de Valoração) de **subfaturamento** (fraude/falsidade).
+2. **Quem é o real adquirente:** origem, disponibilidade e transferência dos recursos. Se **não comprovadas**, presume-se **interposição fraudulenta** (DL 1.455/1976, art. 23, § 2º) → perdimento da mercadoria.
+3. **Custo contábil do estoque importado:** valor aduaneiro + II + demais tributos **não recuperáveis** + despesas aduaneiras; IPI, PIS/Cofins-Importação e ICMS **recuperáveis** ficam fora.
+4. **Câmbio:** mercadoria registrada na data do controle; variação cambial posterior do fornecedor vai ao **resultado**, não ao estoque. Conferir importação em trânsito e corte.
+5. **Quantidade e classificação:** NCM, peso, descrição e benefício fiscal (drawback, ex-tarifário) × entrada no estoque e saídas. *(Penalidades e procedimentos: ver o módulo de Legislação Aduaneira.)*
+
+### 8.9 Sigilo das Operações de Instituições Financeiras (LC nº 105/2001)
+
+- **Regra (art. 1º):** as instituições financeiras conservam sigilo sobre operações ativas, passivas e serviços prestados. **Não há violação** nas hipóteses do § 3º: consentimento **expresso** do interessado, comunicação de ilícitos às autoridades, informações dos arts. 5º e 6º etc. A LC 224/2025 incluiu a divulgação de **pessoas jurídicas** beneficiárias de incentivos fiscais e dos valores usufruídos.
+
+| | **Art. 5º — fluxo periódico** | **Art. 6º — exame específico** |
+| :--- | :--- | :--- |
+| **O quê** | Informes à administração tributária da **União** (ex.: e-Financeira) | Exame de **documentos, livros e registros**, inclusive contas e aplicações |
+| **Conteúdo** | Só **titular** e **montantes globais mensais**; vedado indicar origem ou natureza dos gastos | Movimentação detalhada, no necessário |
+| **Requisito** | Critérios e limites fixados pelo Executivo; **não exige** procedimento aberto | **Cumulativo:** processo administrativo instaurado **ou** procedimento fiscal **em curso** + exame **indispensável** |
+| **Quem** | União | Fiscos da **União, Estados, DF e Municípios** |
+
+- **RMF (Decreto nº 3.724/2001):** na RFB, a requisição é feita por **Requisição de Informações sobre Movimentação Financeira**, com procedimento fiscal em curso (**TDPF**) e **após intimação** do contribuinte para apresentar os dados. Só cabe nas hipóteses do art. 3º — entre elas subavaliação de operações, empréstimo sem prova do recebimento, gastos acima da renda, omissão de rendimento de aplicações, CNPJ inapto e indício de **interposta pessoa**.
+- **STF (RE 601.314, Tema 225, e ADIs 2.390, 2.386, 2.397 e 2.859):** o art. 6º é **constitucional**; não há quebra, mas **transferência** do sigilo bancário para o **fiscal**. **Dispensa ordem judicial.**
+- **Quebra fora das hipóteses legais (art. 10):** **crime** — reclusão de **1 a 4 anos** e multa; na mesma pena incorre quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas.
+- *Pegadinha:* intimado e **sem** comprovar a origem dos depósitos, o contribuinte sofre a presunção do art. 42 da Lei 9.430/96. Os créditos são analisados **individualmente**, excluídas as transferências entre contas do **próprio** titular.
+
 ---
 
 ## 9. Estudos de Caso Estilo FGV, Quadro de Armadilhas e Resumos Feynman
 
-### 9.1 Estudos de Caso Reais Estilo FGV (RFB 2023 / SEFAZ-MG / SEFAZ-BA / SEFAZ-MT)
+### 9.1 Estudos de Caso no Estilo FGV (elaborados para o curso — não são questões oficiais)
 
-#### Caso 1 — Limitação de Escopo na Contagem de Estoques (Estilo RFB 2023 FGV)
+#### Caso 1 — Limitação de Escopo na Contagem de Estoques
 - **Cenário:** O auditor foi contratado em fevereiro de X2 para auditar as DCs de 31/12/X1 de uma rede varejista. Por ter sido contratado após o fechamento, não pôde observar a contagem física de estoques em 31/12/X1 (estoques = 35% do Ativo Total). Tentou procedimentos alternativos (reconciliação retroativa de compras/vendas), mas os controles de inventário da empresa eram precários e não permitiram obter evidência suficiente sobre os estoques. Os demais saldos do Balanço estavam livres de problemas relevantes.
 - **Análise FGV:** (1) Trata-se de **impossibilidade de obter evidência** (limitação de escopo — auditor não provou erro, apenas não conseguiu confirmar); (2) O impacto nos estoques afeta Estoque (BP) e CMV/Lucro (DRE), sendo **relevante**, porém restrito a esses itens (se considerado **não generalizado**) $\implies$ **Opinião com Ressalva** ("Exceto pelos **possíveis efeitos**..."). Se o auditor julgar que estoques e CMV comprometem parcela substancial e indissociável de todas as DCs (**generalizado**) $\implies$ **Abstenção de Opinião** (e **NÃO** Adversa!).
 
-#### Caso 2 — Mudança de Risco Inerente e Teste Substantivo (Estilo SEFAZ-MG FGV)
+#### Caso 2 — Mudança de Risco Inerente e Teste Substantivo
 - **Cenário:** Ao revisar a área de Receitas, o auditor concluiu que a empresa implementou um ERP excelente e testou os controles internos, constatando risco de controle muito baixo. O gerente sugeriu **dispensar completamente os procedimentos substantivos** na conta de Receita de Vendas para economizar horas.
 - **Análise FGV:** **PROIBIDO!** Pela **NBC TA 330, item 18**, independentemente dos riscos avaliados (mesmo com controles excelentes), o auditor **DEVE sempre** planejar e executar procedimentos substantivos para cada classe de transações, saldo e divulgação **materiais** — além do que a **NBC TA 240** presume risco significativo de fraude no reconhecimento de receitas!
 
-#### Caso 3 — Auditoria Fiscal: Recomposição de Caixa e Passivo Fictício (Estilo SEFAZ-BA / RFB)
+#### Caso 3 — Auditoria Fiscal: Recomposição de Caixa e Passivo Fictício
 - **Cenário:** Na auditoria fiscal da Cia. Gama, o AFRFB identificou: (a) uma duplicata de R$ 250.000 constante na conta Fornecedores em 31/12/X1 cuja quitação junto ao banco ocorreu em 15/10/X1 (comprovada por circularização ao fornecedor); e (b) um empréstimo do sócio de R$ 150.000 lançado em Caixa em 20/11/X1, com contrato particular assinado, mas sem prova de transferência bancária nem disponibilidade na DIRPF do sócio.
 - **Análise FGV:** Duas presunções legais distintas de **omissão de receita**: (a) **Passivo Fictício** (R$ 250.000 — obrigação já paga mantida no Passivo, RIR/2018, art. 293, III) e (b) **Suprimento de Caixa Não Comprovado** (R$ 150.000 — faltou comprovação cumulativa da origem e da efetiva entrega, RIR/2018, art. 294). Total de base presumida de omissão = **R$ 400.000**!
 
@@ -411,12 +519,12 @@ De acordo com a NBC TA 200 (R1) — Objetivos Gerais do Auditor Independente e a
 - **(B)** A dificuldade, o tempo ou o custo envolvidos constituem bases válidas para que o auditor omita um procedimento de auditoria para o qual não haja alternativa.
 - **(C)** O exercício do julgamento profissional dispensa a obtenção de evidência de auditoria apropriada e suficiente em contas cuja mensuração dependa de estimativas complexas.
 - **(D)** O ceticismo profissional exige que o auditor presuma que a administração é desonesta desde o planejamento, desconsiderando integralmente experiências anteriores de integridade.
-- **(E)** Devido às limitações inerentes de uma auditoria — como a natureza das informações contábeis, a natureza dos procedimentos e a necessidade de condução em prazo e custo razoáveis —, o auditor não pode reduzir o risco de auditoria a zero, obtendo asseguração razoável, e não absoluta.
+- **(E)** Em razão das limitações inerentes à auditoria, o auditor não pode reduzir o risco de auditoria a zero, obtendo asseguração razoável, e não absoluta.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-01)</strong></summary>
 
-**Gabarito: E. Exata transcrição conceitual da NBC TA 200 (R1), itens 5 e A47–A54: a asseguração razoável é um nível alto, mas não absoluto, em virtude das limitações inerentes de uma auditoria. A) Incorreta: a opinião do auditor não assegura a viabilidade futura da entidade nem a eficiência/eficácia da administração (item A1). B) Incorreta: dificuldade, tempo ou custo NÃO constituem por si sós base válida para omitir procedimento sem alternativa (item A50). D) Incorreta: o ceticismo profissional não presume desonestidade (tampouco honestidade inquestionável), mas exige mente questionadora e avaliação crítica das evidências (item A20–A22). C) Incorreta: o julgamento profissional não substitui a evidência de auditoria e precisa ser documentado.**
+**Gabarito: E. Síntese da NBC TA 200 (R1), itens 5 e A47–A54: a asseguração razoável é um nível alto, mas não absoluto, em virtude das limitações inerentes de uma auditoria (natureza das informações contábeis, natureza dos procedimentos e necessidade de prazo e custo razoáveis). A) Incorreta: a opinião do auditor não assegura a viabilidade futura da entidade nem a eficiência/eficácia da administração (item A1). B) Incorreta: dificuldade, tempo ou custo NÃO constituem por si sós base válida para omitir procedimento sem alternativa (item A50). D) Incorreta: o ceticismo profissional não presume desonestidade (tampouco honestidade inquestionável), mas exige mente questionadora e avaliação crítica das evidências (item A20–A22). C) Incorreta: o julgamento profissional não substitui a evidência de auditoria e precisa ser documentado.**
 
 </details>
 
@@ -424,7 +532,7 @@ De acordo com a NBC TA 200 (R1) — Objetivos Gerais do Auditor Independente e a
 
 ### Questão 02 (`aud-02`) — Auditoria Interna vs. Independente (NBC TA 610) *(Estilo FGV / SEFAZ-MG · Nível: Média)*
 
-Durante a auditoria das demonstrações contábeis de uma companhia aberta, o auditor independente concluiu que a equipe de Auditoria Interna da entidade possui alta competência técnica, objetividade e aplica abordagem sistemática e disciplinada, decidindo utilizar parte de seus trabalhos na área de estoques. À luz da NBC TA 610 (R1), assinale a alternativa CORRETA:
+Durante a auditoria das demonstrações contábeis de uma companhia aberta, o auditor independente concluiu que a equipe de Auditoria Interna da entidade possui alta competência técnica, objetividade e aplica abordagem sistemática e disciplinada, decidindo utilizar parte de seus trabalhos na área de estoques. À luz da NBC TA 610, assinale a alternativa CORRETA:
 
 - **(A)** Ao utilizar o trabalho dos auditores internos, a responsabilidade pela opinião expressa no relatório passa a ser solidariamente compartilhada entre o auditor independente e o chefe da auditoria interna.
 - **(B)** O auditor independente deve mencionar expressamente o nome da auditoria interna no parágrafo de opinião para delimitar o alcance de sua responsabilidade.
@@ -435,7 +543,7 @@ Durante a auditoria das demonstrações contábeis de uma companhia aberta, o au
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-02)</strong></summary>
 
-**Gabarito: C. Conforme a NBC TA 610 (R1), item 11, o auditor independente tem responsabilidade EXCLUSIVA pela opinião expressa, e essa responsabilidade NÃO é reduzida pela utilização do trabalho da auditoria interna ou de sua assistência direta. A e B) Incorretas: não há compartilhamento de responsabilidade nem referência à auditoria interna para reduzi-la. D) Incorreta: o auditor independente deve realizar todos os julgamentos significativos da auditoria (não pode delegar materialidade ou avaliação global de riscos). E) Incorreta: a auditoria interna tem independência relativa (vínculo funcional com a entidade) e atende prioritariamente usuários internos (alta administração/Comitê de Auditoria).**
+**Gabarito: C. Conforme a NBC TA 610, item 11, o auditor independente tem responsabilidade EXCLUSIVA pela opinião expressa, e essa responsabilidade NÃO é reduzida pela utilização do trabalho da auditoria interna ou de sua assistência direta. A e B) Incorretas: não há compartilhamento de responsabilidade nem referência à auditoria interna para reduzi-la. D) Incorreta: o auditor independente deve realizar todos os julgamentos significativos da auditoria (não pode delegar materialidade ou avaliação global de riscos). E) Incorreta: a auditoria interna tem independência relativa (vínculo funcional com a entidade) e atende prioritariamente usuários internos (alta administração/Comitê de Auditoria).**
 
 </details>
 
@@ -466,27 +574,27 @@ Em relação à documentação de auditoria (papéis de trabalho) disciplinada p
 
 - **(A)** Os papéis de trabalho são de propriedade da entidade auditada, devendo ser entregues integralmente à diretoria logo após a emissão do relatório.
 - **(B)** A montagem do arquivo final de auditoria permite a execução de novos procedimentos e a formulação de novas conclusões no prazo de até 90 dias após a data do relatório.
-- **(C)** Após concluir a montagem do arquivo final de auditoria, o auditor pode descartar papéis de trabalho considerados redundantes decorridos 2 anos da data do relatório.
-- **(D)** A documentação deve ser suficiente para permitir que um auditor experiente, sem nenhum envolvimento anterior com a auditoria, entenda a natureza, época e extensão dos procedimentos, os resultados obtidos e os julgamentos significativos; o arquivo final deve ser montado em até 60 dias e retido normalmente por prazo não inferior a 5 anos a contar da data do relatório.
+- **(C)** Após concluir a montagem do arquivo final, o auditor pode descartar papéis de trabalho redundantes decorridos 2 anos da data do relatório, desde que registre o motivo e comunique os responsáveis pela governança.
+- **(D)** A documentação deve permitir que um auditor experiente, sem envolvimento anterior com a auditoria, entenda os procedimentos executados, os resultados obtidos e os julgamentos significativos.
 - **(E)** A documentação de auditoria deve incluir cópias integrais de todos os contratos, notas fiscais e livros contábeis originais da entidade auditada.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-04)</strong></summary>
 
-**Gabarito: D. Reúne com precisão os quatro pilares da NBC TA 230 (R1): padrão do 'auditor experiente sem envolvimento anterior' (item 8), montagem administrativa do arquivo final em prazo não superior a 60 dias após a data do relatório (item A21) e prazo de retenção normalmente não inferior a 5 anos (item A23). A) Incorreta: os papéis de trabalho são de propriedade do AUDITOR (item A25). B) Incorreta: a montagem é processo meramente ADMINISTRATIVO (não envolve novos procedimentos nem novas conclusões) e o prazo é de até 60 dias (não 90). C) Incorreta: o auditor não deve excluir ou descartar documentação antes do fim do período de guarda (5 anos). E) Incorreta: o auditor não precisa reter cópias de todos os registros da entidade, apenas o suficiente para evidenciar seu trabalho e conclusões.**
+**Gabarito: D. É o padrão do 'auditor experiente sem envolvimento anterior' (NBC TA 230 (R1), item 8). Complete com os prazos: montagem administrativa do arquivo final em até 60 dias após a data do relatório (item A21) e retenção normalmente não inferior a 5 anos (item A23). A) Incorreta: os papéis de trabalho são de propriedade do AUDITOR (item A25). B) Incorreta: a montagem é processo meramente ADMINISTRATIVO (não envolve novos procedimentos nem novas conclusões) e o prazo é de até 60 dias (não 90). C) Incorreta: o auditor não deve excluir ou descartar documentação antes do fim do período de guarda (normalmente 5 anos), ainda que registre o motivo ou comunique a governança. E) Incorreta: o auditor não precisa reter cópias de todos os registros da entidade, apenas o suficiente para evidenciar seu trabalho e conclusões.**
 
 </details>
 
 ---
 
-### Questão 05 (`aud-05`) — NBC TA 300 (Planejamento) e NBC TA 320 (Materialidade) *(Estilo FGV / SEFAZ-PE · Nível: Média)*
+### Questão 05 (`aud-05`) — NBC TA 300 (Planejamento) e NBC TA 320 (Materialidade) *(Estilo FGV / Área Fiscal · Nível: Média)*
 
 Sobre o planejamento da auditoria (NBC TA 300) e a determinação da materialidade (NBC TA 320 e NBC TA 450), assinale a alternativa CORRETA:
 
-- **(A)** A estratégia global de auditoria é mais detalhada que o plano de auditoria, pois especifica a natureza, época e extensão de cada teste substantivo.
+- **(A)** A estratégia global de auditoria é mais detalhada que o plano de auditoria, pois especifica a natureza, a época e a extensão de cada teste substantivo, cabendo ao plano apenas fixar o alcance e a direção geral do trabalho.
 - **(B)** A materialidade para execução da auditoria (performance materiality) é fixada em valor superior à materialidade global para ampliar a margem de tolerância dos testes.
 - **(C)** O limite 'claramente trivial' definido na NBC TA 450 é sinônimo técnico de 'não relevante', dispensando o auditor de acumular quaisquer distorções inferiores à materialidade de execução.
-- **(D)** A materialidade para execução da auditoria é fixada em valor inferior à materialidade para as demonstrações contábeis como um todo (materialidade global), visando reduzir a um nível adequadamente baixo a probabilidade de que o conjunto de distorções não corrigidas e não detectadas exceda a materialidade global.
+- **(D)** A materialidade para execução é fixada em valor inferior à materialidade global, para reduzir a nível adequadamente baixo a probabilidade de que distorções não corrigidas e não detectadas, em conjunto, a excedam.
 - **(E)** Uma vez determinada no planejamento inicial, a materialidade global não pode ser revisada durante a execução da auditoria, sob pena de comprometer a comparabilidade.
 
 <details>
@@ -498,12 +606,12 @@ Sobre o planejamento da auditoria (NBC TA 300) e a determinação da materialida
 
 ---
 
-### Questão 06 (`aud-06`) — NBC TA 315 (R1) — Avaliação de Riscos e Controle Interno (COSO) *(Estilo FGV / RFB 2023 · Nível: Difícil)*
+### Questão 06 (`aud-06`) — NBC TA 315 (R2) — Avaliação de Riscos e Controle Interno (COSO) *(Estilo FGV / RFB 2023 · Nível: Difícil)*
 
-Com base nas atualizações trazidas pela NBC TA 315 (R1) — Identificação e Avaliação dos Riscos de Distorção Relevante, assinale a alternativa CORRETA:
+Com base nas atualizações trazidas pela NBC TA 315 (R2) — Identificação e Avaliação dos Riscos de Distorção Relevante, assinale a alternativa CORRETA:
 
 - **(A)** A norma exige que o auditor avalie o risco inerente e o risco de controle conjuntamente em uma única nota combinada, vedando sua avaliação separada.
-- **(B)** Os cinco fatores de risco inerente previstos na NBC TA 315 (R1) são: materialidade, liquidez, solvência, rentabilidade e alavancagem.
+- **(B)** Os cinco fatores de risco inerente previstos na NBC TA 315 (R2) são: materialidade, liquidez, solvência, rentabilidade e alavancagem.
 - **(C)** Caso o auditor decida não testar a eficácia operacional dos controles internos, deverá avaliar o risco de controle no nível mínimo, reduzindo o risco de distorção relevante.
 - **(D)** Risco significativo é definido como o risco de distorção relevante identificado cuja avaliação do risco inerente esteja próxima ao limite superior do espectro de risco inerente, ou que seja tratado como risco significativo por outra NBC TA.
 - **(E)** No modelo de controle interno (alinhado ao COSO), a segregação de funções entre quem autoriza, custodia e contabiliza ativos integra o componente 'Ambiente de Controle', enquanto a ética da alta administração integra 'Atividades de Controle'.
@@ -511,15 +619,15 @@ Com base nas atualizações trazidas pela NBC TA 315 (R1) — Identificação e 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-06)</strong></summary>
 
-**Gabarito: D. Exacta definição trazida pela NBC TA 315 (R1), item 12(l): risco significativo é o risco de distorção relevante identificado cuja avaliação de risco inerente está próxima ao limite superior do espectro de risco inerente (considerando probabilidade e magnitude), ou risco tratado como significativo por outra norma (ex.: fraude em receitas — NBC TA 240). A) Incorreta: a NBC TA 315 (R1) passou a exigir a avaliação SEPARADA do risco inerente (RI) e do risco de controle (RC)! C) Incorreta: se o auditor não planejar testar a eficácia operacional dos controles, avalia o RC no MÁXIMO (fazendo RDR = avaliação do RI). B) Incorreta: os 5 fatores de risco inerente são complexidade, subjetividade, mudança, incerteza e suscetibilidade a distorção por viés da administração ou fraude. E) Incorreta: inverteu — integridade/ética pertence ao 'Ambiente de Controle' e segregação de funções pertence às 'Atividades de Controle'.**
+**Gabarito: D. Exata definição trazida pela NBC TA 315 (R2), item 12(l): risco significativo é o risco de distorção relevante identificado cuja avaliação de risco inerente está próxima ao limite superior do espectro de risco inerente (considerando probabilidade e magnitude), ou risco tratado como significativo por outra norma (ex.: fraude em receitas — NBC TA 240). A) Incorreta: a NBC TA 315 (R2) passou a exigir a avaliação SEPARADA do risco inerente (RI) e do risco de controle (RC)! C) Incorreta: se o auditor não planejar testar a eficácia operacional dos controles, avalia o RC no MÁXIMO (fazendo RDR = avaliação do RI). B) Incorreta: os 5 fatores de risco inerente são complexidade, subjetividade, mudança, incerteza e suscetibilidade a distorção por viés da administração ou fraude. E) Incorreta: inverteu — integridade/ética pertence ao 'Ambiente de Controle' e segregação de funções pertence às 'Atividades de Controle'.**
 
 </details>
 
 ---
 
-### Questão 07 (`aud-07`) — NBC TA 315 (R1) — Afirmações da Administração e Direção dos Testes *(Estilo FGV / SEFAZ-MG · Nível: Média)*
+### Questão 07 (`aud-07`) — NBC TA 315 (R2) — Afirmações da Administração e Direção dos Testes *(Estilo FGV / SEFAZ-MG · Nível: Média)*
 
-Para verificar se uma empresa varejista omitiu receitas de vendas em dezembro de X1, o auditor selecionou uma amostra de documentos de expedição (canhotos de entrega assinados por clientes) emitidos na última semana de dezembro e rastreou-os até o Livro Diário e o Razão de Receitas de X1. Esse procedimento visa testar prioritariamente quais afirmações da administração (NBC TA 315 R1)?
+Para verificar se uma empresa varejista omitiu receitas de vendas em dezembro de X1, o auditor selecionou uma amostra de documentos de expedição (canhotos de entrega assinados por clientes) emitidos na última semana de dezembro e rastreou-os até o Livro Diário e o Razão de Receitas de X1. Esse procedimento visa testar prioritariamente quais afirmações da administração (NBC TA 315 R2)?
 
 - **(A)** Ocorrência e Direitos e Obrigações.
 - **(B)** Existência e Classificação.
@@ -561,14 +669,14 @@ Ao auditar uma empresa industrial com ERP moderno, a equipe de auditoria testou 
 
 - **(A)** Comprovada a eficácia absoluta dos controles internos, o auditor fica dispensado de executar procedimentos substantivos sobre a folha de pagamento e o faturamento.
 - **(B)** A indagação junto ao gerente de TI e ao contador é suficiente, por si só, para comprovar a eficácia operacional dos controles automatizados.
-- **(C)** Independentemente dos riscos avaliados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo contábil e divulgação materiais, podendo apenas reduzir sua extensão em face dos controles eficazes.
+- **(C)** O auditor deve executar procedimentos substantivos para cada classe de transações, saldo contábil e divulgação materiais, podendo reduzir sua extensão em face da eficácia dos controles.
 - **(D)** O auditor só está obrigado a executar testes de controle quando não pretende confiar nos controles internos da entidade.
 - **(E)** Como resposta global aos riscos no nível das demonstrações contábeis, o auditor deve comunicar antecipadamente à administração todas as amostras e datas exatas de seus testes para garantir transparência.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-09)</strong></summary>
 
-**Gabarito: C. Regra categórica da NBC TA 330 (R1), item 18: 'Independentemente dos riscos avaliados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo contábil e divulgação materiais.' Controles excelentes permitem reduzir a extensão dos testes substantivos, mas JAMAIS eliminá-los! A) Viola frontalmente o item 18 da NBC TA 330. B) Incorreta: indagação isoladamente NÃO é suficiente para testar eficácia operacional de controles (item 10). D) Incorreta: é exatamente o oposto — testes de controle são exigidos quando o auditor pretende CONFIAR na eficácia operacional dos controles (ou quando testes substantivos isolados não bastam). E) Incorreta: uma das respostas globais da NBC TA 330 é incorporar IMPREVISIBILIDADE na seleção dos procedimentos (não avisar tudo antes!).**
+**Gabarito: C. Regra categórica da NBC TA 330 (R1), item 18: os procedimentos substantivos são exigidos para toda classe de transações, saldo e divulgação materiais, quaisquer que sejam os riscos avaliados. Controles excelentes permitem reduzir a extensão dos testes substantivos, mas JAMAIS eliminá-los! A) Viola frontalmente o item 18 da NBC TA 330. B) Incorreta: indagação isoladamente NÃO é suficiente para testar eficácia operacional de controles (item 10). D) Incorreta: é exatamente o oposto — testes de controle são exigidos quando o auditor pretende CONFIAR na eficácia operacional dos controles (ou quando testes substantivos isolados não bastam). E) Incorreta: uma das respostas globais da NBC TA 330 é incorporar IMPREVISIBILIDADE na seleção dos procedimentos (não avisar tudo antes!).**
 
 </details>
 
@@ -581,8 +689,8 @@ Sobre as características e a hierarquia de confiabilidade das evidências de au
 - **(A)** A suficiência representa a medida da qualidade da evidência (relevância e confiabilidade), enquanto a adequação representa a medida da quantidade.
 - **(B)** A obtenção de grande volume (quantidade) de evidências de baixa qualidade compensa integralmente sua falta de confiabilidade.
 - **(C)** A relevância da evidência independe da direção do teste executado pelo auditor (se da contabilidade para o documento ou do documento para a contabilidade).
-- **(D)** Fotocópias autenticadas pelo departamento financeiro da entidade auditada possuem confiabilidade superior à de documentos originais obtidos diretamente de terceiros.
-- **(E)** A evidência obtida em forma documental (em papel ou meio eletrônico) é mais confiável que a evidência obtida verbalmente, e a evidência obtida de fontes externas independentes é, em regra, mais confiável que a gerada internamente.
+- **(D)** Fotocópias autenticadas pelo departamento financeiro da entidade auditada têm confiabilidade superior à de documentos originais obtidos de terceiros, pois já passaram pelo controle interno da própria entidade.
+- **(E)** A evidência documental, em papel ou meio eletrônico, é mais confiável que a verbal, e a obtida de fontes externas independentes é, em regra, mais confiável que a gerada internamente.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-10)</strong></summary>
@@ -597,8 +705,8 @@ Sobre as características e a hierarquia de confiabilidade das evidências de au
 
 Considere três procedimentos executados por um auditor independente no encerramento do exercício: (I) contagem física de mercadorias no almoxarifado da entidade; (II) verificação da exatidão aritmética dos cálculos de depreciação do imobilizado; e (III) execução independente, pelo próprio auditor, da conciliação bancária originalmente preparada pelo departamento financeiro. À luz da NBC TA 500 (R1), os procedimentos (I), (II) e (III) correspondem, respectivamente, a:
 
-- **(A)** Observação, Reexecução e Recálculo — sendo que (I) comprova plenamente existência, propriedade e valorização dos estoques.
-- **(B)** Inspeção física, Recálculo e Reexecução — sendo que (I) fornece evidência confiável de existência, mas não necessariamente de direitos e obrigações (propriedade) ou valorização.
+- **(A)** Observação, Reexecução e Recálculo — sendo que (I) comprova plenamente a existência, a propriedade e a valorização dos estoques, dispensando outros testes.
+- **(B)** Inspeção física, Recálculo e Reexecução — sendo que (I) evidencia a existência, mas não necessariamente a propriedade ou a valorização dos estoques.
 - **(C)** Inspeção física, Reexecução e Recálculo — sendo que (I) comprova integridade e propriedade dos estoques.
 - **(D)** Observação, Recálculo e Confirmação Externa — sendo que (III) só pode ser usado como teste substantivo.
 - **(E)** Inspeção física, Recálculo e Procedimento Analítico — sendo que (II) substitui a necessidade de testar controles.
@@ -618,14 +726,14 @@ A respeito das confirmações externas (circularização — NBC TA 505) e dos p
 
 - **(A)** A solicitação de confirmação negativa fornece evidência mais persuasiva que a confirmação positiva, podendo ser utilizada livremente como único procedimento substantivo mesmo quando o risco de distorção relevante for alto.
 - **(B)** Os procedimentos analíticos são obrigatórios na etapa de execução (como procedimentos analíticos substantivos) e facultativos no planejamento e na conclusão da auditoria.
-- **(C)** A confirmação negativa fornece evidência menos persuasiva que a positiva e não deve ser utilizada como único procedimento substantivo para responder a risco avaliado no nível de afirmação, a menos que presentes todas as condições da NBC TA 505 (como RDR baixo com controles testados, grande número de saldos pequenos e homogêneos, taxa muito baixa de exceções esperada e ausência de indício de desatenção dos destinatários).
+- **(C)** A confirmação negativa é menos persuasiva que a positiva e só pode ser o único procedimento substantivo se presentes todas as condições da norma, como baixo risco avaliado, saldos numerosos, pequenos e homogêneos e taxa muito baixa de exceções esperada.
 - **(D)** Se a administração se recusar a permitir que o auditor envie solicitação de confirmação externa a clientes relevantes, o auditor deve acatar a recusa sem questionar os motivos nem comunicar aos responsáveis pela governança.
 - **(E)** Na confirmação externa positiva em branco (cega), o auditor envia o saldo contábil impresso na carta e solicita resposta apenas em caso de divergência.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-12)</strong></summary>
 
-**Gabarito: C. Reproduz com exatidão o item 15 da NBC TA 505: a confirmação negativa (em que o terceiro só responde se discordar) é menos persuasiva e exige os 4 requisitos cumulativos para ser usada como único procedimento substantivo. A) Incorreta: é menos persuasiva e vedada isoladamente em RDR alto. B) Incorreta: exatamente o contrário! Procedimentos analíticos são OBRIGATÓRIOS no planejamento (NBC TA 315) e perto do final da auditoria/conclusão (NBC TA 520), sendo FACULTATIVOS na execução como testes substantivos. D) Incorreta: diante de recusa da administração (NBC TA 505, itens 8–9), o auditor indaga motivos, busca evidências da validade, avalia risco de fraude, executa procedimentos alternativos e, se a recusa for não razoável ou sem alternativa, comunica à governança e avalia modificação da opinião! E) Incorreta: na confirmação positiva EM BRANCO, o valor NÃO é informado (pede-se que o terceiro preencha o saldo!) e exige-se resposta em qualquer caso.**
+**Gabarito: C. Reproduz com exatidão o item 15 da NBC TA 505: a confirmação negativa (em que o terceiro só responde se discordar) é menos persuasiva e exige 4 requisitos cumulativos para ser usada como único procedimento substantivo: RDR baixo com controles testados; grande número de saldos pequenos e homogêneos; taxa muito baixa de exceções esperada; e nenhum indício de que os destinatários ignorarão o pedido. A) Incorreta: é menos persuasiva e vedada isoladamente em RDR alto. B) Incorreta: exatamente o contrário! Procedimentos analíticos são OBRIGATÓRIOS no planejamento (NBC TA 315) e perto do final da auditoria/conclusão (NBC TA 520), sendo FACULTATIVOS na execução como testes substantivos. D) Incorreta: diante de recusa da administração (NBC TA 505, itens 8–9), o auditor indaga motivos, busca evidências da validade, avalia risco de fraude, executa procedimentos alternativos e, se a recusa for não razoável ou sem alternativa, comunica à governança e avalia modificação da opinião! E) Incorreta: na confirmação positiva EM BRANCO, o valor NÃO é informado (pede-se que o terceiro preencha o saldo!) e exige-se resposta em qualquer caso.**
 
 </details>
 
@@ -636,7 +744,7 @@ A respeito das confirmações externas (circularização — NBC TA 505) e dos p
 Na condução de uma amostragem estatística em testes de detalhes da conta de Clientes (NBC TA 530), o auditor concluiu, com base na amostra selecionada, que o saldo contábil não continha distorção relevante, quando, na realidade, a população inteira apresentava distorção superior à materialidade. Esse evento caracteriza o risco de:
 
 - **(A)** Rejeição incorreta (Risco Alfa / Erro Tipo I), que compromete a eficiência da auditoria.
-- **(B)** Aceitação incorreta (Risco Beta / Erro Tipo II), que compromete a eficácia da auditoria e pode levar à emissão de opinião de auditoria inadequada.
+- **(B)** Aceitação incorreta (Risco Beta / Erro Tipo II), que compromete a eficácia da auditoria e pode levar a opinião inadequada.
 - **(C)** Subavaliação da confiabilidade (Risco Alfa), que compromete a eficácia da auditoria.
 - **(D)** Superavaliação da confiabilidade (Risco Beta), próprio exclusivamente dos testes de detalhes.
 - **(E)** Risco não resultante da amostragem, que somente pode ser eliminado mediante redução da distorção tolerável.
@@ -655,15 +763,15 @@ Na condução de uma amostragem estatística em testes de detalhes da conta de C
 Acerca dos determinantes do tamanho da amostra, da seleção de itens e da projeção de distorções segundo a NBC TA 530, assinale a alternativa CORRETA:
 
 - **(A)** O aumento do tamanho da amostra reduz eficazmente tanto o risco de amostragem quanto o risco não resultante da amostragem.
-- **(B)** Para populações grandes, o aumento do número de itens da população gera aumento estritamente proporcional no tamanho necessário da amostra.
+- **(B)** Para populações grandes, o aumento do número de itens da população gera aumento estritamente proporcional no tamanho da amostra, razão pela qual a norma fixa um percentual mínimo de itens a testar.
 - **(C)** A seleção ao acaso (haphazard) e a seleção em bloco são os dois métodos estatísticos preferenciais recomendados pela NBC TA 530.
 - **(D)** Quanto maior a distorção tolerável definida pelo auditor, maior deverá ser o tamanho da amostra exigida nos testes de detalhes.
-- **(E)** A estratificação da população tende a reduzir a variabilidade dos itens em cada estrato, permitindo reduzir o tamanho da amostra sem aumentar o risco de amostragem; ademais, uma distorção comprovadamente classificada como anomalia não deve ser projetada para a população, embora deva ser considerada em conjunto com as distorções projetadas.
+- **(E)** A estratificação reduz a variabilidade dentro de cada estrato e permite diminuir a amostra sem elevar o risco de amostragem; já a anomalia não é projetada para a população.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-14)</strong></summary>
 
-**Gabarito: E. Combina duas regras de ouro da NBC TA 530: (1) Estratificação (Apêndice 1 e Apêndice 3): dividir a população em subpopulações homogêneas reduz a variabilidade interna e permite diminuir o tamanho da amostra mantendo o mesmo risco de amostragem; (2) Anomalia (itens 14 e A19): distorção demonstradamente não representativa de distorções na população NÃO é projetada, mas ainda precisa ser somada às distorções projetadas na avaliação final! A) Incorreta: aumentar a amostra reduz apenas o risco de AMOSTRAGEM (risco não amostral é reduzido por planejamento, supervisão e revisão). B) Incorreta: para populações grandes, o tamanho da população tem efeito INSIGNIFICANTE sobre o tamanho da amostra (Apêndices 2 e 3). D) Incorreta: relação INVERSA — quanto maior a distorção tolerável, MENOR o tamanho da amostra! C) Incorreta: seleção ao acaso (haphazard) NÃO é apropriada para amostragem estatística, e seleção em bloco raramente é adequada para inferir sobre a população.**
+**Gabarito: E. Combina duas regras de ouro da NBC TA 530: (1) Estratificação (Apêndice 1 e Apêndice 3): dividir a população em subpopulações homogêneas reduz a variabilidade interna e permite diminuir o tamanho da amostra mantendo o mesmo risco de amostragem; (2) Anomalia (itens 14 e A19): distorção demonstradamente não representativa de distorções na população NÃO é projetada, mas ainda precisa ser somada às distorções projetadas na avaliação final! A) Incorreta: aumentar a amostra reduz apenas o risco de AMOSTRAGEM (risco não amostral é reduzido por planejamento, supervisão e revisão). B) Incorreta: para populações grandes, o tamanho da população tem efeito INSIGNIFICANTE sobre o tamanho da amostra (Apêndices 2 e 3), e a norma não fixa percentual mínimo. D) Incorreta: relação INVERSA — quanto maior a distorção tolerável, MENOR o tamanho da amostra! C) Incorreta: seleção ao acaso (haphazard) NÃO é apropriada para amostragem estatística, e seleção em bloco raramente é adequada para inferir sobre a população.**
 
 </details>
 
@@ -671,37 +779,37 @@ Acerca dos determinantes do tamanho da amostra, da seleção de itens e da proje
 
 ### Questão 15 (`aud-15`) — NBC TA 240 — Responsabilidade do Auditor em Relação a Fraude *(Estilo FGV / RFB 2023 · Nível: Média)*
 
-Sobre a responsabilidade relacionada a fraudes e erros no contexto da auditoria das demonstrações contábeis (NBC TA 240 R1), assinale a alternativa CORRETA:
+Sobre a responsabilidade relacionada a fraudes e erros no contexto da auditoria das demonstrações contábeis (NBC TA 240), assinale a alternativa CORRETA:
 
 - **(A)** A responsabilidade primária pela prevenção e detecção de fraudes recai sobre o auditor independente, e não sobre a administração da entidade.
 - **(B)** O risco de o auditor não detectar uma distorção relevante decorrente de erro é superior ao risco de não detectar uma distorção relevante decorrente de fraude perpetrada pela administração.
-- **(C)** A NBC TA 240 estabelece a presunção de existência de riscos de fraude no reconhecimento de receitas e determina que o risco de a administração burlar controles esteja presente em todas as entidades, sendo tratado como risco significativo.
+- **(C)** Presume-se que há riscos de fraude no reconhecimento de receitas, e o risco de a administração burlar controles existe em todas as entidades e é tratado como significativo.
 - **(D)** O fator diferenciador entre fraude e erro reside exclusivamente na materialidade monetária da distorção encontrada.
 - **(E)** Os três elementos do Triângulo da Fraude são: materialidade, controle interno e ceticismo profissional.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-15)</strong></summary>
 
-**Gabarito: C. Exata previsão da NBC TA 240 (R1), itens 26, 27 e 31: há presunção de risco de fraude no reconhecimento de receitas (se afastada, exige documentação das razões) e o risco de burla de controles pela administração está presente em todas as entidades e é SEMPRE tratado como risco significativo! A) Incorreta: a responsabilidade PRIMÁRIA pela prevenção e detecção de fraudes é da ADMINISTRAÇÃO e dos responsáveis pela governança (item 4). B) Incorreta: é o oposto! O risco de não detectar fraude é MAIOR que erro, e maior ainda na fraude da ADMINISTRAÇÃO (que pode manipular registros e burlar controles diretamente!). D) Incorreta: o fator diferenciador é a INTENÇÃO (ato intencional = fraude; não intencional = erro). E) Incorreta: o Triângulo da Fraude é composto por Incentivo/Pressão, Oportunidade percebida e Racionalização/Atitude.**
+**Gabarito: C. Previsão da NBC TA 240 — (R1), itens 26, 27 e 31; na (R2), aplicável às auditorias de períodos iniciados desde 01/01/2027, itens 39 a 41: há presunção de risco de fraude no reconhecimento de receitas (se afastada, exige documentação das razões) e o risco de burla de controles pela administração está presente em todas as entidades e é SEMPRE tratado como risco significativo! A) Incorreta: a responsabilidade PRIMÁRIA pela prevenção e detecção de fraudes é da ADMINISTRAÇÃO e dos responsáveis pela governança (item 4). B) Incorreta: é o oposto! O risco de não detectar fraude é MAIOR que erro, e maior ainda na fraude da ADMINISTRAÇÃO (que pode manipular registros e burlar controles diretamente!). D) Incorreta: o fator diferenciador é a INTENÇÃO (ato intencional = fraude; não intencional = erro). E) Incorreta: o Triângulo da Fraude é composto por Incentivo/Pressão, Oportunidade percebida e Racionalização/Atitude.**
 
 </details>
 
 ---
 
-### Questão 16 (`aud-16`) — NBC TA 570 (Continuidade Operacional) e NBC TA 560 (Eventos Subsequentes) *(Estilo FGV / SEFAZ-PE · Nível: Difícil)*
+### Questão 16 (`aud-16`) — NBC TA 570 (Continuidade Operacional) e NBC TA 560 (Eventos Subsequentes) *(Estilo FGV / Área Fiscal · Nível: Difícil)*
 
 Considere duas situações independentes avaliadas pelo auditor independente: Situação 1 — O auditor concluiu que o uso do pressuposto de continuidade operacional pela Cia. Alfa é apropriado, mas existe incerteza relevante quanto à continuidade, a qual está adequadamente divulgada na Nota Explicativa 2. Situação 2 — Na Cia. Beta, o auditor concluiu que o uso do pressuposto de continuidade operacional é INADEQUADO (pois a assembleia já decidiu encerrar as operações), mas a administração elaborou as demonstrações contábeis na base normal de continuidade e divulgou o fato em nota explicativa. Segundo a NBC TA 570, o auditor deve emitir, respectivamente, para a Cia. Alfa e para a Cia. Beta:
 
 - **(A)** Opinião não modificada com Parágrafo de Ênfase (NBC TA 706); e Opinião com Ressalva.
 - **(B)** Opinião não modificada com seção separada intitulada 'Incerteza relevante relacionada com a continuidade operacional'; e Opinião Adversa.
 - **(C)** Opinião com Ressalva; e Abstenção de Opinião.
-- **(D)** Opinião não modificada com seção separada de continuidade operacional; e Opinião não modificada com Parágrafo de Ênfase.
+- **(D)** Opinião não modificada com seção separada de continuidade operacional; e Opinião não modificada com Parágrafo de Ênfase sobre a decisão de encerrar as operações.
 - **(E)** Opinião não modificada com Parágrafo de Outros Assuntos; e Opinião Adversa.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-16)</strong></summary>
 
-**Gabarito: B. Duas regras de ouro da NBC TA 570 (itens 21–22): Situação 1 (pressuposto adequado + incerteza relevante ADEQUADAMENTE divulgada) -> Opinião NÃO modificada + seção separada obrigatória intitulada 'Incerteza relevante relacionada com a continuidade operacional' (NÃO é mais Parágrafo de Ênfase — a FGV adora essa armadilha!). Situação 2 (pressuposto de continuidade INADEQUADO, mas DCs elaboradas como se houvesse continuidade) -> Opinião ADVERSA obrigatória (item 21), independentemente de a administração ter divulgado o fato nas notas explicativas! A, C, D e E) Caem nas pegadinhas clássicas de usar Parágrafo de Ênfase ou opinar com ressalva/abstenção diante de base contábil inadequada.**
+**Gabarito: B. Duas regras de ouro da NBC TA 570 (itens 21–22; na versão R1, aplicável a períodos iniciados desde 01/01/2027, itens 35 e 38 — a resposta é a mesma): Situação 1 (pressuposto adequado + incerteza relevante ADEQUADAMENTE divulgada) -> Opinião NÃO modificada + seção separada obrigatória intitulada 'Incerteza relevante relacionada com a continuidade operacional' (NÃO é mais Parágrafo de Ênfase — a FGV adora essa armadilha!). Situação 2 (pressuposto de continuidade INADEQUADO, mas DCs elaboradas como se houvesse continuidade) -> Opinião ADVERSA obrigatória, independentemente de a administração ter divulgado o fato nas notas explicativas! A, C, D e E) Caem nas pegadinhas clássicas de usar Parágrafo de Ênfase ou opinar com ressalva/abstenção diante de base contábil inadequada.**
 
 </details>
 
@@ -709,18 +817,18 @@ Considere duas situações independentes avaliadas pelo auditor independente: Si
 
 ### Questão 17 (`aud-17`) — NBC TA 580 (Representações Formais), NBC TA 540 e NBC TA 550 *(Estilo FGV / SEFAZ-MT · Nível: Média)*
 
-Sobre Representações Formais (NBC TA 580), Estimativas Contábeis (NBC TA 540 R1) e Partes Relacionadas (NBC TA 550), assinale a alternativa CORRETA:
+Sobre Representações Formais (NBC TA 580), Estimativas Contábeis (NBC TA 540 R2) e Partes Relacionadas (NBC TA 550), assinale a alternativa CORRETA:
 
 - **(A)** A carta de representação formal assinada pela diretoria constitui evidência de auditoria suficiente e autônoma, dispensando procedimentos substantivos sobre as afirmações nela declaradas.
 - **(B)** A data das representações formais deve ser sempre posterior à data do relatório do auditor independente, de modo a cobrir a fase de divulgação das demonstrações.
-- **(C)** Caso a administração não forneça as representações formais exigidas sobre suas responsabilidades pela elaboração das demonstrações e pelo fornecimento de informações ao auditor, este deve abster-se de expressar opinião sobre as demonstrações contábeis.
+- **(C)** Se a administração não fornecer as representações exigidas sobre suas responsabilidades pela elaboração das demonstrações e pelas informações prestadas ao auditor, este deve abster-se de expressar opinião.
 - **(D)** Transações significativas com partes relacionadas fora do curso normal de negócios são consideradas de baixo risco inerente quando aprovadas pelo diretor presidente.
 - **(E)** A identificação de possível viés da administração na revisão retrospectiva de estimativas contábeis comprova automaticamente a ocorrência de fraude e obriga à emissão imediata de opinião adversa.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-17)</strong></summary>
 
-**Gabarito: C. Exata determinação da NBC TA 580, item 20: se a administração não fornecer uma ou mais das representações formais exigidas sobre suas responsabilidades básicas (itens 10 e 11) ou se houver dúvida suficiente sobre sua integridade que torne as representações não confiáveis, o auditor DEVE ABSTER-SE DE EXPRESSAR OPINIÃO! A) Incorreta: representações formais são evidência NECESSÁRIA, mas NÃO SUFICIENTE isoladamente (item 4). B) Incorreta: a data deve ser o mais próximo possível da data do relatório, mas NUNCA posterior a ela (item 14). D) Incorreta: pela NBC TA 550 (item 18), transações significativas com partes relacionadas fora do curso normal são SEMPRE tratadas como RISCOS SIGNIFICATIVOS! E) Incorreta: pela NBC TA 540 (R1), indicadores de possível viés da administração não constituem automaticamente distorções nem fraude, mas exigem avaliação crítica quanto à possibilidade de fraude.**
+**Gabarito: C. Exata determinação da NBC TA 580, item 20: se a administração não fornecer uma ou mais das representações formais exigidas sobre suas responsabilidades básicas (itens 10 e 11) ou se houver dúvida suficiente sobre sua integridade que torne as representações não confiáveis, o auditor DEVE ABSTER-SE DE EXPRESSAR OPINIÃO! A) Incorreta: representações formais são evidência NECESSÁRIA, mas NÃO SUFICIENTE isoladamente (item 4). B) Incorreta: a data deve ser o mais próximo possível da data do relatório, mas NUNCA posterior a ela (item 14). D) Incorreta: pela NBC TA 550 (item 18), transações significativas com partes relacionadas fora do curso normal são SEMPRE tratadas como RISCOS SIGNIFICATIVOS! E) Incorreta: pela NBC TA 540 (R2), indicadores de possível viés da administração não constituem automaticamente distorções nem fraude, mas exigem avaliação crítica quanto à possibilidade de fraude.**
 
 </details>
 
@@ -752,7 +860,7 @@ Sobre a estrutura do Relatório do Auditor Independente (NBC TA 700), os Princip
 - **(A)** A primeira seção obrigatória do relatório do auditor é 'Responsabilidades da Administração', vindo a seção 'Opinião' apenas ao final do documento.
 - **(B)** Quando o auditor de uma companhia aberta emite Abstenção de Opinião, permanece obrigado pela NBC TA 701 a incluir a seção de Principais Assuntos de Auditoria (PAA) no relatório.
 - **(C)** Para comunicar que as demonstrações contábeis do exercício anterior foram auditadas por outro auditor independente (assunto não apresentado nas DCs), o auditor deve utilizar um Parágrafo de Ênfase.
-- **(D)** O Parágrafo de Ênfase refere-se a assunto apropriadamente apresentado ou divulgado nas demonstrações contábeis que seja fundamental para o entendimento dos usuários — sem modificar a opinião — e não deve ser utilizado para assunto já comunicado como PAA nem para substituir a seção de continuidade operacional.
+- **(D)** O Parágrafo de Ênfase trata de assunto já divulgado nas demonstrações contábeis e fundamental para seu entendimento, sem modificar a opinião, e não pode recair sobre assunto comunicado como PAA.
 - **(E)** A comunicação de um assunto na seção de PAA substitui a necessidade de emitir opinião modificada quando o auditor identificar distorção relevante não corrigida pela administração.
 
 <details>
@@ -772,12 +880,12 @@ Durante procedimento de fiscalização com cruzamento de dados da ECD, ECF, NF-e
 - **(B)** O item (1) configura Ativo Fictício e os itens (2) e (3) somente podem ser autuados caso o Auditor-Fiscal comprove individualmente qual cliente comprou mercadoria sem nota fiscal.
 - **(C)** O item (4) indica que a empresa superavaliou seu lucro tributável em R$ 60.000, gerando crédito tributário a restituir ao contribuinte.
 - **(D)** As presunções legais dos itens (1), (2) e (3) são absolutas (juris et de jure), não admitindo prova em contrário pelo contribuinte.
-- **(E)** Os itens (1), (2) e (3) configuram presunções legais relativas (juris tantum) de omissão de receitas — respectivamente Passivo Fictício (R$ 280.000), Suprimento de Caixa Não Comprovado (R$ 120.000) e Depósitos Bancários de Origem Não Comprovada (R$ 90.000), totalizando R$ 490.000 —, enquanto o item (4) inflou artificialmente o CMV, reduzindo indevidamente o lucro tributável em R$ 60.000.
+- **(E)** Os itens (1), (2) e (3) geram presunções legais relativas de omissão de receitas que somam R$ 490.000, e o item (4) inflou o CMV e reduziu indevidamente o lucro tributável em R$ 60.000.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (aud-20)</strong></summary>
 
-**Gabarito: E. Excelente questão integrada de Auditoria Fiscal na RFB! (1) Obrigação já paga mantida em aberto no Passivo = PASSIVO FICTÍCIO (RIR/2018, art. 293, III) -> presunção legal relativa de omissão de receita de R$ 280.000. (2) Suprimento de caixa por sócio sem comprovação CUMULATIVA da origem e da efetiva entrega = presunção legal relativa de omissão de receita (RIR/2018, art. 294) de R$ 120.000 (mero contrato particular NÃO basta!). (3) Depósitos bancários sem comprovação de origem após intimação = presunção legal relativa de omissão de receita (Lei 9.430/96, art. 42) de R$ 90.000. Total das presunções de omissão = 280k + 120k + 90k = R$ 490.000! (4) Pela equação CMV = EI + Compras - EF, subavaliar o Estoque Final em R$ 60.000 AUMENTA o CMV em R$ 60.000 e REDUZ indevidamente o Lucro Bruto e o lucro tributável de IRPJ/CSLL em R$ 60.000! A) Confunde Passivo Fictício com Passivo Oculto e erra no suprimento. C) Inverte o sinal do Estoque Final no CMV. D) As presunções são RELATIVAS (juris tantum), invertendo o ônus da prova ao contribuinte. B) Confunde Passivo Fictício com Ativo Fictício e ignora o efeito de inversão do ônus da presunção legal.**
+**Gabarito: E. (1) Obrigação já paga mantida em aberto no Passivo = PASSIVO FICTÍCIO (RIR/2018, art. 293, III) -> presunção legal relativa de omissão de receita de R$ 280.000. (2) Suprimento de caixa por sócio sem comprovação CUMULATIVA da origem e da efetiva entrega = presunção legal relativa de omissão de receita (RIR/2018, art. 294) de R$ 120.000 (mero contrato particular NÃO basta!). (3) Depósitos bancários sem comprovação de origem após intimação = presunção legal relativa de omissão de receita (Lei 9.430/96, art. 42) de R$ 90.000. Total das presunções de omissão = 280k + 120k + 90k = R$ 490.000! (4) Pela equação CMV = EI + Compras - EF, subavaliar o Estoque Final em R$ 60.000 AUMENTA o CMV em R$ 60.000 e REDUZ indevidamente o Lucro Bruto e o lucro tributável de IRPJ/CSLL em R$ 60.000! A) Confunde Passivo Fictício com Passivo Oculto e erra no suprimento. C) Inverte o sinal do Estoque Final no CMV. D) As presunções são RELATIVAS (juris tantum), invertendo o ônus da prova ao contribuinte. B) Confunde Passivo Fictício com Ativo Fictício e ignora o efeito de inversão do ônus da presunção legal.**
 
 </details>
 

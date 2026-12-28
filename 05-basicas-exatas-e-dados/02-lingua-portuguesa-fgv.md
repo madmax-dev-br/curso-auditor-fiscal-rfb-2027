@@ -9,7 +9,9 @@
 
 Estudar Português para a FGV como se fosse FCC, CESPE/Cebraspe ou VUNESP é o erro mais caro que um candidato à Receita Federal pode cometer. Enquanto outras bancas cobram classificação morfológica estática ("assinale a oração subordinada adverbial concessiva"), a FGV cobra **semântica contextual, pragmática, intenção comunicativa, coerência lógica e efeito de sentido das escolhas sintáticas**.
 
-### 1.1 Distribuição Estatística — FGV Área Fiscal (RFB 2023, SEFAZ-MG/BA/PE/AM)
+### 1.1 Distribuição Estimada — FGV Área Fiscal (RFB 2023, SEFAZ-MG/BA/AM)
+
+*(Faixas aproximadas para orientar prioridade de estudo; não são dado oficial da banca.)*
 
 | Eixo Temático | Incidência Média FGV | Perfil da Cobrança | Prioridade (60 dias) |
 | :--- | :---: | :--- | :---: |
@@ -123,7 +125,7 @@ Quando a FGV pedir *"Assinale a opção que reescreve o trecho mantendo o sentid
 | **Consequência** | *tão... que, tanto... que, tamanho... que, tal... que, de modo que, de forma que, de sorte que* | *a ponto de, de modo a* | Cuidado: *de modo que* pode ser consecutivo (indicativo: *choveu muito, de modo que alagou*) ou final (subjuntivo: *estudou, de modo que passe*). |
 | **Condição** | *se, caso, desde que, contanto que, salvo se, a menos que, a não ser que, sem que, uma vez que* (+ subjuntivo) | *mediante, sob pena de, a depender de, salvo* | *Desde que* com subjuntivo = **condição** (*desde que pague*); com indicativo = **tempo** (*desde que chegou*). |
 | **Conformidade** | *conforme, segundo, consoante, como* | *de acordo com, em consonância com, nos termos de* | *Segundo* e *consoante* nunca equivalem a condição ou causa. |
-| **Finalidade** | *para que, a fim de que, que* (= para que), *de modo que* (+ subjuntivo) | *para, a fim de, com vistas a, com o fito de, a fim de* | **A fim de** (separado) = finalidade; **afim** (junto) = afinidade/semelhante. |
+| **Finalidade** | *para que, a fim de que, que* (= para que), *de modo que* (+ subjuntivo) | *para, a fim de, com vistas a, com o fito de* | **A fim de** (separado) = finalidade; **afim** (junto) = afinidade/semelhante. |
 | **Proporção** | *à medida que, à proporção que, ao passo que, quanto mais... (mais/menos)* | — | **Erro clássico FGV:** *"à medida em que"* NÃO EXISTE! O correto é **à medida que** (proporção) ou **na medida em que** (causa). **Ao passo que** também expressa contraste! |
 | **Conclusão** | *portanto, logo, por conseguinte, destarte, dessarte, assim, então, pois* (**posposto** ao verbo, entre vírgulas!) | — | **Pois** anteposto ao verbo = explicativo/causal. **Pois** posposto ao verbo e entre vírgulas = **conclusivo** (*"Arrecadou menos; deve, pois, contingenciar gastos."*). |
 | **Explicação** | *porque, pois* (anteposto), *porquanto, que* | — | Diferença: explicativa justifica uma ordem, hipótese ou afirmação (*"Feche a porta, pois faz frio"*); causal expressa a causa real de um efeito (*"A rua molhou porque choveu"*). |
@@ -211,7 +213,7 @@ Quando a FGV pedir *"Assinale a opção que reescreve o trecho mantendo o sentid
 - **Teste do Masculino:** Troque o substantivo feminino por um masculino equivalente; se exigir **AO**, há crase (**À**). Ex.: *referiu-se **à** norma* → *referiu-se **ao** decreto*.
 - **Casos PROIBIDOS (nunca use crase):**
   1. Antes de **verbo** (*passou a fiscalizar*).
-  2. Antes de **palavra masculina** (*pagamento a prazo, venda a crédito* — exceção: subentendida *"à moda de"* → *bife à milanesa*).
+  2. Antes de **palavra masculina** (*pagamento a prazo, venda a crédito* — exceção: *"à moda de"* subentendida, mesmo antes de masculino → *móveis à Luís XV*).
   3. **A (singular) + palavra feminina no PLURAL** (*refere-se a normas*, sem artigo! Com artigo: *às normas*).
   4. Antes de **pronomes pessoais, de tratamento** (exceto *Senhora, Senhorita, Dona* especificada e *Madame*), **demonstrativos** (*esta, essa*) e **indefinidos** (*toda, cada, qualquer, uma, ninguém*).
   5. Entre **palavras repetidas** (*face a face, gota a gota, frente a frente*).
@@ -250,13 +252,15 @@ Quando a FGV pedir *"Assinale a opção que reescreve o trecho mantendo o sentid
   - Com **QUEM**, 3ª pessoa do singular (preferencial) ou concorda com o antecedente (*"Fui eu **quem assinou / assinei**"*).
 - **Um dos que:** verbo no plural (preferencial) ou singular (*"É um dos auditores que mais **atuam** / **atua**"*).
 - **Verbos Impessoais (NUNCA vão ao plural!):**
-  - **Haver** no sentido de *existir, ocorrer, acontecer* ou tempo decorrido → **3ª pessoa do singular** (*"Houve irregularidades"*; *"Faz dois anos"*).
+  - **Haver** no sentido de *existir, ocorrer, acontecer* ou tempo decorrido, e **fazer** indicando tempo → **3ª pessoa do singular** (*"Houve irregularidades"*; *"Faz dois anos"*).
   - **Transmissão da impessoalidade na locução verbal:** O auxiliar também fica no singular! (*"**Deve haver** indícios"*, *"**Pode fazer** dez anos"*; atenção: **existir, ocorrer, acontecer** são pessoais → *"**Devem existir** indícios"*!).
 - **Concordância Nominal — Armadilhas FGV:**
   - **Bastante:** adjetivo (variável = *muitos* → *"bastantes provas"*); advérbio (invariável = *muito* → *"estão bastante convictos"*).
   - **Meio:** numeral/adjetivo (variável = *metade* → *"meia hora"*); advérbio (invariável = *um pouco* → *"ela estava meio apreensiva"*).
   - **Anexo / Incluso / Obrigado / Próprio / Mesmo:** variáveis (*"Seguem anexas as planilhas"*; mas **"em anexo"** é invariável!).
   - **É proibido / É necessário / É bom:** invariável sem determinante (*"É proibido entrada"*) e variável com determinante (*"É proibida **a** entrada"*).
+
+- **Locução com *poder/dever* + SE + infinitivo + plural:** a construção cobrada é o **plural** (*"**Devem-se** apurar as divergências"* = devem ser apuradas). Parte dos gramáticos admite também o singular (*"Deve-se apurar as divergências"*), tomando a oração de infinitivo como sujeito; se a alternativa trouxer essa forma, compare com as demais antes de eliminá-la.
 
 ### 4.8 Ortografia Contextual e Colocação Pronominal
 
@@ -270,6 +274,42 @@ Quando a FGV pedir *"Assinale a opção que reescreve o trecho mantendo o sentid
 - **Colocação Pronominal (Próclise obrigatória — Mnemônico NA-PA-RE-CO-IN-DE-EX):**
   - **N**egação (*não, nunca, jamais, ninguém*), **A**dvérbios (sem vírgula depois!), **P**ronomes **R**elativos (*que, qual, onde, cujo*), **C**onjunções **S**ubordinativas (*embora, quando, se, porque*), Pronomes **IN**definidos (*tudo, todos, alguém, nada*), **DE**monstrativos (*isso, aquilo*), frases **EX**clamativas/optativas/interrogativas (*Que Deus o proteja!*).
   - **Proibição absoluta:** Nunca inicie período com pronome oblíquo átono (*"Me disseram"* → erro; *"Disseram-me"* → correto). Não há ênclise em verbo no futuro do presente/pretérito (use mesóclise sem atrativo: *dir-se-ia*; próclise com atrativo: *não se diria*) nem em particípio (*tinha-se manifestado*, jamais *tinha manifestado-se*).
+
+### 4.9 Acentuação Gráfica, Hífen e Formação de Palavras
+
+**Acentuação (regras vigentes do Acordo Ortográfico):**
+
+| Caso | Acentua-se | Exemplos |
+| :--- | :--- | :--- |
+| **Proparoxítonas** | Todas | *alíquota, crédito, técnico* |
+| **Oxítonas** | Terminadas em *a, e, o* (+s), *em, ens* | *fará, você, também, armazéns* |
+| **Monossílabos tônicos** | Terminados em *a, e, o* (+s) | *há, mês, pôs* |
+| **Paroxítonas** | Terminadas em *l, n, r, x, ps, i(s), us, um/uns, ã(s), ão(s)* ou ditongo | *fiscalizável, caráter, júri, bônus, órgão, vigência, história* |
+| **Hiato com *i/u* tônicos** | Sozinhos na sílaba ou com *s*, sem *nh* depois | *país, saída, conteúdo, juízes* (mas *juiz, rainha*) |
+| **Ditongos abertos *éi, éu, ói*** | Só em oxítonas e monossílabos | *papéis, chapéu, dói* (mas *ideia, assembleia, heroico*) |
+
+- **Perderam o acento:** *voo, enjoo, creem, leem, veem, deem*; *para* (verbo), *pelo, polo*; *feiura* (*u* tônico após ditongo em paroxítona). O **trema** só permanece em nomes estrangeiros e derivados.
+- **Acento diferencial obrigatório:** *pôr* (verbo) × *por*; *pôde* (passado) × *pode*; plural *têm, vêm* × singular *tem, vem*. Derivados: *ele contém / eles contêm*; *ele intervém / eles intervêm*.
+- **Paroxítona em *-ens* não leva acento:** *item, itens; hífen* → *hifens*.
+
+**Hífen com prefixo (regra geral):**
+- Usa-se antes de **h** (*anti-higiênico*) e entre **vogais iguais** (*anti-inflacionário, micro-ondas*); com *co-* não há hífen (*coobrigado, corresponsável*).
+- Vogais **diferentes** se juntam (*autoexecutável, extraoficial, infraestrutura*); antes de *r* ou *s*, **dobra-se** a consoante (*autorregularização, contrarrazões, antissonegação*).
+- Sempre com hífen: *ex-, vice-, recém-, além-, sem-* e *pós-, pré-, pró-* tônicos (*pré-requisito, vice-presidente*). *Sub-* leva hífen antes de *b, h* e *r* (*sub-rogação*), mas *subfaturamento, subconta*.
+
+**Formação de palavras (interessa o efeito de sentido):**
+- **Derivação prefixal** (*desonerar, reavaliar*), **sufixal** (*tributação, fiscalizável*), **parassintética** (prefixo e sufixo simultâneos: *empobrecer*, pois não existem *empobre* nem *pobrecer*), **regressiva** (*combater → o combate*) e **imprópria** (muda a classe: *o **porquê**, um **não***).
+- **Composição** por justaposição (*guarda-chuva*) ou aglutinação (*planalto*); siglas (*CARF*); estrangeirismos.
+- **Valor dos afixos:** *in-/i-* e *des-* negam (*ilícito, desconforme*); *-ção/-mento* nominalizam ação; *-ismo* pode ser doutrina ou depreciação; diminutivo pode indicar tamanho, afeto **ou ironia** (*"uma multinha de milhões"*).
+- **Plurais cobrados:** *guardas-civis* (substantivo + adjetivo variam), *abaixo-assinados* (só o último varia), *vice-presidentes*; *cidadãos, cristãos*.
+
+### 4.10 Sinonímia, Polissemia, Sentido Figurado e Variação Linguística
+
+- **Sinônimo é contextual:** *elevar a alíquota* = *majorar a alíquota*, mas *elevar a caixa* ≠ *majorar a caixa*. **Antônimo** também: *carga leve* × *pesada*; *infração leve* × *grave*.
+- **Polissemia** (uma palavra, sentidos relacionados: *cabeça* do corpo / da operação) × **homonímia** (formas iguais, sentidos sem relação: *são* verbo / santo / sadio). **Parônimos:** *infligir* (aplicar pena) × *infringir* (violar); *deferir* (conceder) × *diferir* (adiar, distinguir); *descriminar* (deixar de ser crime) × *discriminar* (distinguir); *mandado* (ordem) × *mandato* (delegação); *ratificar* (confirmar) × *retificar* (corrigir); *eminente* (ilustre) × *iminente* (prestes a ocorrer).
+- **Denotação** = sentido literal; **conotação** = figurado. Figuras úteis: **metáfora** (*a malha fina é uma rede*), **metonímia** (*o Fisco bateu à porta*: instituição por agentes), **eufemismo** (*faltou com a verdade*), **ironia**, **hipérbole**, **antítese** (opostos lado a lado) e **paradoxo** (opostos no mesmo ser).
+- **Variação linguística:** **regional** (diatópica), **social** (diastrática), **histórica** (diacrônica) e **situacional** (diafásica: mais ou menos formal). Variação **não é erro**: a questão é a **adequação** à situação. No texto oficial, espera-se norma-padrão, impessoalidade, clareza e precisão.
+- **Marcas de informalidade** que a banca manda localizar: *a gente, tá, pra*; *ter* por *haver* (*tem muitos processos*); próclise no início (*me informaram*); mistura de *tu/você*; gíria. **Reescrita formal:** *"A gente tem que ver isso"* → *"É necessário examinar a questão."*
 
 ---
 
@@ -292,15 +332,15 @@ Leia a frase abaixo, extraída de um relatório de fiscalização tributária:
 
 Com base exclusivamente nos marcadores linguísticos presentes no enunciado, assinale a afirmação que representa um **pressuposto** (e não uma extrapolação ou mero subentendido).
 
-- **A)** A digitalização do SPED eliminou totalmente a sonegação nas operações internas.
-- **B)** Antes da digitalização do SPED, já havia empresas que subfaturavam operações interestaduais.
+- **A)** Antes da digitalização do SPED, já havia empresas que subfaturavam operações interestaduais.
+- **B)** A digitalização do SPED eliminou totalmente a sonegação nas operações internas.
 - **C)** A Receita Federal não possui capacidade técnica para auditar operações interestaduais.
 - **D)** Todas as empresas brasileiras praticam subfaturamento quando não há fiscalização presencial.
 - **E)** A digitalização do SPED foi criada exclusivamente para punir crimes interestaduais.
 
-> **Gabarito: B**
-> - **A) Incorreta:** Extrapolação total; o texto nada afirma sobre eliminação total da sonegação em operações internas.
-> - **B) Correta:** Os marcadores linguísticos **"ainda"** e **"continuam a"** são gatilhos clássicos de pressuposição: afirmar que continuam a subfaturar pressupõe necessariamente que já subfaturavam antes (e o pressuposto sobreviveria mesmo à negação *"não continuam a subfaturar"*).
+> **Gabarito: A**
+> - **A) Correta:** Os marcadores linguísticos **"ainda"** e **"continuam a"** são gatilhos clássicos de pressuposição: afirmar que continuam a subfaturar pressupõe necessariamente que já subfaturavam antes (e o pressuposto sobreviveria mesmo à negação *"não continuam a subfaturar"*).
+> - **B) Incorreta:** Extrapolação total; o texto nada afirma sobre eliminação total da sonegação em operações internas.
 > - **C) Incorreta:** Juízo de valor externo não autorizado pelo enunciado (extrapolação).
 > - **D) Incorreta:** Ampliação indevida de escopo — o texto fala explicitamente em *"algumas empresas"*, jamais *"todas"*.
 > - **E) Incorreta:** Restrição indevida (*"exclusivamente"*) sem lastro textual.
@@ -338,20 +378,20 @@ Sobre a relação gramatical e semântica entre I e II, assinale a alternativa c
 - **A)** O período II está gramaticalmente incorreto porque separa o sujeito do predicado por meio de vírgulas.
 - **B)** Ambos os períodos estão gramaticalmente corretos e expressam exatamente o mesmo sentido, sendo as vírgulas meramente estilísticas.
 - **C)** No período I, afirma-se que todos os contribuintes de um universo aderiram à autorregularização; no II, restringe-se o fato a apenas um subconjunto.
-- **D)** Ambos os períodos estão gramaticalmente corretos, mas o período I restringe a afirmação a um subgrupo de contribuintes, enquanto o período II generaliza a adesão a todo o conjunto referido.
-- **E)** O período I apresenta erro de pontuação, pois toda oração iniciada pelo pronome relativo "que" deve vir isolada entre vírgulas.
+- **D)** O período I apresenta erro de pontuação, pois toda oração iniciada pelo pronome relativo "que" deve vir isolada entre vírgulas.
+- **E)** Ambos estão corretos, mas I restringe a afirmação a um subgrupo de contribuintes, e II a estende a todo o conjunto referido.
 
-> **Gabarito: D**
+> **Gabarito: E**
 > - **A) Incorreta:** Não há erro; as **duas** vírgulas isolam uma oração subordinada adjetiva explicativa intercalada entre o sujeito e o verbo (o que é proibido é *uma única* vírgula separando sujeito e verbo).
 > - **B) Incorreta:** A presença ou ausência das vírgulas provoca mudança semântica substancial (restrição vs. explicação/generalização).
 > - **C) Incorreta:** Inverte exatamente os conceitos de oração adjetiva restritiva e explicativa.
-> - **D) Correta:** Em I, sem vírgulas, temos oração adjetiva **restritiva** (apenas a parcela de contribuintes que aderiu evitou o auto). Em II, com vírgulas, temos oração adjetiva **explicativa** (atribui a característica a todo o conjunto de contribuintes mencionado).
-> - **E) Incorreta:** Orações adjetivas restritivas não levam vírgula.
+> - **D) Incorreta:** Orações adjetivas restritivas não levam vírgula.
+> - **E) Correta:** Em I, sem vírgulas, temos oração adjetiva **restritiva** (apenas a parcela de contribuintes que aderiu evitou o auto). Em II, com vírgulas, temos oração adjetiva **explicativa** (atribui a característica a todo o conjunto de contribuintes mencionado).
 
 ---
 
 ### Questão 4 (`pt-04`) — Valores do "QUE" | Dificuldade: Média
-Assinale a alternativa em que o vocábulo **"que"** sublinhado exerce **função sintática** na oração que introduz (isto é, atua como pronome relativo).
+Assinale a alternativa em que o vocábulo **"que"** destacado exerce **função sintática** na oração que introduz (isto é, atua como pronome relativo).
 
 - **A)** A auditoria comprovou **que** os créditos escriturados eram fictícios.
 - **B)** Os indícios eram tão robustos **que** o conselho manteve a autuação por unanimidade.
@@ -372,16 +412,16 @@ Assinale a alternativa em que o vocábulo **"que"** sublinhado exerce **função
 Assinale a opção em que a concordância verbal com o pronome **"se"** está em **desacordo** com a norma culta da Língua Portuguesa.
 
 - **A)** Lavraram-se, no primeiro trimestre, mais de trezentos autos de infração aduaneira.
-- **B)** Trata-se de operações triangulares estruturadas para ocultar o real adquirente.
+- **B)** Trata-se de operações triangulares estruturadas para ocultar o real adquirente das mercadorias.
 - **C)** Necessita-se de analistas especializados em ciência de dados e aprendizado de máquina.
-- **D)** Deve-se apurar rigorosamente as divergências identificadas na malha fiscal das pessoas jurídicas.
+- **D)** Apurou-se com rigor as divergências identificadas na malha fiscal das pessoas jurídicas.
 - **E)** Obedeceu-se integralmente às novas diretrizes de conformidade cooperativa.
 
 > **Gabarito: D**
 > - **A) Correta:** *Lavrar* é VTD; **"se"** é pronome apassivador (PA); sujeito paciente plural (*"mais de trezentos autos..."*) → verbo no plural (*Lavraram-se*).
 > - **B) Correta:** *Tratar de* é VTI; **"se"** é índice de indeterminação do sujeito (IIS) → verbo obrigatoriamente na 3ª pessoa do singular (*Trata-se*).
 > - **C) Correta:** *Necessitar de* é VTI; **"se"** é IIS → verbo obrigatoriamente na 3ª pessoa do singular (*Necessita-se*).
-> - **D) Incorreta (GABARITO):** Em *"Deve-se apurar as divergências"*, *apurar* é VTD; logo, **"se"** é pronome apassivador (PA) e **"as divergências identificadas..."** é o **sujeito paciente plural** (= *As divergências devem ser apuradas*). Portanto, o verbo auxiliar da locução deveria ir para o plural: **Devem-se apurar rigorosamente as divergências...**.
+> - **D) Incorreta (GABARITO):** *Apurar* é VTD; logo, **"se"** é pronome apassivador (PA) e **"as divergências identificadas..."** é o **sujeito paciente plural** (= *As divergências foram apuradas*). O verbo deveria ir para o plural: **Apuraram-se com rigor as divergências...**.
 > - **E) Correta:** *Obedecer a* é VTI; **"se"** é IIS → verbo corretamente na 3ª pessoa do singular (*Obedeceu-se*).
 
 ---
@@ -392,16 +432,16 @@ Leia a frase abaixo:
 
 Assinale a alternativa que apresenta uma frase **isenta de ambiguidade** (considerando a clareza referencial e sintática exigida em textos oficiais).
 
-- **A)** O diretor comunicou ao gerente que sua proposta de fiscalização fora rejeitada.
+- **A)** O auditor questionou o contador a respeito do erro encontrado no parecer técnico elaborado por este.
 - **B)** A comissão analisou o relatório do contribuinte que apresentou graves falhas metodológicas.
-- **C)** O auditor questionou o contador a respeito do erro encontrado no parecer técnico elaborado por este.
+- **C)** O diretor comunicou ao gerente que sua proposta de fiscalização das empresas do setor fora rejeitada.
 - **D)** O juiz proibiu a testemunha de depor na audiência em sua defesa.
 - **E)** A fiscalização do órgão arrecadador surpreendeu o mercado financeiro pela rapidez.
 
-> **Gabarito: C**
-> - **A) Incorreta:** Ambiguidade do possessivo *"sua"* (proposta do diretor ou do gerente?).
+> **Gabarito: A**
+> - **A) Correta:** Ao substituir *"seu"* por **"elaborado por este"** (retomando o referente mais próximo, *"o contador"*), elimina-se completamente a ambiguidade da frase original.
 > - **B) Incorreta:** Ambiguidade sintática do pronome relativo *"que"* (o relatório ou o contribuinte apresentou falhas?).
-> - **C) Correta:** Ao substituir *"seu"* por **"elaborado por este"** (retomando o referente mais próximo, *"o contador"*), elimina-se completamente a ambiguidade da frase original.
+> - **C) Incorreta:** Ambiguidade do possessivo *"sua"* (proposta do diretor ou do gerente?).
 > - **D) Incorreta:** Ambiguidade de *"sua"* (defesa do juiz ou da testemunha?) e de escopo sintático.
 > - **E) Incorreta:** Ambiguidade entre complemento nominal (o órgão foi fiscalizado) e adjunto adnominal (o órgão realizou a fiscalização).
 
@@ -428,15 +468,15 @@ Assinale a alternativa cuja construção está integralmente de acordo com as re
 ### Questão 8 (`pt-08`) — Emprego da Crase | Dificuldade: Média
 Assinale a opção em que o emprego do acento indicativo de crase está **plenamente correto** em todas as ocorrências.
 
-- **A)** A nova instrução normativa aplica-se à todas as operações realizadas à prazo no comércio eletrônico.
-- **B)** O contribuinte apresentou recurso à Delegacia de Julgamento visando à revisão da multa aplicada àquela importação.
+- **A)** O contribuinte apresentou recurso à Delegacia de Julgamento visando à revisão da multa aplicada àquela importação.
+- **B)** A nova instrução normativa aplica-se à todas as operações realizadas à prazo no comércio eletrônico.
 - **C)** Daqui à duas semanas, os auditores passarão à fiscalizar empresas submetidas à regimes especiais.
 - **D)** O despacho foi entregue à Vossa Senhoria, que determinou o retorno imediato à casa após a diligência.
 - **E)** A empresa permaneceu frente à frente com o fisco, disposta à negociar o parcelamento à vista.
 
-> **Gabarito: B**
-> - **A) Incorreta:** Proibida crase antes de pronome indefinido (*a todas*) e antes de palavra masculina (*a prazo*).
-> - **B) Correta:** (1) *apresentou recurso a + a Delegacia* = **à Delegacia**; (2) *visar* (= objetivar) pede *a* + *a revisão* = **à revisão**; (3) *aplicada a + aquela* = **àquela**. Todas impecáveis!
+> **Gabarito: A**
+> - **A) Correta:** (1) *apresentou recurso a + a Delegacia* = **à Delegacia**; (2) *visar* (= objetivar) pede *a* + *a revisão* = **à revisão**; (3) *aplicada a + aquela* = **àquela**. Todas impecáveis!
+> - **B) Incorreta:** Proibida crase antes de pronome indefinido (*a todas*) e antes de palavra masculina (*a prazo*).
 > - **C) Incorreta:** Proibida antes de numeral de tempo futuro (*daqui a duas semanas*), antes de verbo (*passarão a fiscalizar*) e *a* singular antes de masculino plural (*a regimes*).
 > - **D) Incorreta:** Proibida antes de pronome de tratamento *Vossa Senhoria* e antes de *casa* sem especificador (*a casa*).
 > - **E) Incorreta:** Proibida entre palavras repetidas (*frente a frente*) e antes de verbo (*disposta a negociar*); apenas *à vista* está correta.
@@ -471,10 +511,10 @@ Leia o trecho abaixo:
 Assinale a alternativa que apresenta uma inferência **logicamente autorizada** pelo texto.
 
 - **A)** O autor defende que qualquer aumento de alíquota inevitavelmente reduz a arrecadação pública.
-- **B)** Segundo o autor, a crença de que alíquotas maiores geram aumento automático de receita desconsidera efeitos comportamentais sobre a base de cálculo.
+- **B)** Segundo o autor, a crença de que alíquotas maiores elevam sozinhas a receita desconsidera efeitos sobre a base tributável.
 - **C)** O texto comprova que a informalidade é a única causa da queda de arrecadação em países em desenvolvimento.
 - **D)** Para o autor, reformas de simplificação garantem, com absoluta certeza, o fim da informalidade.
-- **E)** O autor concorda integralmente com a tese apresentada na primeira frase, apenas acrescentando uma ressalva secundária.
+- **E)** O autor concorda integralmente com a tese apresentada na primeira frase, limitando-se a acrescentar-lhe uma ressalva secundária.
 
 > **Gabarito: B**
 > - **A) Incorreta:** Extrapolação + eliminação de modalizador! O texto critica a visão *mecânica* e fala em *"cargas excessivas"*, não em *"qualquer aumento"* nem *"inevitavelmente"*.
@@ -552,15 +592,15 @@ Assinale a alternativa em que há **erro de flexão ou de correlação verbal** 
 - **A)** Quando o auditor vir os registros contábeis originais, elaborará o termo de constatação.
 - **B)** Se a empresa mantivesse a escrituração regular, não sofreria o arbitramento do lucro.
 - **C)** Caso o contribuinte requeira o parcelamento no prazo legal, obterá redução da multa de ofício.
-- **D)** Se o importador intervir tempestivamente no despacho, poderá corrigir a declaração sem perdimento.
-- **E)** Quando o parecer definitivo vier aos autos, a delegacia proferirá a decisão final.
+- **D)** Quando o parecer definitivo vier aos autos, a delegacia proferirá a decisão final.
+- **E)** Se o importador intervir tempestivamente no despacho, poderá corrigir a declaração sem perdimento.
 
-> **Gabarito: D**
+> **Gabarito: E**
 > - **A) Correta:** Futuro do subjuntivo de **ver** é **vir** (*Quando ele vir*), correlacionado ao futuro do presente (*elaborará*).
 > - **B) Correta:** Pretérito imperfeito do subjuntivo de **manter** (*mantivesse*) correlacionado ao futuro do pretérito (*sofreria*).
 > - **C) Correta:** Presente do subjuntivo de **requerer** é **requeira** (não *requera*), correlacionado ao futuro do presente (*obterá*).
-> - **D) Incorreta (GABARITO):** **Intervir** deriva de **vir** e segue exatamente sua conjugação! O futuro do subjuntivo de *vir* é *vier*; logo, o correto é **"Se o importador intervier tempestivamente..."** (jamais *intervir*!).
-> - **E) Correta:** Futuro do subjuntivo de **vir** é **vier**, correlacionado ao futuro do presente (*proferirá*).
+> - **D) Correta:** Futuro do subjuntivo de **vir** é **vier**, correlacionado ao futuro do presente (*proferirá*).
+> - **E) Incorreta (GABARITO):** **Intervir** deriva de **vir** e segue exatamente sua conjugação! O futuro do subjuntivo de *vir* é *vier*; logo, o correto é **"Se o importador intervier tempestivamente..."** (jamais *intervir*!).
 
 ---
 
@@ -572,7 +612,7 @@ A respeito da organização textual e da estratégia discursiva do parágrafo, a
 
 - **A)** Trata-se de um texto puramente narrativo, cuja finalidade principal é relatar cronologicamente um fato policial sem defender ponto de vista.
 - **B)** Trata-se de um texto injuntivo, pois ordena aos auditores o procedimento técnico de cruzamento de dados.
-- **C)** O primeiro período traz uma sequência narrativa usada como argumento de exemplificação para sustentar a tese argumentativa formulada no segundo período.
+- **C)** O primeiro período traz uma sequência narrativa que serve de exemplo para sustentar a tese formulada no segundo período.
 - **D)** O parágrafo é exclusivamente descritivo, limitando-se a caracterizar as empresas de fachada sem estabelecer relação de causa ou conclusão.
 - **E)** O segundo período contradiz o primeiro ao afirmar que a fiscalização física em portos é totalmente dispensável.
 
@@ -588,17 +628,17 @@ A respeito da organização textual e da estratégia discursiva do parágrafo, a
 ### Questão 16 (`pt-16`) — Concordância Nominal e Emprego de Classes de Palavras | Dificuldade: Média
 Assinale a alternativa em que **todas** as concordâncias nominais respeitam a norma culta.
 
-- **A)** Seguem anexo ao processo as certidões negativas e os extratos bancários solicitados.
+- **A)** A auditora estava meio preocupada, mas apresentou provas bastantes para fundamentar a autuação.
 - **B)** Os fiscais ficaram bastantes surpresos com a velocidade da resposta eletrônica.
 - **C)** É proibido a entrada de pessoas não autorizadas na zona primária alfandegada.
-- **D)** A auditora estava meio preocupada, mas apresentou provas bastantes para fundamentar a autuação.
+- **D)** Seguem anexo ao processo as certidões negativas e os extratos bancários solicitados.
 - **E)** Elas mesmo conferiram as declarações e declararam-se quites com a obrigação acessória.
 
-> **Gabarito: D**
-> - **A) Incorreta:** *Anexo* é adjetivo e concorda com o referente plural (*as certidões... e os extratos*): **anexos** (apenas a locução *em anexo* é invariável).
+> **Gabarito: A**
+> - **A) Correta:** **Meio** (= *um pouco*, advérbio modificando adjetivo) fica invariável; **bastantes** (= *suficientes*, adjetivo modificando o substantivo plural *provas*) varia corretamente para o plural!
 > - **B) Incorreta:** Antes do adjetivo *surpresos*, *bastante* é advérbio (= *muito*) e fica **invariável**: **bastante surpresos**.
 > - **C) Incorreta:** Como há determinante feminino (**a** entrada), o predicativo deve concordar: **É proibida a entrada**.
-> - **D) Correta:** **Meio** (= *um pouco*, advérbio modificando adjetivo) fica invariável; **bastantes** (= *suficientes*, adjetivo modificando o substantivo plural *provas*) varia corretamente para o plural!
+> - **D) Incorreta:** *Anexo* é adjetivo e concorda com o referente plural (*as certidões... e os extratos*): **anexos** (apenas a locução *em anexo* é invariável).
 > - **E) Incorreta:** *Mesmo* (= *próprias*, reforçando pronome) varia em gênero e número: **Elas mesmas** (*quites* está correto no plural).
 
 ---
@@ -625,17 +665,17 @@ Assinale a alternativa inteiramente correta quanto à ortografia contextual, ao 
 Assinale a alternativa que apresenta redação clara, concisa, dotada de **paralelismo sintático-semântico** e plena correção gramatical.
 
 - **A)** A Receita Federal tem como metas a simplificação tributária, combater fraudes aduaneiras e que haja transparência fiscal.
-- **B)** O sistema não só reduz o tempo de desembaraço, mas também aumenta a precisão na seleção de cargas suspeitas.
+- **B)** O Brasil e a União Europeia assinaram acordos bilaterais; aquele focará na exportação agrícola, e este, na industrial.
 - **C)** A medida visa criar novos mecanismos inovadores para enfrentar de frente o problema da evasão de divisas.
 - **D)** O auditor analisou e respondeu o requerimento protocolado pelo representante legal da importadora.
-- **E)** O Brasil e a União Europeia assinaram acordos bilaterais; aquele focará na exportação agrícola, e este, na industrial.
+- **E)** O sistema não só reduz o tempo de desembaraço, mas também aumenta a precisão na seleção de cargas suspeitas.
 
-> **Gabarito: B**
+> **Gabarito: E**
 > - **A) Incorreta:** Quebra brutal de paralelismo sintático: mistura substantivo (*a simplificação*), oração reduzida de infinitivo (*combater*) e oração desenvolvida (*que haja*). Correto: *"a simplificação..., o combate... e a transparência..."*.
-> - **B) Correta:** Paralelismo impecável na correlação aditiva (**não só** + VTD + OD, **mas também** + VTD + OD), concisão e rigor gramatical.
+> - **B) Incorreta:** Erro na coesão referencial (**aquele** = o mais distante = *O Brasil*; **este** = o mais próximo = *a União Europeia*, logo deveria ser **esta** no feminino!).
 > - **C) Incorreta:** Pleonasmos viciosos (*criar novos... inovadores*; *enfrentar de frente*) e erro de regência (*visar* = objetivar pede preposição *a* antes de nome; antes de infinitivo a preposição é dispensável, mas os pleonasmos condenam a frase no critério estilístico FGV).
 > - **D) Incorreta:** Erro de regência cruzada (zeúgma regencial inválido): *analisar* é VTD (*analisou o requerimento*), mas *responder* (no sentido de dar resposta a algo) é VTI (*respondeu **ao** requerimento*)! Não podem compartilhar o mesmo complemento sem preposição.
-> - **E) Incorreta:** Erro na coesão referencial (**aquele** = o mais distante = *O Brasil*; **este** = o mais próximo = *a União Europeia*, logo deveria ser **esta** no feminino!).
+> - **E) Correta:** Paralelismo impecável na correlação aditiva (**não só** + VTD + OD, **mas também** + VTD + OD), concisão e rigor gramatical.
 
 ---
 

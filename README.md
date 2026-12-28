@@ -2,13 +2,13 @@
 
 > **Portal Interativo Online (GitHub Pages):** **[https://madmax-dev-br.github.io/curso-auditor-fiscal-rfb-2027/](https://madmax-dev-br.github.io/curso-auditor-fiscal-rfb-2027/)** · **Baralho Anki Direto:** [`flashcards/anki-completo-afrfb-2027.tsv`](https://madmax-dev-br.github.io/curso-auditor-fiscal-rfb-2027/flashcards/anki-completo-afrfb-2027.tsv)
 >
-> **Edital nº 1/2026-RFB** (publicado em 18/12/2026) · **Banca:** Fundação Getulio Vargas (FGV) · **Cargo:** Auditor-Fiscal da Receita Federal do Brasil (30 vagas imediatas + CR) · **Remuneração Inicial:** R$ 22.921,71 (+ Bônus de Eficiência e Produtividade) · **Provas Objetiva e Discursiva:** 21 de março de 2027 (todas as capitais + DF).
+> **Edital nº 1/2026-RFB** (publicado em 18/12/2026) · **Banca:** Fundação Getulio Vargas (FGV) · **Cargo:** Auditor-Fiscal da Receita Federal do Brasil (30 vagas, sem cadastro de reserva) · **Remuneração Inicial:** R$ 22.921,71 (+ Bônus de Eficiência e Produtividade) · **Provas Objetiva e Discursiva:** 21 de março de 2027 (todas as capitais + DF).
 
 ---
 
 ## 1. Visão Geral e Arquitetura do Curso
 
-Este repositório contém um **sistema completo, autossuficiente e 100% offline de preparação intensiva em 60 dias** para o concurso de **Auditor-Fiscal da Receita Federal do Brasil (AFRFB — Edital nº 1/2026-RFB / FGV)**.
+Este repositório contém um **sistema de preparação intensiva em 60 dias, que funciona offline** para o concurso de **Auditor-Fiscal da Receita Federal do Brasil (AFRFB — Edital nº 1/2026-RFB / FGV)**.
 
 O projeto foi desenhado sob três pilares combinados:
 1. **Engenharia Cirúrgica de Edital (Pareto Fiscal):** alocação proporcional de tempo orientada pelo retorno real de pontos sobre a nota final de **280 pontos** (220 na Objetiva + 60 na Discursiva), com foco absoluto nas 7 disciplinas de **Peso 2** (57,14% da nota final), nas **2 Super-Disciplinas com Discursiva** (*Direito Tributário* e *Legislação Aduaneira*, que juntas representam **38,57%** de toda a nota do concurso) e nas **3 grandes novidades do ciclo 2026/2027**:
@@ -24,9 +24,9 @@ O projeto foi desenhado sob três pilares combinados:
 
 | Componente | Turno (21/03/2027) | Duração | Questões | Peso | Pontos Máx. | % da Nota Final | Critério Eliminatório |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Módulo I — Conhecimentos Básicos** | Manhã (08h–12h) | 4h *(junto com Discursiva)* | 60 | 1 | 60 | 21,43% | Mínimo **50% (30 pts)** e **não zerar** nenhuma das 8 disciplinas |
-| **Prova Discursiva** *(Dir. Tributário + Leg. Aduaneira)* | Manhã (08h–12h) | *(no mesmo turno de 4h)* | 2 *(20–30 linhas)* | 30/q | 60 | 21,43% | Mínimo **50% (30 pts)**; corrigidas 4× vagas (+ reserva de gênero) |
-| **Módulo II — Conhecimentos Específicos** | Tarde (15h–19h) | 4h | 80 | 2 | 160 | 57,14% | Mínimo **50% (80 pts / 40q)** e **não zerar** nenhuma das 7 disciplinas |
+| **Módulo I — Conhecimentos Básicos** | Manhã (08h–12h, **portão fecha 7h30**) | 4h *(junto com Discursiva)* | 60 | 1 | 60 | 21,43% | Mínimo **50% (30 pts)** e **não zerar** nenhuma das 8 disciplinas |
+| **Prova Discursiva** *(Dir. Tributário + Leg. Aduaneira)* | Manhã (08h–12h) | *(no mesmo turno de 4h)* | 2 *(20–30 linhas)* | 30/q | 60 | 21,43% | Mínimo **50% (30 pts)**; corrigidas 120 (+ 45 adicionais para mulheres) |
+| **Módulo II — Conhecimentos Específicos** | Tarde (15h–19h, **portão fecha 14h30**) | 4h | 80 | 2 | 160 | 57,14% | Mínimo **50% (80 pts / 40q)** e **não zerar** nenhuma das 7 disciplinas |
 | **TOTAL DA 1ª ETAPA** | **Domingo integral** | **8h de prova** | **140 obj + 2 disc** | — | **280** | **100,00%** | Aprovação cumulativa nos 3 critérios + 2ª Etapa (CFP em SP) |
 
 > **Fato decisivo:** Módulo II (160 pts) + Discursiva (60 pts) somam **220 de 280 pontos (78,57% da nota final)**. Apenas **Direito Tributário (24 obj + 30 disc = 54 pts)** e **Legislação Aduaneira (24 obj + 30 disc = 54 pts)** respondem por **108 pontos (38,57% do concurso inteiro)**.
@@ -95,6 +95,8 @@ curso-auditor-fiscal-rfb-2027/
 └── portal-interativo/                               # Aplicação Web 100% Offline
     ├── index.html                                   # Ponto de entrada — abra direto no navegador
     ├── styles.css                                   # Interface editorial de alta performance (claro/escuro)
+    ├── markdown.js                                  # Renderizador de Markdown e LaTeX offline
+    ├── firebase-sync.js                             # Login e sincronização opcionais (Firebase)
     ├── app.js                                       # Lógica de Dashboard, Cronograma, Leitor, SM-2, Simulador e Discursiva
     ├── course-data.js                               # Bundle offline gerado por build-bundle.mjs
     └── build-bundle.mjs                             # Script Node.js ESM de consolidação e validação
@@ -103,6 +105,8 @@ curso-auditor-fiscal-rfb-2027/
 ---
 
 ## 4. Como Usar o Curso nos Próximos 60 Dias (Passo a Passo)
+
+> **Calendário:** o Dia 60 deve cair na véspera da prova (20/03/2027), então o **Dia 1 é 20/01/2027**. O que fazer antes disso está na seção 0 do [`03-cronograma-60-dias.md`](00-plano-60-dias-e-metodologia/03-cronograma-60-dias.md).
 
 ### Dia 0 (Preparação de 60 minutos antes do Dia 1)
 1. Leia integralmente os 4 documentos da pasta `00-plano-60-dias-e-metodologia/`:
@@ -131,29 +135,41 @@ O Portal Interativo foi construído para funcionar **100% offline, sem instalaç
 ### Opção 1 — Abertura Direta (mais rápida)
 1. Navegue até a pasta `curso-auditor-fiscal-rfb-2027/portal-interativo/`.
 2. Dê duplo clique em **`index.html`** (ou abra via terminal: `open portal-interativo/index.html` no macOS / `start portal-interativo/index.html` no Windows / `xdg-open portal-interativo/index.html` no Linux).
-3. Todo o conteúdo já está embutido em `course-data.js` (`window.COURSE_DATA`), sem restrições de CORS em `file://`.
+3. Todo o conteúdo já está embutido em `course-data.js` (`window.COURSE_DATA`), sem restrições de CORS em `file://`. Só o login não funciona nesse modo.
 
 ### Opção 2 — Servidor Local (opcional)
 ```bash
 cd curso-auditor-fiscal-rfb-2027/portal-interativo
 python3 -m http.server 8080
-# Acesse http://localhost:8080 no navegador
+# Acesse http://localhost:8080 no navegador (use "localhost", não 127.0.0.1, para o login funcionar)
 ```
 
 ### Recursos do Portal Interativo
 - **Dashboard & Timer Pomodoro 50/10:** contagem regressiva até 21/03/2027, progresso global, cobertura ponderada por peso (Peso 1 / Peso 2 / Discursiva) e alertas de revisão espaçada.
-- **Cronograma Interativo (60 Dias):** alternância entre trilhas `4h`, `6h` e `8h+`, checkboxes persistentes em `localStorage` e link direto de cada bloco para a aula Markdown, questões e flashcards da disciplina.
+- **Cronograma Interativo (60 Dias):** alternância entre trilhas `4h`, `6h` e `8h+`, checkboxes persistentes em `localStorage`, data real de cada dia (com Dia 1 ajustável) e link direto de cada bloco para a aula Markdown, questões e flashcards da disciplina.
 - **Biblioteca & Leitor Markdown:** sumário automático (TOC), busca full-text instantânea em todas as aulas, tabelas estilizadas, destaque de blocos SQL/Python e campo de **Anotações Feynman** por aula.
 - **Flashcards SM-2 no Navegador:** revisão espaçada real com atalhos de teclado (`Espaço` para virar; `1` Errei, `2` Difícil, `3` Bom, `4` Fácil) e exportação `.tsv` completa ou por disciplina.
-- **Banco de Questões & Simulador Cronometrado FGV:** Modo Treino Inteligente com **Caderno de Erros** automático + **Modo Simulado FGV** com boletim oficial (cálculo automático Peso 1 + Peso 2, checagem da regra dos 50% por módulo e alerta de disciplina zerada).
-- **Oficina Discursiva:** rascunho integrado com contador de linhas em tempo real na zona segura de **20 a 30 linhas** e revelação sob demanda do **Espelho Oficial FGV (30,00 pts)** e do modelo gabarito.
-- **Backup em JSON:** use os botões *Exportar Backup* e *Importar Backup* no cabeçalho do portal semanalmente para preservar todo o seu histórico de `localStorage`.
+- **Banco de Questões & Simulador Cronometrado FGV:** Modo Treino Inteligente com **Caderno de Erros** automático + **Modo Simulado FGV** com boletim (cálculo automático Peso 1 + Peso 2, checagem da regra dos 50% por módulo e alerta de disciplina zerada). Um simulado em andamento sobrevive ao fechamento da aba.
+- **Oficina Discursiva:** rascunho integrado com contador de linhas em tempo real na zona segura de **20 a 30 linhas** e revelação sob demanda do **espelho simulado (30,00 pts)** e do modelo de resposta. Os espelhos são do curso; a FGV não divulgou tabela de pontos por item.
+- **Modo claro e escuro:** segue o tema do sistema até você escolher um no botão ☀️/🌙.
+- **Login opcional:** entre com Google ou e-mail para sincronizar o progresso entre aparelhos (veja a seção 5.1). Sem login, tudo fica só no navegador.
+- **Backup em JSON:** use *Backup* e *Restaurar* na barra lateral para guardar o seu histórico, principalmente se não usar login.
 
 ### Recompilando o Bundle (caso edite aulas ou adicione flashcards próprios)
 ```bash
 cd curso-auditor-fiscal-rfb-2027
-node portal-interativo/build-bundle.mjs
+node portal-interativo/build-bundle.mjs --strict
 ```
+
+### 5.1. Login e sincronização (Firebase, opcional)
+
+- Projeto Firebase: `curso-afrfb-2027` (Authentication com Google e e-mail/senha; Firestore em `southamerica-east1`).
+- O que vai para a nuvem: o progresso (dias, aulas, questões, flashcards, simulados), as anotações Feynman e os rascunhos de discursiva. O tema fica só no aparelho.
+- Onde fica: `users/{uid}/progresso/portal`. As regras em [`firestore.rules`](firestore.rules) só deixam cada conta ler e gravar o próprio documento.
+- Sem internet, o portal segue salvando no aparelho e junta tudo quando a conexão volta. Se o mesmo item mudou em dois aparelhos, vale o mais recente.
+- Em *Conta* é possível sair, apagar o progresso do aparelho ou excluir a conta e os dados da nuvem.
+- A `apiKey` em `firebase-sync.js` é o identificador público do app web, não uma senha: a proteção vem das regras.
+- Para publicar o portal em outro endereço, inclua o domínio em *Authentication → Settings → Authorized domains*.
 
 ---
 
@@ -173,7 +189,7 @@ O arquivo `flashcards/anki-completo-afrfb-2027.tsv` está pré-configurado com c
    - **Novos cartões/dia:** `25` (Trilha 4h), `35` (Trilha 6h) ou `45` (Trilha 8h+).
    - **Máximo de revisões/dia:** `9999` *(nunca limite revisões acumuladas!)*.
    - **Etapas de aprendizagem:** `10m 1d` (ou habilite **FSRS** com retenção desejada em `0,90` para os 60 dias).
-   - **Estudo filtrado por disciplina:** use o navegador de etiquetas (`tag:direito-tributario`, `tag:legislacao-aduaneira`, `tag:fluencia-em-dados`, `tag:reforma-tributaria`, `tag:discursiva`, `tag:critica`) para sincronizar exatamente com a Fase do seu Cronograma.
+   - **Estudo filtrado por disciplina:** use o navegador de etiquetas (`tag:AFRFB2027::Direito_Tributario`, `tag:AFRFB2027::Legislacao_Aduaneira`, `tag:AFRFB2027::Fluencia_em_Dados`, `tag:lc-214-2025`, `tag:discursiva`, `tag:Prioridade::Critica`) para sincronizar exatamente com a Fase do seu Cronograma.
 6. Sincronize com o **AnkiWeb** para revisar no **AnkiMobile (iOS)** ou **AnkiDroid (Android)** durante qualquer janela ociosa do dia.
 
 ---

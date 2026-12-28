@@ -1,0 +1,27 @@
+rules_version = '2';
+
+// Portal AFRFB 2027: cada conta lê e grava somente o próprio progresso.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/progresso/{docId} {
+      function dono() {
+        return request.auth != null && request.auth.uid == uid;
+      }
+      function valido() {
+        let d = request.resource.data;
+        return docId == 'portal'
+          && d.keys().hasOnly(['estado', 'versao', 'atualizadoEm'])
+          && d.keys().hasAll(['estado', 'versao', 'atualizadoEm'])
+          && d.estado is string && d.estado.size() < 950000
+          && d.versao is int
+          && d.atualizadoEm == request.time;
+      }
+      allow get, delete: if dono();
+      allow create, update: if dono() && valido();
+    }
+    // Qualquer outro caminho fica bloqueado.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

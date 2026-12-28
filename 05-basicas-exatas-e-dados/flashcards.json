@@ -183,7 +183,7 @@
     "prioridade": "Crítica",
     "frente": "Qual é a armadilha clássica entre df.loc[0:2] e df.iloc[0:2] no pandas?",
     "verso": "df.loc[0:2] seleciona por RÓTULO (label) e o limite final 2 é INCLUSIVO (retorna índices 0, 1 e 2 = 3 linhas!). df.iloc[0:2] seleciona por POSIÇÃO inteira e o limite final 2 é EXCLUSIVO (retorna posições 0 e 1 = 2 linhas!).",
-    "dica_fgv": "Memorize: L de Label = iLclusivo (loc inclui o final); I de Integer = padrão Python (iloc exclui o final)!",
+    "dica_fgv": "Memorize: loc usa o RÓTULO e INCLUI o final; iloc usa a posição Inteira e segue o padrão Python (EXCLUI o final)!",
     "tags": ["dados", "python", "pandas", "loc-iloc"]
   },
   {
@@ -293,7 +293,7 @@
     "prioridade": "Crítica",
     "frente": "O que é RAG (Retrieval-Augmented Generation) e por que ele é preferido ao retreinamento para consultas normativas da RFB?",
     "verso": "RAG indexa documentos atualizados como vetores semânticos (embeddings) em banco vetorial, recupera os trechos relevantes à pergunta e os injeta no prompt do LLM. Reduz alucinações, fornece citações verificáveis e mantém a base atualizada sem o alto custo de retreinar os pesos do modelo.",
-    "dica_fgv": "Temperatura baixa (~0) torna o LLM mais determinístico e factual; temperatura alta aumenta criatividade e risco de alucinação. Prompt Injection tenta sequestrar as instruções do modelo.",
+    "dica_fgv": "Temperatura baixa (~0) torna o LLM mais determinístico, mas NÃO garante veracidade; temperatura alta aumenta variedade e risco de alucinação. Prompt Injection tenta sequestrar as instruções do modelo.",
     "tags": ["dados", "ia-generativa", "rag", "embeddings"]
   },
   {
@@ -326,8 +326,74 @@
     "prioridade": "Crítica",
     "frente": "A Receita Federal precisa de consentimento do contribuinte pela LGPD? CPF e renda são 'dados pessoais sensíveis'? E dados anonimizados entram na LGPD?",
     "verso": "1) RFB dispensa consentimento: atua por obrigação legal e execução de políticas públicas (arts. 7º, II/III e 23). 2) CPF e renda NÃO são 'dados pessoais sensíveis' no rol taxativo do art. 5º, II (raça, religião, opinião política, sindicato, saúde/vida sexual, genético/biométrico). 3) Dado anonimizado irreversível NÃO é dado pessoal para a LGPD (art. 12).",
-    "dica_fgv": "Art. 26, § 1º: vedado ao Poder Público transferir dados pessoais a entidades privadas, salvo exceções legais. Art. 48: incidentes com risco relevante devem ser comunicados à ANPD e ao titular!",
+    "dica_fgv": "Art. 26, § 1º: vedado ao Poder Público transferir dados pessoais a entidades privadas, salvo exceções legais. Art. 48: incidentes com risco ou dano relevante devem ser comunicados à ANPD e ao titular (3 dias úteis, Resolução CD/ANPD 15/2024)!",
     "tags": ["dados", "lgpd", "poder-publico"]
+  },
+  {
+    "id": "fc-fd-31",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Segundo a Portaria RFB nº 647/2026, qual é o papel da IA na decisão administrativa e quem responde por ela?",
+    "verso": "A IA APOIA, não decide: não substitui, não condiciona e nem vincula a competência legal do agente público (art. 5º). A decisão final e o ato administrativo cabem EXCLUSIVAMENTE ao agente público responsável, que exerce juízo crítico e independente e responde pela decisão (art. 5º, parágrafo único).",
+    "dica_fgv": "Desconfie de alternativa que torne a recomendação da IA obrigatória por causa de alta acurácia ou de homologação: a Portaria não prevê essa exceção!",
+    "tags": ["dados", "ia", "portaria-rfb-647"]
+  },
+  {
+    "id": "fc-fd-32",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Na governança de IA da RFB (Portaria nº 647/2026), o que decidem a área de negócio, a Cotec e o CTSI?",
+    "verso": "Área de negócio: valor público, viabilidade para o negócio e aceitação dos riscos OPERACIONAIS (art. 7º, I). Cotec: decisões TECNOLÓGICAS, como arquitetura, segurança e integridade dos modelos (art. 7º, II). CTSI: decisões ÉTICAS e ESTRATÉGICAS (art. 7º, III); aprova e prioriza os casos de uso (art. 8º, I).",
+    "dica_fgv": "A Cotec faz a análise técnica prévia; quem aprova é o CTSI. Solução em estágio experimental dispensa a aprovação do CTSI (art. 8º, § 1º), mas não pode ser usada como piloto nem em produção (art. 2º, IX).",
+    "tags": ["dados", "ia", "portaria-rfb-647", "governanca"]
+  },
+  {
+    "id": "fc-fd-33",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Quais soluções de IA podem ser usadas na RFB, e é possível inserir nelas dados pessoais ou sigilosos (Portaria nº 647/2026)?",
+    "verso": "Só soluções DESENVOLVIDAS, CONTRATADAS ou HOMOLOGADAS pela RFB, em ambiente seguro e sob sua governança (art. 15). Inserir dados pessoais ou sigilosos é VEDADO, salvo autorização EXPRESSA (art. 16); a Cotec mantém a relação das soluções autorizadas e as condições de uso (art. 16, § 1º).",
+    "dica_fgv": "Homologada não significa autorizada a receber dado sigiloso! Nos contratos, é vedada solução cujos termos permitam usar os dados para treinar, aperfeiçoar ou calibrar modelos próprios ou de terceiros (art. 24, parágrafo único).",
+    "tags": ["dados", "ia", "portaria-rfb-647", "sigilo"]
+  },
+  {
+    "id": "fc-fd-34",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Alta",
+    "frente": "Na Portaria RFB nº 647/2026, quem é o curador de IA generativa, quais sistemas são vedados e qual a consequência do descumprimento?",
+    "verso": "Curador: servidor da ÁREA DE NEGÓCIO, formalmente designado, que acompanha a solução, zela pela qualidade e acurácia e mitiga riscos (arts. 2º, XVII, 11 e 12). Vedados: sistemas incompatíveis com direitos fundamentais, como manipulação subliminar, pontuação social e vigilância massiva e indiscriminada (art. 6º). Descumprir caracteriza infração funcional, apurada em PAD, sem prejuízo das esferas penal e civil (art. 26).",
+    "dica_fgv": "O usuário também tem deveres: revisar, validar, checar fatos e avaliar vieses (art. 17, II) e comunicar alucinação, viés ou desvio de finalidade (art. 18).",
+    "tags": ["dados", "ia", "portaria-rfb-647", "curador"]
+  },
+  {
+    "id": "fc-fd-35",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Governança e Qualidade de Dados",
+    "prioridade": "Alta",
+    "frente": "Diferencie governança de dados centralizada, compartilhada e federada, e acurácia de validade.",
+    "verso": "Centralizada: uma unidade central define e controla tudo. Compartilhada: decisão e execução divididas entre a unidade central e as áreas de negócio. Federada: núcleo central fixa padrões mínimos e cada domínio decide e executa localmente. Acurácia = corresponde à realidade; validade = respeita formato e regras.",
+    "dica_fgv": "CPF com dígitos verificadores corretos, mas de outra pessoa, é VÁLIDO e INACURADO. Registro repetido fere a UNICIDADE; campo vazio, a COMPLETUDE.",
+    "tags": ["dados", "governanca", "qualidade-de-dados"]
+  },
+  {
+    "id": "fc-fd-36",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Microsoft Fabric",
+    "prioridade": "Alta",
+    "frente": "No Microsoft Fabric, o que é o OneLake e qual a diferença entre atalho (shortcut) e espelhamento (mirroring)?",
+    "verso": "Fabric é plataforma de análise unificada em modelo SaaS. OneLake é o data lake lógico ÚNICO por tenant, usado por todas as cargas de trabalho. Atalho: aponta para dados externos (ADLS, S3, Google Cloud Storage) SEM copiar. Espelhamento: REPLICA continuamente bancos de origem para o OneLake.",
+    "dica_fgv": "Associe a carga à função: Data Factory (ingestão), Data Engineering (Spark), Data Warehouse (SQL), Data Science (ML), Real-Time Intelligence (streaming) e Power BI (relatórios).",
+    "tags": ["dados", "microsoft-fabric", "onelake", "power-bi"]
   },
   {
     "id": "fc-pt-01",
@@ -403,7 +469,7 @@
     "prioridade": "Crítica",
     "frente": "Como distinguir Pronome Apassivador (PA) de Índice de Indeterminação do Sujeito (IIS) e acertar a concordância?",
     "verso": "PA: ocorre com VTD ou VTDI + sujeito paciente (sem preposição) -> admite voz passiva analítica e o VERBO CONCORDA com o sujeito ('Lavraram-se autos'). IIS: ocorre com VTI, VI ou VL (complemento preposicionado) -> verbo SEMPRE na 3ª pessoa do singular ('Trata-se de autos'; 'Obedeceu-se às normas').",
-    "dica_fgv": "Atenção à locução verbal com PA: 'Devem-se apurar as divergências' (= As divergências devem ser apuradas) — o auxiliar vai ao plural!",
+    "dica_fgv": "Locução verbal com PA: 'Devem-se apurar as divergências' (= devem ser apuradas), auxiliar no plural. Parte dos gramáticos também admite 'Deve-se apurar as divergências' (oração de infinitivo como sujeito): compare as alternativas antes de eliminar!",
     "tags": ["portugues", "morfossintaxe", "se", "concordancia"]
   },
   {
@@ -567,7 +633,7 @@
     "topico": "Falsos Cognatos Críticos (Parte 2 — Finanças e Direito)",
     "prioridade": "Crítica",
     "frente": "Traduza corretamente em contexto fiscal/jurídico: liabilities, assets, revenue, compromise, enforce e injury.",
-    "verso": "liabilities = passivos/obrigações (não liberdades); assets = ativos; revenue = receita/arrecadação; compromise (subst.) = acordo com concessões mútuas; enforce = fazer cumprir coercitivamente (a lei); injury = dano/lesão (em comex: material injury = dano à indústria doméstica!).",
+    "verso": "liabilities = passivos/obrigações (não liberdades); assets = ativos; revenue = receita/arrecadação; compromise (subst.) = acordo com concessões mútuas; enforce = fazer cumprir coercitivamente (a lei); injury = dano/lesão (em comex: material injury = dano material, em dumping/subsídios; serious injury = prejuízo grave, em salvaguardas!).",
     "dica_fgv": "Cuidado duplo com 'compromise': como substantivo = acordo mútuo; como verbo ('compromise data') = comprometer/pôr em risco!",
     "tags": ["ingles", "false-friends", "tributario"]
   },

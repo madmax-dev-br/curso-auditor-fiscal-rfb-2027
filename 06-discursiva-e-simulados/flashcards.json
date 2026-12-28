@@ -7,7 +7,7 @@
     "prioridade": "Crítica",
     "frente": "Qual é a pontuação, a extensão obrigatória, o corte mínimo e o peso percentual da Prova Discursiva no Edital nº 1/2026-RFB para AFRFB?",
     "verso": "2 questões (Direito Tributário + Legislação Aduaneira) valendo 30 pontos cada = 60 pontos totais (21,43% dos 280 pontos do certame). Extensão obrigatória: 20 a 30 linhas por questão. Nota mínima eliminatória: 30 pontos (50%).",
-    "dica_fgv": "Calibre sua resposta entre 24 e 27 linhas (meta 9-9-8 linhas para itens a, b, c). Abaixo de 20 linhas há penalização severa; acima de 30 linhas o texto é ignorado pelo corretor.",
+    "dica_fgv": "O edital exige 20 a 30 linhas, sem detalhar a consequência de descumprir: mire de 24 a 28. Nota zero só nos casos do item 9.7.6 (redação fora da forma do 9.7.4, prova em branco ou letra ilegível). Assinatura ou marca identificadora anula a prova (9.7.7).",
     "tags": ["discursiva", "edital-2026", "estrutura-fgv"]
   },
   {
@@ -18,7 +18,7 @@
     "prioridade": "Crítica",
     "frente": "Em que consiste a técnica R-F-A-C para estruturar cada parágrafo de uma questão discursiva da FGV?",
     "verso": "R = Resposta direta no tópico frasal (Sim/Não/Parcialmente); F = Fundamentação legal e jurisprudencial exata; A = Aplicação/subsunção aos fatos concretos do caso; C = Conclusão operacional para a atuação fiscal.",
-    "dica_fgv": "Jamais desperdice linhas com introduções filosóficas ou cópia do enunciado. A FGV pontua estritamente os itens do espelho objetivo.",
+    "dica_fgv": "Jamais desperdice linhas com introduções filosóficas ou cópia do enunciado. O edital reduz a nota de resposta tangencial, parcial, diluída em divagações ou com colagem da prova (item 9.7.5).",
     "tags": ["discursiva", "tecnica-redacao", "esqueleto-fgv"]
   },
   {
@@ -40,7 +40,7 @@
     "prioridade": "Alta",
     "frente": "Quais conectivos de abertura, fundamentação, contraposição e fecho elevam a nota de coesão/fluência na FGV?",
     "verso": "Abertura: 'No tocante ao item a...'; Fundamentação: 'Consoante dispõe o art. X...' / 'À luz da jurisprudência vinculante...'; Contraposição: 'Todavia, não prospera a tese defensiva...'; Conclusão: 'Dessarte, impõe-se à autoridade fiscal...'.",
-    "dica_fgv": "Nunca use bullet points/tópicos soltos na folha definitiva; construa prosa contínua em 3 parágrafos espelhando exatamente os comandos a, b e c.",
+    "dica_fgv": "Prefira prosa a tópicos soltos na folha definitiva, porque o edital avalia fluência e coerência. Construa prosa contínua em 3 parágrafos espelhando exatamente os comandos a, b e c.",
     "tags": ["discursiva", "coesao", "conectivos"]
   },
   {
@@ -83,8 +83,8 @@
     "topico": "Decadência — Art. 150, § 4º vs Art. 173, I, CTN (Súmula 555 STJ)",
     "prioridade": "Crítica",
     "frente": "Em tributo sujeito a lançamento por homologação com pagamento parcial, quando a decadência passa do art. 150, § 4º, para o art. 173, I, do CTN?",
-    "verso": "Quando comprovada a ocorrência de dolo, fraude ou simulação (ressalva final do art. 150, § 4º, do CTN), bem como quando não há qualquer pagamento antecipado nem declaração (Súmula 555 do STJ). O prazo passa a contar de 1º de janeiro do exercício seguinte.",
-    "dica_fgv": "Sempre escreva expressamente na discursiva a DATA de início (01/01 do ano seguinte) e a DATA final (31/12 cinco anos depois) para garantir os pontos de subsunção.",
+    "verso": "Quando há dolo, fraude ou simulação comprovados: ressalva final do art. 150, § 4º (Súmula CARF 72), hoje escrita no art. 150, § 5º, do CTN (LC nº 236/2026). O prazo passa a contar de 1º de janeiro do exercício seguinte (art. 173, I). Sem pagamento antecipado, também vale o art. 173, I (Tema 163/STJ); a Súmula 555/STJ trata da falta de DECLARAÇÃO do débito.",
+    "dica_fgv": "Não fundamente a fraude na Súmula 555/STJ. Escreva a DATA de início (01/01 do ano seguinte) e a DATA final (31/12, cinco anos depois). Com pagamento parcial e sem dolo, conta-se do fato gerador (art. 150, § 6º).",
     "tags": ["discursiva", "decadencia", "sumula-555", "ctn"]
   },
   {
@@ -95,7 +95,7 @@
     "prioridade": "Crítica",
     "frente": "O parcelamento de tributo ou o pagamento em atraso de débito já declarado em DCTF configuram denúncia espontânea (art. 138 CTN)?",
     "verso": "Não em ambos os casos: 1) Parcelamento NÃO equivale a pagamento integral (art. 155-A, § 1º, CTN); 2) Súmula 360/STJ veda denúncia espontânea em tributos declarados e pagos a destempo (a declaração já constitui o crédito — Súmula 436/STJ).",
-    "dica_fgv": "A denúncia espontânea só funciona quando o contribuinte confessa valor NÃO declarado anteriormente e realiza o pagamento integral (tributo + juros) antes de qualquer procedimento fiscal.",
+    "dica_fgv": "A denúncia espontânea só funciona quando o contribuinte confessa valor NÃO declarado anteriormente e realiza o pagamento integral (tributo + juros) antes de qualquer procedimento fiscal. A LC nº 236/2026 deixou expresso no art. 138 que o benefício também exclui a multa de mora.",
     "tags": ["discursiva", "denuncia-espontanea", "sumula-360", "sumula-436"]
   },
   {
@@ -105,7 +105,7 @@
     "topico": "Lançamento para Prevenir Decadência — Art. 63 Lei 9.430/96",
     "prioridade": "Crítica",
     "frente": "A medida liminar em Mandado de Segurança impede o Auditor-Fiscal de lançar o tributo? Incide multa de ofício?",
-    "verso": "Não impede! A liminar suspende apenas a exigibilidade (art. 151, IV, CTN), mas NÃO suspende o prazo decadencial. Se o valor não foi declarado, o Fisco deve lançar de ofício para prevenir a decadência, SEM multa de ofício (art. 63 da Lei nº 9.430/1996).",
+    "verso": "Não impede! A liminar suspende apenas a exigibilidade (art. 151, IV, CTN), mas NÃO suspende o prazo decadencial. Se o valor não foi declarado, o Fisco deve lançar de ofício para prevenir a decadência, SEM multa de ofício (art. 63 da Lei nº 9.430/1996 e art. 142, § 2º, do CTN), desde que a suspensão seja anterior ao início do procedimento de ofício.",
     "dica_fgv": "Se o crédito já estiver constituído por declaração do próprio contribuinte (Súmula 436/STJ), não há risco de decadência — atenção ao que o enunciado diz sobre ter havido ou não declaração!",
     "tags": ["discursiva", "lancamento", "decadencia", "lei-9430"]
   },
@@ -127,8 +127,8 @@
     "topico": "LC 225/2026 — Sanções ao Devedor Contumaz",
     "prioridade": "Crítica",
     "frente": "Quais os principais efeitos administrativos, empresariais e penais da qualificação definitiva como devedor contumaz (LC 225/2026)?",
-    "verso": "1) Restrições cadastrais/fiscais severas (impedimentos/inaptidão no CNPJ, perda de benefícios fiscais, restrição a licitações); 2) Impactos na recuperação judicial (convolação em falência nas hipóteses legais); 3) Endurecimento penal tributário (restrição à extinção da punibilidade pelo mero pagamento/parcelamento tardio).",
-    "dica_fgv": "Sempre destaque que a qualificação NÃO pode ser automática: exige intimação e processo administrativo prévio resguardando boa-fé e ampla defesa.",
+    "verso": "1) Impedimento de fruir benefícios fiscais, licitar, formalizar vínculos com a Administração e propor ou prosseguir em recuperação judicial, com convolação em falência a pedido da Fazenda (art. 13, I); 2) inaptidão da inscrição cadastral (art. 13, II); 3) penal: o pagamento ou parcelamento não extingue nem suspende a punibilidade do agente declarado contumaz em decisão definitiva e inscrito no Cadin (arts. 49 a 54).",
+    "dica_fgv": "A qualificação NÃO é automática: exige notificação prévia e 30 dias para regularizar ou apresentar defesa, em regra com efeito suspensivo (art. 12). Quem fica inerte é declarado revel.",
     "tags": ["discursiva", "lc-225-2026", "sancoes", "penal-tributario"]
   },
   {
@@ -138,7 +138,7 @@
     "topico": "LC 225/2026 — Programas Confia, Sintonia e OEA",
     "prioridade": "Crítica",
     "frente": "Diferencie os programas Confia e Sintonia na LC nº 225/2026 e cite seus principais benefícios.",
-    "verso": "Confia: conformidade cooperativa para grandes contribuintes com governança fiscal; garante blindagem expressa contra qualificação como devedor contumaz enquanto regular. Sintonia: classificação mensal A+ a D; nota A+ dá o Selo Sintonia com prioridade em restituições/ressarcimentos, atendimento prioritário e Bônus de Adimplência na CSLL (art. 41 LC 225/2026): desconto à vista de 1% no 1º ano (teto R$ 250 mil), 2% no 2º ano (teto R$ 500 mil) e 3% a partir do 3º ano (teto R$ 1 milhão) após 12 meses no Confia/Sintonia (vedado ao Simples Nacional).",
+    "verso": "Confia (arts. 19 a 29): conformidade cooperativa, de adesão voluntária; enquanto admitido, o contribuinte não se sujeita à qualificação de devedor contumaz (art. 26, § 5º). Sintonia (arts. 30 a 32): classificação por grau de conformidade; o grau máximo dá o Selo Sintonia e prioridade em restituições e atendimento. Os dois selos dão o bônus de adimplência (art. 41): 1% da CSLL paga à vista após 12 meses de selo, com mais 1 ponto a cada 12 meses, até 3%; tetos de R$ 250 mil, R$ 500 mil e R$ 1 milhão; vedado ao Simples.",
     "dica_fgv": "A FGV adora contrapor no mesmo estudo de caso um devedor contumaz e um contribuinte cooperativo do Confia/Sintonia.",
     "tags": ["discursiva", "lc-225-2026", "confia", "sintonia"]
   },
@@ -160,7 +160,7 @@
     "topico": "Reforma Tributária (LC 214/2025) — Split Payment",
     "prioridade": "Crítica",
     "frente": "O que é o Split Payment (arts. 31–33 da LC 214/2025) e qual a diferença entre os procedimentos padrão e simplificado?",
-    "verso": "Mecanismo de segregação e recolhimento automático de CBS/IBS pelos prestadores de serviços de pagamento no ato da liquidação financeira. Padrão (art. 32): vinculado diretamente à NF-e, descontando valores já extintos. Simplificado (art. 33): aplica percentuais preestabelecidos com ajuste posterior.",
+    "verso": "Mecanismo de segregação e recolhimento automático de CBS/IBS pelos prestadores de serviços de pagamento no ato da liquidação financeira. Padrão (art. 32): vinculado diretamente à NF-e, descontando valores já extintos. Simplificado (art. 33): opcional, aplica percentuais preestabelecidos com ajuste posterior.",
     "dica_fgv": "Conecte o Split Payment ao direito ao crédito: por extinguir o débito instantaneamente na liquidação, assegura crédito imediato e sem risco ao adquirente.",
     "tags": ["discursiva", "split-payment", "lc-214-2025", "cbs"]
   },
@@ -182,7 +182,7 @@
     "topico": "Coisa Julgada Tributária — Temas 881 e 885 do STF",
     "prioridade": "Crítica",
     "frente": "Qual a tese firmada pelo STF nos Temas 881 e 885 sobre a cessação da coisa julgada tributária em relações de trato sucessivo?",
-    "verso": "Decisões do STF em controle concentrado (ADI/ADC) ou repercussão geral (RE) interrompem AUTOMATICAMENTE os efeitos futuros de decisões transitadas em julgado em relações tributárias de trato sucessivo, sem necessidade de ação rescisória, observadas a irretroatividade e as anterioridades anual e nonagesimal.",
+    "verso": "Decisões do STF em controle concentrado (ADI/ADC) ou repercussão geral (RE) interrompem AUTOMATICAMENTE os efeitos futuros de decisões transitadas em julgado em relações tributárias de trato sucessivo, sem necessidade de ação rescisória, observadas a irretroatividade e a anterioridade anual ou nonagesimal, conforme a natureza do tributo.",
     "dica_fgv": "Decisões incidentais anteriores à sistemática de repercussão geral NÃO quebram automaticamente a coisa julgada. Cite expressamente o respeito às anterioridades na retomada da cobrança!",
     "tags": ["discursiva", "stf", "tema-885", "coisa-julgada"]
   },
@@ -270,7 +270,7 @@
     "topico": "Alteração de Critério Jurídico — Art. 146 do CTN",
     "prioridade": "Crítica",
     "frente": "Qual o alcance da vedação do art. 146 do CTN em relação à revisão de lançamento tributário?",
-    "verso": "A modificação introduzida de ofício ou por decisão administrativa/judicial nos critérios jurídicos adotados pela autoridade no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido POSTERIORMENTE à sua introdução (vedada a retroatividade).",
+    "verso": "A modificação introduzida de ofício ou por decisão administrativa, judicial ou arbitral (LC nº 236/2026) nos critérios jurídicos adotados pela autoridade no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido POSTERIORMENTE à sua introdução (vedada a retroatividade).",
     "dica_fgv": "Artigo ponte entre Direito Tributário e Revisão Aduaneira! Erro de FATO (ex.: NCM trocada por descrição incorreta) admite revisão; erro de DIREITO / mudança de critério jurídico sobre os mesmos fatos já apreciados não admite revisão retroativa.",
     "tags": ["discursiva", "art-146-ctn", "criterio-juridico", "lancamento"]
   },
@@ -282,7 +282,7 @@
     "prioridade": "Crítica",
     "frente": "Como o art. 23, inciso V e § 2º, do DL nº 1.455/1976 diferencia a interposição fraudulenta comprovada da presumida?",
     "verso": "Comprovada (inciso V): o Fisco demonstra efetivamente a ocultação do real vendedor, comprador ou responsável mediante fraude ou simulação. Presumida (§ 2º): presunção relativa (juris tantum) configurada quando o importador não comprova a origem, a disponibilidade e a transferência dos recursos empregados.",
-    "dica_fgv": "Ambas tipificam dano ao Erário e ensejam PENA DE PERDIMENTO da mercadoria (art. 23, § 1º), além de inaptidão do CNPJ (art. 81, § 1º, da Lei nº 9.430/1996).",
+    "dica_fgv": "Ambas tipificam dano ao Erário e ensejam PENA DE PERDIMENTO da mercadoria (art. 23, § 1º), além de inaptidão do CNPJ (art. 81, caput, II, da Lei nº 9.430/1996; o § 1º foi revogado pela Lei nº 14.195/2021).",
     "tags": ["discursiva", "aduaneiro", "interposicao-fraudulenta", "perdimento"]
   },
   {
@@ -303,19 +303,19 @@
     "topico": "Importação por Conta e Ordem vs Importação por Encomenda",
     "prioridade": "Crítica",
     "frente": "Qual a diferença jurídica essencial entre importação por conta e ordem de terceiros e importação por encomenda (IN RFB nº 1.861/2018)?",
-    "verso": "Conta e Ordem: a trading presta serviço usando RECURSOS DO ADQUIRENTE; o adquirente é solidário pelo II e equiparado a industrial no IPI. Encomenda: a trading importa com RECURSOS PRÓPRIOS e revende ao encomendante predeterminado (que não antecipa o valor da importação, admitindo-se apenas garantia); o encomendante também é solidário pelo II.",
-    "dica_fgv": "A ausência de vinculação prévia no Siscomex ou o adiantamento financeiro oculto descaracterizam a modalidade declarada e podem configurar interposição fraudulenta!",
+    "verso": "Conta e ordem: a trading promove o despacho de mercadoria adquirida no exterior pelo adquirente, com RECURSOS DELE. Encomenda: a trading importa com RECURSOS PRÓPRIOS e revende ao encomendante predeterminado; valores que ele antecipa são considerados recursos próprios do importador (IN 1.861, art. 3º, § 3º). II após a LC nº 227/2026: na conta e ordem, o adquirente é CONTRIBUINTE e quem registra a DI é solidário; na encomenda, o encomendante é solidário (DL 37/66, arts. 31 e 32).",
+    "dica_fgv": "O adiantamento, sozinho, não descaracteriza a encomenda desde a IN RFB nº 1.937/2020. O que leva ao perdimento é OCULTAR o real adquirente ou encomendante.",
     "tags": ["discursiva", "aduaneiro", "conta-e-ordem", "encomenda"]
   },
   {
     "id": "fc-disc-29",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Valoração Aduaneira — 1º Método e Vinculação (AVA/GATT)",
+    "topico": "Valoração Aduaneira — Rejeição do 1º Método vs Arbitramento",
     "prioridade": "Crítica",
-    "frente": "A vinculação entre comprador e vendedor (ex.: matriz e filial) impede automaticamente o uso do 1º Método do AVA/GATT?",
-    "verso": "Não! Pelo art. 1º, § 2º, 'a', do AVA/GATT (Decreto nº 1.355/1994) e IN RFB nº 2.090/2022, o Valor de Transação será aceito se (1) o exame das circunstâncias da venda mostrar que a vinculação não influenciou o preço OU (2) o preço aproximar-se muito de um dos valores-critério (art. 1º, § 2º, 'b').",
-    "dica_fgv": "Jamais afirme que empresas vinculadas caem automaticamente no 2º Método — esse é o distrator número 1 da FGV em Valoração Aduaneira.",
+    "frente": "Na discursiva, quando o Auditor-Fiscal passa do 1º método aos métodos substitutivos do AVA/GATT e quando arbitra o preço da mercadoria?",
+    "verso": "Métodos substitutivos: quando o 1º método é inaplicável ou quando há motivo para duvidar da veracidade ou exatidão dos documentos e as explicações do importador não bastam (art. 82 do RA). Seguem-se, em ordem, o 2º ao 6º métodos. Arbitramento (art. 86 do RA), com critérios próprios e sequenciais: (I) fraude, sonegação ou conluio, se não for possível apurar o preço efetivamente praticado (art. 88 da MP nº 2.158-35/2001); (II) falta de documentos obrigatórios de instrução, com dúvida sobre o preço (Lei nº 10.833/2003, art. 70).",
+    "dica_fgv": "Arbitramento não é o 6º método. Havendo fraude, mas com o preço real apurado, usa-se o preço real, e não o arbitrado. Em ambos os casos cabe a multa de 100% sobre a diferença (art. 703 do RA).",
     "tags": ["discursiva", "valoracao-aduaneira", "ava-gatt", "vinculacao"]
   },
   {
@@ -347,7 +347,7 @@
     "topico": "Ordem dos 6 Métodos de Valoração Aduaneira (AVA/GATT)",
     "prioridade": "Crítica",
     "frente": "Qual a sequência obrigatória dos 6 métodos de valoração aduaneira e qual a única inversão admitida pelo AVA/GATT?",
-    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Último Recurso (critérios razoáveis). Única inversão permitida (art. 4º): entre o 4º (Dedutivo) e o 5º (Computado), EXCLUSIVAMENTE a pedido do importador.",
+    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Último Recurso (critérios razoáveis). Única inversão permitida (art. 4º): entre o 4º (Dedutivo) e o 5º (Computado), a pedido do importador e, no Brasil, com a concordância da autoridade aduaneira (art. 83, I, do RA).",
     "dica_fgv": "No 6º Método (art. 7º), o AVA proíbe expressamente o uso de valores mínimos aduaneiros, valores arbitrários ou fictícios, preço de mercadoria produzida no país de importação ou o maior de dois valores alternativos.",
     "tags": ["discursiva", "valoracao-aduaneira", "metodos-ava"]
   },
@@ -358,7 +358,7 @@
     "topico": "Drawback Integrado Suspensão vs Isenção",
     "prioridade": "Crítica",
     "frente": "Quais tributos são alcançados pelo Drawback Integrado Suspensão e como ele se diferencia do Drawback Isenção?",
-    "verso": "Drawback Integrado Suspensão (Lei 11.945/2009): suspende II, IPI, PIS/COFINS-Importação e AFRMM na importação, e IPI, PIS e COFINS no mercado interno, mediante compromisso de exportação futura. Drawback Isenção (Lei 12.350/2010): desonera reposição de estoques equivalentes a insumos já utilizados em exportação pretérita.",
+    "verso": "Drawback Integrado Suspensão (Lei 11.945/2009): suspende II, IPI e PIS/COFINS-Importação na importação (e o AFRMM, por base própria: Lei 10.893/2004), e IPI, PIS e COFINS no mercado interno, mediante compromisso de exportação futura. Drawback Isenção (Lei 12.350/2010): desonera reposição de estoques equivalentes a insumos já utilizados em exportação pretérita.",
     "dica_fgv": "Prazo padrão do Drawback Suspensão: 1 ano, prorrogável uma única vez por igual período (total 2 anos; até 5 anos para bens de capital de longo ciclo de fabricação).",
     "tags": ["discursiva", "drawback", "regimes-especiais"]
   },
@@ -369,8 +369,8 @@
     "topico": "Inadimplemento do Drawback — Providências em 30 Dias",
     "prioridade": "Alta",
     "frente": "Quais providências o beneficiário deve adotar em até 30 dias após o vencimento do Ato Concessório em caso de inadimplemento do Drawback Suspensão?",
-    "verso": "Art. 390 do RA: (1) devolução ao exterior (reexportação) da mercadoria não utilizada; (2) destruição sob controle aduaneiro às suas expensas; (3) destinação para consumo interno (nacionalização), pagando os tributos suspensos + juros de mora + multa desde a DI original; ou (4) transferência para outro regime especial admissível.",
-    "dica_fgv": "No inadimplemento parcial (ex.: exportou 70%), as providências e o recolhimento recaem apenas proporcionalmente sobre a parcela inadimplida (30%).",
+    "verso": "Art. 390, I, do RA: (1) devolução ao exterior; (2) destruição sob controle aduaneiro, às expensas do interessado; (3) destinação para consumo, com pagamento dos tributos suspensos e acréscimos legais; ou (4) entrega à Fazenda Nacional, livre de despesas e ônus, se a autoridade concordar em receber.",
+    "dica_fgv": "STJ, 1ª Seção (EREsp 1.578.425 e 1.580.304): juros e multa de mora só a partir do 31º dia após o prazo de exportação. Se exportou 70%, tudo recai só sobre os 30% inadimplidos. Transferir para outro regime é saída da admissão temporária (art. 367), não do art. 390.",
     "tags": ["discursiva", "drawback", "inadimplemento", "art-390-ra"]
   },
   {
@@ -391,7 +391,7 @@
     "topico": "Canal Cinza e Retenção de Mercadorias — IN RFB nº 1.986/2020",
     "prioridade": "Crítica",
     "frente": "Qual o prazo de retenção de mercadorias no canal cinza (IN RFB nº 1.986/2020) e quando cabe liberação mediante garantia?",
-    "verso": "Prazo inicial de 60 dias contados da ciência do Termo de Retenção, prorrogável por igual período (mais 60 dias, total 120 dias) mediante justificativa. Cabe liberação mediante garantia (depósito, fiança bancária ou seguro aduaneiro), SALVO bens proibidos, nocivos, contrafeitos ou indispensáveis à perícia/prova.",
+    "verso": "60 dias contados da ciência do Termo de Retenção, prorrogáveis por mais 60 em situações justificadas (total de 120; art. 11). Cabe liberação mediante garantia: depósito em moeda corrente, fiança bancária ou seguro em favor da União (art. 12). Vedada para importação proibida, licenciamento vedado ou suspenso e mercadoria sem declaração de importação, e após a ciência do termo de apreensão (§§ 7º e 8º).",
     "dica_fgv": "Lembre-se dos 4 canais do despacho de importação: Verde (desembaraço automático), Amarelo (exame documental), Vermelho (exame documental + verificação física) e Cinza (documental + física + procedimento especial de combate a fraudes).",
     "tags": ["discursiva", "canal-cinza", "in-rfb-1986", "despacho-aduaneiro"]
   },
@@ -402,8 +402,8 @@
     "topico": "Revisão Aduaneira — Prazo e Termo Inicial (Art. 54 DL 37/66)",
     "prioridade": "Crítica",
     "frente": "Qual o prazo decadencial e o termo inicial exato da Revisão Aduaneira? Ela permite revisão por simples mudança de critério jurídico?",
-    "verso": "Prazo de 5 (cinco) anos contados da DATA DO REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (art. 54 DL 37/66 e art. 638, § 1º, RA) — e NÃO do desembaraço nem do exercício seguinte! Permite rever erros de fato (NCM, valor, quantidade), mas VEDA cobrança retroativa por mera mudança de critério jurídico (art. 146 CTN).",
-    "dica_fgv": "Pegadinha clássica da RFB: o termo inicial da revisão aduaneira (registro da DI) é específico da legislação aduaneira, diferente do art. 173, I, do CTN.",
+    "verso": "Prazo de 5 (cinco) anos contados da DATA DO REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (art. 54 DL 37/66 e art. 638, § 2º, I, RA) — e NÃO do desembaraço nem do exercício seguinte! Permite rever erros de fato (NCM, valor, quantidade), mas VEDA cobrança retroativa por mera mudança de critério jurídico (art. 146 CTN).",
+    "dica_fgv": "A revisão só se conclui com a ciência do interessado (art. 638, § 3º, do RA). Pegadinha clássica: o termo inicial da revisão aduaneira (registro da DI) é específico da legislação aduaneira, diferente do art. 173, I, do CTN.",
     "tags": ["discursiva", "revisao-aduaneira", "decadencia-aduaneira", "art-638-ra"]
   },
   {
@@ -413,8 +413,8 @@
     "topico": "Programa OEA — Modalidades, Limites e LC 225/2026",
     "prioridade": "Alta",
     "frente": "Quais são as modalidades do Programa Brasileiro de OEA, seus principais benefícios e se ele blinda a empresa contra fiscalização aduaneira?",
-    "verso": "Modalidades (IN RFB nº 2.318/2026, que atualizou a IN RFB nº 2.154/2023): OEA-Segurança (cadeia logística), OEA-Conformidade (níveis Essencial, Qualificado e Referência) e OEA-Integrado (órgãos anuentes). Benefícios: redução drástica de seleção para canais, parametrização imediata, prioridade no despacho, dispensa de garantias e Acordos de Reconhecimento Mútuo (ARM). NÃO gera imunidade contra canal cinza ou revisão aduaneira.",
-    "dica_fgv": "Integre a menção à LC nº 225/2026 (Código de Defesa do Contribuinte), que elevou o OEA junto a Confia e Sintonia como pilar legal da conformidade tributária e aduaneira.",
+    "verso": "Duas modalidades (IN RFB nº 2.318/2026, que revogou a IN RFB nº 2.154/2023): OEA-Segurança e OEA-Conformidade (níveis Essencial, Qualificado e Referência). Benefícios conforme a modalidade: menos seleção para conferência, processamento prioritário, dispensa de garantia em trânsito (OEA-S) e em admissão temporária para utilização econômica (OEA-C Qualificado), pagamento diferido de tributos (OEA-C Referência) e acordos de reconhecimento mútuo. NÃO há imunidade contra canal cinza ou revisão aduaneira.",
+    "dica_fgv": "O OEA-Integrado não é modalidade: é módulo complementar com outros órgãos. Base legal: LC nº 225/2026, arts. 33 a 38, que veda a adesão de devedor contumaz.",
     "tags": ["discursiva", "oea", "lc-225-2026", "facilitacao-comercio"]
   },
   {
@@ -424,8 +424,8 @@
     "topico": "Fato Gerador do Imposto de Importação e Exceções (Art. 72–73 RA)",
     "prioridade": "Crítica",
     "frente": "Qual o elemento material e qual o elemento temporal (regra geral e exceções) do fato gerador do Imposto de Importação?",
-    "verso": "Elemento material: entrada de mercadoria estrangeira no território aduaneiro (art. 19 CTN / art. 72 RA). Elemento temporal (regra geral): data do REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (DI/DUIMP). Exceções principais: lançamento de ofício/mercadoria sem registro = data do fato; remessa postal/expressa = data do registro ou chegada; mercadoria abandonada/perdida em leilão = data do lançamento/arrematação.",
-    "dica_fgv": "Súmula 4 do antigo TFR / jurisprudência STF: o fato gerador do II consuma-se na data do registro da DI para efeito de aplicação da alíquota e da taxa de câmbio vigentes.",
+    "verso": "Material: entrada de mercadoria estrangeira no território aduaneiro (art. 19 do CTN; art. 72 do RA). Temporal, para efeito de cálculo (art. 73 do RA): I) registro da DI, no despacho para consumo; II) dia do lançamento, para remessa postal fora do regime comum, bagagem, extravio e mercadoria sem DI consumida, revendida ou não localizada; III) vencimento do prazo de permanência no recinto, se o despacho da mercadoria abandonada começar antes do perdimento; IV) registro da admissão temporária para utilização econômica.",
+    "dica_fgv": "A alíquota aplicável é a da data do registro da DI, e não a do embarque, da chegada ou do desembaraço.",
     "tags": ["discursiva", "imposto-importacao", "fato-gerador", "aduaneiro"]
   },
   {
@@ -435,7 +435,7 @@
     "topico": "Não Incidência do Imposto de Importação — Extravio, Avaria e Perdimento",
     "prioridade": "Alta",
     "frente": "Em quais hipóteses expressas do art. 1º, § 4º, do DL nº 37/1966 (e art. 71 do RA) NÃO incide o Imposto de Importação sobre mercadoria estrangeira?",
-    "verso": "1) Mercadoria estrangeira destruída sob controle aduaneiro; 2) Mercadoria em trânsito aduaneiro de passagem destruída acidentalmente; 3) Mercadoria que tenha sido objeto de PENA DE PERDIMENTO (exceto quando não localizada ou consumida!); 4) Mercadoria devolvida ao exterior antes do registro da DI (observada a legislação).",
+    "verso": "Art. 71 do RA: 1) destruída sob controle aduaneiro, ANTES de desembaraçada e sem ônus para a Fazenda; 2) em trânsito de passagem, destruída acidentalmente; 3) objeto de PERDIMENTO (exceto se não localizada, consumida ou revendida); 4) devolvida ao exterior antes do registro da DI; 5) chegada por erro inequívoco de expedição e redestinada ou devolvida; 6) idêntica, em reposição de mercadoria defeituosa. As três primeiras estão no DL 37/66, art. 1º, § 4º.",
     "dica_fgv": "Atenção à exceção da exceção: no perdimento efetivo (apreensão física), NÃO incide II; mas se o bem foi consumido ou não localizado (conversão em multa de 100%), o II PERMANECE exigível!",
     "tags": ["discursiva", "imposto-importacao", "nao-incidencia", "perdimento"]
   },
@@ -447,18 +447,18 @@
     "prioridade": "Alta",
     "frente": "Qual a distinção entre Zona Primária e Zona Secundária no território aduaneiro (art. 3º do RA) e o que caracteriza a Zona de Vigilância Aduaneira?",
     "verso": "Zona Primária: área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados; área terrestre nos aeroportos alfandegados; e área terrestre que compreende os pontos de fronteira alfandegados. Zona Secundária: restante do território aduaneiro (inclui águas territoriais e espaço aéreo). Zona de Vigilância: faixa especial dentro da Zona Secundária na orla marítima e fronteiras terrestres com controles reforçados.",
-    "dica_fgv": "A jurisdição dos serviços aduaneiros estende-se a TODO o território aduaneiro (Zona Primária + Secundária), tendo precedência sobre os demais setores da Administração nas áreas portuárias/aeroportuárias (art. 237 CF/88 e art. 15 RA).",
+    "dica_fgv": "A jurisdição dos serviços aduaneiros estende-se a TODO o território aduaneiro (Zona Primária + Secundária), tendo precedência sobre os demais setores da Administração nas áreas portuárias/aeroportuárias (art. 237 CF/88 e art. 17 RA).",
     "tags": ["discursiva", "jurisdicao-aduaneira", "zona-primaria", "zona-secundaria"]
   },
   {
     "id": "fc-disc-42",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Vistoria Aduaneira — Extravio, Falta e Avaria (Arts. 650–663 RA)",
+    "topico": "Extravio de Mercadoria — Responsabilidade (Art. 60 do DL nº 37/1966)",
     "prioridade": "Alta",
-    "frente": "Quem responde pelos tributos em caso de extravio/falta de mercadoria apurado em vistoria aduaneira? Qual o limite temporal para a vistoria?",
-    "verso": "Responsável pelos tributos do bem extraviado (art. 60 DL 37/66 e art. 661 RA): o transportador (se o extravio ocorreu antes da entrega ao depositário) ou o depositário (se ocorreu após a guarda no recinto alfandegado), independentemente de culpa (salvo caso fortuito ou força maior comprovados). Não se realiza vistoria após o desembaraço aduaneiro.",
-    "dica_fgv": "Se a mercadoria sofreu avaria (redução de valor sem perda total), a base de cálculo do II poderá ser reduzida proporcionalmente à depreciação apurada em vistoria aduaneira (art. 71/658 RA).",
+    "frente": "Quem responde pelos tributos da mercadoria importada extraviada, e como o crédito é exigido desde o fim da vistoria aduaneira?",
+    "verso": "O crédito é exigido do responsável por LANÇAMENTO DE OFÍCIO (art. 60, § 1º, do DL nº 37/1966, incluído pela Lei nº 12.350/2010). Responde o TRANSPORTADOR se o extravio for constatado até a conclusão da descarga, e o DEPOSITÁRIO se for constatado depois, em mercadoria sob sua custódia (§ 2º). O lançamento é dispensado se o importador ou o responsável assumir espontaneamente o pagamento (§ 3º).",
+    "dica_fgv": "A vistoria aduaneira saiu do ordenamento com a Lei nº 12.350/2010 e o Decreto nº 8.010/2013: desconfie de alternativa que ainda a exija. Não é extravio a falta por erro inequívoco ou comprovado de expedição (art. 60, II).",
     "tags": ["discursiva", "vistoria-aduaneira", "extravio", "avaria"]
   },
   {
@@ -479,7 +479,7 @@
     "topico": "Entreposto Aduaneiro — Importação e Exportação",
     "prioridade": "Alta",
     "frente": "Qual o prazo máximo de permanência no Entreposto Aduaneiro na importação e o que diferencia a modalidade comum da extraordinária na exportação?",
-    "verso": "Na importação (art. 408 RA): armazenagem em recinto alfandegado com suspensão de tributos pelo prazo de até 1 ano, prorrogável até 2 anos (e excepcionalmente até 3 anos). Na exportação: modalidade COMUM permite armazenagem sem benefício fiscal imediato; modalidade EXTRAORDINÁRIA (exclusiva de trading companies do DL 1.248/72) permite armazenagem com fruição antecipada dos benefícios fiscais à exportação.",
+    "verso": "Importação (art. 408 do RA): até 1 ano, prorrogável até o total de 2 (3, em situações especiais). Exportação COMUM: recinto de uso público, com suspensão dos impostos federais, nos mesmos prazos. Exportação EXTRAORDINÁRIA: só empresa comercial exportadora do DL 1.248/72, em recinto de uso privativo, por 180 dias, com fruição dos benefícios fiscais antes do embarque (arts. 411 e 414).",
     "dica_fgv": "Na importação, o entreposto pode ocorrer sem cobertura cambial (mercadoria permanece de propriedade do exportador estrangeiro até a nacionalização).",
     "tags": ["discursiva", "entreposto-aduaneiro", "regimes-especiais"]
   },
@@ -509,11 +509,11 @@
     "id": "fc-disc-47",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Infrações Aduaneiras — Art. 711 do RA (Classificação NCM e Descrição)",
+    "topico": "Infrações Aduaneiras — Erro de NCM e a Revogação da Multa de 1%",
     "prioridade": "Crítica",
-    "frente": "Qual a multa prevista no art. 84 da MP nº 2.158-35/2001 (art. 711 do RA) para erro de classificação fiscal na NCM ou informação inexata na DI?",
-    "verso": "Multa administrativa de 1% (um por cento) sobre o valor aduaneiro da mercadoria (com valor mínimo de R$ 500,00 e teto de 10% do valor total das mercadorias da DI), aplicável por: (I) classificação incorreta na NCM; (II) quantificação incorreta na unidade estatística; ou (III) omissão/prestação inexata de informação necessária à determinação do procedimento de controle aduaneiro.",
-    "dica_fgv": "Atenção máxima à Súmula CARF nº 161: 'O erro de indicação, na DI, da classificação da mercadoria na NCM, por si só, enseja a aplicação da multa de 1%, prevista no art. 84, I, da MP nº 2.158-35/2001, ainda que o órgão julgador conclua que a classificação indicada no lançamento de ofício seria igualmente incorreta.'",
+    "frente": "A multa de 1% do valor aduaneiro por erro de classificação na NCM ou informação inexata na DI (art. 711 do RA) continua em vigor?",
+    "verso": "Não. A LC nº 227/2026 (art. 181, II e III) revogou o art. 84 da MP nº 2.158-35/2001 e o art. 69 da Lei nº 10.833/2003, bases legais do art. 711 do RA, com efeitos desde a publicação, em janeiro de 2026. O texto do Regulamento ainda descreve a multa (1%, mínimo de R$ 500 e teto de 10% da DI), mas sem lei que a sustente. O erro de NCM ainda gera a diferença de tributos e, se for o caso, multa de ofício.",
+    "dica_fgv": "A Súmula CARF 161 tratava dessa multa e serve hoje a fatos antigos. Em caso pendente de julgamento, lembre a retroatividade benigna (art. 106, II, do CTN). Se a questão pedir a letra do RA, o percentual é 1%.",
     "tags": ["discursiva", "penalidades-aduaneiras", "art-711-ra", "ncm"]
   },
   {
@@ -523,8 +523,8 @@
     "topico": "Subfaturamento — Art. 88 da MP 2.158-35/2001 vs Perdimento",
     "prioridade": "Crítica",
     "frente": "No subfaturamento na importação, quando se aplica a multa de 100% sobre a diferença de preço (art. 88 MP 2.158-35/01) e quando se aplica a pena de perdimento?",
-    "verso": "Art. 88 da MP 2.158-35/01 (art. 703 RA): constatada fraude na fatura comercial (subfaturamento puro), aplica-se multa de 100% sobre a DIFERENÇA entre o preço declarado e o efetivamente praticado (ou arbitrado), sem prejuízo dos tributos + multa de ofício de 75%. Já se houver falsidade material/ideológica de documento (fatura falsa/adulterada) ou interposição fraudulenta, atrai-se o perdimento (art. 105, VI, DL 37/66 e art. 23, V, DL 1.455/76).",
-    "dica_fgv": "Na jurisprudência recente (CARF e TRFs), essa distinção entre subfaturamento puro (multa de 100% sobre a diferença — princípio da especialidade) e falsidade documental/interposição (perdimento) é tema predileto de questões difíceis!",
+    "verso": "Multa de 100% sobre a DIFERENÇA entre o preço declarado e o efetivamente praticado ou arbitrado, mais tributos e multa de ofício, no subfaturamento puro (art. 88, parágrafo único, da MP 2.158-35/01; art. 703 do RA). Perdimento quando há falsificação material ou ideológica de documento (art. 105, VI, DL 37/66), EXCETO a falsidade ideológica exclusivamente quanto ao preço (art. 689, § 3º-A, do RA), ou interposição fraudulenta (art. 23, V, DL 1.455/76).",
+    "dica_fgv": "Se a conduta ensejar as duas sanções, aplica-se só o perdimento (art. 703, § 1º-A, do RA). Cite o Decreto nº 10.550/2020, que deu a redação atual do § 3º-A.",
     "tags": ["discursiva", "subfaturamento", "penalidades-aduaneiras", "perdimento"]
   },
   {
@@ -534,8 +534,8 @@
     "topico": "Abandono de Mercadoria — Prazos e Pena de Perdimento",
     "prioridade": "Alta",
     "frente": "Quais os principais prazos que configuram abandono de mercadoria na importação (art. 23, II, DL 1.455/76 e art. 642 RA), gerando pena de perdimento?",
-    "verso": "1) 90 dias da descarga sem início do despacho de importação (em recinto alfandegado de zona primária); 2) 60 dias de interrupção do despacho por ação ou omissão do importador; 3) 45 dias após esgotar-se o prazo de permanência em recinto de zona secundária (EADI) ou bagagem desacompanhada; 4) 60 dias da notificação em remessa postal.",
-    "dica_fgv": "Antes de aplicada a pena de perdimento por decurso de prazo (abandono), o importador pode iniciar ou retomar o despacho aduaneiro desde que recolha os tributos e despesas cabíveis (art. 18 da Lei nº 9.779/1999 e art. 644 do RA).",
+    "verso": "1) 90 dias da descarga sem início do despacho (zona primária); 2) 60 dias de despacho interrompido por ação ou omissão do importador; 3) 45 dias após esgotado o prazo em entreposto aduaneiro ou em recinto de zona secundária; 4) 45 dias da chegada, para bagagem acompanhada ou desacompanhada; 5) 60 dias da notificação do art. 640 do RA (naufrágio e outros acidentes).",
+    "dica_fgv": "Antes de aplicada a pena de perdimento por decurso de prazo (abandono), o importador pode iniciar ou retomar o despacho aduaneiro desde que recolha os tributos e despesas cabíveis (art. 18 da Lei nº 9.779/1999 e art. 643 do RA).",
     "tags": ["discursiva", "abandono", "perdimento", "prazos-aduaneiros"]
   },
   {

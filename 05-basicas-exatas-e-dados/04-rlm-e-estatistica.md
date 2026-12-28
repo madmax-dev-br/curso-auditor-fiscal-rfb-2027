@@ -153,9 +153,65 @@ Uma **proposição** é toda sentença declarativa fechada à qual se pode atrib
   - **Resíduo:** $e_i = Y_i - \hat{Y}_i$ (observado menos previsto).
   - **Coeficiente de Determinação ($R^2$):** na regressão linear simples, **$R^2 = r^2$**, indicando a proporção da variância de $Y$ explicada linearmente por $X$.
 
+### 3.5 Exponencial, Estimação, Poder do Teste, Regressão Múltipla e Logística
+
+- **Distribuição Exponencial (tempo entre eventos de Poisson):** $f(x)=\lambda e^{-\lambda x}$, $x \ge 0$; $E(X)=\frac{1}{\lambda}$; $Var(X)=\frac{1}{\lambda^2}$; $P(X \le x)=1-e^{-\lambda x}$ e $P(X>x)=e^{-\lambda x}$. É **sem memória**: $P(X>s+t \mid X>s)=P(X>t)$.
+  - *Exemplo:* chegam em média 2 cargas por hora. $P(\text{espera} > 0{,}5\text{ h}) = e^{-2 \times 0{,}5} = e^{-1} \approx 36{,}8\%$; tempo médio entre chegadas $= 1/2$ h.
+- **Estimação pontual:** estimador é a **fórmula** (variável aleatória); estimativa é o **valor** obtido. Boas propriedades: **não viesado** ($E(\hat\theta)=\theta$), **eficiente** (menor variância) e **consistente** (converge ao parâmetro quando $n$ cresce). $EQM = Var(\hat\theta) + \text{viés}^2$.
+- **IC para proporção:** $\hat p \pm z\sqrt{\frac{\hat p(1-\hat p)}{n}}$. **Tamanho da amostra** com margem $e$: $n=\frac{z^2\,p(1-p)}{e^2}$; sem informação prévia, use $p=0{,}5$ (pior caso). *Exemplo:* 95% e margem de 5 p.p.: $n = \frac{1{,}96^2 \times 0{,}25}{0{,}05^2} = 384{,}16 \Rightarrow \mathbf{385}$ (arredonde para cima).
+- **Leitura correta do IC de 95%:** repetindo a amostragem, cerca de 95% dos intervalos assim construídos conteriam o parâmetro. O parâmetro é fixo; não se diz que ele "varia" dentro do intervalo.
+- **p-valor:** probabilidade, **supondo $H_0$ verdadeira**, de obter estatística tão ou mais extrema que a observada. **Não** é a probabilidade de $H_0$ ser verdadeira. Teste bilateral ($H_1: \mu \ne \mu_0$) soma as duas caudas; unilateral ($>$ ou $<$) usa uma.
+- **Poder ($1-\beta$)** aumenta com: $n$ maior, **efeito real maior**, $\sigma$ menor, $\alpha$ maior. *Exemplo:* $H_0:\mu=500$ contra $H_1:\mu>500$, $\sigma=16$, $n=64$ ($EP=2$), $\alpha=5\%$ ($z=1{,}645$). Se a média real é 505, poder $=P\!\left(Z>1{,}645-\frac{5}{2}\right)=P(Z>-0{,}855)\approx 80{,}4\%$.
+- **Regressão linear múltipla:** $\hat Y=\beta_0+\beta_1X_1+\dots+\beta_kX_k$; $\beta_j$ é a variação média de $Y$ por unidade de $X_j$, **mantidas as demais constantes**. O $R^2$ **nunca diminui** ao incluir variável; por isso se usa $R^2_{aj}=1-(1-R^2)\frac{n-1}{n-k-1}$. **Teste F** avalia o modelo em conjunto; **teste t**, cada coeficiente. **Multicolinearidade** (preditoras muito correlacionadas) infla os erros-padrão (diagnóstico: VIF). Categoria com $m$ níveis exige $m-1$ variáveis *dummy*.
+- **Pressupostos do modelo linear:** linearidade, erros independentes, variância constante (**homocedasticidade**) e, para inferência em amostra pequena, erros normais. **Predição:** evite extrapolar para fora da faixa observada de $X$.
+- **Regressão logística (resposta binária):** $\ln\!\left(\frac{p}{1-p}\right)=\beta_0+\beta_1X \iff p=\frac{1}{1+e^{-(\beta_0+\beta_1X)}}$, estimada por **máxima verossimilhança** (não por MQO). $e^{\beta_1}$ é a **razão de chances** (*odds ratio*) por unidade de $X$.
+  - *Exemplo:* logito $=-3+0{,}5X$. Para $X=8$: logito $=1$ e $p=\frac{1}{1+e^{-1}}\approx 73{,}1\%$. Cada unidade de $X$ multiplica as **chances** (não a probabilidade) por $e^{0{,}5}\approx 1{,}65$.
+  - **Predição × classificação:** o modelo **prediz a probabilidade**; a **classe** surge ao comparar com um limiar (ex.: 0,5). Baixar o limiar aumenta (ou mantém) o Recall e gera mais falsos positivos.
+
+### 3.6 Séries Temporais: Tendência, Sazonalidade e Previsão
+
+- **Componentes:** **tendência** (T, direção de longo prazo), **sazonalidade** (S, padrão que se repete em **período fixo** de até um ano, como o pico de dezembro), **ciclo** (C, ondas de duração **variável**, ligadas à economia) e **irregular** (I, ruído).
+- **Modelo aditivo** $Y=T+S+I$: amplitude sazonal constante. **Multiplicativo** $Y=T\times S\times I$: amplitude cresce com o nível da série (o logaritmo o torna aditivo).
+- **Previsão:** **média móvel** (média dos últimos $k$ valores: 120, 132, 126 → 126; $k$ maior suaviza mais e reage mais devagar); **suavização exponencial** $F_{t+1}=\alpha Y_t+(1-\alpha)F_t$ ($\alpha$ próximo de 1 reage mais ao dado recente); **Holt** acrescenta tendência e **Holt-Winters**, tendência e sazonalidade; **ARIMA(p, d, q)** combina autorregressão, diferenciação e médias móveis.
+  - *Exemplo:* $\alpha=0{,}3$, observado 200, previsto 180 → próxima previsão $=0{,}3(200)+0{,}7(180)=186$.
+- **Índice sazonal:** no modelo multiplicativo, índice 1,20 em dezembro = 20% acima da tendência. Valor **dessazonalizado** = observado ÷ índice (600 ÷ 1,20 = 500).
+- **Estacionariedade:** média e variância constantes no tempo; a **diferenciação** ($Y_t-Y_{t-1}$) remove tendência.
+- **Validação:** separe treino e teste **em ordem cronológica** (nunca embaralhe). Erros: **MAE**, **RMSE** (penaliza mais os erros grandes) e **MAPE** (percentual).
+
 ---
 
-## 4. Bateria de 15 Questões Quantitativas Estilo FGV (100% Conferidas!)
+## 4. Raciocínio Matemático Essencial (Itens 1.2 a 1.12 do Edital)
+
+### 4.1 Números, Porcentagem, Juros e Proporcionalidade
+
+- **Fatores de variação:** aumento de $i$ → $\times(1+i)$; desconto → $\times(1-i)$. Variações sucessivas se **multiplicam**: $+20\%$ e depois $-20\%$ = $1{,}2 \times 0{,}8 = 0{,}96$ → **queda de 4%**. Para voltar ao valor após queda de 20%, é preciso subir **25%** ($1/0{,}8$).
+- **Ponto percentual × percentual:** alíquota de 10% para 12% subiu **2 p.p.** ou **20%**.
+- **Juros simples:** $M=C(1+in)$. **Compostos:** $M=C(1+i)^n$. *Exemplo:* R\$ 10.000 a 2% a.m. por 3 meses: simples = 10.600,00; compostos = 10.612,08. Compostos superam os simples só para $n>1$; em $n=1$ são iguais, e para $0<n<1$ os simples são maiores.
+- **Proporção direta:** $y=kx$ (razão constante). **Inversa:** $xy=k$ (produto constante). **Regra de três composta:** 6 auditores analisam 120 processos em 10 dias; 8 auditores, 200 processos: $10 \times \frac{200}{120} \times \frac{6}{8} = 12{,}5$ dias (processos: direta; auditores: inversa).
+- **Divisão proporcional:** 900 em partes diretamente proporcionais a 2, 3 e 4 → $k=100$ → 200, 300, 400. Inversamente a 2 e 3: proporcional a $\frac12$ e $\frac13$, isto é, a 3 e 2.
+- **Inteiros:** MMC para **coincidências periódicas** (plantões a cada 6 e 8 dias coincidem a cada 24); MDC para **dividir em partes iguais máximas**. Dízima: $0{,}333\ldots=\frac13$; $\sqrt2$ e $\pi$ são irracionais.
+
+### 4.2 Conjuntos, Sequências, Calendário e Orientação
+
+- **Inclusão-exclusão:** $n(A\cup B)=n(A)+n(B)-n(A\cap B)$; com três: $n(A)+n(B)+n(C)-n(A\cap B)-n(A\cap C)-n(B\cap C)+n(A\cap B\cap C)$. Preencha o diagrama **do centro para fora**. Conjunto com $n$ elementos tem $2^n$ subconjuntos.
+- **Predicados:** *"x é maior que 5"* é sentença aberta; vira proposição ao atribuir valor a $x$ ou ao quantificar (*"existe x..."*). A ordem importa: *"para todo x existe y"* ≠ *"existe y para todo x"*.
+- **PA:** $a_n=a_1+(n-1)r$; soma $\frac{(a_1+a_n)n}{2}$. **PG:** $a_n=a_1q^{n-1}$; soma $a_1\frac{q^n-1}{q-1}$; infinita com $|q|<1$: $\frac{a_1}{1-q}$. **Sequência cíclica:** use o **resto** da divisão pela extensão do ciclo.
+- **Calendário:** dias da semana repetem a cada 7 (100 dias após segunda: $100=7\times14+2$ → **quarta**). Ano comum avança 1 dia da semana; bissexto, 2, se o intervalo contiver 29 de fevereiro. Bissexto: divisível por 4, exceto os de século não divisíveis por 400.
+- **Orientação:** norte → leste → sul → oeste no sentido horário; giro de 90° à direita segue essa ordem. Desenhe o trajeto e some os deslocamentos por eixo.
+
+### 4.3 Unidades, Geometria, Plano Cartesiano e Matrizes
+
+- **Unidades:** comprimento ×10, área ×100, volume ×1.000 por degrau. $1\text{ m}^3=1.000$ L; $1\text{ dm}^3=1$ L; $1\text{ ha}=10.000\text{ m}^2$; $1\text{ t}=1.000$ kg. **Tempo é sexagesimal:** 2,35 h = 2 h **21 min** (0,35 × 60), não 2 h 35 min.
+- **Ângulos e polígonos:** triângulo soma 180°; ângulo externo = soma dos dois internos não adjacentes; soma interna do polígono $=(n-2)180°$; diagonais $=\frac{n(n-3)}{2}$. Desigualdade triangular: cada lado é menor que a soma dos outros dois.
+- **Pitágoras:** $a^2=b^2+c^2$ (3-4-5; 5-12-13). **Semelhança de razão $k$:** comprimentos e perímetros ×$k$, **áreas ×$k^2$, volumes ×$k^3$**.
+- **Áreas:** triângulo $\frac{bh}{2}$; equilátero $\frac{\ell^2\sqrt3}{4}$; trapézio $\frac{(B+b)h}{2}$; losango $\frac{Dd}{2}$; círculo $\pi r^2$ (perímetro $2\pi r$). **Volumes:** paralelepípedo $abc$; cilindro $\pi r^2h$; cone e pirâmide $\frac13 A_b h$; esfera $\frac43\pi r^3$.
+- **Plano cartesiano:** distância $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$; ponto médio = média das coordenadas; inclinação $m=\frac{y_2-y_1}{x_2-x_1}$. *Exemplo:* de (1, 2) a (4, 6): $d=\sqrt{9+16}=5$. **Distância por ruas em malha ortogonal:** $|x_2-x_1|+|y_2-y_1|=7$.
+- **Matrizes:** o produto $A_{m\times n}B_{n\times p}$ resulta $m\times p$ e em geral $AB\ne BA$; $\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc$; a matriz tem inversa se, e só se, $\det\ne0$.
+- **Leitura de gráficos e tabelas:** confira unidade, escala, base do percentual (100% **de quê?**) e se o eixo começa em zero. Percentuais de grupos de tamanhos diferentes **não se somam nem se tiram em média simples**: pondere.
+
+---
+
+## 5. Bateria de 15 Questões Quantitativas Estilo FGV (100% Conferidas!)
 
 ### Questão 1 (`rlm-01`) — Equivalências da Condicional | Dificuldade: Média
 Considere a afirmação:
@@ -165,18 +221,18 @@ Uma proposição **logicamente equivalente** à afirmação acima é:
 
 - **A)** Se o importador não subfaturar a mercadoria, então a Receita Federal não aplicará a pena de perdimento.
 - **B)** Se a Receita Federal aplicar a pena de perdimento, então o importador subfaturou a mercadoria.
-- **C)** O importador não subfatura a mercadoria ou a Receita Federal aplica a pena de perdimento.
+- **C)** O importador não subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento.
 - **D)** O importador subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento.
-- **E)** O importador não subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento.
+- **E)** O importador não subfatura a mercadoria ou a Receita Federal aplica a pena de perdimento.
 
-> **Gabarito: C**
+> **Gabarito: E**
 > - Seja $P =$ *"o importador subfaturar a mercadoria"* e $Q =$ *"a RFB aplicará a pena de perdimento"*. Temos $P \to Q$.
 > - As duas equivalências clássicas de $P \to Q$ são: (1) Contrapositiva: $\neg Q \to \neg P$; e (2) Disjuntiva (NEyMAr): $\neg P \lor Q$.
 > - **A) Incorreta:** $\neg P \to \neg Q$ (inversa — falácia!).
 > - **B) Incorreta:** $Q \to P$ (recíproca — falácia!).
-> - **C) Correta:** $\neg P \lor Q$ (*"não subfatura **ou** aplica a pena de perdimento"* — verificado por tabela-verdade!).
+> - **C) Incorreta:** $\neg P \land \neg Q$ não é equivalente.
 > - **D) Incorreta:** $P \land \neg Q$ é a **negação** de $P \to Q$, não a equivalência!
-> - **E) Incorreta:** $\neg P \land \neg Q$ não é equivalente.
+> - **E) Correta:** $\neg P \lor Q$ (*"não subfatura **ou** aplica a pena de perdimento"* — verificado por tabela-verdade!).
 
 ---
 
@@ -207,17 +263,17 @@ Considere verdadeiras as premissas:
 Com base exclusivamente nas premissas e nas regras de negação lógica, assinale a alternativa **correta**.
 
 - **A)** A negação da premissa I é *"Nenhum Auditor-Fiscal aprovado domina Direito Tributário"*.
-- **B)** Deduz-se necessariamente que algum Auditor-Fiscal aprovado é economista.
-- **C)** A negação da premissa I é *"Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário"*.
+- **B)** Deduz-se necessariamente das premissas I e II que pelo menos um Auditor-Fiscal aprovado é também economista.
+- **C)** A negação da premissa II é *"Algum candidato que domina Direito Tributário não é economista"*.
 - **D)** Deduz-se necessariamente que todo economista domina Direito Tributário.
-- **E)** A negação da premissa II é *"Algum candidato que domina Direito Tributário não é economista"*.
+- **E)** A negação da premissa I é *"Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário"*.
 
-> **Gabarito: C**
+> **Gabarito: E**
 > - **A) Incorreta:** A negação de *Todo A é B* é *Algum A não é B*, nunca *Nenhum A é B*.
 > - **B) Incorreta:** Pelos diagramas de Venn, o conjunto dos Auditores aprovados ($A$) está dentro de Tributário ($T$), e Economistas ($E$) intersecta $T$ — mas $E$ pode intersectar $T$ totalmente **fora** de $A$! Logo, não se deduz necessariamente.
-> - **C) Correta:** $\neg(\forall x, A(x) \to T(x)) \equiv \exists x, A(x) \land \neg T(x)$ (*"Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário"*).
+> - **C) Incorreta:** A negação de *"Algum X é Y"* é *"Nenhum X é Y"*.
 > - **D) Incorreta:** *"Algum T é E"* não implica *"Todo E é T"*.
-> - **E) Incorreta:** A negação de *"Algum X é Y"* é *"Nenhum X é Y"*.
+> - **E) Correta:** $\neg(\forall x, A(x) \to T(x)) \equiv \exists x, A(x) \land \neg T(x)$ (*"Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário"*).
 
 ---
 
@@ -292,18 +348,18 @@ Escolhida ao acaso uma declaração que **recebeu alerta do algoritmo**, qual é
 
 - **A)** $\frac{9}{10}$ (90,0%)
 - **B)** $\frac{1}{2}$ (50,0%)
-- **C)** $\frac{9}{28}$ (aprox. 32,14%)
-- **D)** $\frac{1}{20}$ (5,0%)
+- **C)** $\frac{1}{20}$ (5,0%)
+- **D)** $\frac{9}{28}$ (aprox. 32,14%)
 - **E)** $\frac{9}{20}$ (45,0%)
 
-> **Gabarito: C**
+> **Gabarito: D**
 > - **Método Rápido da Tabela de 1.000 Declarações (e Bayes — verificado em Python):**
 >   - **50 fraudes reais** (5% de 1.000): $90\% \times 50 = \mathbf{45}$ recebem alerta!
 >   - **950 legítimas** (95% de 1.000): $10\% \times 950 = \mathbf{95}$ recebem falso alerta!
 >   - **Total de alertas:** $45 + 95 = \mathbf{140}$.
 >   - **Teorema de Bayes:**
 >     $$P(F \mid A) = \frac{0{,}05 \times 0{,}90}{0{,}05 \times 0{,}90 + 0{,}95 \times 0{,}10} = \frac{0{,}045}{0{,}045 + 0{,}095} = \frac{45}{140} = \mathbf{\frac{9}{28}} \approx \mathbf{32{,}14\%}$$
-> - **C) Correta.** *(Lição de prova: mesmo com 90% de sensibilidade, quando o evento é raro — 5% —, a maioria dos alertas ainda são falsos positivos!)*
+> - **D) Correta.** *(Lição de prova: mesmo com 90% de sensibilidade, quando o evento é raro — 5% —, a maioria dos alertas ainda são falsos positivos!)*
 
 ---
 
@@ -357,19 +413,19 @@ Em um levantamento de produtividade aduaneira, o **Grupo A** apresentou tempo m�
 
 Com base nesses dados, assinale a alternativa **correta**.
 
-- **A)** O Grupo A é mais homogêneo que o Grupo B, pois seu desvio padrão absoluto (10h) é menor que o de B (30h).
-- **B)** O Grupo B é mais homogêneo que o Grupo A, pois seu Coeficiente de Variação (15%) é menor que o de A (20%); e na distribuição de faturamento com assimetria positiva espera-se $\text{Moda} < \text{Mediana} < \text{Média}$.
+- **A)** O Grupo A é mais homogêneo que o Grupo B, pois seu desvio padrão absoluto (10h) é menor que o de B (30h), o que basta para comparar os grupos.
+- **B)** Na distribuição com assimetria positiva, a Média é obrigatoriamente menor que a Mediana e menor que a Moda.
 - **C)** Ambos os grupos possuem exatamente a mesma dispersão relativa.
-- **D)** Na distribuição com assimetria positiva, a Média é obrigatoriamente menor que a Mediana e menor que a Moda.
+- **D)** O Grupo B é mais homogêneo (CV de 15% contra 20%), e na assimetria positiva espera-se Moda < Mediana < Média.
 - **E)** O Coeficiente de Variação do Grupo B é de 25%, indicando maior dispersão relativa que o Grupo A.
 
-> **Gabarito: B**
+> **Gabarito: D**
 > - **Cálculos verificados em Python:**
 >   - $CV_A = \frac{10}{50} = 0{,}20 = \mathbf{20\%}$.
 >   - $CV_B = \frac{30}{200} = 0{,}15 = \mathbf{15\%}$.
 >   - Como $CV_B < CV_A$, o **Grupo B é mais homogêneo** (menor dispersão relativa), mesmo tendo desvio padrão absoluto maior!
 >   - Em distribuição unimodal com **assimetria positiva (cauda longa à direita)**, os valores extremos altos puxam a média para a direita: $\text{Moda} < \text{Mediana} < \text{Média}$.
-> - **B) Correta.**
+> - **D) Correta.**
 
 ---
 
@@ -432,8 +488,8 @@ Em uma auditoria por amostragem aleatória simples de **$n = 64$ notas fiscais**
 - **A)** IC = `[490,20; 509,80]`; Erro Tipo I é rejeitar a hipótese nula $H_0$ quando ela é verdadeira.
 - **B)** IC = `[490,20; 509,80]`; Erro Tipo I é não rejeitar a hipótese nula $H_0$ quando ela é falsa.
 - **C)** IC = `[421,60; 578,40]`; Erro Tipo I é rejeitar a hipótese nula $H_0$ quando ela é verdadeira.
-- **D)** IC = `[495,00; 505,00]`; Erro Tipo I é o mesmo que o poder do teste ($1 - \beta$).
-- **E)** IC = `[480,40; 519,60]`; Erro Tipo I ocorre apenas quando o p-valor é maior que $\alpha$.
+- **D)** IC = `[495,00; 505,00]`; Erro Tipo I é o mesmo que o poder do teste (1 - β).
+- **E)** IC = `[480,40; 519,60]`; Erro Tipo I ocorre apenas quando o p-valor é maior que α.
 
 > **Gabarito: A**
 > - **Cálculo do IC 95% (verificado em Python):**
@@ -451,24 +507,24 @@ Em um modelo de Regressão Linear Simples ajustado por Mínimos Quadrados Ordin�
 Assinale a alternativa **correta** sobre esse modelo.
 
 - **A)** O modelo explica exatamente 77,46% da variação total da arrecadação $Y$.
-- **B)** Para $X = 3$, o valor previsto pelo modelo é $\hat{Y} = 4{,}0$ e o resíduo dessa observação $(3, 5)$ é $e = +1{,}0$; além disso, 60% da variação de $Y$ é explicada linearmente por $X$.
+- **B)** Se r fosse igual a 0, isso provaria que não existe nenhuma relação funcional (nem linear, nem não linear) entre X e Y.
 - **C)** Cada acréscimo de 1 unidade em $X$ provoca uma redução média de 0,6 unidade em $Y$.
-- **D)** O coeficiente $r \approx 0{,}7746$ comprova matematicamente relação de causa e efeito exclusiva entre $X$ e $Y$.
-- **E)** Se $r$ fosse igual a $0$, isso provaria que não existe nenhuma relação funcional (nem linear, nem não linear) entre $X$ e $Y$.
+- **D)** O coeficiente r ≈ 0,7746 comprova matematicamente uma relação de causa e efeito entre o número de auditores e a arrecadação.
+- **E)** Para X = 3, o valor previsto é 4,0 e o resíduo da observação (3, 5) é +1,0; além disso, o modelo explica 60% da variação de Y.
 
-> **Gabarito: B**
+> **Gabarito: E**
 > - **Verificação exata em Python:**
 >   - $\bar{X} = 3, \bar{Y} = 4$; $S_{XX} = 10$, $S_{XY} = 6$, $S_{YY} = 6$; $\beta_1 = 6/10 = 0{,}6$; $\beta_0 = 4 - 0{,}6(3) = 2{,}2$; $r = 6/\sqrt{60} \approx 0{,}7746$; $R^2 = r^2 = 36/60 = \mathbf{0{,}60}$ (**60%** da variância de $Y$ explicada por $X$!).
 >   - Para $X = 3$: $\hat{Y} = 2{,}2 + 0{,}6(3) = 4{,}0$. Como o observado é $Y = 5$, o resíduo é $e = Y - \hat{Y} = 5 - 4{,}0 = \mathbf{+1{,}0}$.
 > - **A) Incorreta:** Quem mede % da variância explicada é **$R^2 = 60\%$**, não $r$!
-> - **B) Correta!**
+> - **B) Incorreta:** $r = 0$ indica apenas ausência de correlação **linear** (pode existir relação parabólica perfeita $Y = X^2$ com $r = 0$, para $X$ simétrico em torno de zero!).
 > - **C) Incorreta:** $\beta_1 = +0{,}6 > 0$ indica **acréscimo** médio, não redução.
 > - **D) Incorreta:** Correlação não implica causalidade!
-> - **E) Incorreta:** $r = 0$ indica apenas ausência de correlação **linear** (pode existir relação parabólica perfeita $Y = X^2$ com $r = 0$!).
+> - **E) Correta!**
 
 ---
 
-## 5. Checklist de Revisão Rápida — 24h Antes da Prova
+## 6. Checklist de Revisão Rápida — 24h Antes da Prova
 
 - [ ] **Equivalências de $P \to Q$:** Contrapositiva ($\neg Q \to \neg P$) e NEyMAr ($\neg P \lor Q$).
 - [ ] **Negação de $P \to Q$:** MANÉ ($P \land \neg Q$) — **NUNCA** vira condicional!
@@ -479,4 +535,6 @@ Assinale a alternativa **correta** sobre esse modelo.
 - [ ] **Assimetria Positiva (cauda à direita):** $\text{Moda} < \text{Mediana} < \text{Média}$.
 - [ ] **Menor CV = Mais Homogêneo!**
 - [ ] **IC:** Reduzir margem de erro à metade exige multiplicar $n$ por **4** (pois $\sqrt{n}$ está no denominador!).
+- [ ] **Exponencial:** média $1/\lambda$, sem memória, $P(X>x)=e^{-\lambda x}$. **Logística:** prediz probabilidade; $e^{\beta}$ = razão de chances. **Séries:** tendência, sazonalidade (período fixo), ciclo, irregular.
+- [ ] **Porcentagens sucessivas multiplicam** ($+20\%$ e $-20\%$ = $-4\%$); na semelhança, área ×$k^2$ e volume ×$k^3$; 0,35 h = 21 min.
 - [ ] **Testes:** Erro Tipo I ($\alpha$) = rejeitar $H_0$ verdadeira; Erro Tipo II ($\beta$) = não rejeitar $H_0$ falsa; **p-valor $< \alpha \implies$ rejeita $H_0$**; na Regressão Simples, **$R^2 = r^2$**!

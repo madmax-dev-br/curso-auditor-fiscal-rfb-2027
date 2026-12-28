@@ -39,7 +39,7 @@
     "prioridade": "Crítica",
     "frente": "Qual a teoria das espécies tributárias adotada pelo STF e quais são as 3 Súmulas Vinculantes essenciais sobre Taxas?",
     "verso": "STF adota a Teoria Pentapartite (RE 146.733): Impostos, Taxas, Contribuições de Melhoria, Empréstimos Compulsórios e Contribuições Especiais. SVs de Taxas: SV 19 (constitucional taxa de coleta de lixo domiciliar), SV 29 (constitucional usar elemento da BC de imposto desde que sem integral identidade), SV 41 (iluminação pública NÃO pode ser remunerada por taxa — usa-se COSIP).",
-    "dica_fgv": "Limpeza/varrição de vias públicas e combate a incêndio municipal são serviços uti universi -> INCONSTITUCIONAL cobrar taxa!",
+    "dica_fgv": "Limpeza/varrição de vias públicas é serviço uti universi -> INCONSTITUCIONAL cobrar taxa! Incêndio depende do ente: taxa MUNICIPAL é inconstitucional (Tema 16); taxa ESTADUAL pelos serviços dos bombeiros militares é CONSTITUCIONAL (Tema 1282, 2025)!",
     "tags": [
       "especies-tributarias",
       "taxas",
@@ -117,7 +117,7 @@
     "topico": "Exceções à Legalidade Tributária",
     "prioridade": "Crítica",
     "frente": "Quais tributos podem ter suas alíquotas alteradas por ato do Executivo (sem lei) e qual o regime do Imposto Seletivo (IS)?",
-    "verso": "Podem ter alíquotas alteradas sem lei (nos limites legais): II, IE, IPI, IOF (Decreto), CIDE-Combustíveis (Decreto — apenas reduzir e restabelecer) e ICMS-Combustíveis monofásico (Convênio CONFAZ). Também não exigem lei: atualização monetária da BC até a inflação (Súmula 160 STJ), prazo de recolhimento (SV 50) e obrigações acessórias. O Imposto Seletivo (IS) NÃO é exceção: exige LEI ORDINÁRIA!",
+    "verso": "Podem ter alíquotas alteradas sem lei (nos limites legais): II, IE, IPI, IOF (Decreto), CIDE-Combustíveis (Decreto — apenas reduzir e restabelecer) e ICMS-Combustíveis monofásico (Convênio CONFAZ). Também não exigem lei: atualização monetária da BC até a inflação (Súmula 160 STJ), prazo de recolhimento (SV 50) e obrigações acessórias. IPTU: o Executivo pode atualizar a BC conforme critérios fixados em lei municipal (art. 156, § 1º, III, CF — EC 132/2023). O Imposto Seletivo (IS) NÃO é exceção: instituição por LEI COMPLEMENTAR e alíquotas por LEI ORDINÁRIA!",
     "dica_fgv": "Nunca confunda IPI com Imposto Seletivo: o IS NÃO pode ter alíquota alterada por Decreto Presidencial!",
     "tags": [
       "legalidade",
@@ -166,9 +166,9 @@
     "disciplina": "Direito Tributário",
     "topico": "Vedação ao Confisco — Tetos de Multas no STF",
     "prioridade": "Crítica",
-    "frente": "Quais são os tetos de multas tributárias fixados pelo STF sob o princípio da vedação ao confisco (art. 150, IV, CF)?",
-    "verso": "(1) Multa moratória: teto de 20% do tributo devido (Tema 214 / RE 582.461); (2) Multa punitiva qualificada (sonegação, fraude ou conluio): teto de 100% do débito tributário, podendo alcançar 150% exclusivamente em caso de REINCIDÊNCIA (Tema 863 / RE 736.090, julgado em 2024); (3) Multa isolada por obrigação acessória: teto de 20% do tributo ou da operação.",
-    "dica_fgv": "O Tema 863 STF (2024) é quentíssimo: 150% só é constitucional na REINCIDÊNCIA; para primário com fraude, o teto é 100%!",
+    "frente": "Quais são os tetos de multas tributárias fixados pelo STF (art. 150, IV, CF) e pelo art. 113-A do CTN (LC nº 236/2026)?",
+    "verso": "(1) Moratória: 20% do débito, para todos os entes (Temas 214 e 816); (2) Qualificada (sonegação, fraude ou conluio): 100%, ou 150% na REINCIDÊNCIA (Tema 863); (3) Isolada por obrigação acessória (Tema 487, 2026): até 60% do tributo ou crédito vinculado (100% com agravantes) ou, sem tributo, até 20% do valor da operação (30% com agravantes); não alcança multas predominantemente administrativas, como as aduaneiras. CTN, art. 113-A: 75% em geral, 100% com dolo e 150% na reincidência.",
+    "dica_fgv": "150% só na REINCIDÊNCIA; para primário com fraude, o teto é 100%! E não troque os tetos da multa isolada: 60% do TRIBUTO ou 20% da OPERAÇÃO.",
     "tags": [
       "nao-confisco",
       "multas",
@@ -183,8 +183,8 @@
     "topico": "Imunidade Recíproca e Temas 385/437 STF",
     "prioridade": "Crítica",
     "frente": "A imunidade recíproca (art. 150, VI, 'a') alcança empresas públicas/SEM e imóveis públicos arrendados a empresas privadas com fins lucrativos?",
-    "verso": "Alcança autarquias/fundações (§ 2º) e empresas públicas/SEM prestadoras de serviço público obrigatório e exclusivo sem intuito lucrativo (ex.: ECT/Correios, Infraero). PORÉM, pelos Temas 385 e 437 do STF, a imunidade recíproca NÃO se estende a empresa privada com fins lucrativos arrendatária ou concessionária de imóvel público (paga IPTU normalmente!).",
-    "dica_fgv": "Caso clássico FGV: concessionária privada de automóveis ou Petrobras operando em terreno da União no porto -> PAGA IPTU!",
+    "verso": "Alcança autarquias, fundações e, por texto expresso da EC 132/2023, a empresa pública prestadora de serviço postal (§ 2º). Alcança também EP/SEM delegatárias de serviço público essencial que não distribuam lucros a acionistas privados nem ameacem a concorrência, ainda que cobrem tarifa (Tema 1140); NÃO alcança SEM com ações em bolsa voltada ao lucro (Tema 508). Pelos Temas 385 e 437, NÃO se estende a empresa com fins lucrativos arrendatária ou concessionária de imóvel público (paga IPTU!).",
+    "dica_fgv": "Casos clássicos: Petrobras arrendando área da União no Porto de Santos (Tema 385) e concessionária de veículos em área da Infraero (Tema 437) -> PAGAM IPTU!",
     "tags": [
       "imunidade-reciproca",
       "tema-385-stf",
@@ -200,7 +200,7 @@
     "prioridade": "Crítica",
     "frente": "Quais foram as duas grandes ampliações recentes na imunidade religiosa (EC 116/2022 e EC 132/2023)?",
     "verso": "(1) EC 116/2022 (art. 156, § 1º-A, CF): o IPTU não incide sobre templos de qualquer culto, AINDA QUE as entidades abrangidas pela imunidade sejam apenas LOCATÁRIAS do bem imóvel; (2) EC 132/2023 (art. 150, VI, 'b', CF): ampliou a imunidade para 'entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes'.",
-    "dica_fgv": "Imóvel alugado PELA igreja (locatária) -> imune ao IPTU (art. 156, § 1º-A)! Imóvel DA igreja alugado a terceiros -> também imune se a renda for revertida às finalidades essenciais (SV 52 por extensão)!",
+    "dica_fgv": "Imóvel alugado PELA igreja (locatária) -> imune ao IPTU (art. 156, § 1º-A)! Imóvel DA igreja alugado a terceiros -> também imune se a renda for revertida às finalidades essenciais (SV 52 por extensão)! E a imunidade do art. 150, VI vale também para IBS e CBS (art. 149-B, par. único, CF).",
     "tags": [
       "imunidade-religiosa",
       "ec-132-2023",
@@ -376,7 +376,7 @@
     "topico": "Denúncia Espontânea (Art. 138 CTN + Súmula 360 STJ)",
     "prioridade": "Crítica",
     "frente": "Quais os requisitos e efeitos da denúncia espontânea (art. 138 CTN) e quais as 4 situações em que ela NÃO se aplica segundo o STJ?",
-    "verso": "Requisitos: confissão + pagamento INTEGRAL do tributo e juros de mora + ANTES de qualquer procedimento fiscal. Efeito: exclui multa punitiva e multa moratória (NÃO exclui juros!). NÃO se aplica a: (1) tributo por homologação regularmente declarado e pago a destempo (Súmula 360 STJ); (2) parcelamento (art. 155-A, § 1º); (3) compensação (PER/DCOMP); (4) obrigação acessória autônoma (atraso na entrega de declaração).",
+    "verso": "Requisitos: confissão + pagamento INTEGRAL do tributo e juros de mora + ANTES de qualquer procedimento fiscal. Efeito: exclui multa punitiva e multa moratória (esta agora expressa no art. 138, pela LC nº 236/2026), mas NÃO exclui juros! NÃO se aplica a: (1) tributo por homologação regularmente declarado e pago a destempo (Súmula 360 STJ); (2) parcelamento (art. 155-A, § 1º); (3) compensação (PER/DCOMP — Súmula CARF 203); (4) obrigação acessória autônoma (atraso na entrega de declaração).",
     "dica_fgv": "Declarou a menor (ou não declarou), retificou e pagou a diferença integral com juros antes da fiscalização -> CABE denúncia espontânea sobre a diferença!",
     "tags": [
       "denuncia-espontanea",
@@ -407,9 +407,9 @@
     "disciplina": "Direito Tributário",
     "topico": "Suspensão da Exigibilidade (Art. 151 CTN)",
     "prioridade": "Crítica",
-    "frente": "Quais são as 6 hipóteses de suspensão da exigibilidade (art. 151 CTN)? Seguro garantia suspende? Recurso administrativo exige depósito?",
-    "verso": "6 hipóteses (MO-DE-RE-LI-TU-PA): Moratória, Depósito do montante integral, Reclamações/recursos administrativos, Liminar em MS, Tutela antecipada/liminar em outras ações, Parcelamento. Súmula 112 STJ: só depósito integral em DINHEIRO suspende (seguro garantia/fiança bancária NÃO suspendem!). SV 21: inconstitucional exigir depósito/arrolamento prévio para recurso administrativo. Art. 151, par. único: suspensão NÃO dispensa obrigações acessórias!",
-    "dica_fgv": "Suspensão impede execução fiscal e garante CPD-EN, mas NÃO impede o Fisco de realizar o lançamento para prevenir a decadência!",
+    "frente": "Quais são as 10 hipóteses de suspensão da exigibilidade (art. 151 CTN, pós-LC nº 236/2026)? Seguro garantia suspende? Recurso administrativo exige depósito?",
+    "verso": "6 tradicionais (MO-DE-RE-LI-TU-PA): Moratória, Depósito integral em DINHEIRO (Súmula 112 STJ), Recursos/impugnações/manifestação de inconformidade, Liminar em MS, Tutela provisória/liminar em outras ações, Parcelamento. + 4 da LC 236/2026: instituição da arbitragem, transação aceita pela administração, acordo de mediação e ACEITAÇÃO pelo credor de seguro garantia ou fiança em execução fiscal. O mero OFERECIMENTO da garantia NÃO suspende! SV 21 e art. 151, § 2º: vedado exigir depósito para recorrer. A suspensão NÃO dispensa obrigações acessórias (§ 1º).",
+    "dica_fgv": "Seguro garantia: ofereceu = não suspende; credor ACEITOU na execução fiscal = suspende (inciso X). E a suspensão NÃO impede o lançamento para prevenir a decadência!",
     "tags": [
       "suspensao-credito",
       "art-151-ctn",
@@ -425,8 +425,8 @@
     "topico": "Extinção: Compensação, Restituição e Dação em Pagamento",
     "prioridade": "Alta",
     "frente": "Quais os prazos de restituição (arts. 168 e 169 CTN), a regra da compensação judicial (art. 170-A) e o objeto da dação em pagamento (art. 156, XI)?",
-    "verso": "Restituição: 5 anos da extinção/pagamento antecipado (art. 168 + art. 3º LC 118/05); ação anulatória de decisão administrativa que denegar restituição: 2 ANOS (art. 169!). Tributos indiretos (art. 166): exige prova da assunção do encargo ou autorização do terceiro. Compensação (art. 170-A + Súmula 212 STJ): vedada antes do TRÂNSITO EM JULGADO (MS só declara o direito — Súmula 213). Dação em pagamento (art. 156, XI): APENAS bens IMÓVEIS, na forma da lei!",
-    "dica_fgv": "Dupla armadilha clássica: prazo do art. 169 é de 2 ANOS (não 5!) e dação em pagamento só vale para bens IMÓVEIS!",
+    "verso": "Restituição: 5 anos da extinção/pagamento antecipado (art. 168 + art. 3º LC 118/05); ação anulatória de decisão administrativa que denegar restituição: 2 ANOS (art. 169!). Tributos indiretos (art. 166): exige prova da assunção do encargo ou autorização do terceiro. Compensação (art. 170-A): vedada antes do TRÂNSITO EM JULGADO (MS só declara o direito — Súmula 213 STJ). Habilitação do indébito judicial: 5 anos da certificação do trânsito (art. 168, §§ 2º e 3º). Dação em pagamento (art. 156, XI): APENAS bens IMÓVEIS, na forma da lei!",
+    "dica_fgv": "Dupla armadilha clássica: prazo do art. 169 é de 2 ANOS (não 5!) e dação em pagamento só vale para bens IMÓVEIS! A Súmula 212 STJ foi CANCELADA em 2022: fundamente no art. 170-A.",
     "tags": [
       "extincao-credito",
       "compensacao",
@@ -442,7 +442,7 @@
     "topico": "Decadência Tributária — Art. 150 § 4º vs. Art. 173, I e II (Súmulas 436 e 555 STJ)",
     "prioridade": "Crítica",
     "frente": "Quando aplicar art. 150 § 4º, art. 173 I, art. 173 II ou prescrição direta (art. 174) nos tributos por homologação?",
-    "verso": "(1) Pagamento antecipado (mesmo parcial) SEM dolo/fraude/simulação -> Art. 150, § 4º (5 anos do FG); (2) SEM pagamento antecipado OU COM dolo/fraude/simulação -> Art. 173, I (5 anos do 1º dia do exercício seguinte — Súmula 555 STJ); (3) Anulação por vício FORMAL -> Art. 173, II (5 anos da decisão definitiva; vício material NÃO reabre!); (4) Declarou em DCTF e NÃO pagou -> Súmula 436 STJ (crédito constituído, corre direto PRESCRIÇÃO de 5 anos — art. 174!).",
+    "verso": "(1) Pagamento antecipado (mesmo parcial) SEM dolo/fraude/simulação -> Art. 150, §§ 4º e 6º (5 anos do FG); (2) SEM pagamento antecipado (Súmula 555 STJ) OU COM dolo/fraude/simulação (art. 150, § 5º) -> Art. 173, I (5 anos do 1º dia do exercício seguinte); (3) Anulação por vício FORMAL -> Art. 173, II (5 anos da decisão definitiva; vício material NÃO reabre!); (4) Declarou em DCTF e NÃO pagou -> Súmula 436 STJ (crédito constituído, corre direto PRESCRIÇÃO de 5 anos, da entrega ou do vencimento, o que for posterior — Tema 383 STJ).",
     "dica_fgv": "Decore o fluxo: declarou e não pagou = Súmula 436 (prescrição direto!). Pagou parcial sem fraude = 150 § 4º. Pagou parcial COM fraude ou não pagou nada = 173, I!",
     "tags": [
       "decadencia",
@@ -458,9 +458,9 @@
     "disciplina": "Direito Tributário",
     "topico": "Prescrição e Interrupção (Art. 174 CTN e Prescrição Intercorrente)",
     "prioridade": "Alta",
-    "frente": "Quais são as 4 causas de interrupção da prescrição (art. 174, par. único) e como funciona a prescrição intercorrente (art. 40 LEF)?",
-    "verso": "Interrupção (art. 174, par. único): (I) DESPACHO do juiz que ordenar a citação em execução fiscal (pós-LC 118/05); (II) protesto JUDICIAL (protesto extrajudicial de CDA é válido, mas NÃO interrompe!); (III) ato judicial que constitua em mora; (IV) ato inequívoco extrajudicial de reconhecimento do débito (ex.: parcelamento). Prescrição intercorrente (STJ Temas 566–571 / Súmula 314): ciência da não localização do devedor/bens -> 1 ano suspensão automática + 5 anos prescrição intercorrente automática.",
-    "dica_fgv": "Cuidado: desde a LC 118/2005, o que interrompe a prescrição é o DESPACHO que ordena a citação (não a citação pessoal!), e protesto EXTRAJUDICIAL de CDA não interrompe prescrição!",
+    "frente": "Quais são as causas de interrupção da prescrição (art. 174, § 1º, CTN, pós-LC nº 236/2026) e como funciona a prescrição intercorrente (art. 40 LEF)?",
+    "verso": "9 causas: (I) DESPACHO que ordena a citação em execução fiscal; (II) protesto EXTRAJUDICIAL da CDA ou protesto judicial; (III) ato judicial que constitua em mora; (IV) reconhecimento do débito pelo devedor (ex.: pedido de parcelamento, ainda que indeferido — Súmula 653 STJ); (V) mediação; (VI) arbitragem; (VII) sentença que extingue a EF por não localização do devedor ou de bens, antes da intercorrente; (VIII) informação do crédito na falência; (IX) ato inicial da EF extrajudicial. Intercorrente (Temas 566–571 / Súmula 314 STJ): ciência da não localização -> 1 ano de suspensão + 5 anos, automáticos.",
+    "dica_fgv": "Mudou! Desde a LC 208/2024, o protesto EXTRAJUDICIAL da CDA INTERROMPE a prescrição. Material antigo diz o contrário. E continua valendo: interrompe o DESPACHO que ordena a citação, não a citação pessoal!",
     "tags": [
       "prescricao",
       "art-174-ctn",
@@ -525,7 +525,7 @@
     "topico": "Código de Defesa do Contribuinte — Devedor Contumaz (LC nº 225/2026)",
     "prioridade": "Crítica",
     "frente": "Quais são os 3 critérios objetivos CUMULATIVOS para caracterizar o Devedor Contumaz no âmbito federal segundo a LC nº 225/2026?",
-    "verso": "Inadimplência (1) SUBSTANCIAL: créditos irregulares >= R$ 15 milhões E superiores a 100% do patrimônio conhecido (ativo informado na última ECF/ECD); (2) REITERADA: por 4 períodos de apuração consecutivos OU 6 períodos alternados em 12 meses; e (3) INJUSTIFICADA: sem razão legítima/suspensão de exigibilidade. Exige processo administrativo prévio com direito de defesa!",
+    "verso": "Inadimplência (1) SUBSTANCIAL: créditos irregulares >= R$ 15 milhões E superiores a 100% do patrimônio conhecido (ativo informado na ECF/ECD); (2) REITERADA: por 4 períodos de apuração consecutivos OU 6 períodos alternados em 12 meses; e (3) INJUSTIFICADA: sem motivo objetivo, como calamidade reconhecida, resultado negativo no exercício corrente e no anterior ou ausência de fraude à execução (art. 11, § 5º). Exige processo administrativo prévio: 30 dias para regularizar ou apresentar defesa (art. 12).",
     "dica_fgv": "Pegadinha dupla: R$ 15 milhões E > 100% do patrimônio são CUMULATIVOS (não alternativos!), e o enquadramento exige processo administrativo prévio com contraditório!",
     "tags": [
       "lc-225-2026",
@@ -541,7 +541,7 @@
     "topico": "LC nº 225/2026 — Sanções ao Devedor Contumaz e Programas Confia/Sintonia/OEA",
     "prioridade": "Crítica",
     "frente": "Quais as sanções impostas ao devedor contumaz e qual a proteção especial dos contribuintes do programa Confia na LC nº 225/2026?",
-    "verso": "Sanções ao devedor contumaz: perda/vedação de benefícios fiscais, impedimento para transação tributária e para licitar/contratar com o Poder Público, restrições cadastrais (inaptidão) e de prejuízos fiscais, e afastamento dos efeitos penais benéficos (extinção de punibilidade por pagamento/parcelamento). Programas legalizados: Confia (grandes contribuintes — admitido no Confia NÃO pode ser enquadrado como devedor contumaz!), Sintonia (estímulo amplo) e OEA (cadeia aduaneira), com selos SCTA.",
+    "verso": "Art. 13: impedimento de (a) fruir benefícios fiscais e usar prejuízo fiscal/base negativa, (b) participar de licitações, (c) formalizar vínculos com a administração (salvo contratos vigentes de serviço essencial ou infraestrutura crítica) e (d) propor ou prosseguir em recuperação judicial; inaptidão cadastral; rito simplificado do contencioso. Fora do art. 13: vedação de transação (Lei 13.988/2020, art. 5º, III) e perda dos benefícios penais do pagamento/parcelamento (decisão definitiva + Cadin). Confia: enquanto admitido, NÃO pode ser qualificado como contumaz (art. 26, § 5º). Sintonia e OEA completam os programas, todos com selo SCTA.",
     "dica_fgv": "Memória de ouro para a Discursiva: contribuinte regularmente admitido no Confia possui blindagem legal contra enquadramento como devedor contumaz!",
     "tags": [
       "lc-225-2026",
@@ -558,8 +558,8 @@
     "topico": "LC nº 225/2026 — Novo Bônus de Adimplência Fiscal na CSLL (Art. 41)",
     "prioridade": "Crítica",
     "frente": "Como funciona o novo Bônus de Adimplência Fiscal na CSLL (art. 41 da LC nº 225/2026) — percentuais, tetos anuais e vedações?",
-    "verso": "Revogou o art. 38 da Lei 10.637/02 (art. 56). É desconto direto no PAGAMENTO À VISTA do valor devido da CSLL até o vencimento, após mínimo de 12 meses contínuos de selo Confia ou Sintonia: 1º ano = 1% (teto R$ 250 mil); 2º ano = 2% (teto R$ 500 mil); 3º ano em diante = 3% (teto R$ 1 milhão). Vedações: NÃO se aplica ao Simples Nacional; saldo não aproveitado não se transfere nem gera crédito; não entra na BC de outros tributos.",
-    "dica_fgv": "Cuidado: agora o desconto é sobre o VALOR DEVIDO da CSLL no pagamento à vista (não mais sobre a base de cálculo!), e o Simples Nacional está expressamente excluído!",
+    "verso": "Revogou o art. 38 da Lei 10.637/02 (art. 56). É desconto direto no PAGAMENTO À VISTA do valor devido da CSLL até o vencimento, após mínimo de 12 meses de selo Confia ou Sintonia (o selo OEA não dá direito): 1º ano do benefício = 1% (teto R$ 250 mil); 2º ano = 2% (teto R$ 500 mil); 3º ano em diante = 3% (teto R$ 1 milhão). NÃO se aplica ao Simples Nacional; parcela não aproveitada não se estende a períodos posteriores; não é computado na BC de outros tributos.",
+    "dica_fgv": "O desconto é sobre o VALOR DEVIDO da CSLL (não mais sobre a base de cálculo!). Conte anos de BENEFÍCIO, não de selo: 26 meses de selo = 2º ano do benefício = 2%!",
     "tags": [
       "lc-225-2026",
       "bonus-adimplencia",
@@ -608,8 +608,8 @@
     "topico": "IRPF 2026 — Tributação Mínima de Altas Rendas e Dividendos (Lei nº 15.270/2025)",
     "prioridade": "Crítica",
     "frente": "Quais as regras da tributação mínima anual de altas rendas e da tributação de lucros e dividendos na Lei nº 15.270/2025?",
-    "verso": "(1) IRPF Mínimo: atinge PF residente com rendimentos globais > R$ 600 mil/ano (incluindo dividendos/parcela de isentos), com alíquota progressiva até o teto de 10% para bases >= R$ 1,2 milhão; (2) Lucros e Dividendos: IRRF de 10% sobre valores pagos a PF residente no Brasil que excedam R$ 50 mil/mês por fonte pagadora, e IRRF de 10% sobre remessas ao exterior (regra de transição preserva isenção de lucros apurados e formalmente deliberados até 31/12/2025).",
-    "dica_fgv": "Atenção aos 3 números de ouro: > R$ 600 mil/ano (teto 10% em R$ 1,2M), > R$ 50 mil/mês por fonte pagadora (10% IRRF Brasil) e 10% para exterior!",
+    "verso": "(1) IRPF Mínimo: atinge PF residente com rendimentos globais > R$ 600 mil/ano (incluindo dividendos; fora poupança, LCI/LCA/CRI/CRA etc.), com alíquota (%) = rendimentos/60.000 − 10, até o teto de 10% para bases >= R$ 1,2 milhão; (2) Lucros e Dividendos: IRRF de 10% sobre o TOTAL pago no mês pela mesma PJ à mesma PF residente, quando superar R$ 50 mil, e IRRF de 10% sobre remessas ao exterior (regra de transição preserva isenção de lucros apurados até 2025 com distribuição aprovada até 31/12/2025).",
+    "dica_fgv": "Atenção aos 3 números de ouro: > R$ 600 mil/ano (teto 10% em R$ 1,2M), > R$ 50 mil/mês por fonte pagadora (10% IRRF sobre o total, não só sobre o excedente) e 10% para exterior!",
     "tags": [
       "lei-15270-2025",
       "dividendos",
@@ -640,7 +640,7 @@
     "topico": "IRPJ/CSLL — Obrigatoriedade do Lucro Real e Alíquotas",
     "prioridade": "Crítica",
     "frente": "Quem é obrigado ao Lucro Real e quais são as alíquotas do IRPJ (com adicional) e da CSLL?",
-    "verso": "Obrigatório Lucro Real: receita bruta anterior > R$ 78 milhões; instituições financeiras/seguradoras; empresas com lucros/rendimentos/ganhos de capital do EXTERIOR; empresas com benefícios de isenção/redução de imposto; factoring; securitizadoras. IRPJ: 15% + adicional de 10% sobre o que exceder R$ 20 mil/mês (R$ 60 mil/trimestre ou R$ 240 mil/ano). CSLL: 9% (regra geral), 15% (seguradoras/capitalização/coop. crédito) e 20% (bancos).",
+    "verso": "Obrigatório Lucro Real: receita bruta anterior > R$ 78 milhões; instituições financeiras/seguradoras; empresas com lucros/rendimentos/ganhos de capital do EXTERIOR; empresas com benefícios de isenção/redução de imposto; factoring; securitizadoras. IRPJ: 15% + adicional de 10% sobre o que exceder R$ 20 mil/mês (R$ 60 mil/trimestre ou R$ 240 mil/ano). CSLL: 9% (regra geral); 12% (instituições de pagamento, bolsas); 15% (seguradoras, corretoras de valores, coop. de crédito); 17,5% (financeiras e capitalização); 20% (bancos; 25% a partir de 1/4/2027).",
     "dica_fgv": "Empresa com faturamento de R$ 10 milhões que recebeu ganho de capital do exterior É OBRIGADA ao Lucro Real!",
     "tags": [
       "irpj",
@@ -656,7 +656,7 @@
     "topico": "LALUR, Trava de 30% e Perda de Prejuízo Fiscal",
     "prioridade": "Crítica",
     "frente": "O que vai nas Partes A e B do e-LALUR, como funciona a trava de 30% de prejuízos fiscais e qual sua exceção?",
-    "verso": "Parte A: ajustes do período (adições = multas punitivas fiscais, própria CSLL, provisões indedutíveis, MEP negativo; exclusões = MEP positivo, dividendos no Brasil, reversão de provisões adicionadas). Parte B: controle de saldos futuros (prejuízos fiscais). Trava de 30%: compensação limitada a 30% do lucro ajustado (inclusive na extinção/incorporação — STF Tema 117), SEM prazo prescricional. Exceção: ATIVIDADE RURAL (até 100%!). Perde o prejuízo se houver mudança de controle societário E de ramo de atividade cumulativamente!",
+    "verso": "Parte A: ajustes do período (adições = multas punitivas fiscais, própria CSLL, provisões indedutíveis, MEP negativo; exclusões = MEP positivo, dividendos no Brasil, reversão de provisões adicionadas). Parte B: controle de saldos futuros (prejuízos fiscais). Trava de 30%: compensação limitada a 30% do lucro ajustado (constitucional — STF Tema 117; na extinção da PJ, o STJ mantém a trava e o STF julgará o Tema 1.401), SEM prazo prescricional. Exceção: ATIVIDADE RURAL (até 100%!). Perde o prejuízo se houver mudança de controle societário E de ramo de atividade cumulativamente!",
     "dica_fgv": "Provisões DEDUTÍVEIS que NÃO se adicionam no LALUR: férias, 13º salário e provisões técnicas de seguradoras!",
     "tags": [
       "lalur",
@@ -672,7 +672,7 @@
     "topico": "Lucro Presumido vs. Lucro Arbitrado",
     "prioridade": "Alta",
     "frente": "Quais os percentuais principais do Lucro Presumido (IRPJ/CSLL) e como se calcula o Lucro Arbitrado quando conhecida a receita bruta?",
-    "verso": "Presumido IRPJ: 1,6% (combustíveis), 8% (comércio/indústria/transporte carga/serviços hospitalares), 16% (transporte passageiros), 32% (serviços em geral/locação). Presumido CSLL: 12% (geral) e 32% (serviços). Arbitrado com receita bruta conhecida: percentuais do Lucro Presumido ACRESCIDO DE 20% (ex.: 8% -> 9,6%; 32% -> 38,4%; bancos = 45%) + 100% das demais receitas e ganhos de capital!",
+    "verso": "Presumido IRPJ: 1,6% (combustíveis), 8% (comércio/indústria/transporte carga/serviços hospitalares), 16% (transporte passageiros), 32% (serviços em geral/locação). Presumido CSLL: 12% (geral) e 32% (serviços). Percentuais majorados sobre a receita acima de R$ 5 milhões/ano: +10% em 2026 (LC 224/2025) e +20% a partir de 2027 (LC 239/2026). Arbitrado com receita bruta conhecida: percentuais do Lucro Presumido ACRESCIDO DE 20% (ex.: 8% -> 9,6%; 32% -> 38,4%; bancos = 45%) + 100% das demais receitas e ganhos de capital!",
     "dica_fgv": "Não esqueça: ganhos de capital e rendimentos financeiros somam-se INTEGRALMENTE (100%) à base do Presumido e do Arbitrado (sem aplicar o percentual de presunção!).",
     "tags": [
       "lucro-presumido",
@@ -688,7 +688,7 @@
     "topico": "JCP e Subvenções para Investimento (Lei nº 14.789/2023)",
     "prioridade": "Alta",
     "frente": "Quais os limites de dedutibilidade do JCP e como a Lei nº 14.789/2023 mudou a tributação das subvenções para investimento?",
-    "verso": "JCP: TJLP sobre contas restritas do PL (Lei 14.789/23 excluiu reservas de incentivos fiscais etc.); limite de dedução = maior entre 50% do lucro líquido (antes CSLL/JCP) ou 50% de lucros acumulados e reservas de lucros; sofre IRRF de 15%. Subvenções (Lei 14.789/23): receitas passam a integrar a base de IRPJ/CSLL/PIS/COFINS, podendo a PJ habilitada apurar CRÉDITO FISCAL DE 25% sobre receitas vinculadas à implantação ou expansão de empreendimento econômico.",
+    "verso": "JCP: TJLP sobre contas restritas do PL (Lei 14.789/23 excluiu reservas de incentivos fiscais etc.); limite de dedução = maior entre 50% do lucro líquido (após a CSLL e antes do IRPJ e dos JCP) ou 50% de lucros acumulados e reservas de lucros; sofre IRRF de 17,5% (LC 224/2025; eram 15%). Subvenções (Lei 14.789/23): receitas passam a integrar a base de IRPJ/CSLL/PIS/COFINS, podendo a PJ habilitada apurar CRÉDITO FISCAL DE 25% sobre receitas vinculadas à implantação ou expansão de empreendimento econômico.",
     "dica_fgv": "Acabou a antiga exclusão direta da subvenção da base do IRPJ/CSLL: agora é tributação + crédito fiscal de 25% mediante habilitação!",
     "tags": [
       "jcp",
@@ -720,7 +720,7 @@
     "topico": "IPI — Modalidades de Industrialização e Equiparados",
     "prioridade": "Alta",
     "frente": "Quais são as 5 modalidades de industrialização (T-B-M-A-R), o que decidiu o STF no Tema 906 sobre importadores e o que ocorre com o IPI em 2027?",
-    "verso": "5 modalidades (art. 4º RIPI): Transformação, Beneficiamento, Montagem, Acondicionamento/reacondicionamento (exceto embalagem apenas p/ transporte!) e Renovação/recondicionamento. STF Tema 906: constitucional o IPI no desembaraço E na revenda interna pelo importador (equiparado a industrial). Em 2027 (EC 132/23): alíquotas do IPI reduzidas a ZERO, EXCETO para produtos com industrialização incentivada na Zona Franca de Manaus!",
+    "verso": "5 modalidades (art. 4º RIPI): Transformação, Beneficiamento, Montagem, Acondicionamento/reacondicionamento (exceto embalagem apenas p/ transporte!) e Renovação/recondicionamento. STF Tema 906: constitucional o IPI no desembaraço E na revenda interna pelo importador (equiparado a industrial). Em 2027 (EC 132/23 e EC 143/26): alíquotas do IPI reduzidas a ZERO, EXCETO para produtos com industrialização incentivada na Zona Franca de Manaus e bens sujeitos ao Imposto Seletivo, até que as alíquotas do IS produzam efeitos!",
     "dica_fgv": "Lei 9.779/99 art. 11: insumos aplicados em produtos ISENTOS ou ALÍQUOTA ZERO permitem manutenção e compensação de créditos de IPI!",
     "tags": [
       "ipi",
@@ -769,7 +769,7 @@
     "topico": "Simples Nacional (LC nº 123/2006) e Reforma Tributária",
     "prioridade": "Alta",
     "frente": "Quais os limites/sublimites do Simples Nacional, o que é o Fator R e qual a opção do Simples na Reforma Tributária (LC 214/2025)?",
-    "verso": "ME até R$ 360 mil; EPP até R$ 4,8 milhões (+ R$ 4,8M extra exclusivo p/ exportação); sublimite ICMS/ISS no DAS = R$ 3,6 milhões. Anexo IV recolhe CPP (20%) por fora do DAS. Fator R >= 28% (Folha 12m / Receita 12m) migra serviços do Anexo V para o Anexo III. Na LC 214/2025, o Simples é MANTIDO com opção de Regime Híbrido: recolher CBS e IBS por fora do DAS para apropriar e transferir crédito integral aos clientes B2B!",
+    "verso": "ME até R$ 360 mil; EPP até R$ 4,8 milhões (+ R$ 4,8M extra exclusivo p/ exportação); MEI até R$ 110 mil em 2027 e R$ 140 mil a partir de 2028 (LC 238/2026); sublimite ICMS/ISS no DAS = R$ 3,6 milhões. Anexo IV recolhe CPP (20%) por fora do DAS. Fator R >= 28% (Folha 12m / Receita 12m) migra serviços do Anexo V para o Anexo III. Na LC 214/2025, o Simples é MANTIDO com opção de Regime Híbrido: recolher CBS e IBS por fora do DAS para apropriar e transferir crédito integral aos clientes B2B!",
     "dica_fgv": "Tributos FORA do DAS: IOF, II, IE, ITR, FGTS, IR sobre ganho de capital e CPP das empresas do Anexo IV!",
     "tags": [
       "simples-nacional",
@@ -785,8 +785,8 @@
     "topico": "PAF Federal (Decreto nº 70.235/72) — Prazos e Espontaneidade",
     "prioridade": "Alta",
     "frente": "Quais são os prazos essenciais do PAF Federal (Decreto nº 70.235/72) e qual o efeito do início do procedimento fiscal?",
-    "verso": "Contagem em dias CORRIDOS (exclui início, inclui fim): Impugnação à DRJ = 30 dias; Recurso Voluntário ao CARF = 30 dias; Recurso Especial à CSRF (divergência) = 15 dias; Embargos de Declaração = 5 dias; ciência tácita no DTE = 15 dias. Termo de Início de Fiscalização (art. 7º): exclui a espontaneidade pelo prazo de 60 dias (prorrogáveis por ato escrito).",
-    "dica_fgv": "Não caia no CPC! Os prazos do Decreto nº 70.235/72 são em dias CORRIDOS, não úteis!",
+    "verso": "Desde a LC 227/2026: Impugnação à DRJ = 20 dias ÚTEIS; Recurso Voluntário ao CARF = 20 dias ÚTEIS; Recurso Especial à CSRF (divergência) = 15 dias (CBS: 10 dias úteis); Embargos de Declaração = 5 dias; ciência tácita no DTE = 15 dias. Prazos suspensos de 20/12 a 20/01; prazo supletivo de 10 dias úteis. Termo de Início de Fiscalização (art. 7º): exclui a espontaneidade por 90 dias (prorrogáveis por ato escrito).",
+    "dica_fgv": "Material antigo diz \"30 dias corridos\" e \"60 dias\" de espontaneidade: ambos mudaram com a LC nº 227/2026. A regra geral do art. 5º continua sendo dia corrido, salvo disposição contrária!",
     "tags": [
       "paf",
       "decreto-70235",
@@ -817,8 +817,8 @@
     "topico": "Reforma Tributária — Arquitetura do IVA Dual (EC 132/23 + LC 214/25)",
     "prioridade": "Crítica",
     "frente": "Quais tributos antigos serão substituídos pelos 3 novos tributos da Reforma Tributária do Consumo e quem administra cada um?",
-    "verso": "5 tributos antigos (PIS, COFINS, IPI, ICMS e ISS) -> 3 novos: (1) CBS (União/RFB — substitui PIS e COFINS); (2) IBS (Estados/DF/Municípios, gerido pelo CG-IBS — substitui ICMS e ISS); (3) Imposto Seletivo — IS (União/RFB — extrafiscal; IPI é zerado em 2027 exceto ZFM!).",
-    "dica_fgv": "O IPI NÃO é formalmente extinto da CF em 2027: tem alíquotas zeradas, exceto para produtos com industrialização incentivada na Zona Franca de Manaus!",
+    "verso": "5 tributos antigos (PIS, COFINS, IPI, ICMS e ISS) -> 3 novos: (1) CBS (União/RFB — substitui PIS e COFINS); (2) IBS (Estados/DF/Municípios, gerido pelo CG-IBS — substitui ICMS e ISS); (3) Imposto Seletivo — IS (União/RFB — extrafiscal; IPI é zerado em 2027, exceto ZFM e bens do IS enquanto este não for exigível — EC 143/26!).",
+    "dica_fgv": "O IPI NÃO é formalmente extinto da CF em 2027: tem alíquotas zeradas, com as exceções da ZFM e dos bens sujeitos ao IS até as alíquotas deste produzirem efeitos!",
     "tags": [
       "reforma-tributaria",
       "iva-dual",
@@ -852,7 +852,7 @@
     "topico": "Reforma Tributária — Base de Cálculo 'Por Fora' vs. Imposto Seletivo",
     "prioridade": "Crítica",
     "frente": "CBS e IBS integram a base de cálculo um do outro? E o Imposto Seletivo (IS) integra a base da CBS e do IBS?",
-    "verso": "CBS e IBS são estritamente 'POR FORA': NÃO integram sua própria base nem a um do outro (nem a de ICMS/ISS/PIS/COFINS/IPI). PORÉM, o Imposto Seletivo (IS) INTEGRA a base de cálculo da CBS, do IBS, do ICMS e do ISS (art. 153, § 6º, IV, CF)! Já CBS e IBS não integram a base do IS.",
+    "verso": "CBS e IBS são estritamente 'POR FORA': NÃO integram sua própria base nem a um do outro (e IPI, ICMS, ISS, PIS e COFINS ficam fora da base do IBS/CBS na transição). PORÉM, o Imposto Seletivo (IS) INTEGRA a base de cálculo da CBS, do IBS, do ICMS e do ISS (art. 153, § 6º, IV, CF)! Já CBS e IBS não integram a base do IS.",
     "dica_fgv": "Fórmula de cálculo certa na prova: primeiro calcule o IS sobre o preço líquido; depois SOME o IS ao preço líquido para formar a base da CBS e do IBS!",
     "tags": [
       "base-de-calculo",
@@ -884,8 +884,8 @@
     "topico": "Reforma Tributária — Não Cumulatividade Plena e Condição do Crédito",
     "prioridade": "Crítica",
     "frente": "Qual a única grande exceção ao crédito amplo de CBS/IBS e qual a condição essencial para o comprador aproveitar o crédito?",
-    "verso": "Crédito financeiro amplo: tudo vinculado à atividade econômica gera crédito (inclusive ativo imobilizado/bens de capital imediatamente e serviços!), EXCEÇÃO: bens e serviços de USO E CONSUMO PESSOAL (joias, bebidas alcoólicas, tabaco, armas, obras de arte, lazer não vinculados à atividade). Condição de ouro: o crédito fica condicionado à EFETIVA EXTINÇÃO DO DÉBITO na etapa anterior (viabilizada pelo Split Payment!).",
-    "dica_fgv": "Acabou a briga judicial sobre 'conceito de insumo' da era PIS/COFINS! Na CBS/IBS, se não for uso e consumo pessoal e o débito anterior foi extinto -> gera crédito!",
+    "verso": "Crédito financeiro amplo: tudo vinculado à atividade econômica gera crédito (inclusive ativo imobilizado/bens de capital imediatamente e serviços!), EXCEÇÃO: bens e serviços de USO E CONSUMO PESSOAL (joias, bebidas alcoólicas, tabaco, armas, obras de arte, lazer não vinculados à atividade). Condição de ouro: o crédito fica condicionado à EFETIVA EXTINÇÃO DO DÉBITO na etapa anterior (art. 47), requisito dispensado enquanto não implementados o split payment ou o recolhimento pelo adquirente (art. 48). Crédito de IBS só abate IBS; de CBS, só CBS.",
+    "dica_fgv": "Acabou a briga judicial sobre 'conceito de insumo' da era PIS/COFINS! Na CBS/IBS, se não for uso e consumo pessoal e o débito anterior foi extinto (quando exigível essa condição) -> gera crédito!",
     "tags": [
       "nao-cumulatividade",
       "uso-consumo-pessoal",
@@ -899,9 +899,9 @@
     "disciplina": "Legislação Tributária",
     "topico": "Reforma Tributária — Split Payment (Pagamento Dividido)",
     "prioridade": "Crítica",
-    "frente": "O que é o Split Payment na LC nº 214/2025 e quais são suas 3 modalidades operacionais?",
-    "verso": "Mecanismo tecnológico no qual instituições financeiras e arranjos de pagamento (Pix, cartões, boletos, TED) segregam automaticamente a parcela de IBS e CBS no ato da liquidação financeira e a recolhem diretamente aos cofres públicos, creditando o líquido ao fornecedor. Modalidades: (1) Inteligente (consulta créditos em tempo real e retém só o líquido); (2) Simplificado (percentual fixo p/ varejo B2C com ajuste posterior); (3) Manual (quando o meio de pagamento não suporta split, ex.: dinheiro).",
-    "dica_fgv": "O Split Payment é o motor que garante a extinção instantânea do débito e o direito imediato ao crédito do adquirente sem risco de nota fria!",
+    "frente": "O que é o Split Payment na LC nº 214/2025 e quais são seus 2 procedimentos (arts. 32 e 33)?",
+    "verso": "Mecanismo tecnológico no qual instituições financeiras e arranjos de pagamento (Pix, cartões, boletos, TED) segregam automaticamente a parcela de IBS e CBS no ato da liquidação financeira e a recolhem diretamente aos cofres públicos, creditando o líquido ao fornecedor. Procedimentos: (1) Padrão (art. 32): consulta os sistemas e retém só a parcela do débito ainda não extinta; (2) Simplificado (art. 33): opcional, com percentual preestabelecido e ajuste posterior, p/ adquirente não contribuinte do regime regular. Se o meio de pagamento não segrega, cabe recolhimento pelo adquirente (art. 36), que não é split.",
+    "dica_fgv": "O prestador do serviço de pagamento segrega e recolhe, mas NÃO é responsável tributário pelo IBS/CBS da operação (art. 34)! A implantação é gradual (art. 35).",
     "tags": [
       "split-payment",
       "lc-214-2025"
@@ -931,7 +931,7 @@
     "topico": "Reforma Tributária — Percentuais de Devolução do Cashback (Art. 118 LC 214/2025)",
     "prioridade": "Crítica",
     "frente": "Quais são os percentuais exatos de devolução do Cashback previstos no art. 118 da LC nº 214/2025?",
-    "verso": "(1) 100% da CBS e 20% do IBS (desconto direto na fatura/cobrança): botijão de gás GLP até 13 kg, energia elétrica domiciliar, água, esgotamento sanitário, gás canalizado e TELECOMUNICAÇÕES; (2) 20% da CBS e 20% do IBS: demais bens e serviços adquiridos em geral (exceto bens do IS).",
+    "verso": "(1) 100% da CBS e 20% do IBS (desconto na própria cobrança, salvo o GLP): botijão de gás GLP até 13 kg, energia elétrica domiciliar, água, esgotamento sanitário, gás canalizado e TELECOMUNICAÇÕES; (2) 20% da CBS e 20% do IBS: demais bens e serviços adquiridos em geral (exceto bens do IS).",
     "dica_fgv": "Não esqueça TELECOMUNICAÇÕES dentro da lista dos 100% da CBS + 20% do IBS (art. 118)!",
     "tags": [
       "cashback",
@@ -947,8 +947,8 @@
     "topico": "Reforma Tributária — Cesta Básica Nacional de Alimentos",
     "prioridade": "Alta",
     "frente": "Qual a alíquota da Cesta Básica Nacional de Alimentos (art. 125 / Anexo I da LC 214/2025) e qual sua diferença conceitual para o Cashback?",
-    "verso": "Cesta Básica Nacional (arroz, feijão, carnes, leite, café, açúcar, frutas/hortaliças, farinhas, pães etc.) possui ALÍQUOTA ZERO (redução de 100%) de CBS e IBS diretamente na gôndola para TODOS os consumidores (independentemente da renda). Já o Cashback é focalizado apenas em famílias do CadÚnico (<= 1/2 SM per capita), devolvendo tributo pago em utilidades públicas e demais consumos.",
-    "dica_fgv": "Carnes (bovina, suína, aves e peixes) foram incluídas na Cesta Básica Nacional com alíquota zero na LC nº 214/2025!",
+    "verso": "Cesta Básica Nacional (arroz, feijão, carnes, leite, café, açúcar, farinhas, pão francês, óleo de babaçu etc.) possui ALÍQUOTA ZERO (redução de 100%) de CBS e IBS diretamente na gôndola para TODOS os consumidores (independentemente da renda). Hortícolas, frutas e ovos também são zero, mas pelo art. 148/Anexo XV. Já o Cashback é focalizado apenas em famílias do CadÚnico (<= 1/2 SM per capita), devolvendo tributo pago em utilidades públicas e demais consumos.",
+    "dica_fgv": "Carnes (bovina, suína, aves e peixes) foram incluídas na Cesta Básica Nacional com alíquota zero, EXCETO foie gras, salmão, atum, bacalhau e similares! Azeite e óleo de soja não estão no Anexo I.",
     "tags": [
       "cesta-basica",
       "aliquota-zero",
@@ -963,7 +963,7 @@
     "topico": "Reforma Tributária — Alíquotas Reduzidas (60%, 30%, 40%, 50%, 70%)",
     "prioridade": "Crítica",
     "frente": "Quais setores recebem reduções de alíquota de 60%, 30%, 40%, 50% e 70% na LC nº 214/2025?",
-    "verso": "Redução de 60%: saúde, educação, medicamentos, dispositivos médicos, higiene menstrual, transporte coletivo, agropecuária/insumos, cultura/jornalismo nacionais. Redução de 30%: profissões intelectuais regulamentadas por conselho (advogados, contadores, engenheiros, arquitetos, economistas). Redução de 40%: bares, restaurantes, hotelaria, parques temáticos, aviação regional. Redução de 50%: operações imobiliárias em geral (venda/incorporação). Redução de 70%: locação, cessão onerosa e arrendamento de imóveis!",
+    "verso": "Redução de 60%: saúde, educação, medicamentos, dispositivos médicos, agropecuária/insumos, cultura/jornalismo nacionais. Redução de 30%: profissões intelectuais regulamentadas por conselho (advogados, contadores, engenheiros, arquitetos, economistas). Redução de 40%: bares, restaurantes, hotelaria, parques temáticos, aviação regional e transporte coletivo intermunicipal/interestadual. Redução de 50%: operações imobiliárias em geral (venda/incorporação). Redução de 70%: locação, cessão onerosa e arrendamento de imóveis! ZERO: saúde menstrual (art. 147). ISENTO: transporte rodoviário/metroviário urbano, semiurbano e metropolitano (art. 157).",
     "dica_fgv": "Tabela queridinha da FGV: Saúde/Educação = 60% | Profissões regulamentadas = 30% | Bares/Hotéis = 40% | Venda imóveis = 50% | Locação imóveis = 70%!",
     "tags": [
       "aliquotas-reduzidas",
@@ -979,7 +979,7 @@
     "topico": "Reforma Tributária — Regime Específico de Combustíveis e Serviços Financeiros",
     "prioridade": "Alta",
     "frente": "Como funcionam os regimes específicos de Combustíveis e de Serviços Financeiros na LC nº 214/2025?",
-    "verso": "Combustíveis e lubrificantes: incidência MONOFÁSICA (produtor/importador), alíquotas AD REM (valor fixo por unidade de medida) UNIFORMES em todo o território nacional, assegurando crédito ao adquirente contribuinte regular quando insumo! Serviços Financeiros (bancos, seguros, previdência): tributação sobre a margem/spread (receitas menos despesas financeiras/indenizações) com alíquota nacional uniforme.",
+    "verso": "Combustíveis e lubrificantes: incidência MONOFÁSICA (produtor/importador), alíquotas AD REM (valor fixo por unidade de medida) UNIFORMES em todo o território nacional, assegurando crédito ao adquirente contribuinte regular para consumo na atividade (vedado p/ distribuição ou revenda — art. 180)! Serviços Financeiros (bancos, seguros, previdência): tributação sobre a margem/spread (receitas menos despesas financeiras/indenizações) com alíquota nacional uniforme (10,85% em 2027-2028, até 12,5% em 2033).",
     "dica_fgv": "No regime monofásico de combustíveis, empresas contribuintes (como transportadoras) TÊM direito a crédito de IBS/CBS sobre o diesel usado como insumo!",
     "tags": [
       "regimes-especificos",
@@ -995,7 +995,7 @@
     "topico": "Reforma Tributária — Operações com Bens Imóveis e PF Locadora",
     "prioridade": "Alta",
     "frente": "Quais mecanismos mitigam a carga no regime específico de bens imóveis e quando a Pessoa Física vira contribuinte de IBS/CBS na locação?",
-    "verso": "Regime de imóveis: alíquota reduzida em 50% (alienação/construção) e 70% (locação/arrendamento) + redutor de ajuste (custo do terreno/estoque) + redutor social (desconto fixo para imóveis residenciais novos e aluguéis populares). PF locadora só vira contribuinte regular se superar habitualidade/volume legal (> 3 imóveis distintos E receita anual > R$ 240 mil, ou receita > R$ 288 mil mesmo com menos imóveis — ajustado pela LC 227/26).",
+    "verso": "Regime de imóveis: alíquota reduzida em 50% (alienação/construção) e 70% (locação/arrendamento) + redutor de ajuste (custo do terreno/estoque) + redutor social (desconto fixo para imóveis residenciais novos e aluguéis populares). PF locadora só vira contribuinte regular se superar habitualidade/volume legal (no ano anterior: > 3 imóveis distintos E receita > R$ 240 mil; no próprio ano: receita que exceda o limite em 20%, isto é, > R$ 288 mil — art. 251, §§ 1º e 2º).",
     "dica_fgv": "Locador PF eventual (1 ou 2 imóveis com aluguel modesto) NÃO vira contribuinte de CBS/IBS!",
     "tags": [
       "bens-imoveis",
@@ -1011,7 +1011,7 @@
     "topico": "Reforma Tributária — Imposto Seletivo: Bens Tributados e Teto Mineral",
     "prioridade": "Crítica",
     "frente": "Quais bens/serviços sofrem incidência do Imposto Seletivo (IS) na LC nº 214/2025 e qual o teto para bens minerais extraídos?",
-    "verso": "Lista fechada da LC 214/2025: veículos poluidores (fora caminhões), embarcações/aeronaves recreativas, fumígenos (cigarros), bebidas alcoólicas, bebidas açucaradas, bens minerais extraídos (minério de ferro, petróleo, gás natural — na extração, mesmo se exportados!), e concursos de prognósticos/apostas/fantasy sport. Teto mineral: a CF autoriza até 1%, mas a LC nº 214/2025 fixou o limite máximo de 0,25%!",
+    "verso": "Lista fechada da LC 214/2025: veículos poluidores (fora caminhões), embarcações/aeronaves recreativas, fumígenos (cigarros), bebidas alcoólicas, bebidas açucaradas, bens minerais extraídos (minério de ferro, carvão mineral, petróleo, gás natural — na extração, mesmo se exportados!), e concursos de prognósticos/apostas/fantasy sport. Teto mineral: a CF autoriza até 1%, mas a LC nº 214/2025 fixou o limite máximo de 0,25%!",
     "dica_fgv": "Guarde o teto de 0,25% da LC 214/2025 na extração mineral e que caminhões e aviação comercial estão FORA do IS!",
     "tags": [
       "imposto-seletivo",
@@ -1027,7 +1027,7 @@
     "topico": "Reforma Tributária — Imposto Seletivo: Vedações e Características Constitucionais",
     "prioridade": "Crítica",
     "frente": "Quais são as 5 regras constitucionais de ouro do Imposto Seletivo (art. 153, § 6º, CF)?",
-    "verso": "(1) NÃO incide sobre exportações (ressalvada extração mineral), energia elétrica nem telecomunicações; (2) Incide UMA ÚNICA VEZ (monofásico) e NÃO gera crédito; (3) INTEGRA a base de cálculo de IBS, CBS, ICMS e ISS; (4) Alíquotas fixadas por LEI ORDINÁRIA (nunca Decreto!), podendo ser ad valorem, ad rem ou mistas; (5) Respeita anterioridade ANUAL E NONAGESIMAL!",
+    "verso": "(1) NÃO incide sobre exportações (ressalvada extração mineral), energia elétrica nem telecomunicações; (2) Incide UMA ÚNICA VEZ (monofásico) e NÃO gera crédito; (3) INTEGRA a base de cálculo de IBS, CBS, ICMS e ISS; (4) Alíquotas fixadas por LEI ORDINÁRIA ou MP (nunca Decreto!), podendo ser ad valorem, ad rem ou mistas; (5) Respeita anterioridade ANUAL E NONAGESIMAL!",
     "dica_fgv": "Compare sempre IS × IPI: IPI tem Decreto e escapa da anual; IS exige Lei e respeita AMBAS as anterioridades!",
     "tags": [
       "imposto-seletivo",
@@ -1042,8 +1042,8 @@
     "topico": "Reforma Tributária — Transição 2026 e 2027",
     "prioridade": "Crítica",
     "frente": "O que acontece exatamente em 2026 (ano-teste) e em 2027 (virada federal) no cronograma da Reforma Tributária?",
-    "verso": "2026 (Ano-Teste): alíquotas-teste de 0,9% CBS + 0,1% IBS (compensáveis com PIS/COFINS ou dispensado recolhimento mediante cumprimento das obrigações acessórias — calibragem sem aumento de carga). 2027 (Virada Federal): CBS entra plenamente em vigor (alíquota cheia + início Cashback CBS), Imposto Seletivo entra em vigor, PIS e COFINS são EXTINTOS, IPI é ZERADO (exceto ZFM), e IBS segue em 0,1% (também em 2028)!",
-    "dica_fgv": "Não troque 0,9% e 0,1%! CBS (União) = 0,9%; IBS (Estados/Municípios) = 0,1%! E PIS/COFINS acabam em 2027, NÃO em 2026!",
+    "verso": "2026 (Ano-Teste): alíquotas-teste de 0,9% CBS + 0,1% IBS (compensáveis com PIS/COFINS ou dispensado recolhimento mediante cumprimento das obrigações acessórias — calibragem sem aumento de carga). 2027 (Virada Federal): CBS pela alíquota de referência (10,5%) menos 0,1 p.p. + início do Cashback CBS; Imposto Seletivo com efeitos a partir de 2/2/2027 (Lei 15.588/2026); PIS e COFINS são EXTINTOS, IPI é ZERADO (exceto ZFM e bens do IS enquanto este não for exigível), e IBS segue em 0,1% (também em 2028)!",
+    "dica_fgv": "Não troque 0,9% e 0,1%! CBS (União) = 0,9%; IBS (Estados/Municípios) = 0,1%! E PIS/COFINS acabam em 2027, NÃO em 2026! Acompanhe as ADIs 8.053/8.071: decisão monocrática de 21/12/2026 homologou adiamento para 1/3/2027, pendente de referendo do STF.",
     "tags": [
       "transicao-reforma",
       "2026",
@@ -1055,15 +1055,15 @@
     "id": "fc-lt-31",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Legislação Tributária",
-    "topico": "Reforma Tributária — Transição 2029 a 2033 e Transição Federativa (50 anos)",
+    "topico": "Reforma Tributária — Transição 2029 a 2033 e Transição Federativa (2029 a 2077)",
     "prioridade": "Crítica",
     "frente": "Como ocorre a redução de ICMS/ISS entre 2029 e 2033 e qual a duração da transição federativa da distribuição do IBS?",
-    "verso": "2029–2032: redução de 10% ao ano em ICMS e ISS -> 90% (2029), 80% (2030), 70% (2031), 60% (2032), enquanto o IBS sobe na mesma proporção (Cashback IBS inicia em jan/2029). 2033: EXTINÇÃO definitiva de ICMS e ISS (100% IVA Dual). Transição federativa da repartição da receita do IBS (origem -> destino): dura 50 ANOS (2029 a 2078)!",
-    "dica_fgv": "A transição para o CONTRIBUINTE termina em 2033, mas a transição da REPARTIÇÃO FEDERATIVA do IBS entre Estados/Municípios vai até 2078 (50 anos)!",
+    "verso": "2029–2032: redução de 10% ao ano em ICMS e ISS -> 90% (2029), 80% (2030), 70% (2031), 60% (2032), enquanto o IBS sobe na mesma proporção (Cashback IBS inicia em jan/2029). 2033: EXTINÇÃO definitiva de ICMS e ISS (100% IVA Dual). Transição federativa da repartição da receita do IBS (origem -> destino): vai de 2029 a 2077 (ADCT, art. 131)!",
+    "dica_fgv": "A transição para o CONTRIBUINTE termina em 2033, mas a transição da REPARTIÇÃO FEDERATIVA do IBS entre Estados/Municípios vai até 2077; o seguro-receita (art. 132) é reduzido de 2078 a 2097!",
     "tags": [
       "transicao-reforma",
       "2029-2033",
-      "2078"
+      "2077"
     ],
     "sourceFolder": "01-nucleo-tributario"
   },
@@ -1106,7 +1106,7 @@
     "topico": "Reforma Tributária — Zona Franca de Manaus e Fundos Constitucionais",
     "prioridade": "Média",
     "frente": "Como a EC nº 132/2023 e a LC nº 214/2025 preservam o diferencial competitivo da Zona Franca de Manaus (ZFM)?",
-    "verso": "(1) Manutenção do IPI (não zerado em 2027) sobre produtos concorrentes produzidos fora da ZFM que tenham industrialização incentivada na ZFM; (2) Manutenção de créditos presumidos e alíquota zero/suspensão nas remessas e operações incentivadas na ZFM e Áreas de Livre Comércio (ALCs); (3) Criação do Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas.",
+    "verso": "(1) Manutenção do IPI (não zerado em 2027) sobre os produtos que tenham industrialização incentivada na ZFM (ADCT, art. 126); (2) Manutenção de créditos presumidos e alíquota zero/suspensão nas remessas e operações incentivadas na ZFM e Áreas de Livre Comércio (ALCs); (3) Criação do Fundo de Sustentabilidade e Diversificação Econômica do Estado do Amazonas.",
     "dica_fgv": "Lembre-se sempre da exceção da ZFM quando a questão disser que 'em 2027 o IPI será extinto ou zerado para todos os produtos'!",
     "tags": [
       "zfm",
@@ -1283,8 +1283,8 @@
     "topico": "Dependentes — 3 Classes e Menor sob Guarda (STF ADIs 4.878/5.083)",
     "prioridade": "Alta",
     "frente": "Quais são as 3 classes de dependentes (art. 16 Lei 8.213/91), em qual a dependência é presumida e qual o status do menor sob guarda judicial?",
-    "verso": "Classe 1 (dependência PRESUMIDA): cônjuge, companheiro(a), filho não emancipado < 21 anos ou inválido/deficiência grave. Equiparados a filho (exigem declaração + PROVA de dependência): enteado, menor sob tutela e MENOR SOB GUARDA JUDICIAL (STF ADIs 4.878 e 5.083!). Classe 2 (exige prova): pais. Classe 3 (exige prova): irmão < 21 anos ou inválido/deficiência. Existência de classe superior exclui as inferiores!",
-    "dica_fgv": "Pegadinha clássica: enteado, menor sob tutela e menor sob guarda estão na Classe 1, mas NÃO têm dependência presumida — precisam comprová-la!",
+    "verso": "Classe 1 (dependência PRESUMIDA): cônjuge, companheiro(a), filho não emancipado < 21 anos ou inválido/deficiência grave. Equiparados a filho (Lei 15.108/2025, art. 16, § 2º): enteado, menor sob tutela e MENOR SOB GUARDA JUDICIAL, mediante declaração do segurado e desde que não tenham condições suficientes para o próprio sustento e educação (o STF já reconhecia a guarda nas ADIs 4.878 e 5.083). Classe 2 (exige prova): pais. Classe 3 (exige prova): irmão < 21 anos ou inválido/deficiência. Existência de classe superior exclui as inferiores!",
+    "dica_fgv": "Pegadinha clássica: enteado, menor sob tutela e menor sob guarda estão na Classe 1, mas NÃO têm dependência presumida — dependem de declaração do segurado e da falta de meios próprios!",
     "tags": [
       "dependentes",
       "menor-sob-guarda",
@@ -1315,7 +1315,7 @@
     "topico": "Salário-de-Contribuição — 13º Salário e Salário-Maternidade (Tema 72 STF)",
     "prioridade": "Crítica",
     "frente": "Como incide a contribuição previdenciária sobre o 13º salário e qual a dualidade do Salário-Maternidade após o Tema 72 do STF?",
-    "verso": "13º Salário (art. 28, § 7º + STF Tema 20): integra o SC com tributação exclusiva em separado (sem somar ao salário de dezembro), mas NÃO entra no cálculo do benefício. Salário-Maternidade: para a SEGURADA (empregada/avulsa/doméstica) INTEGRA o SC (sofre desconto — art. 28, § 2º); para a EMPRESA (cota patronal 20% + RAT + terceiros) é INCONSTITUCIONAL a incidência (STF Tema 72 / RE 576.967)!",
+    "verso": "13º Salário (art. 28, § 7º + Súmula 688 STF): integra o SC com tributação exclusiva em separado (sem somar ao salário de dezembro), mas NÃO entra no cálculo do benefício. Salário-Maternidade: para a SEGURADA (empregada/avulsa/doméstica) INTEGRA o SC (sofre desconto — art. 28, § 2º); para a EMPRESA (cota patronal 20% + RAT + terceiros) é INCONSTITUCIONAL a incidência (STF Tema 72 / RE 576.967)!",
     "dica_fgv": "PEGADINHA Nº 1 EM PREVIDENCIÁRIO RFB: Salário-maternidade -> Segurada PAGA; Empresa NÃO PAGA (Tema 72 STF)!",
     "tags": [
       "salario-maternidade",
@@ -1331,7 +1331,7 @@
     "topico": "Terço Constitucional de Férias — Tema 985 STF e Modulação",
     "prioridade": "Crítica",
     "frente": "Incide contribuição previdenciária patronal sobre o terço constitucional de férias? Qual foi o marco da modulação de efeitos do Tema 985 STF?",
-    "verso": "Férias GOZADAS + 1/3 constitucional de férias gozadas: SIM, INCIDE (STF Tema 985 / RE 1.072.485)! Modulação de efeitos: cobrança válida a partir de 15 DE SETEMBRO DE 2020 (protegidos contra cobrança retroativa anterior quem não pagava; assegurada repetição a quem pagou ou tinha ação judicial até 15/09/2020). Férias INDENIZADAS + 1/3 indenizado + abono pecuniário (10 dias): NÃO incidem!",
+    "verso": "Férias GOZADAS + 1/3 constitucional de férias gozadas: SIM, INCIDE (STF Tema 985 / RE 1.072.485)! Modulação de efeitos: cobrança válida a partir de 15 DE SETEMBRO DE 2020 (sem cobrança retroativa; contribuições já pagas e NÃO impugnadas judicialmente até essa data não são devolvidas). Férias INDENIZADAS + 1/3 indenizado + abono pecuniário (10 dias): NÃO incidem!",
     "dica_fgv": "Separe rigorosamente: Férias GOZADAS (+ 1/3) = INCIDE (desde 15/09/2020); Férias INDENIZADAS (+ 1/3) e abono pecuniário = NÃO INCIDE!",
     "tags": [
       "terco-ferias",
@@ -1347,7 +1347,7 @@
     "topico": "Auxílio-Alimentação vs. Vale-Transporte em Dinheiro (Art. 28, § 9º)",
     "prioridade": "Crítica",
     "frente": "Qual a diferença crucial entre pagar Auxílio-Alimentação em dinheiro e pagar Vale-Transporte em dinheiro para fins previdenciários?",
-    "verso": "Auxílio-Alimentação (art. 28, § 9º, 'c' pós-Lei 13.467/17): NÃO integra SC se pago in natura, vale ou cartão (mesmo sem PAT), mas se pago EM DINHEIRO INTEGRA o SC! Vale-Transporte (art. 28, § 9º, 'f' + STF RE 478.410): NÃO integra o SC, AINDA QUE PAGO EM DINHEIRO!",
+    "verso": "Auxílio-Alimentação: NÃO integra o SC in natura (art. 28, § 9º, 'c') nem em vale ou cartão (CLT, art. 457, § 2º, mesmo sem PAT), mas pago habitualmente EM DINHEIRO INTEGRA o SC (STJ Tema 1164)! Vale-Transporte (art. 28, § 9º, 'f' + STF RE 478.410): NÃO integra o SC, AINDA QUE PAGO EM DINHEIRO!",
     "dica_fgv": "Comparação favorita da FGV: Alimentação em dinheiro = INCIDE | Vale-Transporte em dinheiro = NÃO INCIDE!",
     "tags": [
       "auxilio-alimentacao",
@@ -1363,7 +1363,7 @@
     "topico": "Diárias de Viagem, Ajuda de Custo, Prêmios e PLR (Art. 28, § 9º)",
     "prioridade": "Crítica",
     "frente": "Qual o tratamento previdenciário atual de Diárias de Viagem, Ajuda de Custo, Prêmios e PLR?",
-    "verso": "(1) Diárias para viagem: NÃO integram SC em QUALQUER valor (revogado o limite de 50% pela Lei 13.467/17!); (2) Ajuda de custo: NÃO integra (parcela única por mudança de domicílio); (3) Prêmios (art. 28, § 9º, 'z'): NÃO integram quando concedidos por liberalidade em razão de desempenho superior ao ordinariamente esperado; (4) PLR ('j'): NÃO integra se paga na forma da Lei 10.101/00 (no máximo 2x/ano e intervalo > 1 trimestre — se descumprir, INTEGRA!).",
+    "verso": "(1) Diárias para viagem: NÃO integram SC em QUALQUER valor (revogado o limite de 50% pela Lei 13.467/17!); (2) Ajuda de custo: NÃO integra (parcela única por mudança de domicílio); (3) Prêmios (art. 28, § 9º, 'z'): NÃO integram quando concedidos por liberalidade em razão de desempenho superior ao ordinariamente esperado; (4) PLR ('j'): NÃO integra se paga na forma da Lei 10.101/00 (no máximo 2x/ano e intervalo mínimo de 1 trimestre civil — se descumprir, INTEGRA!).",
     "dica_fgv": "Cuidado com questão desatualizada ou pegadinha: diária acima de 50% do salário NÃO incide mais desde a Reforma Trabalhista!",
     "tags": [
       "diarias",
@@ -1396,7 +1396,7 @@
     "topico": "Aviso Prévio Indenizado, 15 Dias de Doença e Quebra de Caixa (STJ)",
     "prioridade": "Crítica",
     "frente": "Qual a posição consolidada do STJ sobre: (1) primeiros 15 dias de afastamento por doença; (2) aviso prévio indenizado; (3) horas extras/adicionais; e (4) quebra de caixa?",
-    "verso": "(1) Primeiros 15 dias de doença/acidente pagos pela empresa: NÃO incide (STJ Tema 738); (2) Aviso prévio indenizado: NÃO incide (STJ Tema 478); (3) Horas extras, adicional noturno, periculosidade e insalubridade: INCIDE (STJ Tema 687); (4) Quebra de caixa paga habitualmente: INCIDE (natureza salarial — Súmula 247 TST / STJ)!",
+    "verso": "(1) Primeiros 15 dias de doença/acidente pagos pela empresa: NÃO incide (STJ Tema 738); (2) Aviso prévio indenizado: NÃO incide (STJ Tema 478); (3) INCIDE sobre horas extras (Tema 687), adicional noturno (Tema 688) e periculosidade (Tema 689); (4) Quebra de caixa paga habitualmente: INCIDE (natureza salarial — Súmula 247 TST / STJ)!",
     "dica_fgv": "Quebra de caixa habitual parece indenização pelo nome, mas tem natureza salarial e INTEGRA o salário-de-contribuição!",
     "tags": [
       "tema-738-stj",
@@ -1428,7 +1428,7 @@
     "topico": "RAT/GILRAT, FAP, Súmula 351 STJ e Aposentadoria Especial",
     "prioridade": "Crítica",
     "frente": "Como se calcula o RAT/GILRAT ajustado pelo FAP, sobre quais segurados incide e qual a regra da Súmula 351 STJ e dos adicionais especiais?",
-    "verso": "RAT básico: 1% (leve), 2% (médio) ou 3% (grave) × FAP (0,5000 a 2,0000) -> alíquota efetiva de 0,5% a 6,0%. Incide APENAS sobre empregados e avulsos (NÃO sobre contribuintes individuais!). Súmula 351 STJ: grau de risco aferido em cada estabelecimento com CNPJ próprio! Adicional de Aposentadoria Especial: +12% (15 anos), +9% (20 anos) ou +6% (25 anos) sobre a remuneração do exposto (NÃO multiplica pelo FAP!).",
+    "verso": "RAT básico: 1% (leve), 2% (médio) ou 3% (grave) × FAP (0,5000 a 2,0000) -> alíquota efetiva de 0,5% a 6,0%. Incide APENAS sobre empregados e avulsos (NÃO sobre contribuintes individuais!). Súmula 351 STJ: grau de risco aferido em cada estabelecimento com CNPJ próprio! Adicional de Aposentadoria Especial: +12% (15 anos), +9% (20 anos) ou +6% (25 anos) sobre a remuneração do exposto (NÃO multiplica pelo FAP!). Do lado do benefício: o STF derrubou a idade mínima da aposentadoria especial (ADI 6.309, 3/6/2026), mas manteve a vedação de converter em comum o tempo especial posterior a 13/11/2019.",
     "dica_fgv": "Dupla armadilha: RAT não incide sobre Contribuinte Individual, e os adicionais de 12%/9%/6% não são multiplicados pelo FAP!",
     "tags": [
       "rat",
@@ -1445,8 +1445,8 @@
     "topico": "Contribuições a Terceiros ('Sistema S') — STJ Tema 1079",
     "prioridade": "Alta",
     "frente": "A base de cálculo das contribuições destinadas a terceiros ('Sistema S', INCRA, Salário-Educação) está limitada ao teto de 20 salários mínimos?",
-    "verso": "NÃO! No julgamento do Tema 1079 (2024), o STJ decidiu que a base de cálculo das contribuições parafiscais destinadas a terceiros NÃO se sujeita ao limite de 20 salários mínimos (incidindo sobre a folha integral de empregados/avulsos — não incide sobre CI!), modulando os efeitos apenas para quem possuía decisão favorável até 25/10/2023.",
-    "dica_fgv": "Jurisprudência recente de alto impacto na RFB: Tema 1079 STJ derrubou a tese do teto de 20 SM para terceiros!",
+    "verso": "NÃO! STJ Tema 1079 (2024: Sesi, Senai, Sesc e Senac) e Tema 1390 (2026: Incra, salário-educação, Sebrae, Senar, Sest, Senat, Sescoop etc.): a base NÃO se sujeita ao limite de 20 salários mínimos (incidindo sobre a folha integral de empregados/avulsos — não incide sobre CI!), Só o Tema 1079 teve modulação, para quem tinha decisão favorável até 25/10/2023.",
+    "dica_fgv": "Jurisprudência recente de alto impacto na RFB: Temas 1079 e 1390 do STJ derrubaram a tese do teto de 20 SM para terceiros!",
     "tags": [
       "terceiros",
       "sistema-s",
@@ -1477,7 +1477,7 @@
     "topico": "Contribuições do Empregador Doméstico e Segurados (EC 103/2019)",
     "prioridade": "Alta",
     "frente": "Quais as alíquotas do Empregador Doméstico e dos Segurados Empregado, Doméstico e Avulso pós-EC nº 103/2019?",
-    "verso": "Empregador Doméstico (DAE/eSocial até dia 20): 8% CPP + 0,8% GILRAT (+ 8% FGTS + 3,2% antecipação multa rescisória). Segurados Empregado, Doméstico e Avulso: alíquotas PROGRESSIVAS POR FAIXA salarial (como no IRPF!) de 7,5%, 9%, 12% e 14%, limitadas ao teto do RGPS!",
+    "verso": "Empregador Doméstico (DAE/eSocial até dia 20): 8% CPP + 0,8% GILRAT (+ 8% FGTS + 3,2% antecipação multa rescisória). Segurados Empregado, Doméstico e Avulso: alíquotas PROGRESSIVAS POR FAIXA salarial (como no IRPF!) de 7,5%, 9%, 12% e 14%, limitadas ao teto do RGPS! Em 2026: 7,5% até R$ 1.621,00; 9% até R$ 2.902,84; 12% até R$ 4.354,27; 14% até R$ 8.475,55 (teto).",
     "dica_fgv": "Atenção dupla: a alíquota patronal doméstica é 8% (não 12%!) + 0,8% GILRAT, e o desconto do segurado é progressivo por faixas!",
     "tags": [
       "empregador-domestico",
@@ -1509,8 +1509,8 @@
     "topico": "Produtor Rural (PF/PJ/Segurado Especial) e Agroindústria",
     "prioridade": "Alta",
     "frente": "Quais as alíquotas sobre comercialização rural (PF, PJ e Agroindústria) e quem pode optar por recolher sobre a folha de salários?",
-    "verso": "Produtor Rural PF e Segurado Especial: 1,2% CPP + 0,1% RAT = 1,3% (+ 0,2% SENAR = 1,5%). Produtor Rural PJ: 1,7% CPP + 0,1% RAT = 1,8% (+ 0,25% SENAR). Agroindústria: 2,5% CPP + 0,1% RAT. Desde a Lei 13.606/18, o produtor rural empregador (PF e PJ) e a agroindústria podem OPTAR anualmente (irretratável) pela folha de 20%; o SEGURADO ESPECIAL contribui obrigatoriamente sobre a comercialização (retido pelo adquirente/sub-rogado).",
-    "dica_fgv": "STF Tema 669 declarou CONSTITUCIONAL o Funrural (contribuição do empregador rural PF sobre receita bruta)!",
+    "verso": "Segurado Especial: 1,2% + 0,1% RAT = 1,3% (+ 0,2% SENAR = 1,5%). Produtor Rural PF empregador: base legal idêntica, mas 1,63% no total desde 1/4/2026 (LC 224/2025: +10%). Produtor Rural PJ: 1,7% + 0,1% + 0,25% SENAR = 2,05%, hoje 2,23%. Agroindústria: 2,5% + 0,1% (percentuais legais). Desde a Lei 13.606/18, o produtor rural empregador (PF e PJ) e a agroindústria podem OPTAR anualmente (irretratável) pela folha de 20%; o SEGURADO ESPECIAL contribui obrigatoriamente sobre a comercialização (retido pelo adquirente/sub-rogado).",
+    "dica_fgv": "STF, ADI 4.395 (15/10/2026): Funrural do empregador rural PF e sub-rogação do adquirente são INCONSTITUCIONAIS para fatos anteriores a 1/1/2018 e VÁLIDOS a partir da Lei 13.606/2018. O Tema 669, que validava a cobrança desde a Lei 10.256/2001, já não basta para o período anterior. Modulação pendente!",
     "tags": [
       "produtor-rural",
       "funrural",
@@ -1635,7 +1635,7 @@
     "topico": "Crimes Previdenciários — Sonegação Previdenciária (Art. 337-A CP) e LC nº 225/2026",
     "prioridade": "Crítica",
     "frente": "Como se diferencia o art. 337-A do art. 168-A do CP e qual o impacto da LC nº 225/2026 sobre a extinção da punibilidade?",
-    "verso": "Art. 168-A: desconta do trabalhador/terceiro e NÃO REPASSA. Art. 337-A (Sonegação): suprime/reduz contribuição omitindo segurados/remunerações da folha/GFIP/eSocial/contabilidade ou omitindo receitas/lucros (reclusão 2 a 5 anos + multa; também exige lançamento definitivo — SV 24). Regra geral: pagamento integral extingue punibilidade; PORÉM, pela LC nº 225/2026, o devedor contumaz sofre afastamento dos efeitos penais benéficos de pagamento/parcelamento!",
+    "verso": "Art. 168-A: desconta do trabalhador/terceiro e NÃO REPASSA. Art. 337-A (Sonegação): suprime/reduz contribuição omitindo segurados/remunerações da folha/GFIP/eSocial/contabilidade ou omitindo receitas/lucros (reclusão 2 a 5 anos + multa; também exige lançamento definitivo — SV 24). Regra geral: pagamento integral extingue a punibilidade; antes da ação fiscal, o 168-A exige declarar, confessar E PAGAR, e o 337-A basta declarar e confessar. Pela LC nº 225/2026, nada disso vale para o devedor contumaz declarado em decisão definitiva e inscrito no Cadin!",
     "dica_fgv": "Perdão judicial ou só multa (arts. 168-A § 3º e 337-A § 2º): agente primário + bons antecedentes + valor <= mínimo p/ execução fiscal (R$ 20 mil)!",
     "tags": [
       "art-337-a-cp",
@@ -1958,8 +1958,8 @@
     "topico": "Patrimônio Líquido — Reserva Legal",
     "prioridade": "Crítica",
     "frente": "Quais são o percentual, o limite obrigatório e o limite facultativo da Reserva Legal (Lei 6.404/76, art. 193)?",
-    "verso": "Percentual: 5% do Lucro Líquido do Exercício (após absorver prejuízos acumulados). Limite obrigatório: 20% do Capital Social REALIZADO. Limite facultativo: a companhia pode deixar de constituir quando (Reserva Legal + Reservas de Capital) exceder 30% do Capital Social.",
-    "dica_fgv": "Fique atento ao 'Capital a Integralizar'! O teto de 20% incide sobre o Capital Social REALIZADO (Subscrito menos A Integralizar). Finalidade exclusiva: compensar prejuízos ou aumentar capital.",
+    "verso": "Percentual: 5% do Lucro Líquido do Exercício (após absorver prejuízos acumulados). Limite obrigatório: 20% do Capital Social (a lei diz só \"capital social\"; em prova, use o REALIZADO). Limite facultativo: a companhia pode deixar de constituir quando (Reserva Legal + Reservas de Capital) exceder 30% do Capital Social.",
+    "dica_fgv": "Fique atento ao 'Capital a Integralizar'! Pelo critério da doutrina e das bancas, o teto de 20% incide sobre o Capital Social REALIZADO (Subscrito menos A Integralizar). Finalidade exclusiva: compensar prejuízos ou aumentar capital.",
     "tags": [
       "patrimonio-liquido",
       "reserva-legal",
@@ -2070,9 +2070,9 @@
     "disciplina": "Contabilidade Geral e Avançada",
     "topico": "DFC (CPC 03) — Classificação de Juros e Dividendos",
     "prioridade": "Crítica",
-    "frente": "Qual a classificação ENCORAJADA pelo CPC 03 (R2) no Brasil para juros pagos, juros recebidos, dividendos recebidos e dividendos pagos?",
+    "frente": "Qual a classificação ENCORAJADA pelo CPC 03 (R2) (exercícios até 2026) para juros pagos, juros recebidos, dividendos recebidos e dividendos pagos?",
     "verso": "Classificação ENCORAJADA (CPC 03, item 34A): Juros pagos, Juros recebidos e Dividendos/JCP recebidos = Atividades OPERACIONAIS. Dividendos/JCP pagos = Atividades de FINANCIAMENTO. (Alternativas permitidas: juros pagos em Financiamento; juros/dividendos recebidos em Investimento; dividendos pagos em Operacional).",
-    "dica_fgv": "Na ausência de indicação diferente no enunciado da FGV, aplique sempre a classificação ENCORAJADA pelo CPC 03: só Dividendos Pagos vão em Financiamento; os outros 3 vão em Operacionais!",
+    "dica_fgv": "Se o enunciado silenciar, use a classificação ENCORAJADA: só Dividendos Pagos em Financiamento. MUDA com o CPC 51 (exercícios desde 01/01/2027): juros e dividendos PAGOS = Financiamento; juros e dividendos RECEBIDOS = Investimento, sem escolha para empresas em geral!",
     "tags": [
       "dfc",
       "cpc-03",
@@ -2089,7 +2089,7 @@
     "prioridade": "Crítica",
     "frente": "No Método Indireto da DFC, qual o sinal dos ajustes para variações de Ativos Operacionais e Passivos Operacionais, e para Ganho/Perda na venda de Imobilizado?",
     "verso": "Ativo Operacional (Clientes, Estoques, Desp. Antecipadas): SINAL INVERSO (aumentou = subtrai; diminuiu = soma). Passivo Operacional (Fornecedores, Salários/Tributos a Pagar): MESMO SINAL (aumentou = soma; diminuiu = subtrai). Ganho na venda de imobilizado = SUBTRAI do LL; Perda/Depreciação = SOMA ao LL.",
-    "dica_fgv": "O Método Indireto muda APENAS o FCO! O FCI e o FCF são sempre idênticos nos métodos Direto e Indireto. E na venda de imobilizado, o valor INTEGRAL recebido entra no FCI!",
+    "dica_fgv": "Até 2026 parte-se do lucro líquido; com o CPC 51 (exercícios desde 01/01/2027), do lucro operacional. O Método Indireto muda APENAS o FCO! O FCI e o FCF são sempre idênticos nos métodos Direto e Indireto. E na venda de imobilizado, o valor INTEGRAL recebido entra no FCI!",
     "tags": [
       "dfc",
       "metodo-indireto",
@@ -2121,7 +2121,7 @@
     "topico": "DVA (CPC 09) — Pegadinhas Clássicas de Classificação",
     "prioridade": "Crítica",
     "frente": "Na DVA (CPC 09), onde entram: (1) FGTS; (2) INSS patronal; (3) Aluguéis pagos; (4) Aluguéis recebidos; (5) PECLD; (6) JCP?",
-    "verso": "(1) FGTS = Distribuição: Pessoal. (2) INSS patronal = Distribuição: Governo (Impostos, Taxas e Contribuições). (3) Aluguéis pagos = Distribuição: Remuneração de Capitais de Terceiros. (4) Aluguéis recebidos = Valor Adicionado Recebido em Transferência. (5) PECLD = Receitas (item 1). (6) JCP = Distribuição: Remuneração de Capitais Próprios.",
+    "verso": "(1) FGTS = Distribuição: Pessoal. (2) INSS patronal = Distribuição: Governo (Impostos, Taxas e Contribuições). (3) Aluguéis pagos não capitalizados (curto prazo/baixo valor) = Distribuição: Remuneração de Capitais de Terceiros; com direito de uso (CPC 06), depreciação no item 4 e juros em Capitais de Terceiros. (4) Aluguéis recebidos = Valor Adicionado Recebido em Transferência. (5) PECLD = Receitas (item 1). (6) JCP = Distribuição: Remuneração de Capitais Próprios.",
     "dica_fgv": "A pegadinha mais recorrente da FGV em DVA é jogar INSS patronal em Pessoal ou Aluguel pago em Insumos de Terceiros — ambos errados!",
     "tags": [
       "dva",
@@ -2169,7 +2169,7 @@
     "topico": "CPC 18 / CPC 15 — Mais-Valia, Goodwill e Compra Vantajosa",
     "prioridade": "Crítica",
     "frente": "Qual o tratamento contábil da Mais-Valia, do Goodwill (no BP Individual vs. Consolidado) e da Compra Vantajosa?",
-    "verso": "Mais-Valia: amortizada/realizada conforme depreciação ou baixa do ativo subjacente, ajustando o resultado de MEP. Goodwill: NÃO amortiza (só impairment anual sem reversão); fica em INVESTIMENTOS no BP Individual e vai para INTANGÍVEL no BP Consolidado. Compra Vantajosa (Preço < VJ dos ativos líquidos): GANHO IMEDIATO na DRE!",
+    "verso": "Mais-Valia: amortizada/realizada conforme depreciação ou baixa do ativo subjacente, ajustando o resultado de MEP. Goodwill: NÃO amortiza (em controladas, impairment anual sem reversão); fica em INVESTIMENTOS no BP Individual e vai para INTANGÍVEL no BP Consolidado. Compra Vantajosa (Preço < VJ dos ativos líquidos): GANHO IMEDIATO na DRE!",
     "dica_fgv": "Custos de transação (advogados/auditores) em Combinação de Negócios (CPC 15) são SEMPRE DESPESA na DRE — jamais entram no Goodwill!",
     "tags": [
       "cpc-15",
@@ -2317,7 +2317,7 @@
     "topico": "CPC 25 — Mensuração de Provisões (Valor Esperado vs. Desfecho Mais Provável)",
     "prioridade": "Alta",
     "frente": "Quando usar o Valor Esperado (média ponderada) vs. o Desfecho Mais Provável (moda) vs. Ponto Médio na mensuração de provisões?",
-    "verso": "Grande população de itens (ex.: garantias de milhares de produtos): Valor Esperado (média ponderada pelas probabilidades). Obrigação ÚNICA (ex.: processo judicial isolado): desfecho individual mais provável. Faixa contínua de valores igualmente prováveis: ponto médio da faixa.",
+    "verso": "Grande população de itens (ex.: garantias de milhares de produtos): Valor Esperado (média ponderada pelas probabilidades). Obrigação ÚNICA (ex.: processo judicial isolado): em regra de prova, o desfecho individual mais provável (o CPC 25, item 40, manda considerar também os outros desfechos). Faixa contínua de valores igualmente prováveis: ponto médio da faixa.",
     "dica_fgv": "A FGV adora dar 1 processo único com 3 valores (ex.: 60% de R$ 100k, 30% de R$ 200k, 10% de R$ 300k) para o candidato fazer média ponderada por erro — em obrigação única usa-se o mais provável (R$ 100k)!",
     "tags": [
       "cpc-25",
@@ -2573,13 +2573,13 @@
     "id": "fc-aud-07",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Espectro de Risco Inerente e Risco Significativo",
+    "topico": "NBC TA 315 (R2) — Espectro de Risco Inerente e Risco Significativo",
     "prioridade": "Crítica",
-    "frente": "Na NBC TA 315 (R1), como devem ser avaliados RI e RC, quais os 5 fatores de risco inerente e o que é Risco Significativo?",
+    "frente": "Na NBC TA 315 (R2), como devem ser avaliados RI e RC, quais os 5 fatores de risco inerente e o que é Risco Significativo?",
     "verso": "RI e RC devem ser avaliados SEPARADAMENTE! Os 5 fatores de risco inerente são: Complexidade, Subjetividade, Mudança, Incerteza e Suscetibilidade a distorção por viés da administração ou fraude. Risco Significativo é o risco inerente próximo ao limite superior do espectro de risco inerente (ou definido como tal em outra NBC TA, como fraude em receita).",
     "dica_fgv": "Se o auditor NÃO planejar testar a eficácia operacional dos controles, avalia RC no máximo — fazendo o RDR igual à avaliação do RI!",
     "tags": [
-      "nbc-ta-315-r1",
+      "nbc-ta-315-r2",
       "risco-inerente",
       "risco-significativo"
     ],
@@ -2589,13 +2589,13 @@
     "id": "fc-aud-08",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Componentes do Controle Interno (COSO)",
+    "topico": "NBC TA 315 (R2) — Componentes do Controle Interno (COSO)",
     "prioridade": "Alta",
-    "frente": "Quais são os 5 componentes do Sistema de Controle Interno na NBC TA 315 (R1) / COSO?",
+    "frente": "Quais são os 5 componentes do Sistema de Controle Interno na NBC TA 315 (R2) / COSO?",
     "verso": "1. Ambiente de Controle (base — 'tom no topo', integridade, governança); 2. Processo de Avaliação de Riscos da Entidade; 3. Processo da Entidade para Monitorar o Sistema de Controle Interno; 4. Sistema de Informação e Comunicação; 5. Atividades de Controle (autorizações, reconciliações, segregação de funções, controles de TI).",
     "dica_fgv": "A segregação de funções (separar autorização, custódia e registro contábil) pertence às ATIVIDADES DE CONTROLE; já a integridade e cultura ética pertencem ao AMBIENTE DE CONTROLE!",
     "tags": [
-      "nbc-ta-315-r1",
+      "nbc-ta-315-r2",
       "controle-interno",
       "coso"
     ],
@@ -2605,7 +2605,7 @@
     "id": "fc-aud-09",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Afirmações da Administração",
+    "topico": "NBC TA 315 (R2) — Afirmações da Administração",
     "prioridade": "Crítica",
     "frente": "Qual a diferença prática entre as afirmações de Ocorrência, Existência, Integridade e Corte (Cut-off)?",
     "verso": "Ocorrência: transações/eventos registrados realmente ocorreram (testa superavaliação na DRE). Existência: ativos/passivos/PL realmente existem na data do BP (testa superavaliação no BP). Integridade: todas as transações e saldos que deveriam estar registrados foram registrados (testa SUBAVALIAÇÃO/OMISSÃO). Corte (Cut-off): transações registradas no período contábil correto (competência).",
@@ -2804,7 +2804,7 @@
     "prioridade": "Crítica",
     "frente": "Quem tem responsabilidade primária pela prevenção/detecção de fraudes, quais os 3 vértices do Triângulo da Fraude e quais os 2 riscos significativos presumidos pela NBC TA 240?",
     "verso": "Responsabilidade primária: Administração e Responsáveis pela Governança (não o auditor!). Triângulo da Fraude: (1) Incentivo/Pressão; (2) Oportunidade percebida; (3) Racionalização/Atitude. Dois riscos significativos presumidos: (1) fraude no reconhecimento de receitas; (2) burla de controles pela administração.",
-    "dica_fgv": "O risco de não detectar fraude da ADMINISTRAÇÃO é maior do que fraude de empregados, pois a administração pode manipular registros e burlar controles diretamente!",
+    "dica_fgv": "Na NBC TA 240 (R2), para períodos iniciados desde 01/01/2027, PAA sobre fraude leva subtítulo que deixe isso claro. O risco de não detectar fraude da ADMINISTRAÇÃO é maior do que fraude de empregados, pois a administração pode manipular registros e burlar controles diretamente!",
     "tags": [
       "nbc-ta-240",
       "fraude",
@@ -2820,7 +2820,7 @@
     "prioridade": "Crítica",
     "frente": "Como o relatório do auditor trata: (1) incerteza relevante de continuidade bem divulgada; (2) incerteza relevante mal divulgada; (3) uso inadequado do pressuposto de continuidade?",
     "verso": "(1) Bem divulgada: Opinião NÃO modificada + seção separada obrigatória 'Incerteza relevante relacionada com a continuidade operacional' (NÃO é Parágrafo de Ênfase!). (2) Mal divulgada: Opinião com Ressalva ou Adversa. (3) Pressuposto inadequado (empresa será liquidada, mas DCs feitas em continuidade): Opinião ADVERSA (mesmo se divulgado em notas!).",
-    "dica_fgv": "A FGV insiste na pegadinha antiga de colocar incerteza relevante de continuidade em Parágrafo de Ênfase — hoje tem SEÇÃO PRÓPRIA (NBC TA 570)!",
+    "dica_fgv": "A FGV insiste na pegadinha antiga de colocar incerteza relevante de continuidade em Parágrafo de Ênfase — hoje tem SEÇÃO PRÓPRIA (NBC TA 570)! Na NBC TA 570 (R1), para períodos iniciados desde 01/01/2027, há seção de continuidade MESMO sem incerteza relevante.",
     "tags": [
       "nbc-ta-570",
       "continuidade-operacional",
@@ -2866,9 +2866,9 @@
     "disciplina": "Auditoria",
     "topico": "NBC TA 540 e 550 — Estimativas Contábeis e Partes Relacionadas",
     "prioridade": "Média",
-    "frente": "Como o auditor avalia viés da administração em estimativas (NBC TA 540 R1) e como classifica transações significativas fora do curso normal com partes relacionadas (NBC TA 550)?",
-    "verso": "Na NBC TA 540 (R1), o auditor revisa retrospectivamente as estimativas do período anterior para identificar indicadores de possível viés da administração (viés isolado não é necessariamente distorção, mas exige avaliação de fraude). Na NBC TA 550, transações significativas com partes relacionadas FORA do curso normal de negócios são SEMPRE tratadas como RISCOS SIGNIFICATIVOS!",
-    "dica_fgv": "Na NBC TA 540 (R1), assim como na 315 (R1), o auditor também deve avaliar RI e RC SEPARADAMENTE para as estimativas contábeis.",
+    "frente": "Como o auditor avalia viés da administração em estimativas (NBC TA 540 R2) e como classifica transações significativas fora do curso normal com partes relacionadas (NBC TA 550)?",
+    "verso": "Na NBC TA 540 (R2), o auditor revisa retrospectivamente as estimativas do período anterior para identificar indicadores de possível viés da administração (viés isolado não é necessariamente distorção, mas exige avaliação de fraude). Na NBC TA 550, transações significativas com partes relacionadas FORA do curso normal de negócios são SEMPRE tratadas como RISCOS SIGNIFICATIVOS!",
+    "dica_fgv": "Na NBC TA 540 (R2), assim como na 315 (R2), o auditor também deve avaliar RI e RC SEPARADAMENTE para as estimativas contábeis.",
     "tags": [
       "nbc-ta-540",
       "nbc-ta-550",
@@ -2984,7 +2984,7 @@
     "topico": "Auditoria Fiscal — Presunções Legais de Omissão de Receitas (RIR/2018)",
     "prioridade": "Crítica",
     "frente": "Quais são as 5 principais presunções legais relativas de omissão de receitas na auditoria fiscal da RFB (RIR/2018 e Lei 9.430/96)?",
-    "verso": "1. Saldo credor de caixa ('estouro de caixa'); 2. Falta de escrituração de pagamentos efetuados; 3. Manutenção no passivo de obrigações já pagas ou inexigíveis ('Passivo Fictício'); 4. Suprimentos de caixa sem comprovação cumulativa de origem e efetiva entrega; 5. Depósitos bancários de origem não comprovada (Lei 9.430/96, art. 42).",
+    "verso": "1. Saldo credor de caixa ('estouro de caixa'); 2. Falta de escrituração de pagamentos efetuados; 3. Manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada ('Passivo Fictício'); 4. Suprimentos de caixa sem comprovação cumulativa de origem e efetiva entrega; 5. Depósitos bancários de origem não comprovada (Lei 9.430/96, art. 42; RIR/2018, art. 299).",
     "dica_fgv": "Presunções legais relativas (juris tantum) INVERTEM O ÔNUS DA PROVA para o contribuinte! No suprimento de caixa, provar só o contrato ou só a entrega NÃO basta — exige comprovação CUMULATIVA de origem + efetiva entrega!",
     "tags": [
       "auditoria-fiscal",
@@ -3083,7 +3083,7 @@
     "prioridade": "Crítica",
     "frente": "Qual a diferença essencial entre Porto Seco, CLIA e REDEX quanto à zona, licitação e alfandegamento?",
     "verso": "Todos ficam em Zona Secundária. Porto Seco: alfandegado, exige concessão/permissão com LICITAÇÃO. CLIA: alfandegado, outorgado por LICENÇA (sem licitação). REDEX: recinto NÃO alfandegado (sob controle aduaneiro), exclusivo para EXPORTAÇÃO.",
-    "dica_fgv": "Guarde o trio: Porto Seco = licita; CLIA = licença; REDEX = não alfandegado e só exporta!",
+    "dica_fgv": "Guarde o trio: Porto Seco = licita; CLIA = licença; REDEX = não alfandegado e só exporta! As MPs do CLIA (320/2006 e 612/2013) caducaram; subsistem os já licenciados.",
     "tags": [
       "aduaneiro",
       "recintos",
@@ -3099,9 +3099,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Precedência Aduaneira",
     "prioridade": "Alta",
-    "frente": "Em que consiste a precedência da autoridade aduaneira na Zona Primária (art. 16 do RA / art. 35 do DL 37/66)?",
-    "verso": "Nas áreas de Zona Primária, a autoridade aduaneira (RFB) tem precedência sobre as demais autoridades que ali exerçam atribuições (PF, ANVISA, MAPA), garantindo prioridade operacional no controle aduaneiro sem criar subordinação hierárquica.",
-    "dica_fgv": "Precedência aduaneira existe na ZONA PRIMÁRIA (não implica hierarquia funcional sobre outros órgãos).",
+    "frente": "Em que consiste a precedência da autoridade aduaneira (art. 17 do RA / art. 35 do DL 37/66) e onde ela se aplica?",
+    "verso": "Nas áreas de portos, aeroportos, pontos de fronteira e recintos alfandegados (e em outras áreas autorizadas para carga, trânsito ou passageiros procedentes do exterior ou a ele destinados), a autoridade aduaneira tem precedência sobre as demais que ali exerçam atribuições (PF, ANVISA, MAPA), sem criar subordinação hierárquica.",
+    "dica_fgv": "Não se limita à zona primária: alcança também recintos alfandegados de zona secundária. E precedência não é hierarquia.",
     "tags": [
       "aduaneiro",
       "jurisdicao",
@@ -3116,9 +3116,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Controle de Veículos e Manifesto de Carga",
     "prioridade": "Alta",
-    "frente": "Qual a tolerância legal na falta de mercadorias a granel apurada na conferência final de manifesto (art. 661 do RA)?",
-    "verso": "Diferenças para menos até o limite de 5% em mercadorias a granel dispensam a exigência do Imposto de Importação correspondente à quebra e a aplicação de penalidade.",
-    "dica_fgv": "A banca costuma trocar 5% por 2% ou 10%, ou afirmar que a responsabilidade objetiva impede qualquer tolerância em granéis.",
+    "frente": "Quais são as tolerâncias aplicáveis a diferenças de mercadoria a granel (II, IPI e multa por ponto percentual)?",
+    "verso": "II: até 1% não se exige; acima de 1%, exige-se sobre TODA a diferença (art. 72, §§ 3º e 4º, RA). IPI: tolerância de 1%, cobrando-se só o que exceder (art. 238, § 4º). Multa de R$ 5.000,00 por ponto percentual (transporte aquaviário): só acima de 5% (art. 728, IV, 'a'). IBS/CBS: percentual fixado em regulamento (art. 77 da LC 214/2025).",
+    "dica_fgv": "A banca mistura os dois números: 1% é do imposto; 5% é da multa. Falta de 4% paga II, mas não paga a multa por ponto percentual.",
     "tags": [
       "aduaneiro",
       "manifesto",
@@ -3166,9 +3166,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Remessas Internacionais — Lei nº 14.902/2024",
     "prioridade": "Crítica",
-    "frente": "Quais são as alíquotas atuais do Imposto de Importação no Programa Remessa Conforme (Lei nº 14.902/2024)?",
-    "verso": "Empresas no Remessa Conforme (PRC): até US$ 50 = 20% de II; de US$ 50,01 a US$ 3.000 = 60% de II com parcela a deduzir de US$ 20,00 (+ ICMS). Empresas fora do PRC: 60% integral sem parcela a deduzir.",
-    "dica_fgv": "A FGV vai testar o cálculo prático: compra de US$ 100 no PRC = 60% × 100 − 20 = US$ 40 de II! A isenção até US$ 50 acabou em 2024!",
+    "frente": "Quais são as alíquotas do Imposto de Importação no Programa Remessa Conforme desde 12/05/2026 (Portaria MF nº 1.342/2026)?",
+    "verso": "Pessoa física em empresa do PRC: até US$ 50 = ZERO de II; de US$ 50,01 a US$ 3.000 = 60% com parcela a deduzir de US$ 30,00 (+ ICMS). Empresas fora do PRC: 60% sem parcela a deduzir. A Lei nº 15.502/2026 ainda autoriza o Ministro da Fazenda a fixar 30% na faixa superior.",
+    "dica_fgv": "Compra de US$ 100 no PRC = 60% × 100 − 30 = US$ 30 de II. Os 20% até US$ 50 e a dedução de US$ 20 (Lei nº 14.902/2024) valeram até 11/05/2026!",
     "tags": [
       "aduaneiro",
       "remessa-conforme",
@@ -3217,7 +3217,7 @@
     "prioridade": "Crítica",
     "frente": "O que ocorre com o PIS/PASEP-Importação e a COFINS-Importação em 1º de janeiro de 2027 sob a Reforma Tributária (LC nº 214/2025)?",
     "verso": "Em 1º/01/2027 (art. 126 ADCT e art. 542 LC 214/2025), PIS/PASEP-Importação e COFINS-Importação são formalmente EXTINTOS, passando a incidir plenamente a CBS-Importação (com fato gerador no desembaraço aduaneiro e base = Valor Aduaneiro + II + IS + taxas/demais tributos, excluídos IBS/CBS).",
-    "dica_fgv": "Lembre-se do contraste: PIS/COFINS-Importação tinham base = Valor Aduaneiro puro (RE 559.937); a CBS-Importação inclui II e IS na base, mas é calculada 'por fora' com crédito financeiro amplo!",
+    "dica_fgv": "Contraste: PIS/COFINS-Importação tinham base = Valor Aduaneiro puro (RE 559.937); a base da CBS inclui II, IS, Taxa Siscomex, AFRMM, CIDE e antidumping, mas exclui IPI, ICMS, ISS e os próprios IBS/CBS (art. 69 da LC 214/2025)!",
     "tags": [
       "aduaneiro",
       "reforma-tributaria",
@@ -3232,9 +3232,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "AFRMM (Lei nº 14.301/2022)",
     "prioridade": "Crítica",
-    "frente": "Qual a natureza jurídica, o fato gerador e as alíquotas VIGENTES do AFRMM após a Lei nº 14.301/2022 (BR do Mar)?",
-    "verso": "Natureza: CIDE (STF). Fato gerador: início efetivo da descarga em porto brasileiro. Base: frete aquaviário. Alíquotas vigentes: 8% longo curso (era 25%!), 8% cabotagem (era 10%!), 40% fluvial/lacustre granéis líquidos N/NE, e 8% fluvial/lacustre granéis sólidos e outras cargas N/NE.",
-    "dica_fgv": "Pegadinha quase certa: cobrar a alíquota antiga de 25% no longo curso! Desde a Lei nº 14.301/2022 é 8%!",
+    "frente": "Qual a natureza jurídica, o fato gerador e as alíquotas VIGENTES do AFRMM (Leis nº 10.893/2004 e 14.301/2022 e LC nº 227/2026)?",
+    "verso": "Natureza: CIDE (STF). Fato gerador: início efetivo da descarga em porto brasileiro; no LONGO CURSO, considera-se ocorrido na data do registro da declaração de importação (LC nº 227/2026). Base: frete aquaviário. Alíquotas: 8% longo curso (era 25%), 8% cabotagem (era 10%), 40% fluvial/lacustre granéis líquidos N/NE e 8% fluvial/lacustre granéis sólidos e outras cargas N/NE.",
+    "dica_fgv": "Duas pegadinhas: a alíquota antiga de 25% no longo curso e o momento do fato gerador, que mudou em 2026 para o longo curso (registro da DI).",
     "tags": [
       "aduaneiro",
       "afrmm",
@@ -3266,7 +3266,7 @@
     "topico": "Valoração Aduaneira — Ordem dos Métodos",
     "prioridade": "Crítica",
     "frente": "Quais são os 6 métodos do AVA-GATT em ordem obrigatória e qual a ÚNICA inversão permitida?",
-    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Critérios Razoáveis (Residual). Única inversão: entre o 4º e o 5º métodos, EXCLUSIVAMENTE a pedido do importador (art. 4º do AVA).",
+    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Critérios Razoáveis (Residual). Única inversão: entre o 4º e o 5º métodos, a pedido do importador (art. 4º do AVA) e, no Brasil, só com a aquiescência da autoridade aduaneira (reserva do art. 83 do RA).",
     "dica_fgv": "A Aduana NUNCA pode inverter 4º e 5º de ofício, nem se inverte 2º e 3º!",
     "tags": [
       "aduaneiro",
@@ -3301,7 +3301,7 @@
     "topico": "Valoração Aduaneira — Capatazia (Decreto nº 11.090/2022)",
     "prioridade": "Crítica",
     "frente": "Os gastos de capatazia (descarga/manuseio — THC destino) incorridos no porto brasileiro integram o Valor Aduaneiro?",
-    "verso": "NÃO! O Decreto nº 11.090/2022 alterou o art. 77 do Regulamento Aduaneiro para EXCLUIR expressamente os gastos relativos à descarga da mercadoria do veículo de transporte internacional no território nacional (capatazia no porto brasileiro).",
+    "verso": "NÃO, desde que destacados do custo de transporte. O Decreto nº 11.090/2022 alterou o art. 77, II, do Regulamento Aduaneiro para excluir os gastos de carga, descarga e manuseio incorridos no território nacional e destacados do custo de transporte.",
     "dica_fgv": "Cuidado com questões antigas pré-2022! Hoje a regra normativa expressa no art. 77 do RA EXCLUI a capatazia no Brasil do valor aduaneiro.",
     "tags": [
       "aduaneiro",
@@ -3436,9 +3436,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Revisão Aduaneira",
     "prioridade": "Crítica",
-    "frente": "Qual é o prazo decadencial e o termo inicial expresso da Revisão Aduaneira na importação (art. 54 DL 37/66 e art. 638, § 1º, RA)?",
-    "verso": "5 (cinco) anos contados da DATA DO REGISTRO da Declaração de Importação correspondente — e NÃO da data do desembaraço, da entrega ou do 1º dia do exercício seguinte!",
-    "dica_fgv": "Pegadinha mortal! No CTN (art. 173, I) conta-se do 1º dia do exercício seguinte; na Revisão Aduaneira (art. 638, § 1º, RA), conta-se da DATA DO REGISTRO da DI!",
+    "frente": "Qual é o prazo e o termo inicial expresso da Revisão Aduaneira na importação (art. 54 DL 37/66 e art. 638, § 2º, RA)?",
+    "verso": "5 (cinco) anos contados da DATA DO REGISTRO da Declaração de Importação correspondente — e NÃO da data do desembaraço, da entrega ou do 1º dia do exercício seguinte! Considera-se concluída na ciência da exigência ao interessado (§ 3º).",
+    "dica_fgv": "No CTN (art. 173, I) conta-se do 1º dia do exercício seguinte; na Revisão Aduaneira (art. 638, § 2º, I, RA), da DATA DO REGISTRO da DI. Na exportação, do registro de exportação.",
     "tags": [
       "aduaneiro",
       "revisao-aduaneira",
@@ -3453,8 +3453,8 @@
     "topico": "Programa OEA (IN RFB nº 2.318/2026)",
     "prioridade": "Crítica",
     "frente": "Como a IN RFB nº 2.318/2026 (alinhada à LC nº 225/2026) estruturou as modalidades e níveis do Programa OEA?",
-    "verso": "Duas modalidades principais (cumuláveis), de adesão voluntária: (1) OEA-Segurança (OEA-S — cadeia logística, inclui transportadores, agentes, depositários, agências marítimas) e (2) OEA-Conformidade (OEA-C — compliance tributário/aduaneiro), subdividido em 3 níveis: Essencial, Qualificado e Referência.",
-    "dica_fgv": "Atualização quente de 2026! OEA é sempre voluntário, dá alta taxa de canal verde, despacho sobre águas e dispensa garantia no trânsito/admissão temporária.",
+    "verso": "Duas modalidades cumuláveis, de adesão voluntária: (1) OEA-Segurança (OEA-S — toda a cadeia logística: transportadores, agentes, depositários, agências marítimas etc.) e (2) OEA-Conformidade (OEA-C — só importador e exportador), em 3 níveis: Essencial (exclusivo de comercial exportadora), Qualificado (antigo OEA-C) e Referência (exige Confia ou A+ no Sintonia).",
+    "dica_fgv": "OEA é voluntário, precário e sem prazo final, com revalidação a cada 4 anos; devedor contumaz não entra. O pagamento diferido dos tributos (art. 38 da LC 225/2026) é benefício do nível Referência.",
     "tags": [
       "aduaneiro",
       "oea",
@@ -3521,8 +3521,8 @@
     "topico": "RECOF e RECOF-SPED vs. Drawback",
     "prioridade": "Crítica",
     "frente": "Qual a principal diferença estratégica entre RECOF/RECOF-SPED e Drawback, e o que diferencia o RECOF-SPED do RECOF tradicional?",
-    "verso": "Enquanto o Drawback exige destinação à exportação, o RECOF permite industrializar insumos importados/nacionais com suspensão destinando o produto final à exportação OU ao mercado interno (pagando os tributos dos insumos). O RECOF-SPED dispensa sistema informatizado próprio dedicado, utilizando a EFD (Bloco K do SPED).",
-    "dica_fgv": "Sempre que o enunciado mencionar industrialização com suspensão permitindo venda tanto no mercado externo quanto no interno, pense em RECOF / RECOF-SPED!",
+    "verso": "Drawback Suspensão: insumos vinculados ao compromisso de exportar o produto final. RECOF: industrializa com suspensão e admite exportação OU mercado interno (pagando os tributos dos insumos), mas exige exportar por ano ao menos 50% do valor das mercadorias admitidas (metade disso no 1º ano) e aplicar 70% delas na produção (IN RFB 2.126/2022, art. 13). O RECOF-SPED dispensa sistema informatizado próprio e usa a EFD (Bloco K do SPED).",
+    "dica_fgv": "Industrialização com suspensão e venda nos dois mercados = RECOF / RECOF-SPED. Mas é falso dizer que o RECOF dispensa compromisso de exportação: há mínimo anual de 50%!",
     "tags": [
       "aduaneiro",
       "recof",
@@ -3538,7 +3538,7 @@
     "topico": "Entreposto Aduaneiro (Importação e Exportação)",
     "prioridade": "Alta",
     "frente": "Quais os prazos do Entreposto Aduaneiro na Importação e o que caracteriza a modalidade Extraordinária na Exportação?",
-    "verso": "Importação: armazenagem sem cobertura cambial (consignação) por até 1 ano, prorrogável até 2 anos (excepcionalmente 3 anos). Exportação Extraordinária: exclusiva de trading companies (DL nº 1.248/72), dá direito imediato aos benefícios fiscais de exportação desde o depósito, com prazo de 180 dias.",
+    "verso": "Importação: armazenagem COM ou SEM cobertura cambial (art. 407 do RA) por até 1 ano, prorrogável até 2 anos (excepcionalmente 3 anos). Exportação Extraordinária: exclusiva de trading companies (DL nº 1.248/72), dá direito aos benefícios fiscais de incentivo à exportação antes do embarque, com prazo de 180 dias.",
     "dica_fgv": "Guarde o número mágico: Entreposto na Exportação Extraordinário = 180 dias e EXCLUSIVO para trading companies!",
     "tags": [
       "aduaneiro",
@@ -3554,7 +3554,7 @@
     "topico": "Exportação Temporária e Aperfeiçoamento Passivo",
     "prioridade": "Alta",
     "frente": "Na Exportação Temporária para Aperfeiçoamento Passivo, sobre qual base incidem os tributos quando a mercadoria retorna ao Brasil?",
-    "verso": "Os tributos incidem EXCLUSIVAMENTE sobre o valor agregado no exterior (materiais estrangeiros incorporados + mão de obra + frete e seguro de retorno), não tributando o valor original da mercadoria nacional exportada (e há isenção se for reparo gratuito em garantia).",
+    "verso": "Os tributos incidem só sobre o valor agregado no exterior: calcula-se o tributo sobre o produto resultante e deduz-se o que incidiria sobre a mercadoria exportada, se importada do país da operação (art. 455 do RA). No conserto, reparo ou restauração, tributa-se o material empregado (art. 456).",
     "dica_fgv": "A FGV tenta dizer que o II incide sobre o valor total do produto reimportado. Errado: incide SÓ sobre o valor agregado!",
     "tags": [
       "aduaneiro",
@@ -3570,7 +3570,7 @@
     "topico": "Depósitos Especiais: DE, DAF, DAC e DF",
     "prioridade": "Crítica",
     "frente": "Diferencie em uma frase cada um dos 4 regimes de depósito: DE, DAF, DAC e DF.",
-    "verso": "DE (Depósito Especial, até 5 anos): peças de reposição para máquinas/veículos estrangeiros. DAF (Depósito Afiançado, até 5 anos): peças/provisões sem cobertura cambial para aeronaves/embarcações em transporte internacional. DAC (até 1 ano): ficção de exportação de bem nacional depositado no Brasil à ordem de comprador estrangeiro (fora da suspensão da LC 214 por ser exportação!). DF (Depósito Franco): fluxo de países limítrofes com terceiros (exige acordo + lei).",
+    "verso": "DE (Depósito Especial, até 5 anos): peças de reposição para máquinas/veículos estrangeiros. DAF (Depósito Afiançado, até 5 anos): peças/provisões sem cobertura cambial para aeronaves/embarcações em transporte internacional. DAC (até 1 ano): ficção de exportação de bem nacional depositado no Brasil à ordem de comprador estrangeiro (fora da suspensão da LC 214 por ser exportação!). DF (Depósito Franco): fluxo de países limítrofes com terceiros (exige acordo ou convênio internacional).",
     "dica_fgv": "DE = máquinas/veículos; DAF = aviões/navios; DAC = ficção de exportação; DF = países limítrofes (Paraguai/Bolívia)!",
     "tags": [
       "aduaneiro",
@@ -3639,8 +3639,8 @@
     "topico": "Interposição Fraudulenta de Terceiros",
     "prioridade": "Crítica",
     "frente": "Diferencie interposição fraudulenta comprovada e presumida (art. 23, V e § 2º, DL 1.455/76) e cite suas 3 consequências principais.",
-    "verso": "Comprovada: ocultação dolosa do real adquirente/vendedor/responsável mediante fraude ou simulação. Presumida (presunção relativa): não comprovação da origem, disponibilidade e transferência dos recursos empregados. Consequências: (1) perdimento da mercadoria (ou multa de 100% do VA se não localizada); (2) inaptidão do CNPJ; (3) multa de 10% do valor da operação (mín. R$ 5.000) por cessão de nome (art. 33 Lei 11.488/07).",
-    "dica_fgv": "A presunção do § 2º é RELATIVA (juris tantum) — o importador pode elidi-la comprovando origem, disponibilidade e transferência dos recursos!",
+    "verso": "Comprovada: ocultação dolosa do real adquirente/vendedor/responsável mediante fraude ou simulação. Presumida (presunção relativa): não comprovação da origem, disponibilidade e transferência dos recursos. Consequências: (1) perdimento da mercadoria (ou multa de 100% do VA se não localizada, consumida ou revendida); (2) multa de 10% do valor da operação (mín. R$ 5.000) por cessão de nome (art. 33 Lei 11.488/07); (3) inaptidão do CNPJ se não comprovados os recursos (art. 81 Lei 9.430/96).",
+    "dica_fgv": "A presunção é RELATIVA. E cuidado: a cessão de nome, por si, gera a multa de 10%, mas NÃO a inaptidão (art. 33, parágrafo único, da Lei 11.488/2007).",
     "tags": [
       "aduaneiro",
       "interposicao-fraudulenta",
@@ -3656,8 +3656,8 @@
     "topico": "Subvaloração vs. Subfaturamento",
     "prioridade": "Crítica",
     "frente": "Qual a diferença fundamental entre Subvaloração e Subfaturamento quanto à causa e à penalidade aplicável?",
-    "verso": "Subvaloração: erro/divergência técnica na apuração do valor aduaneiro sem fraude documental → ajuste pelos métodos do AVA-GATT + diferença de tributos + multa de ofício de 75% (NÃO cabe perdimento!). Subfaturamento: fraude documental (fatura falsa/adulterada) → dano ao Erário → Pena de Perdimento (art. 689, VI, RA) ou multa substitutiva de 100% do VA (além da previsão da multa de 100% sobre a diferença de preço do art. 88 MP 2.158-35/01 e RFFP).",
-    "dica_fgv": "Tema nº 1 para a Prova Discursiva! Deixe cristalino que subvaloração nunca gera perdimento e subfaturamento é fraude documental.",
+    "verso": "Subvaloração: erro técnico na apuração do valor aduaneiro, sem fraude → ajuste pelo AVA-GATT + diferença de tributos + multa de ofício de 75% (sem perdimento). Subfaturamento: fraude no preço. Se a falsidade for IDEOLÓGICA e só quanto ao preço → multa de 100% da diferença (art. 88 MP 2.158-35/01) + tributos + multa de ofício, sem perdimento (art. 689, § 3º-A, RA). Se a fatura for MATERIALMENTE falsa → perdimento (art. 689, VI) ou multa de 100% do VA.",
+    "dica_fgv": "Tema nº 1 para a Discursiva! O erro mais comum é dizer que todo subfaturamento gera perdimento: o Decreto nº 10.550/2020 excluiu a falsidade ideológica referente exclusivamente ao preço.",
     "tags": [
       "aduaneiro",
       "subfaturamento",
@@ -3689,9 +3689,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Tabela de Multas Aduaneiras",
     "prioridade": "Crítica",
-    "frente": "Quais os percentuais/valores das 5 multas aduaneiras mais cobradas: NCM incorreta, falta de LI/LPCO, cessão de nome, diferença de preço (art. 88) e atraso de informação de carga?",
-    "verso": "NCM incorreta = 1% VA (mín. R$ 500); Falta de LI/LPCO = 30% VA; Cessão de nome = 10% valor da operação (mín. R$ 5.000); Fraude de preço (art. 88 MP 2.158-35) = 100% da diferença de preço; Atraso/falta de informação de carga = R$ 5.000.",
-    "dica_fgv": "Decore o quinteto: 1% (NCM) · 10% (cessão) · 30% (falta LI) · 100% (dif. preço) · R$ 5.000 (info carga)!",
+    "frente": "Quais os percentuais/valores das multas aduaneiras mais cobradas: falta de LI/LPCO, cessão de nome, diferença de preço (art. 88) e atraso de informação de carga? E a multa de 1% por NCM incorreta?",
+    "verso": "Falta de LI/LPCO = 30% VA; Cessão de nome = 10% do valor da operação (mín. R$ 5.000); Diferença de preço (art. 88 MP 2.158-35) = 100% da diferença; Atraso/falta de informação de carga = R$ 5.000. A multa de 1% do VA por classificação incorreta foi REVOGADA pelo art. 181 da LC nº 227/2026.",
+    "dica_fgv": "Decore: 10% (cessão) · 30% (falta de LI) · 100% (dif. preço) · R$ 5.000 (info de carga). O art. 711 do RA ainda traz o 1%, mas a base legal (art. 84 da MP 2.158-35) não existe mais.",
     "tags": [
       "aduaneiro",
       "multas",
@@ -3725,8 +3725,8 @@
     "topico": "Processo Administrativo Aduaneiro — CEJUL (Lei nº 14.651/2023)",
     "prioridade": "Crítica",
     "frente": "Como funciona hoje o rito administrativo da pena de perdimento após a Lei nº 14.651/2023, em comparação com o PAF tributário (Decreto nº 70.235/72)?",
-    "verso": "Perdimento (art. 27 DL 1.455/76, redação Lei nº 14.651/2023): acabou a instância única! Agora tem DUPLO GRAU no CEJUL — impugnação em 20 dias (1ª instância monocrática, ENAJ/CEJUL) + recurso voluntário em 20 dias às Câmaras Recursais do CEJUL (2ª instância colegiada; permite destinação antecipada após 1ª instância). PAF Tributário: impugnação em 30 dias (DRJ) + recurso em 30 dias (CARF).",
-    "dica_fgv": "A FGV vai testar se você ainda acha que perdimento é 'instância única do Delegado'! Hoje é DUPLO GRAU no CEJUL com prazo de 20 dias!",
+    "verso": "Perdimento (DL 1.455/76, redação da Lei nº 14.651/2023): acabou a instância única! DUPLO GRAU no CEJUL — impugnação em 20 dias CORRIDOS (1ª instância monocrática, Enaj) + recurso em 20 dias às Câmaras Recursais (2ª instância colegiada; permite destinação após a 1ª decisão desfavorável). PAF Tributário (LC nº 227/2026): impugnação em 20 dias ÚTEIS (DRJ) + recurso em 20 dias ÚTEIS (CARF), com prazos suspensos de 20/12 a 20/01.",
+    "dica_fgv": "Dois erros de material antigo: 'instância única do Delegado' no perdimento e '30 dias' no PAF. Hoje o número é 20 nos dois; muda a contagem: corridos x úteis!",
     "tags": [
       "aduaneiro",
       "paf",
@@ -3969,8 +3969,8 @@
     "topico": "MERCOSUL — Composição Atualizada e Bolívia (2024)",
     "prioridade": "Crítica",
     "frente": "Qual é a composição atualizada de Estados Partes do MERCOSUL e qual o status da Bolívia e da Venezuela?",
-    "verso": "Estados Partes ativos: Brasil, Argentina, Paraguai, Uruguai e BOLÍVIA (tornou-se Estado Parte pleno em julho de 2024, com prazo de até 4 anos para internalizar integralmente a TEC, NCM e ROM). Venezuela permanece SUSPENSA. Chile, Peru, Colômbia, Equador, Guiana, Suriname e Panamá são Estados Associados.",
-    "dica_fgv": "Não caia em questão desatualizada dizendo que a Bolívia é apenas Estado Associado ou 'em processo de adesão': ela é Estado Parte desde julho de 2024!",
+    "verso": "Estados Partes ativos: Brasil, Argentina, Paraguai, Uruguai e BOLÍVIA (ratificação depositada em 08/07/2024, com vigência 30 dias depois; até 4 anos, contados da vigência, para adotar TEC, NCM e ROM). Venezuela permanece SUSPENSA. Chile, Peru, Colômbia, Equador, Guiana, Suriname e Panamá são Estados Associados.",
+    "dica_fgv": "Não caia em questão desatualizada dizendo que a Bolívia é apenas Estado Associado ou 'em processo de adesão': ela é Estado Parte desde 2024!",
     "tags": [
       "comex",
       "mercosul",
@@ -3986,8 +3986,8 @@
     "topico": "Acordo MERCOSUL–União Europeia (2026)",
     "prioridade": "Crítica",
     "frente": "Qual o status jurídico atualizado em 2026 do Acordo MERCOSUL–União Europeia e qual a diferença entre iTA e EMPA?",
-    "verso": "Assinado oficialmente em 17/01/2026 e desdobrado em dois instrumentos: (1) iTA (Interim Trade Agreement) — núcleo comercial (competência exclusiva da UE), em VIGÊNCIA PROVISÓRIA desde 1º/05/2026 (promulgado no Brasil pelo Decreto nº 12.953/2026); e (2) EMPA (Partnership Agreement) — acordo amplo (político/cooperação), pendente de parecer do TJUE e ratificação nacional europeia.",
-    "dica_fgv": "Atualidade quentíssima de 2026! A separação entre iTA (vigência provisória) e EMPA (ratificação pelos parlamentos nacionais) é a chave do tema.",
+    "verso": "Assinado em 17/01/2026 e desdobrado em dois instrumentos: (1) iTA (Interim Trade Agreement) — núcleo comercial (competência exclusiva da UE), em VIGÊNCIA PROVISÓRIA desde 1º/05/2026 (Decreto nº 12.953/2026); e (2) EMPA (Partnership Agreement) — acordo amplo (político/cooperação), pendente de ratificação nacional; quando vigorar, substituirá o iTA. O Parlamento Europeu pediu parecer ao TJUE.",
+    "dica_fgv": "A separação entre iTA (vigência provisória) e EMPA (ratificação nacional) é a chave. Outros acordos de 2026 já em vigor para o Brasil: Singapura (Decreto 13.081) e EFTA (Decreto 13.126).",
     "tags": [
       "comex",
       "mercosul-ue",
@@ -4058,7 +4058,7 @@
     "topico": "Defesa Comercial — Antidumping (Requisitos e Prazos)",
     "prioridade": "Crítica",
     "frente": "Quais os 3 requisitos do Antidumping, qual a margem de minimis, o prazo definitivo e sua natureza jurídica?",
-    "verso": "Requisitos: (1) dumping (preço de exportação < valor normal — prática privada desleal); (2) dano material (ou ameaça/atraso sensível); (3) nexo causal. De minimis: margem < 2% do preço de exportação (ou volume < 3% individual / ≤ 7% conjunto). Prazo definitivo: até 5 anos, prorrogável sucessivamente por sunset review. Natureza: NÃO tributária, aplicação SELETIVA, sem compensação.",
+    "verso": "Requisitos: (1) dumping (preço de exportação < valor normal — prática privada desleal); (2) dano material (ou ameaça/atraso sensível); (3) nexo causal. De minimis: margem < 2% do preço de exportação. Volume insignificante: < 3% das importações, salvo se os países abaixo de 3% somarem mais de 7%. Prazo definitivo: até 5 anos, prorrogável por sunset review. Natureza: NÃO tributária, aplicação SELETIVA, sem compensação.",
     "dica_fgv": "Antidumping admite Compromisso de Preços e no Brasil segue a regra do menor direito (lesser duty rule — suficiente para eliminar o dano)!",
     "tags": [
       "comex",
@@ -4144,7 +4144,7 @@
     "topico": "Novo Marco Legal do Câmbio (Lei nº 14.286/2021)",
     "prioridade": "Crítica",
     "frente": "Quais as 4 maiores inovações do Novo Marco Legal do Câmbio (Lei nº 14.286/2021)?",
-    "verso": "1) Porte de espécie em viagens sem e-DBV elevado para US$ 10.000; 2) Negociação eventual e não profissional entre pessoas físicas autorizada até US$ 500; 3) Permissão de compensação privada de créditos entre residentes e não residentes (nos casos regulados pelo BACEN); 4) Ampliação de pagamentos em moeda estrangeira no País e internacionalização do Real.",
+    "verso": "1) Porte de espécie em viagens sem declaração até US$ 10.000 (art. 14); 2) Negociação eventual e não profissional entre pessoas físicas até US$ 500, fora do alcance da lei (art. 19); 3) Compensação privada de créditos entre residentes e não residentes nas hipóteses do regulamento do BACEN (art. 12); 4) Mais hipóteses de pagamento em moeda estrangeira no País (art. 13) e internacionalização do Real. Além disso, o exportador pode manter as receitas no exterior.",
     "dica_fgv": "Guarde os dois valores-chave da Lei nº 14.286/2021: US$ 10.000 (porte viagem) e US$ 500 (câmbio eventual entre PFs)!",
     "tags": [
       "comex",
@@ -4621,7 +4621,7 @@
     "topico": "Administração Pública na CF/88 (Acumulação)",
     "prioridade": "Alta",
     "frente": "Quais são as hipóteses constitucionais de acumulação remunerada de cargos públicos (art. 37, XVI) e como incide o teto remuneratório sobre elas?",
-    "verso": "Havendo compatibilidade de horários: (a) 2 cargos de professor; (b) 1 cargo de professor + 1 cargo técnico ou científico (ex.: Auditor-Fiscal + professor!); (c) 2 cargos/empregos privativos de profissionais de saúde regulamentados. Segundo o STF (RE 612.975), o teto remuneratório aplica-se ISOLADAMENTE a cada vínculo acumulável!",
+    "verso": "Havendo compatibilidade de horários: (a) 2 cargos de professor; (b) 1 cargo de professor + 1 cargo de QUALQUER NATUREZA (redação da EC 138/2025; antes, só técnico ou científico); (c) 2 cargos/empregos privativos de profissionais de saúde regulamentados. Segundo o STF (RE 612.975), o teto remuneratório aplica-se ISOLADAMENTE a cada vínculo acumulável!",
     "dica_fgv": "A FGV tenta dizer que o teto incide sobre o somatório dos dois cargos acumuláveis — ERRADO segundo o STF (incide isoladamente em cada vínculo lícito)!",
     "tags": [
       "direito-constitucional",
@@ -4733,7 +4733,7 @@
     "topico": "Modulação e Coisa Julgada Tributária (Temas 881 e 885)",
     "prioridade": "Crítica",
     "frente": "Qual o quórum para modulação de efeitos no STF (art. 27, Lei 9.868/99) e o que decidiram os Temas 881 e 885 sobre coisa julgada tributária?",
-    "verso": "Modulação exige maioria de 2/3 dos membros do STF (8 Ministros), por segurança jurídica ou excepcional interesse social. Nos Temas 881 e 885 (2023), o STF fixou que decisão posterior em ADI/ADC ou Repercussão Geral faz cessar AUTOMATICAMENTE (sem ação rescisória!) os efeitos futuros da coisa julgada individual em relações tributárias de trato continuado, respeitadas irretroatividade e anterioridades.",
+    "verso": "Modulação exige maioria de 2/3 dos membros do STF (8 Ministros), por segurança jurídica ou excepcional interesse social. Nos Temas 881 e 885 (2023), o STF fixou que decisão posterior em ADI/ADC ou Repercussão Geral faz cessar AUTOMATICAMENTE (sem ação rescisória!) os efeitos futuros da coisa julgada individual em relações tributárias de trato continuado, respeitadas a irretroatividade e a anterioridade aplicável à natureza do tributo.",
     "dica_fgv": "Tema 881/885 é certeza em concursos fiscais FGV! Lembre: cessa automaticamente para o FUTURO, dispensa rescisória, respeita anterioridade!",
     "tags": [
       "direito-constitucional",
@@ -4800,7 +4800,7 @@
     "prioridade": "Alta",
     "frente": "Qual o alcance da Súmula Vinculante nº 13 sobre nepotismo e qual a principal exceção reconhecida pelo STF?",
     "verso": "Veda nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o 3º GRAU (inclusive nepotismo cruzado) para cargo em comissão, confiança ou função gratificada (independe de lei formal). EXCEÇÃO STF: cargos de natureza POLÍTICA (ex.: Ministro, Secretário Estadual/Municipal), salvo fraude, troca de favores ou manifesta inaptidão técnica!",
-    "dica_fgv": "Atenção aos graus de parentesco: cunhado é afim de 2º grau (PROIBIDO); tio e sobrinho são colaterais de 3º grau (PROIBIDOS); primo é 4º grau (NÃO abrangido pela SV 13)!",
+    "dica_fgv": "Tema 1.000 (nepotismo em cargo político): julgamento NÃO concluído até dez/2026. Atenção aos graus de parentesco: cunhado é afim de 2º grau (PROIBIDO); tio e sobrinho são colaterais de 3º grau (PROIBIDOS); primo é 4º grau (NÃO abrangido pela SV 13)!",
     "tags": [
       "direito-administrativo",
       "nepotismo",
@@ -4962,7 +4962,7 @@
     "topico": "Improbidade Administrativa: Dolo e Retroatividade (STF Tema 1.199)",
     "prioridade": "Crítica",
     "frente": "Após a Lei nº 14.230/2021 e o Tema 1.199 do STF, ainda existe improbidade culposa? A extinção da culpa e os novos prazos prescricionais retroagem?",
-    "verso": "NÃO existe mais improbidade culposa em nenhuma modalidade — exige-se DOLO ESPECÍFICO em todos os arts. 9º, 10 e 11! Segundo o STF (Tema 1.199): (1) a revogação da culpa RETROAGE para processos em curso SEM trânsito em julgado, mas NÃO rescinde coisa julgada; (2) os novos prazos prescricionais (8 anos / 4 anos intercorrente) são IRRETROATIVOS!",
+    "verso": "NÃO existe mais improbidade culposa em nenhuma modalidade — exige-se DOLO ESPECÍFICO em todos os arts. 9º, 10 e 11! Segundo o STF (Tema 1.199): (1) a revogação da culpa RETROAGE para processos em curso SEM trânsito em julgado, mas NÃO rescinde coisa julgada; (2) o novo regime prescricional é IRRETROATIVO (marcos correm da publicação da lei)!",
     "dica_fgv": "Pegadinha clássica FGV: misturar retroatividade da culpa com retroatividade da prescrição! Guarde: culpa = retroage (sem coisa julgada); prescrição = NÃO retroage!",
     "tags": [
       "direito-administrativo",
@@ -4996,7 +4996,7 @@
     "topico": "Improbidade: Prescrição (Art. 23)",
     "prioridade": "Crítica",
     "frente": "Qual o prazo de prescrição geral e de prescrição intercorrente na Lei de Improbidade Administrativa após a Lei nº 14.230/2021?",
-    "verso": "Prescrição geral: 8 ANOS, contados a partir da OCORRÊNCIA DO FATO (ou do dia em que cessou a permanência em infrações permanentes). Prescrição intercorrente: 4 ANOS (metade do prazo geral), recomeçando a correr após cada marco interruptivo (ajuizamento da ação, sentença condenatória, acórdão).",
+    "verso": "Prescrição geral: 8 ANOS, contados a partir da OCORRÊNCIA DO FATO (ou do dia em que cessou a permanência em infrações permanentes). Prescrição intercorrente: a lei previa METADE (4 anos), mas o STF (ADI 7.236, 2026) afastou a redução: após cada marco interruptivo (ajuizamento, sentença condenatória, acórdão), os 8 ANOS recomeçam POR INTEIRO, com teto global de 20 anos.",
     "dica_fgv": "Cuidado! Na Lei 8.112 (PAD) a prescrição corre da CIÊNCIA do fato; na Lei de Improbidade (art. 23) os 8 anos correm da OCORRÊNCIA DO FATO!",
     "tags": [
       "direito-administrativo",
@@ -5029,8 +5029,8 @@
     "topico": "Lei 14.133/2021: Contratação Direta (Arts. 74 e 75)",
     "prioridade": "Crítica",
     "frente": "Quais as principais novidades da Lei nº 14.133/2021 em Inexigibilidade (art. 74) e Dispensa Emergencial (art. 75, VIII)?",
-    "verso": "Inexigibilidade (rol exemplificativo): incluiu o Credenciamento (IV) e aquisição/locação de imóvel único (V); nos serviços técnicos intelectuais (III), retirou a expressão 'natureza singular' e VEDOU publicidade e divulgação! Dispensa por emergência/calamidade (art. 75, VIII): prazo máximo ampliado para 1 ANO da ocorrência, VEDADAS prorrogação e recontratação da mesma empresa!",
-    "dica_fgv": "Lembre também da dispensa por valor (art. 75, I e II): originalmente R$ 100 mil (obras/engenharia/manutenção veículos) e R$ 50 mil (outros serviços/compras), atualizados anualmente pelo IPCA-E (art. 182) e em DOBRO para consórcios públicos e agências executivas!",
+    "verso": "Inexigibilidade (rol exemplificativo): incluiu o Credenciamento (IV) e aquisição/locação de imóvel único (V); nos serviços técnicos intelectuais (III), retirou a expressão 'natureza singular' e VEDOU publicidade e divulgação! Dispensa por emergência/calamidade (art. 75, VIII): prazo máximo ampliado para 1 ANO da ocorrência, VEDADAS prorrogação e recontratação da mesma empresa com base na MESMA emergência para superar 1 ano (STF, ADI 6.890)!",
+    "dica_fgv": "Lembre também da dispensa por valor (art. 75, I e II): em 2026, R$ 130.984,20 (obras/engenharia/manutenção de veículos) e R$ 65.492,11 (outros serviços/compras), pelo Decreto 12.807/2025, com atualização anual pelo IPCA-E (art. 182; confira os valores de 2027) e em DOBRO para consórcios públicos e agências executivas!",
     "tags": [
       "direito-administrativo",
       "lei-14133",
@@ -5424,9 +5424,9 @@
     "disciplina": "Economia e Finanças Públicas",
     "topico": "LRF: Renúncia de Receita (Art. 14)",
     "prioridade": "Crítica",
-    "frente": "Quais os requisitos do art. 14 da LRF para conceder renúncia de receita tributária e quais impostos estão excetuados?",
+    "frente": "Quais os requisitos do art. 14 da LRF para conceder, ampliar ou prorrogar renúncia de receita tributária e quais impostos estão excetuados?",
     "verso": "Exige: (1) estimativa do impacto orçamentário-financeiro no exercício de início e nos 2 seguintes; + (2) atender ao menos UMA condição: (I) considerada na estimativa de receita da LOA sem afetar metas fiscais OU (II) medidas de compensação (aumento permanente de receita via alíquota/base/novo tributo). EXCEÇÕES (art. 14, §3º): alterações de alíquotas de II, IE, IPI e IOF, e cancelamento de débito inferior aos custos de cobrança!",
-    "dica_fgv": "Atenção ao conectivo: estimativa trienal + (LOA OU compensação)! E II, IE, IPI, IOF dispensam o art. 14!",
+    "dica_fgv": "LC 224/2025: incluiu a PRORROGAÇÃO e o art. 14-A (benefício a PJ: vigência máxima de 5 anos, metas e transparência). Atenção ao conectivo: estimativa trienal + (LOA OU compensação)! E II, IE, IPI, IOF dispensam o art. 14!",
     "tags": [
       "economia",
       "lrf",
@@ -5458,8 +5458,8 @@
     "topico": "Novo Arcabouço Fiscal (LC nº 200/2023)",
     "prioridade": "Crítica",
     "frente": "Quais são os 4 parâmetros numéricos fundamentais do Regime Fiscal Sustentável da União (LC nº 200/2023)?",
-    "verso": "1) Banda de tolerância da meta de resultado primário: ±0,25% do PIB; 2) Crescimento real da despesa primária vinculado à receita primária ajustada: 70% (se meta cumprida) ou 50% (se meta descumprida); 3) Limites anticíclicos de crescimento real anual da despesa: PISO de 0,6% e TETO de 2,5%; 4) Piso mínimo de investimentos públicos: 0,6% do PIB (corrigido pelo IPCA).",
-    "dica_fgv": "Revogou o Teto de Gastos (EC 95/2016)! Se 70% da receita der 3,5%, trava no TETO de 2,5%; se a receita cair (-2%), segura no PISO de 0,6%!",
+    "verso": "1) Banda de tolerância da meta de resultado primário: ±0,25% do PIB; 2) Crescimento real da despesa primária vinculado à receita primária ajustada: 70% (se meta cumprida) ou 50% (se meta descumprida); 3) Limites anticíclicos de crescimento real anual da despesa: PISO de 0,6% e TETO de 2,5%; 4) Piso mínimo de investimentos públicos: 0,6% do PIB estimado no PLOA.",
+    "dica_fgv": "Substituiu o Teto de Gastos (EC 95/2016)! Se 70% da receita der 3,5%, trava no TETO de 2,5%; se a receita cair (-2%), segura no PISO de 0,6%! Limitadores extras: 2% (LC 239/2026) e 1,80% (EC 143/2026), só nas hipóteses que preveem.",
     "tags": [
       "economia",
       "arcabouco-fiscal",
@@ -6087,7 +6087,7 @@
     "prioridade": "Crítica",
     "frente": "Qual é a armadilha clássica entre df.loc[0:2] e df.iloc[0:2] no pandas?",
     "verso": "df.loc[0:2] seleciona por RÓTULO (label) e o limite final 2 é INCLUSIVO (retorna índices 0, 1 e 2 = 3 linhas!). df.iloc[0:2] seleciona por POSIÇÃO inteira e o limite final 2 é EXCLUSIVO (retorna posições 0 e 1 = 2 linhas!).",
-    "dica_fgv": "Memorize: L de Label = iLclusivo (loc inclui o final); I de Integer = padrão Python (iloc exclui o final)!",
+    "dica_fgv": "Memorize: loc usa o RÓTULO e INCLUI o final; iloc usa a posição Inteira e segue o padrão Python (EXCLUI o final)!",
     "tags": [
       "dados",
       "python",
@@ -6255,7 +6255,7 @@
     "prioridade": "Crítica",
     "frente": "O que é RAG (Retrieval-Augmented Generation) e por que ele é preferido ao retreinamento para consultas normativas da RFB?",
     "verso": "RAG indexa documentos atualizados como vetores semânticos (embeddings) em banco vetorial, recupera os trechos relevantes à pergunta e os injeta no prompt do LLM. Reduz alucinações, fornece citações verificáveis e mantém a base atualizada sem o alto custo de retreinar os pesos do modelo.",
-    "dica_fgv": "Temperatura baixa (~0) torna o LLM mais determinístico e factual; temperatura alta aumenta criatividade e risco de alucinação. Prompt Injection tenta sequestrar as instruções do modelo.",
+    "dica_fgv": "Temperatura baixa (~0) torna o LLM mais determinístico, mas NÃO garante veracidade; temperatura alta aumenta variedade e risco de alucinação. Prompt Injection tenta sequestrar as instruções do modelo.",
     "tags": [
       "dados",
       "ia-generativa",
@@ -6306,11 +6306,111 @@
     "prioridade": "Crítica",
     "frente": "A Receita Federal precisa de consentimento do contribuinte pela LGPD? CPF e renda são 'dados pessoais sensíveis'? E dados anonimizados entram na LGPD?",
     "verso": "1) RFB dispensa consentimento: atua por obrigação legal e execução de políticas públicas (arts. 7º, II/III e 23). 2) CPF e renda NÃO são 'dados pessoais sensíveis' no rol taxativo do art. 5º, II (raça, religião, opinião política, sindicato, saúde/vida sexual, genético/biométrico). 3) Dado anonimizado irreversível NÃO é dado pessoal para a LGPD (art. 12).",
-    "dica_fgv": "Art. 26, § 1º: vedado ao Poder Público transferir dados pessoais a entidades privadas, salvo exceções legais. Art. 48: incidentes com risco relevante devem ser comunicados à ANPD e ao titular!",
+    "dica_fgv": "Art. 26, § 1º: vedado ao Poder Público transferir dados pessoais a entidades privadas, salvo exceções legais. Art. 48: incidentes com risco ou dano relevante devem ser comunicados à ANPD e ao titular (3 dias úteis, Resolução CD/ANPD 15/2024)!",
     "tags": [
       "dados",
       "lgpd",
       "poder-publico"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-31",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Segundo a Portaria RFB nº 647/2026, qual é o papel da IA na decisão administrativa e quem responde por ela?",
+    "verso": "A IA APOIA, não decide: não substitui, não condiciona e nem vincula a competência legal do agente público (art. 5º). A decisão final e o ato administrativo cabem EXCLUSIVAMENTE ao agente público responsável, que exerce juízo crítico e independente e responde pela decisão (art. 5º, parágrafo único).",
+    "dica_fgv": "Desconfie de alternativa que torne a recomendação da IA obrigatória por causa de alta acurácia ou de homologação: a Portaria não prevê essa exceção!",
+    "tags": [
+      "dados",
+      "ia",
+      "portaria-rfb-647"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-32",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Na governança de IA da RFB (Portaria nº 647/2026), o que decidem a área de negócio, a Cotec e o CTSI?",
+    "verso": "Área de negócio: valor público, viabilidade para o negócio e aceitação dos riscos OPERACIONAIS (art. 7º, I). Cotec: decisões TECNOLÓGICAS, como arquitetura, segurança e integridade dos modelos (art. 7º, II). CTSI: decisões ÉTICAS e ESTRATÉGICAS (art. 7º, III); aprova e prioriza os casos de uso (art. 8º, I).",
+    "dica_fgv": "A Cotec faz a análise técnica prévia; quem aprova é o CTSI. Solução em estágio experimental dispensa a aprovação do CTSI (art. 8º, § 1º), mas não pode ser usada como piloto nem em produção (art. 2º, IX).",
+    "tags": [
+      "dados",
+      "ia",
+      "portaria-rfb-647",
+      "governanca"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-33",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Crítica",
+    "frente": "Quais soluções de IA podem ser usadas na RFB, e é possível inserir nelas dados pessoais ou sigilosos (Portaria nº 647/2026)?",
+    "verso": "Só soluções DESENVOLVIDAS, CONTRATADAS ou HOMOLOGADAS pela RFB, em ambiente seguro e sob sua governança (art. 15). Inserir dados pessoais ou sigilosos é VEDADO, salvo autorização EXPRESSA (art. 16); a Cotec mantém a relação das soluções autorizadas e as condições de uso (art. 16, § 1º).",
+    "dica_fgv": "Homologada não significa autorizada a receber dado sigiloso! Nos contratos, é vedada solução cujos termos permitam usar os dados para treinar, aperfeiçoar ou calibrar modelos próprios ou de terceiros (art. 24, parágrafo único).",
+    "tags": [
+      "dados",
+      "ia",
+      "portaria-rfb-647",
+      "sigilo"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-34",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026)",
+    "prioridade": "Alta",
+    "frente": "Na Portaria RFB nº 647/2026, quem é o curador de IA generativa, quais sistemas são vedados e qual a consequência do descumprimento?",
+    "verso": "Curador: servidor da ÁREA DE NEGÓCIO, formalmente designado, que acompanha a solução, zela pela qualidade e acurácia e mitiga riscos (arts. 2º, XVII, 11 e 12). Vedados: sistemas incompatíveis com direitos fundamentais, como manipulação subliminar, pontuação social e vigilância massiva e indiscriminada (art. 6º). Descumprir caracteriza infração funcional, apurada em PAD, sem prejuízo das esferas penal e civil (art. 26).",
+    "dica_fgv": "O usuário também tem deveres: revisar, validar, checar fatos e avaliar vieses (art. 17, II) e comunicar alucinação, viés ou desvio de finalidade (art. 18).",
+    "tags": [
+      "dados",
+      "ia",
+      "portaria-rfb-647",
+      "curador"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-35",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Governança e Qualidade de Dados",
+    "prioridade": "Alta",
+    "frente": "Diferencie governança de dados centralizada, compartilhada e federada, e acurácia de validade.",
+    "verso": "Centralizada: uma unidade central define e controla tudo. Compartilhada: decisão e execução divididas entre a unidade central e as áreas de negócio. Federada: núcleo central fixa padrões mínimos e cada domínio decide e executa localmente. Acurácia = corresponde à realidade; validade = respeita formato e regras.",
+    "dica_fgv": "CPF com dígitos verificadores corretos, mas de outra pessoa, é VÁLIDO e INACURADO. Registro repetido fere a UNICIDADE; campo vazio, a COMPLETUDE.",
+    "tags": [
+      "dados",
+      "governanca",
+      "qualidade-de-dados"
+    ],
+    "sourceFolder": "05-basicas-exatas-e-dados"
+  },
+  {
+    "id": "fc-fd-36",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "topico": "Microsoft Fabric",
+    "prioridade": "Alta",
+    "frente": "No Microsoft Fabric, o que é o OneLake e qual a diferença entre atalho (shortcut) e espelhamento (mirroring)?",
+    "verso": "Fabric é plataforma de análise unificada em modelo SaaS. OneLake é o data lake lógico ÚNICO por tenant, usado por todas as cargas de trabalho. Atalho: aponta para dados externos (ADLS, S3, Google Cloud Storage) SEM copiar. Espelhamento: REPLICA continuamente bancos de origem para o OneLake.",
+    "dica_fgv": "Associe a carga à função: Data Factory (ingestão), Data Engineering (Spark), Data Warehouse (SQL), Data Science (ML), Real-Time Intelligence (streaming) e Power BI (relatórios).",
+    "tags": [
+      "dados",
+      "microsoft-fabric",
+      "onelake",
+      "power-bi"
     ],
     "sourceFolder": "05-basicas-exatas-e-dados"
   },
@@ -6418,7 +6518,7 @@
     "prioridade": "Crítica",
     "frente": "Como distinguir Pronome Apassivador (PA) de Índice de Indeterminação do Sujeito (IIS) e acertar a concordância?",
     "verso": "PA: ocorre com VTD ou VTDI + sujeito paciente (sem preposição) -> admite voz passiva analítica e o VERBO CONCORDA com o sujeito ('Lavraram-se autos'). IIS: ocorre com VTI, VI ou VL (complemento preposicionado) -> verbo SEMPRE na 3ª pessoa do singular ('Trata-se de autos'; 'Obedeceu-se às normas').",
-    "dica_fgv": "Atenção à locução verbal com PA: 'Devem-se apurar as divergências' (= As divergências devem ser apuradas) — o auxiliar vai ao plural!",
+    "dica_fgv": "Locução verbal com PA: 'Devem-se apurar as divergências' (= devem ser apuradas), auxiliar no plural. Parte dos gramáticos também admite 'Deve-se apurar as divergências' (oração de infinitivo como sujeito): compare as alternativas antes de eliminar!",
     "tags": [
       "portugues",
       "morfossintaxe",
@@ -6653,7 +6753,7 @@
     "topico": "Falsos Cognatos Críticos (Parte 2 — Finanças e Direito)",
     "prioridade": "Crítica",
     "frente": "Traduza corretamente em contexto fiscal/jurídico: liabilities, assets, revenue, compromise, enforce e injury.",
-    "verso": "liabilities = passivos/obrigações (não liberdades); assets = ativos; revenue = receita/arrecadação; compromise (subst.) = acordo com concessões mútuas; enforce = fazer cumprir coercitivamente (a lei); injury = dano/lesão (em comex: material injury = dano à indústria doméstica!).",
+    "verso": "liabilities = passivos/obrigações (não liberdades); assets = ativos; revenue = receita/arrecadação; compromise (subst.) = acordo com concessões mútuas; enforce = fazer cumprir coercitivamente (a lei); injury = dano/lesão (em comex: material injury = dano material, em dumping/subsídios; serious injury = prejuízo grave, em salvaguardas!).",
     "dica_fgv": "Cuidado duplo com 'compromise': como substantivo = acordo mútuo; como verbo ('compromise data') = comprometer/pôr em risco!",
     "tags": [
       "ingles",
@@ -7190,7 +7290,7 @@
     "prioridade": "Crítica",
     "frente": "Qual é a pontuação, a extensão obrigatória, o corte mínimo e o peso percentual da Prova Discursiva no Edital nº 1/2026-RFB para AFRFB?",
     "verso": "2 questões (Direito Tributário + Legislação Aduaneira) valendo 30 pontos cada = 60 pontos totais (21,43% dos 280 pontos do certame). Extensão obrigatória: 20 a 30 linhas por questão. Nota mínima eliminatória: 30 pontos (50%).",
-    "dica_fgv": "Calibre sua resposta entre 24 e 27 linhas (meta 9-9-8 linhas para itens a, b, c). Abaixo de 20 linhas há penalização severa; acima de 30 linhas o texto é ignorado pelo corretor.",
+    "dica_fgv": "O edital exige 20 a 30 linhas, sem detalhar a consequência de descumprir: mire de 24 a 28. Nota zero só nos casos do item 9.7.6 (redação fora da forma do 9.7.4, prova em branco ou letra ilegível). Assinatura ou marca identificadora anula a prova (9.7.7).",
     "tags": [
       "discursiva",
       "edital-2026",
@@ -7206,7 +7306,7 @@
     "prioridade": "Crítica",
     "frente": "Em que consiste a técnica R-F-A-C para estruturar cada parágrafo de uma questão discursiva da FGV?",
     "verso": "R = Resposta direta no tópico frasal (Sim/Não/Parcialmente); F = Fundamentação legal e jurisprudencial exata; A = Aplicação/subsunção aos fatos concretos do caso; C = Conclusão operacional para a atuação fiscal.",
-    "dica_fgv": "Jamais desperdice linhas com introduções filosóficas ou cópia do enunciado. A FGV pontua estritamente os itens do espelho objetivo.",
+    "dica_fgv": "Jamais desperdice linhas com introduções filosóficas ou cópia do enunciado. O edital reduz a nota de resposta tangencial, parcial, diluída em divagações ou com colagem da prova (item 9.7.5).",
     "tags": [
       "discursiva",
       "tecnica-redacao",
@@ -7238,7 +7338,7 @@
     "prioridade": "Alta",
     "frente": "Quais conectivos de abertura, fundamentação, contraposição e fecho elevam a nota de coesão/fluência na FGV?",
     "verso": "Abertura: 'No tocante ao item a...'; Fundamentação: 'Consoante dispõe o art. X...' / 'À luz da jurisprudência vinculante...'; Contraposição: 'Todavia, não prospera a tese defensiva...'; Conclusão: 'Dessarte, impõe-se à autoridade fiscal...'.",
-    "dica_fgv": "Nunca use bullet points/tópicos soltos na folha definitiva; construa prosa contínua em 3 parágrafos espelhando exatamente os comandos a, b e c.",
+    "dica_fgv": "Prefira prosa a tópicos soltos na folha definitiva, porque o edital avalia fluência e coerência. Construa prosa contínua em 3 parágrafos espelhando exatamente os comandos a, b e c.",
     "tags": [
       "discursiva",
       "coesao",
@@ -7303,8 +7403,8 @@
     "topico": "Decadência — Art. 150, § 4º vs Art. 173, I, CTN (Súmula 555 STJ)",
     "prioridade": "Crítica",
     "frente": "Em tributo sujeito a lançamento por homologação com pagamento parcial, quando a decadência passa do art. 150, § 4º, para o art. 173, I, do CTN?",
-    "verso": "Quando comprovada a ocorrência de dolo, fraude ou simulação (ressalva final do art. 150, § 4º, do CTN), bem como quando não há qualquer pagamento antecipado nem declaração (Súmula 555 do STJ). O prazo passa a contar de 1º de janeiro do exercício seguinte.",
-    "dica_fgv": "Sempre escreva expressamente na discursiva a DATA de início (01/01 do ano seguinte) e a DATA final (31/12 cinco anos depois) para garantir os pontos de subsunção.",
+    "verso": "Quando há dolo, fraude ou simulação comprovados: ressalva final do art. 150, § 4º (Súmula CARF 72), hoje escrita no art. 150, § 5º, do CTN (LC nº 236/2026). O prazo passa a contar de 1º de janeiro do exercício seguinte (art. 173, I). Sem pagamento antecipado, também vale o art. 173, I (Tema 163/STJ); a Súmula 555/STJ trata da falta de DECLARAÇÃO do débito.",
+    "dica_fgv": "Não fundamente a fraude na Súmula 555/STJ. Escreva a DATA de início (01/01 do ano seguinte) e a DATA final (31/12, cinco anos depois). Com pagamento parcial e sem dolo, conta-se do fato gerador (art. 150, § 6º).",
     "tags": [
       "discursiva",
       "decadencia",
@@ -7321,7 +7421,7 @@
     "prioridade": "Crítica",
     "frente": "O parcelamento de tributo ou o pagamento em atraso de débito já declarado em DCTF configuram denúncia espontânea (art. 138 CTN)?",
     "verso": "Não em ambos os casos: 1) Parcelamento NÃO equivale a pagamento integral (art. 155-A, § 1º, CTN); 2) Súmula 360/STJ veda denúncia espontânea em tributos declarados e pagos a destempo (a declaração já constitui o crédito — Súmula 436/STJ).",
-    "dica_fgv": "A denúncia espontânea só funciona quando o contribuinte confessa valor NÃO declarado anteriormente e realiza o pagamento integral (tributo + juros) antes de qualquer procedimento fiscal.",
+    "dica_fgv": "A denúncia espontânea só funciona quando o contribuinte confessa valor NÃO declarado anteriormente e realiza o pagamento integral (tributo + juros) antes de qualquer procedimento fiscal. A LC nº 236/2026 deixou expresso no art. 138 que o benefício também exclui a multa de mora.",
     "tags": [
       "discursiva",
       "denuncia-espontanea",
@@ -7337,7 +7437,7 @@
     "topico": "Lançamento para Prevenir Decadência — Art. 63 Lei 9.430/96",
     "prioridade": "Crítica",
     "frente": "A medida liminar em Mandado de Segurança impede o Auditor-Fiscal de lançar o tributo? Incide multa de ofício?",
-    "verso": "Não impede! A liminar suspende apenas a exigibilidade (art. 151, IV, CTN), mas NÃO suspende o prazo decadencial. Se o valor não foi declarado, o Fisco deve lançar de ofício para prevenir a decadência, SEM multa de ofício (art. 63 da Lei nº 9.430/1996).",
+    "verso": "Não impede! A liminar suspende apenas a exigibilidade (art. 151, IV, CTN), mas NÃO suspende o prazo decadencial. Se o valor não foi declarado, o Fisco deve lançar de ofício para prevenir a decadência, SEM multa de ofício (art. 63 da Lei nº 9.430/1996 e art. 142, § 2º, do CTN), desde que a suspensão seja anterior ao início do procedimento de ofício.",
     "dica_fgv": "Se o crédito já estiver constituído por declaração do próprio contribuinte (Súmula 436/STJ), não há risco de decadência — atenção ao que o enunciado diz sobre ter havido ou não declaração!",
     "tags": [
       "discursiva",
@@ -7370,8 +7470,8 @@
     "topico": "LC 225/2026 — Sanções ao Devedor Contumaz",
     "prioridade": "Crítica",
     "frente": "Quais os principais efeitos administrativos, empresariais e penais da qualificação definitiva como devedor contumaz (LC 225/2026)?",
-    "verso": "1) Restrições cadastrais/fiscais severas (impedimentos/inaptidão no CNPJ, perda de benefícios fiscais, restrição a licitações); 2) Impactos na recuperação judicial (convolação em falência nas hipóteses legais); 3) Endurecimento penal tributário (restrição à extinção da punibilidade pelo mero pagamento/parcelamento tardio).",
-    "dica_fgv": "Sempre destaque que a qualificação NÃO pode ser automática: exige intimação e processo administrativo prévio resguardando boa-fé e ampla defesa.",
+    "verso": "1) Impedimento de fruir benefícios fiscais, licitar, formalizar vínculos com a Administração e propor ou prosseguir em recuperação judicial, com convolação em falência a pedido da Fazenda (art. 13, I); 2) inaptidão da inscrição cadastral (art. 13, II); 3) penal: o pagamento ou parcelamento não extingue nem suspende a punibilidade do agente declarado contumaz em decisão definitiva e inscrito no Cadin (arts. 49 a 54).",
+    "dica_fgv": "A qualificação NÃO é automática: exige notificação prévia e 30 dias para regularizar ou apresentar defesa, em regra com efeito suspensivo (art. 12). Quem fica inerte é declarado revel.",
     "tags": [
       "discursiva",
       "lc-225-2026",
@@ -7387,7 +7487,7 @@
     "topico": "LC 225/2026 — Programas Confia, Sintonia e OEA",
     "prioridade": "Crítica",
     "frente": "Diferencie os programas Confia e Sintonia na LC nº 225/2026 e cite seus principais benefícios.",
-    "verso": "Confia: conformidade cooperativa para grandes contribuintes com governança fiscal; garante blindagem expressa contra qualificação como devedor contumaz enquanto regular. Sintonia: classificação mensal A+ a D; nota A+ dá o Selo Sintonia com prioridade em restituições/ressarcimentos, atendimento prioritário e Bônus de Adimplência na CSLL (art. 41 LC 225/2026): desconto à vista de 1% no 1º ano (teto R$ 250 mil), 2% no 2º ano (teto R$ 500 mil) e 3% a partir do 3º ano (teto R$ 1 milhão) após 12 meses no Confia/Sintonia (vedado ao Simples Nacional).",
+    "verso": "Confia (arts. 19 a 29): conformidade cooperativa, de adesão voluntária; enquanto admitido, o contribuinte não se sujeita à qualificação de devedor contumaz (art. 26, § 5º). Sintonia (arts. 30 a 32): classificação por grau de conformidade; o grau máximo dá o Selo Sintonia e prioridade em restituições e atendimento. Os dois selos dão o bônus de adimplência (art. 41): 1% da CSLL paga à vista após 12 meses de selo, com mais 1 ponto a cada 12 meses, até 3%; tetos de R$ 250 mil, R$ 500 mil e R$ 1 milhão; vedado ao Simples.",
     "dica_fgv": "A FGV adora contrapor no mesmo estudo de caso um devedor contumaz e um contribuinte cooperativo do Confia/Sintonia.",
     "tags": [
       "discursiva",
@@ -7421,7 +7521,7 @@
     "topico": "Reforma Tributária (LC 214/2025) — Split Payment",
     "prioridade": "Crítica",
     "frente": "O que é o Split Payment (arts. 31–33 da LC 214/2025) e qual a diferença entre os procedimentos padrão e simplificado?",
-    "verso": "Mecanismo de segregação e recolhimento automático de CBS/IBS pelos prestadores de serviços de pagamento no ato da liquidação financeira. Padrão (art. 32): vinculado diretamente à NF-e, descontando valores já extintos. Simplificado (art. 33): aplica percentuais preestabelecidos com ajuste posterior.",
+    "verso": "Mecanismo de segregação e recolhimento automático de CBS/IBS pelos prestadores de serviços de pagamento no ato da liquidação financeira. Padrão (art. 32): vinculado diretamente à NF-e, descontando valores já extintos. Simplificado (art. 33): opcional, aplica percentuais preestabelecidos com ajuste posterior.",
     "dica_fgv": "Conecte o Split Payment ao direito ao crédito: por extinguir o débito instantaneamente na liquidação, assegura crédito imediato e sem risco ao adquirente.",
     "tags": [
       "discursiva",
@@ -7455,7 +7555,7 @@
     "topico": "Coisa Julgada Tributária — Temas 881 e 885 do STF",
     "prioridade": "Crítica",
     "frente": "Qual a tese firmada pelo STF nos Temas 881 e 885 sobre a cessação da coisa julgada tributária em relações de trato sucessivo?",
-    "verso": "Decisões do STF em controle concentrado (ADI/ADC) ou repercussão geral (RE) interrompem AUTOMATICAMENTE os efeitos futuros de decisões transitadas em julgado em relações tributárias de trato sucessivo, sem necessidade de ação rescisória, observadas a irretroatividade e as anterioridades anual e nonagesimal.",
+    "verso": "Decisões do STF em controle concentrado (ADI/ADC) ou repercussão geral (RE) interrompem AUTOMATICAMENTE os efeitos futuros de decisões transitadas em julgado em relações tributárias de trato sucessivo, sem necessidade de ação rescisória, observadas a irretroatividade e a anterioridade anual ou nonagesimal, conforme a natureza do tributo.",
     "dica_fgv": "Decisões incidentais anteriores à sistemática de repercussão geral NÃO quebram automaticamente a coisa julgada. Cite expressamente o respeito às anterioridades na retomada da cobrança!",
     "tags": [
       "discursiva",
@@ -7589,7 +7689,7 @@
     "topico": "Alteração de Critério Jurídico — Art. 146 do CTN",
     "prioridade": "Crítica",
     "frente": "Qual o alcance da vedação do art. 146 do CTN em relação à revisão de lançamento tributário?",
-    "verso": "A modificação introduzida de ofício ou por decisão administrativa/judicial nos critérios jurídicos adotados pela autoridade no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido POSTERIORMENTE à sua introdução (vedada a retroatividade).",
+    "verso": "A modificação introduzida de ofício ou por decisão administrativa, judicial ou arbitral (LC nº 236/2026) nos critérios jurídicos adotados pela autoridade no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a fato gerador ocorrido POSTERIORMENTE à sua introdução (vedada a retroatividade).",
     "dica_fgv": "Artigo ponte entre Direito Tributário e Revisão Aduaneira! Erro de FATO (ex.: NCM trocada por descrição incorreta) admite revisão; erro de DIREITO / mudança de critério jurídico sobre os mesmos fatos já apreciados não admite revisão retroativa.",
     "tags": [
       "discursiva",
@@ -7607,7 +7707,7 @@
     "prioridade": "Crítica",
     "frente": "Como o art. 23, inciso V e § 2º, do DL nº 1.455/1976 diferencia a interposição fraudulenta comprovada da presumida?",
     "verso": "Comprovada (inciso V): o Fisco demonstra efetivamente a ocultação do real vendedor, comprador ou responsável mediante fraude ou simulação. Presumida (§ 2º): presunção relativa (juris tantum) configurada quando o importador não comprova a origem, a disponibilidade e a transferência dos recursos empregados.",
-    "dica_fgv": "Ambas tipificam dano ao Erário e ensejam PENA DE PERDIMENTO da mercadoria (art. 23, § 1º), além de inaptidão do CNPJ (art. 81, § 1º, da Lei nº 9.430/1996).",
+    "dica_fgv": "Ambas tipificam dano ao Erário e ensejam PENA DE PERDIMENTO da mercadoria (art. 23, § 1º), além de inaptidão do CNPJ (art. 81, caput, II, da Lei nº 9.430/1996; o § 1º foi revogado pela Lei nº 14.195/2021).",
     "tags": [
       "discursiva",
       "aduaneiro",
@@ -7640,8 +7740,8 @@
     "topico": "Importação por Conta e Ordem vs Importação por Encomenda",
     "prioridade": "Crítica",
     "frente": "Qual a diferença jurídica essencial entre importação por conta e ordem de terceiros e importação por encomenda (IN RFB nº 1.861/2018)?",
-    "verso": "Conta e Ordem: a trading presta serviço usando RECURSOS DO ADQUIRENTE; o adquirente é solidário pelo II e equiparado a industrial no IPI. Encomenda: a trading importa com RECURSOS PRÓPRIOS e revende ao encomendante predeterminado (que não antecipa o valor da importação, admitindo-se apenas garantia); o encomendante também é solidário pelo II.",
-    "dica_fgv": "A ausência de vinculação prévia no Siscomex ou o adiantamento financeiro oculto descaracterizam a modalidade declarada e podem configurar interposição fraudulenta!",
+    "verso": "Conta e ordem: a trading promove o despacho de mercadoria adquirida no exterior pelo adquirente, com RECURSOS DELE. Encomenda: a trading importa com RECURSOS PRÓPRIOS e revende ao encomendante predeterminado; valores que ele antecipa são considerados recursos próprios do importador (IN 1.861, art. 3º, § 3º). II após a LC nº 227/2026: na conta e ordem, o adquirente é CONTRIBUINTE e quem registra a DI é solidário; na encomenda, o encomendante é solidário (DL 37/66, arts. 31 e 32).",
+    "dica_fgv": "O adiantamento, sozinho, não descaracteriza a encomenda desde a IN RFB nº 1.937/2020. O que leva ao perdimento é OCULTAR o real adquirente ou encomendante.",
     "tags": [
       "discursiva",
       "aduaneiro",
@@ -7654,11 +7754,11 @@
     "id": "fc-disc-29",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Valoração Aduaneira — 1º Método e Vinculação (AVA/GATT)",
+    "topico": "Valoração Aduaneira — Rejeição do 1º Método vs Arbitramento",
     "prioridade": "Crítica",
-    "frente": "A vinculação entre comprador e vendedor (ex.: matriz e filial) impede automaticamente o uso do 1º Método do AVA/GATT?",
-    "verso": "Não! Pelo art. 1º, § 2º, 'a', do AVA/GATT (Decreto nº 1.355/1994) e IN RFB nº 2.090/2022, o Valor de Transação será aceito se (1) o exame das circunstâncias da venda mostrar que a vinculação não influenciou o preço OU (2) o preço aproximar-se muito de um dos valores-critério (art. 1º, § 2º, 'b').",
-    "dica_fgv": "Jamais afirme que empresas vinculadas caem automaticamente no 2º Método — esse é o distrator número 1 da FGV em Valoração Aduaneira.",
+    "frente": "Na discursiva, quando o Auditor-Fiscal passa do 1º método aos métodos substitutivos do AVA/GATT e quando arbitra o preço da mercadoria?",
+    "verso": "Métodos substitutivos: quando o 1º método é inaplicável ou quando há motivo para duvidar da veracidade ou exatidão dos documentos e as explicações do importador não bastam (art. 82 do RA). Seguem-se, em ordem, o 2º ao 6º métodos. Arbitramento (art. 86 do RA), com critérios próprios e sequenciais: (I) fraude, sonegação ou conluio, se não for possível apurar o preço efetivamente praticado (art. 88 da MP nº 2.158-35/2001); (II) falta de documentos obrigatórios de instrução, com dúvida sobre o preço (Lei nº 10.833/2003, art. 70).",
+    "dica_fgv": "Arbitramento não é o 6º método. Havendo fraude, mas com o preço real apurado, usa-se o preço real, e não o arbitrado. Em ambos os casos cabe a multa de 100% sobre a diferença (art. 703 do RA).",
     "tags": [
       "discursiva",
       "valoracao-aduaneira",
@@ -7708,7 +7808,7 @@
     "topico": "Ordem dos 6 Métodos de Valoração Aduaneira (AVA/GATT)",
     "prioridade": "Crítica",
     "frente": "Qual a sequência obrigatória dos 6 métodos de valoração aduaneira e qual a única inversão admitida pelo AVA/GATT?",
-    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Último Recurso (critérios razoáveis). Única inversão permitida (art. 4º): entre o 4º (Dedutivo) e o 5º (Computado), EXCLUSIVAMENTE a pedido do importador.",
+    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Último Recurso (critérios razoáveis). Única inversão permitida (art. 4º): entre o 4º (Dedutivo) e o 5º (Computado), a pedido do importador e, no Brasil, com a concordância da autoridade aduaneira (art. 83, I, do RA).",
     "dica_fgv": "No 6º Método (art. 7º), o AVA proíbe expressamente o uso de valores mínimos aduaneiros, valores arbitrários ou fictícios, preço de mercadoria produzida no país de importação ou o maior de dois valores alternativos.",
     "tags": [
       "discursiva",
@@ -7724,7 +7824,7 @@
     "topico": "Drawback Integrado Suspensão vs Isenção",
     "prioridade": "Crítica",
     "frente": "Quais tributos são alcançados pelo Drawback Integrado Suspensão e como ele se diferencia do Drawback Isenção?",
-    "verso": "Drawback Integrado Suspensão (Lei 11.945/2009): suspende II, IPI, PIS/COFINS-Importação e AFRMM na importação, e IPI, PIS e COFINS no mercado interno, mediante compromisso de exportação futura. Drawback Isenção (Lei 12.350/2010): desonera reposição de estoques equivalentes a insumos já utilizados em exportação pretérita.",
+    "verso": "Drawback Integrado Suspensão (Lei 11.945/2009): suspende II, IPI e PIS/COFINS-Importação na importação (e o AFRMM, por base própria: Lei 10.893/2004), e IPI, PIS e COFINS no mercado interno, mediante compromisso de exportação futura. Drawback Isenção (Lei 12.350/2010): desonera reposição de estoques equivalentes a insumos já utilizados em exportação pretérita.",
     "dica_fgv": "Prazo padrão do Drawback Suspensão: 1 ano, prorrogável uma única vez por igual período (total 2 anos; até 5 anos para bens de capital de longo ciclo de fabricação).",
     "tags": [
       "discursiva",
@@ -7740,8 +7840,8 @@
     "topico": "Inadimplemento do Drawback — Providências em 30 Dias",
     "prioridade": "Alta",
     "frente": "Quais providências o beneficiário deve adotar em até 30 dias após o vencimento do Ato Concessório em caso de inadimplemento do Drawback Suspensão?",
-    "verso": "Art. 390 do RA: (1) devolução ao exterior (reexportação) da mercadoria não utilizada; (2) destruição sob controle aduaneiro às suas expensas; (3) destinação para consumo interno (nacionalização), pagando os tributos suspensos + juros de mora + multa desde a DI original; ou (4) transferência para outro regime especial admissível.",
-    "dica_fgv": "No inadimplemento parcial (ex.: exportou 70%), as providências e o recolhimento recaem apenas proporcionalmente sobre a parcela inadimplida (30%).",
+    "verso": "Art. 390, I, do RA: (1) devolução ao exterior; (2) destruição sob controle aduaneiro, às expensas do interessado; (3) destinação para consumo, com pagamento dos tributos suspensos e acréscimos legais; ou (4) entrega à Fazenda Nacional, livre de despesas e ônus, se a autoridade concordar em receber.",
+    "dica_fgv": "STJ, 1ª Seção (EREsp 1.578.425 e 1.580.304): juros e multa de mora só a partir do 31º dia após o prazo de exportação. Se exportou 70%, tudo recai só sobre os 30% inadimplidos. Transferir para outro regime é saída da admissão temporária (art. 367), não do art. 390.",
     "tags": [
       "discursiva",
       "drawback",
@@ -7773,7 +7873,7 @@
     "topico": "Canal Cinza e Retenção de Mercadorias — IN RFB nº 1.986/2020",
     "prioridade": "Crítica",
     "frente": "Qual o prazo de retenção de mercadorias no canal cinza (IN RFB nº 1.986/2020) e quando cabe liberação mediante garantia?",
-    "verso": "Prazo inicial de 60 dias contados da ciência do Termo de Retenção, prorrogável por igual período (mais 60 dias, total 120 dias) mediante justificativa. Cabe liberação mediante garantia (depósito, fiança bancária ou seguro aduaneiro), SALVO bens proibidos, nocivos, contrafeitos ou indispensáveis à perícia/prova.",
+    "verso": "60 dias contados da ciência do Termo de Retenção, prorrogáveis por mais 60 em situações justificadas (total de 120; art. 11). Cabe liberação mediante garantia: depósito em moeda corrente, fiança bancária ou seguro em favor da União (art. 12). Vedada para importação proibida, licenciamento vedado ou suspenso e mercadoria sem declaração de importação, e após a ciência do termo de apreensão (§§ 7º e 8º).",
     "dica_fgv": "Lembre-se dos 4 canais do despacho de importação: Verde (desembaraço automático), Amarelo (exame documental), Vermelho (exame documental + verificação física) e Cinza (documental + física + procedimento especial de combate a fraudes).",
     "tags": [
       "discursiva",
@@ -7790,8 +7890,8 @@
     "topico": "Revisão Aduaneira — Prazo e Termo Inicial (Art. 54 DL 37/66)",
     "prioridade": "Crítica",
     "frente": "Qual o prazo decadencial e o termo inicial exato da Revisão Aduaneira? Ela permite revisão por simples mudança de critério jurídico?",
-    "verso": "Prazo de 5 (cinco) anos contados da DATA DO REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (art. 54 DL 37/66 e art. 638, § 1º, RA) — e NÃO do desembaraço nem do exercício seguinte! Permite rever erros de fato (NCM, valor, quantidade), mas VEDA cobrança retroativa por mera mudança de critério jurídico (art. 146 CTN).",
-    "dica_fgv": "Pegadinha clássica da RFB: o termo inicial da revisão aduaneira (registro da DI) é específico da legislação aduaneira, diferente do art. 173, I, do CTN.",
+    "verso": "Prazo de 5 (cinco) anos contados da DATA DO REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (art. 54 DL 37/66 e art. 638, § 2º, I, RA) — e NÃO do desembaraço nem do exercício seguinte! Permite rever erros de fato (NCM, valor, quantidade), mas VEDA cobrança retroativa por mera mudança de critério jurídico (art. 146 CTN).",
+    "dica_fgv": "A revisão só se conclui com a ciência do interessado (art. 638, § 3º, do RA). Pegadinha clássica: o termo inicial da revisão aduaneira (registro da DI) é específico da legislação aduaneira, diferente do art. 173, I, do CTN.",
     "tags": [
       "discursiva",
       "revisao-aduaneira",
@@ -7807,8 +7907,8 @@
     "topico": "Programa OEA — Modalidades, Limites e LC 225/2026",
     "prioridade": "Alta",
     "frente": "Quais são as modalidades do Programa Brasileiro de OEA, seus principais benefícios e se ele blinda a empresa contra fiscalização aduaneira?",
-    "verso": "Modalidades (IN RFB nº 2.318/2026, que atualizou a IN RFB nº 2.154/2023): OEA-Segurança (cadeia logística), OEA-Conformidade (níveis Essencial, Qualificado e Referência) e OEA-Integrado (órgãos anuentes). Benefícios: redução drástica de seleção para canais, parametrização imediata, prioridade no despacho, dispensa de garantias e Acordos de Reconhecimento Mútuo (ARM). NÃO gera imunidade contra canal cinza ou revisão aduaneira.",
-    "dica_fgv": "Integre a menção à LC nº 225/2026 (Código de Defesa do Contribuinte), que elevou o OEA junto a Confia e Sintonia como pilar legal da conformidade tributária e aduaneira.",
+    "verso": "Duas modalidades (IN RFB nº 2.318/2026, que revogou a IN RFB nº 2.154/2023): OEA-Segurança e OEA-Conformidade (níveis Essencial, Qualificado e Referência). Benefícios conforme a modalidade: menos seleção para conferência, processamento prioritário, dispensa de garantia em trânsito (OEA-S) e em admissão temporária para utilização econômica (OEA-C Qualificado), pagamento diferido de tributos (OEA-C Referência) e acordos de reconhecimento mútuo. NÃO há imunidade contra canal cinza ou revisão aduaneira.",
+    "dica_fgv": "O OEA-Integrado não é modalidade: é módulo complementar com outros órgãos. Base legal: LC nº 225/2026, arts. 33 a 38, que veda a adesão de devedor contumaz.",
     "tags": [
       "discursiva",
       "oea",
@@ -7824,8 +7924,8 @@
     "topico": "Fato Gerador do Imposto de Importação e Exceções (Art. 72–73 RA)",
     "prioridade": "Crítica",
     "frente": "Qual o elemento material e qual o elemento temporal (regra geral e exceções) do fato gerador do Imposto de Importação?",
-    "verso": "Elemento material: entrada de mercadoria estrangeira no território aduaneiro (art. 19 CTN / art. 72 RA). Elemento temporal (regra geral): data do REGISTRO DA DECLARAÇÃO DE IMPORTAÇÃO (DI/DUIMP). Exceções principais: lançamento de ofício/mercadoria sem registro = data do fato; remessa postal/expressa = data do registro ou chegada; mercadoria abandonada/perdida em leilão = data do lançamento/arrematação.",
-    "dica_fgv": "Súmula 4 do antigo TFR / jurisprudência STF: o fato gerador do II consuma-se na data do registro da DI para efeito de aplicação da alíquota e da taxa de câmbio vigentes.",
+    "verso": "Material: entrada de mercadoria estrangeira no território aduaneiro (art. 19 do CTN; art. 72 do RA). Temporal, para efeito de cálculo (art. 73 do RA): I) registro da DI, no despacho para consumo; II) dia do lançamento, para remessa postal fora do regime comum, bagagem, extravio e mercadoria sem DI consumida, revendida ou não localizada; III) vencimento do prazo de permanência no recinto, se o despacho da mercadoria abandonada começar antes do perdimento; IV) registro da admissão temporária para utilização econômica.",
+    "dica_fgv": "A alíquota aplicável é a da data do registro da DI, e não a do embarque, da chegada ou do desembaraço.",
     "tags": [
       "discursiva",
       "imposto-importacao",
@@ -7841,7 +7941,7 @@
     "topico": "Não Incidência do Imposto de Importação — Extravio, Avaria e Perdimento",
     "prioridade": "Alta",
     "frente": "Em quais hipóteses expressas do art. 1º, § 4º, do DL nº 37/1966 (e art. 71 do RA) NÃO incide o Imposto de Importação sobre mercadoria estrangeira?",
-    "verso": "1) Mercadoria estrangeira destruída sob controle aduaneiro; 2) Mercadoria em trânsito aduaneiro de passagem destruída acidentalmente; 3) Mercadoria que tenha sido objeto de PENA DE PERDIMENTO (exceto quando não localizada ou consumida!); 4) Mercadoria devolvida ao exterior antes do registro da DI (observada a legislação).",
+    "verso": "Art. 71 do RA: 1) destruída sob controle aduaneiro, ANTES de desembaraçada e sem ônus para a Fazenda; 2) em trânsito de passagem, destruída acidentalmente; 3) objeto de PERDIMENTO (exceto se não localizada, consumida ou revendida); 4) devolvida ao exterior antes do registro da DI; 5) chegada por erro inequívoco de expedição e redestinada ou devolvida; 6) idêntica, em reposição de mercadoria defeituosa. As três primeiras estão no DL 37/66, art. 1º, § 4º.",
     "dica_fgv": "Atenção à exceção da exceção: no perdimento efetivo (apreensão física), NÃO incide II; mas se o bem foi consumido ou não localizado (conversão em multa de 100%), o II PERMANECE exigível!",
     "tags": [
       "discursiva",
@@ -7859,7 +7959,7 @@
     "prioridade": "Alta",
     "frente": "Qual a distinção entre Zona Primária e Zona Secundária no território aduaneiro (art. 3º do RA) e o que caracteriza a Zona de Vigilância Aduaneira?",
     "verso": "Zona Primária: área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados; área terrestre nos aeroportos alfandegados; e área terrestre que compreende os pontos de fronteira alfandegados. Zona Secundária: restante do território aduaneiro (inclui águas territoriais e espaço aéreo). Zona de Vigilância: faixa especial dentro da Zona Secundária na orla marítima e fronteiras terrestres com controles reforçados.",
-    "dica_fgv": "A jurisdição dos serviços aduaneiros estende-se a TODO o território aduaneiro (Zona Primária + Secundária), tendo precedência sobre os demais setores da Administração nas áreas portuárias/aeroportuárias (art. 237 CF/88 e art. 15 RA).",
+    "dica_fgv": "A jurisdição dos serviços aduaneiros estende-se a TODO o território aduaneiro (Zona Primária + Secundária), tendo precedência sobre os demais setores da Administração nas áreas portuárias/aeroportuárias (art. 237 CF/88 e art. 17 RA).",
     "tags": [
       "discursiva",
       "jurisdicao-aduaneira",
@@ -7872,11 +7972,11 @@
     "id": "fc-disc-42",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Vistoria Aduaneira — Extravio, Falta e Avaria (Arts. 650–663 RA)",
+    "topico": "Extravio de Mercadoria — Responsabilidade (Art. 60 do DL nº 37/1966)",
     "prioridade": "Alta",
-    "frente": "Quem responde pelos tributos em caso de extravio/falta de mercadoria apurado em vistoria aduaneira? Qual o limite temporal para a vistoria?",
-    "verso": "Responsável pelos tributos do bem extraviado (art. 60 DL 37/66 e art. 661 RA): o transportador (se o extravio ocorreu antes da entrega ao depositário) ou o depositário (se ocorreu após a guarda no recinto alfandegado), independentemente de culpa (salvo caso fortuito ou força maior comprovados). Não se realiza vistoria após o desembaraço aduaneiro.",
-    "dica_fgv": "Se a mercadoria sofreu avaria (redução de valor sem perda total), a base de cálculo do II poderá ser reduzida proporcionalmente à depreciação apurada em vistoria aduaneira (art. 71/658 RA).",
+    "frente": "Quem responde pelos tributos da mercadoria importada extraviada, e como o crédito é exigido desde o fim da vistoria aduaneira?",
+    "verso": "O crédito é exigido do responsável por LANÇAMENTO DE OFÍCIO (art. 60, § 1º, do DL nº 37/1966, incluído pela Lei nº 12.350/2010). Responde o TRANSPORTADOR se o extravio for constatado até a conclusão da descarga, e o DEPOSITÁRIO se for constatado depois, em mercadoria sob sua custódia (§ 2º). O lançamento é dispensado se o importador ou o responsável assumir espontaneamente o pagamento (§ 3º).",
+    "dica_fgv": "A vistoria aduaneira saiu do ordenamento com a Lei nº 12.350/2010 e o Decreto nº 8.010/2013: desconfie de alternativa que ainda a exija. Não é extravio a falta por erro inequívoco ou comprovado de expedição (art. 60, II).",
     "tags": [
       "discursiva",
       "vistoria-aduaneira",
@@ -7908,7 +8008,7 @@
     "topico": "Entreposto Aduaneiro — Importação e Exportação",
     "prioridade": "Alta",
     "frente": "Qual o prazo máximo de permanência no Entreposto Aduaneiro na importação e o que diferencia a modalidade comum da extraordinária na exportação?",
-    "verso": "Na importação (art. 408 RA): armazenagem em recinto alfandegado com suspensão de tributos pelo prazo de até 1 ano, prorrogável até 2 anos (e excepcionalmente até 3 anos). Na exportação: modalidade COMUM permite armazenagem sem benefício fiscal imediato; modalidade EXTRAORDINÁRIA (exclusiva de trading companies do DL 1.248/72) permite armazenagem com fruição antecipada dos benefícios fiscais à exportação.",
+    "verso": "Importação (art. 408 do RA): até 1 ano, prorrogável até o total de 2 (3, em situações especiais). Exportação COMUM: recinto de uso público, com suspensão dos impostos federais, nos mesmos prazos. Exportação EXTRAORDINÁRIA: só empresa comercial exportadora do DL 1.248/72, em recinto de uso privativo, por 180 dias, com fruição dos benefícios fiscais antes do embarque (arts. 411 e 414).",
     "dica_fgv": "Na importação, o entreposto pode ocorrer sem cobertura cambial (mercadoria permanece de propriedade do exportador estrangeiro até a nacionalização).",
     "tags": [
       "discursiva",
@@ -7954,11 +8054,11 @@
     "id": "fc-disc-47",
     "modulo": "Prova Discursiva",
     "disciplina": "Discursiva — Legislação Aduaneira",
-    "topico": "Infrações Aduaneiras — Art. 711 do RA (Classificação NCM e Descrição)",
+    "topico": "Infrações Aduaneiras — Erro de NCM e a Revogação da Multa de 1%",
     "prioridade": "Crítica",
-    "frente": "Qual a multa prevista no art. 84 da MP nº 2.158-35/2001 (art. 711 do RA) para erro de classificação fiscal na NCM ou informação inexata na DI?",
-    "verso": "Multa administrativa de 1% (um por cento) sobre o valor aduaneiro da mercadoria (com valor mínimo de R$ 500,00 e teto de 10% do valor total das mercadorias da DI), aplicável por: (I) classificação incorreta na NCM; (II) quantificação incorreta na unidade estatística; ou (III) omissão/prestação inexata de informação necessária à determinação do procedimento de controle aduaneiro.",
-    "dica_fgv": "Atenção máxima à Súmula CARF nº 161: 'O erro de indicação, na DI, da classificação da mercadoria na NCM, por si só, enseja a aplicação da multa de 1%, prevista no art. 84, I, da MP nº 2.158-35/2001, ainda que o órgão julgador conclua que a classificação indicada no lançamento de ofício seria igualmente incorreta.'",
+    "frente": "A multa de 1% do valor aduaneiro por erro de classificação na NCM ou informação inexata na DI (art. 711 do RA) continua em vigor?",
+    "verso": "Não. A LC nº 227/2026 (art. 181, II e III) revogou o art. 84 da MP nº 2.158-35/2001 e o art. 69 da Lei nº 10.833/2003, bases legais do art. 711 do RA, com efeitos desde a publicação, em janeiro de 2026. O texto do Regulamento ainda descreve a multa (1%, mínimo de R$ 500 e teto de 10% da DI), mas sem lei que a sustente. O erro de NCM ainda gera a diferença de tributos e, se for o caso, multa de ofício.",
+    "dica_fgv": "A Súmula CARF 161 tratava dessa multa e serve hoje a fatos antigos. Em caso pendente de julgamento, lembre a retroatividade benigna (art. 106, II, do CTN). Se a questão pedir a letra do RA, o percentual é 1%.",
     "tags": [
       "discursiva",
       "penalidades-aduaneiras",
@@ -7974,8 +8074,8 @@
     "topico": "Subfaturamento — Art. 88 da MP 2.158-35/2001 vs Perdimento",
     "prioridade": "Crítica",
     "frente": "No subfaturamento na importação, quando se aplica a multa de 100% sobre a diferença de preço (art. 88 MP 2.158-35/01) e quando se aplica a pena de perdimento?",
-    "verso": "Art. 88 da MP 2.158-35/01 (art. 703 RA): constatada fraude na fatura comercial (subfaturamento puro), aplica-se multa de 100% sobre a DIFERENÇA entre o preço declarado e o efetivamente praticado (ou arbitrado), sem prejuízo dos tributos + multa de ofício de 75%. Já se houver falsidade material/ideológica de documento (fatura falsa/adulterada) ou interposição fraudulenta, atrai-se o perdimento (art. 105, VI, DL 37/66 e art. 23, V, DL 1.455/76).",
-    "dica_fgv": "Na jurisprudência recente (CARF e TRFs), essa distinção entre subfaturamento puro (multa de 100% sobre a diferença — princípio da especialidade) e falsidade documental/interposição (perdimento) é tema predileto de questões difíceis!",
+    "verso": "Multa de 100% sobre a DIFERENÇA entre o preço declarado e o efetivamente praticado ou arbitrado, mais tributos e multa de ofício, no subfaturamento puro (art. 88, parágrafo único, da MP 2.158-35/01; art. 703 do RA). Perdimento quando há falsificação material ou ideológica de documento (art. 105, VI, DL 37/66), EXCETO a falsidade ideológica exclusivamente quanto ao preço (art. 689, § 3º-A, do RA), ou interposição fraudulenta (art. 23, V, DL 1.455/76).",
+    "dica_fgv": "Se a conduta ensejar as duas sanções, aplica-se só o perdimento (art. 703, § 1º-A, do RA). Cite o Decreto nº 10.550/2020, que deu a redação atual do § 3º-A.",
     "tags": [
       "discursiva",
       "subfaturamento",
@@ -7991,8 +8091,8 @@
     "topico": "Abandono de Mercadoria — Prazos e Pena de Perdimento",
     "prioridade": "Alta",
     "frente": "Quais os principais prazos que configuram abandono de mercadoria na importação (art. 23, II, DL 1.455/76 e art. 642 RA), gerando pena de perdimento?",
-    "verso": "1) 90 dias da descarga sem início do despacho de importação (em recinto alfandegado de zona primária); 2) 60 dias de interrupção do despacho por ação ou omissão do importador; 3) 45 dias após esgotar-se o prazo de permanência em recinto de zona secundária (EADI) ou bagagem desacompanhada; 4) 60 dias da notificação em remessa postal.",
-    "dica_fgv": "Antes de aplicada a pena de perdimento por decurso de prazo (abandono), o importador pode iniciar ou retomar o despacho aduaneiro desde que recolha os tributos e despesas cabíveis (art. 18 da Lei nº 9.779/1999 e art. 644 do RA).",
+    "verso": "1) 90 dias da descarga sem início do despacho (zona primária); 2) 60 dias de despacho interrompido por ação ou omissão do importador; 3) 45 dias após esgotado o prazo em entreposto aduaneiro ou em recinto de zona secundária; 4) 45 dias da chegada, para bagagem acompanhada ou desacompanhada; 5) 60 dias da notificação do art. 640 do RA (naufrágio e outros acidentes).",
+    "dica_fgv": "Antes de aplicada a pena de perdimento por decurso de prazo (abandono), o importador pode iniciar ou retomar o despacho aduaneiro desde que recolha os tributos e despesas cabíveis (art. 18 da Lei nº 9.779/1999 e art. 643 do RA).",
     "tags": [
       "discursiva",
       "abandono",

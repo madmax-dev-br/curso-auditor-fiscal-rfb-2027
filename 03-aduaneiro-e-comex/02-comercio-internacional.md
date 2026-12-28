@@ -55,6 +55,27 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
    - **Tese Prebisch-Singer (CEPAL):** tendência secular de **deterioração dos termos de troca** dos países exportadores de produtos primários (*commodities*, com baixa elasticidade-renda da demanda) frente aos exportadores de manufaturados.
    - **País Pequeno vs. País Grande (Tarifa Ótima):** para um país pequeno (*price-taker*), uma tarifa sempre reduz o bem-estar líquido (perda de peso morto); para um **país grande** (capaz de influenciar o preço mundial), uma tarifa reduz a demanda mundial e pode melhorar seus termos de troca (argumento teórico da **tarifa ótima**, sujeito ao risco de retaliação!).
 
+### 1.4. Política Econômica em Economias Abertas (IS-LM-BP / Mundell-Fleming)
+
+O modelo acrescenta ao IS-LM a curva **BP** (equilíbrio do balanço de pagamentos). Com **perfeita mobilidade de capitais**, a BP é horizontal ($i = i^*$) e vale para **país pequeno**:
+
+| Regime cambial | Política **fiscal** expansionista | Política **monetária** expansionista |
+| :--- | :--- | :--- |
+| **Câmbio fixo** | **Eficaz:** $i$ sobe, entra capital, o BC compra divisas e expande a moeda; a renda aumenta. | **Ineficaz:** $i$ cai, sai capital, o BC vende reservas e a moeda volta ao nível inicial. |
+| **Câmbio flutuante** | **Ineficaz:** entra capital, a moeda se aprecia e as exportações líquidas caem (*crowding out* externo). | **Eficaz:** sai capital, a moeda se deprecia e as exportações líquidas aumentam. |
+
+- **Regra prática:** *fixo = fiscal; flutuante = monetária*. **Sem mobilidade** de capitais, a BP é vertical e a restrição passa a ser a conta corrente.
+- **Absorção:** $Y = A + (X - M)$. Déficit externo significa gastar mais do que se produz; corrigi-lo exige reduzir a absorção (*expenditure-reducing*: aperto fiscal/monetário) ou redirecionar o gasto (*expenditure-switching*: desvalorização, tarifa).
+
+### 1.5. Mercados Internacionais e Instrumentos de Proteção
+
+- **Mercados internacionais:** de **bens e serviços**; de **câmbio** (à vista/*spot*, a termo, futuro e *swap*); de **capitais** (ações, *bonds*) e de **crédito** (empréstimos sindicalizados, euromercado: depósitos em moeda diversa da do país onde estão). Nas *commodities*, o preço forma-se em bolsas (Chicago, Nova York, Londres) e o exportador é, em regra, tomador de preços.
+- **Tarifa × cota (país pequeno):** ambas elevam o preço interno e geram peso morto. Na tarifa, a receita vai ao **governo**; na cota, surge a **renda da cota**, apropriada por quem detém a licença (ou pelo exportador estrangeiro, na restrição voluntária). Se a demanda cresce, a tarifa mantém o preço e aumenta a importação; a cota mantém a quantidade e **aumenta o preço**.
+- **Tipos de tarifa:** *ad valorem* (% do valor), específica (valor por unidade), composta/mista (combinação das duas).
+- **Proteção efetiva:** mede a proteção ao **valor agregado**, e não ao produto final: $g = \dfrac{t - a \cdot t_i}{1 - a}$, em que $a$ é o peso do insumo no preço. Ex.: produto final a 20%, insumo a 10% e $a = 0{,}5$: $g = (0{,}20 - 0{,}05)/0{,}5 = \mathbf{30\%}$. Tarifas crescentes com o grau de elaboração (**escalada tarifária**) elevam $g$ e prejudicam a industrialização de quem exporta matérias-primas.
+- **Argumentos protecionistas:** indústria nascente (Hamilton, List), substituição de importações (CEPAL), segurança nacional, termos de troca (tarifa ótima) e política comercial estratégica (Brander-Spencer). O GATT não proíbe proteger, mas quer que se proteja por **tarifa**, transparente e consolidada.
+- **Barreiras não tarifárias:** cotas, licenças, regulamentos técnicos, medidas sanitárias, subsídios, compras governamentais, restrições voluntárias (**vedadas** pelo Acordo de Salvaguardas) e exigências ambientais ou privadas. **Tratamento especial e diferenciado:** a Parte IV do GATT (1965) reconhece a **não reciprocidade** em favor de países em desenvolvimento.
+
 ---
 
 ## 2. Sistema Multilateral de Comércio: GATT e OMC
@@ -76,8 +97,8 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
 1. **Consultas (60 dias):** fase diplomática obrigatória entre as partes buscando solução mutuamente satisfatória.
 2. **Painel / Grupo Especial (6 a 9 meses):** composto por 3 (ou 5) especialistas independentes; analisa fatos e direito e emite relatório final.
 3. **Órgão de Apelação (60 a 90 dias):** composto por **7 membros permanentes** (mandato de 4 anos, 1 recondução; atuam 3 por caso); analisa **EXCLUSIVAMENTE questões de direito** (não reexamina fatos!).
-   - *Atualidade FGV:* desde dezembro de 2019, o Órgão de Apelação encontra-se **paralisado** por falta de quórum (bloqueio dos EUA à nomeação de novos membros). Como resposta, um grupo de membros — **incluindo o Brasil e a União Europeia** — instituiu o **MPIA (*Multi-Party Interim Appeal Arbitration Arrangement*)**, com base no art. 25 do ESC (arbitragem), preservando o duplo grau entre os signatários!
-4. **Implementação, Compensação e Retaliação:** o perdedor tem prazo razoável para adequar sua medida. Se descumprir, pode negociar compensação voluntária ou o vencedor pede autorização ao OSC para **suspensão de concessões (retaliação)**, inclusive **retaliação cruzada (*cross-retaliation*)** (ex.: suspender direitos de propriedade intelectual — TRIPS — em resposta a violação no comércio de bens, como ocorreu no célebre *Contencioso do Algodão* Brasil vs. EUA!).
+   - *Atualidade FGV:* desde dezembro de 2019, o Órgão de Apelação encontra-se **paralisado** por falta de quórum (bloqueio dos EUA à nomeação de novos membros). Como resposta, um grupo de membros — **incluindo o Brasil e a União Europeia** (61 participantes em abril de 2026; o Camboja aderiu em setembro) — instituiu o **MPIA (*Multi-Party Interim Appeal Arbitration Arrangement*)**, com base no art. 25 do ESC (arbitragem), preservando o duplo grau entre os signatários!
+4. **Implementação, Compensação e Retaliação:** o perdedor tem prazo razoável para adequar sua medida (fixado por arbitragem, não deve em regra exceder 15 meses). Se descumprir, negocia-se compensação voluntária; sem acordo em 20 dias do fim do prazo, o vencedor pede autorização ao OSC para **suspensão de concessões (retaliação)**, inclusive **retaliação cruzada (*cross-retaliation*)** (ex.: suspender direitos de propriedade intelectual — TRIPS — em resposta a violação no comércio de bens, como ocorreu no célebre *Contencioso do Algodão* Brasil vs. EUA!).
 
 ### 2.3. Os 5 Princípios Fundamentais do GATT/OMC (CAMPEÃO FGV!)
 
@@ -90,7 +111,7 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
      - **Exceções de Segurança Nacional (Art. XXI)** e **Waivers** (isenções temporárias concedidas pela Conferência Ministerial);
      - **Medidas de Defesa Comercial seletivas** (antidumping e medidas compensatórias — Art. VI).
 2. **Tratamento Nacional (Art. III do GATT):** uma vez que o produto importado **transpõe a fronteira aduaneira** (pago o imposto de importação), **NÃO** pode receber tributação interna superior nem regulamentação menos favorável que o produto nacional similar. *(Atenção: o II de fronteira não viola o Tratamento Nacional — o princípio aplica-se aos tributos e normas INTERNOS pós-entrada!).*
-3. **Consolidação Tarifária e Previsibilidade (Art. II do GATT):** cada membro registra sua **tarifa consolidada (*bound tariff*)**, que funciona como um **teto máximo** jurídico na OMC. O país pode cobrar uma **tarifa aplicada (*applied tariff*)** menor ou igual ao teto (ex.: Brasil tem tarifa consolidada média de ~35% para industriais, mas aplica alíquotas da TEC entre 0% e 20%!).
+3. **Consolidação Tarifária e Previsibilidade (Art. II do GATT):** cada membro registra sua **tarifa consolidada (*bound tariff*)**, que funciona como um **teto máximo** jurídico na OMC. O país pode cobrar uma **tarifa aplicada (*applied tariff*)** menor ou igual ao teto (ex.: no Brasil o teto consolidado vai até 35% para bens industriais e 55% para agrícolas, enquanto a TEC aplica, em regra, de 0% a 20%!).
 4. **Eliminação Geral de Restrições Quantitativas (Art. XI do GATT):** proíbe cotas, licenças restritivas e proibições de importação/exportação, priorizando a **tarificação** (proteção transparente via tarifas aduaneiras), com exceções estritas (escassez crítica de alimentos, balanço de pagamentos, salvaguardas).
 5. **Transparência (Art. X)** e **Concorrência Leal** (combate a dumping e subsídios distorcivos).
 
@@ -104,6 +125,29 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
   - *Pegadinha FGV:* No GATS, o acesso a mercados e o **Tratamento Nacional** seguem a lógica de **lista positiva** (só valem para os setores em que o membro assumiu compromissos específicos!), ao contrário do GATT (onde Tratamento Nacional vale automaticamente para todos os bens!).
 - **TRIPS (Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio):** fixa padrões mínimos globais (patentes: proteção mínima de **20 anos**; direitos autorais: vida do autor + 50 anos; marcas, indicações geográficas, segredos de negócio). Permite flexibilidades em saúde pública (licenciamento compulsório — **Declaração de Doha**).
 - **Acordo de Facilitação de Comércio (AFC — Pacote de Bali 2013, em vigor em 2017; internalizado no Brasil pelo Decreto nº 9.326/2018):** primeiro acordo multilateral concluído desde a fundação da OMC; obriga transparência normativa, consultas prévias, **Guichê Único (Portal Único Siscomex)**, gestão de risco, **Operadores Econômicos Autorizados (OEA)** e desembaraço acelerado.
+
+### 2.5. Demais Acordos da OMC Citados no Edital
+
+| Acordo | O que a banca cobra |
+| :--- | :--- |
+| **TBT — Barreiras Técnicas** | **Regulamento técnico** = obrigatório; **norma técnica** = voluntária; **avaliação da conformidade** = verifica um ou outro. Exige NMF, tratamento nacional, notificação, uso de padrões internacionais e que a medida não seja **mais restritiva que o necessário** ao objetivo legítimo. Não cobre medidas sanitárias e fitossanitárias (**Acordo SPS**, que exige base científica) nem especificações de compras governamentais. |
+| **Valoração Aduaneira (Art. VII)** | Valor de transação como regra e seis métodos sucessivos; veda valores arbitrários ou fictícios. Detalhes no manual de Legislação Aduaneira. |
+| **Inspeção Pré-Embarque (PSI)** | Verificação de qualidade, quantidade, preço e classificação **no país exportador**, por entidade contratada pelo governo do **importador**. Exige não discriminação, transparência, confidencialidade, prazos e revisão independente. |
+| **Regras de Origem** | Disciplina as regras **não preferenciais** (NMF, defesa comercial, cotas, marcação de origem); as preferenciais ficam em declaração anexa. Origem = país onde o bem foi **totalmente obtido** ou sofreu a **última transformação substancial**. Decisão antecipada em até **150 dias**, válida por **3 anos**. O programa de harmonização **não foi concluído**. |
+| **Licenciamento de Importações** | **Automático:** aprovado em todos os casos, em até **10 dias úteis**, sem efeito restritivo. **Não automático:** até **30 dias** (ordem de chegada) ou **60 dias** (exame simultâneo), sem restringir mais que a medida que administra. |
+
+### 2.6. Desafios Institucionais Contemporâneos da OMC
+
+- **Solução de controvérsias:** Órgão de Apelação sem membros; o vencido pode **apelar "no vazio"** (*appeal into the void*) e travar a adoção do relatório, salvo entre participantes do MPIA.
+- **Função negociadora:** a Rodada Doha (2001) não foi concluída; o consenso entre 166 membros dificulta novos acordos. Avanços: AFC (vigor em 2017), fim dos subsídios à exportação agrícola (Nairóbi, 2015) e **Acordo sobre Subsídios à Pesca** (2022, em vigor desde setembro de 2025).
+- **MC14 (Iaundê, março de 2026):** terminou sem declaração ministerial geral e **sem prorrogar a moratória** de direitos aduaneiros sobre transmissões eletrônicas; a reforma segue em discussão em Genebra.
+- **Outros focos:** autodeclaração como país em desenvolvimento, iniciativas plurilaterais (*joint statement initiatives*), unilateralismo tarifário, uso ampliado da exceção de segurança (Art. XXI) e medidas ambientais de fronteira.
+
+### 2.7. Instrumentos da OMA: Quioto Revisada e Marco SAFE
+
+- **OMA × OMC:** a **OMA** (Bruxelas) cuida da técnica aduaneira (SH, Quioto, SAFE); a **OMC** (Genebra), das regras de comércio. No AVA, há **Comitê** na OMC e **Comitê Técnico** na OMA.
+- **Convenção de Quioto Revisada** (Protocolo de 1999; Decreto nº 10.276/2020): simplificação e harmonização dos regimes aduaneiros. O **Anexo Geral** é **obrigatório** a todas as partes; os **Anexos Específicos** são aceitos no todo ou por capítulo. Princípios: gestão de risco, controle por auditoria, tecnologia da informação, transparência, cooperação com o comércio e direito a recurso.
+- **Marco SAFE** (2005, atualizado periodicamente; edição mais recente em 2025): padrões para **segurança e facilitação** da cadeia logística. **3 pilares:** (1) Aduana–Aduana; (2) Aduana–Empresas (origem do **OEA**); (3) Aduana–outros órgãos de governo. Não é tratado: é compromisso político, sem força vinculante. Seus instrumentos centrais são informação antecipada da carga, gestão de risco e Acordos de Reconhecimento Mútuo (**ARM**).
 
 ---
 
@@ -137,7 +181,7 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
   - **Protocolo de Olivos (2002):** sistema de solução de controvérsias — criou o **Tribunal Permanente de Revisão (TPR)** com sede em Assunção (além de tribunais arbitrais *ad hoc*), permitindo inclusive acesso direto ao TPR e escolha de foro (OMC ou Mercosul — uma vez escolhido um foro, exclui-se o outro!).
   - **Protocolo de Ushuaia (1998):** cláusula democrática (base da suspensão do Paraguai em 2012 e da Venezuela em 2017).
 - **Composição Atualizada (2026!):**
-  - **Estados Partes (Membros Plenos — 5 ativos + 1 suspenso):** Brasil, Argentina, Paraguai, Uruguai e **BOLÍVIA** (**tornou-se Estado Parte pleno em julho de 2024**, com prazo de até **4 anos** para internalizar integralmente a TEC, NCM e ROM!). A **Venezuela** permanece **suspensa** desde 2016/2017.
+  - **Estados Partes (Membros Plenos — 5 ativos + 1 suspenso):** Brasil, Argentina, Paraguai, Uruguai e **BOLÍVIA** (**Estado Parte desde 2024**: depositou a ratificação em 08/07/2024 e o Protocolo de Adesão, promulgado no Brasil pelo Decreto nº 11.817/2023, passou a vigorar 30 dias depois; tem até **4 anos**, contados da vigência, para adotar o acervo normativo, a TEC, a NCM e o ROM!). A **Venezuela** permanece **suspensa** desde 2016/2017.
   - **Estados Associados:** Chile, Peru, Colômbia, Equador, Guiana, Suriname e Panamá.
 - **Os 3 Órgãos com Capacidade Decisória (DECOREBA ABSOLUTA FGV!):**
 
@@ -152,13 +196,29 @@ Suponha que, para produzir 1 unidade de cada bem, os países precisem das seguin
 > **Mnemônico FGV infalível:** **C**MC = **D**ecisões · **G**MC = **R**esoluções · **C**CM = **D**iretrizes → **"CoDe · GruRe · ComDi"**!
 
 - **União Aduaneira Imperfeita — Mecanismos da TEC:**
-  - **TEC (Tarifa Externa Comum):** em vigor desde 1995; estruturada sobre a **NCM** (8 dígitos); alíquotas gerais de 0% a 20% (com exceções setoriais até o limite consolidado de 35%, como automóveis e lácteos).
+  - **TEC (Tarifa Externa Comum):** em vigor desde 1995; estruturada sobre a **NCM** (8 dígitos); alíquotas gerais de 0% a 20% (com picos de até 35%, o teto consolidado industrial, como em automóveis e vestuário).
   - **Exceções à TEC:** **LETEC** (Lista de Exceções à TEC — cada país mantém cota de códigos NCM com alíquota diversa), **LEBIT/BK** (Bens de Informática/Telecomunicações e Bens de Capital), **Ex-Tarifário** (redução temporária do II — geralmente a 0% — para BK e BIT sem produção nacional equivalente!), Ações Pontuais por Razões de Abastecimento (Resolução GMC nº 49/2019).
   - **Regime de Origem do Mercosul (ROM):** atualizado pela Decisão CMC nº 05/2023 (em vigor desde 2024), modernizou regras de origem (salto de posição tarifária de 4 dígitos ou limite geral de até **45%** de insumos não originários sobre o valor FOB, mais regras específicas por produto) e passou a aceitar a **autodeclaração de origem** (além do certificado de origem emitido por entidade habilitada).
 - **Acordo Mercosul–União Europeia (ATUALIZAÇÃO 2026!):**
   - Após 25 anos de negociações (iniciadas em 1999), o pacto foi **assinado oficialmente em 17 de janeiro de 2026**, dividido estrategicamente em dois instrumentos:
     1. **iTA (*Interim Trade Agreement* / Acordo Provisório de Comércio):** contém o pilar comercial (competência exclusiva da UE); entrou em **vigência provisória em 1º de maio de 2026** (promulgado no Brasil pelo **Decreto nº 12.953/2026**), iniciando cronogramas de desgravação tarifária e cotas tarifárias (TRQs).
-    2. **EMPA (*EU–Mercosur Partnership Agreement*):** acordo amplo de parceria (diálogo político, cooperação e sustentabilidade), sujeito a parecer do TJUE e ratificação pelos parlamentos nacionais europeus.
+    2. **EMPA (*EU–Mercosur Partnership Agreement*):** acordo amplo de parceria (diálogo político, cooperação e sustentabilidade), dependente de ratificação pelos parlamentos nacionais europeus e, quando vigorar, substituirá o iTA. O Parlamento Europeu pediu parecer ao TJUE sobre a base jurídica dessa divisão; em 2026 o Tribunal negou o pedido da Polônia para suspender a aplicação provisória.
+- **Outros acordos do Mercosul que já vigoram para o Brasil:** **Singapura** (Decreto nº 13.081/2026, desde 1º/08/2026) e **EFTA** — Islândia, Liechtenstein, Noruega e Suíça (Decreto nº 13.126/2026, desde 1º/10/2026; a vigência é bilateral e depende da ratificação de cada sócio).
+
+### 3.4. Ouro Preto e Olivos em Detalhe
+
+- **Vigência das normas (Ouro Preto, art. 40):** cada Estado incorpora a norma e comunica à Secretaria; quando **todos** comunicarem, a norma entra em vigor **simultaneamente 30 dias depois**. São fontes jurídicas o Tratado de Assunção e seus protocolos, os acordos celebrados e as normas do CMC, GMC e CCM (art. 41).
+- **Rito de Olivos:** negociações diretas (em regra, até 15 dias) → intervenção **facultativa** do GMC → **Tribunal *ad hoc*** (3 árbitros; laudo em 60 dias, prorrogáveis por 30) → **recurso de revisão ao TPR** (5 árbitros), em 15 dias e com decisão em 30 (+15), limitado a **questões de direito** e às interpretações jurídicas do laudo. As partes podem ir **direto ao TPR**, que então julga em **única instância**. O descumprimento do laudo autoriza **medidas compensatórias** temporárias. O TPR também emite **opiniões consultivas**, não vinculantes.
+- **Particulares** não litigam diretamente: reclamam à Seção Nacional do GMC.
+
+### 3.5. Outros Acordos de Integração na América Latina
+
+| Acordo | Características |
+| :--- | :--- |
+| **ALALC (1960) → ALADI (1980)** | A ALALC previa zona de livre comércio com prazo e lista comum, e fracassou. A **ALADI** (Tratado de Montevidéu 1980; 13 membros, incluindo México, Cuba e Panamá) é **flexível**: Preferência Tarifária Regional, acordos de alcance **regional** (todos) e **parcial** (alguns, como o ACE-18). Tratamento diferenciado por grau de desenvolvimento. |
+| **Comunidade Andina** | Acordo de Cartagena (1969); Bolívia, Colômbia, Equador e Peru. Tem traços de **supranacionalidade** (normas de aplicação direta e Tribunal de Justiça), ao contrário do Mercosul. |
+| **Aliança do Pacífico** | Chile, Colômbia, México e Peru (2011). Livre circulação de bens, serviços, capitais e pessoas, **sem tarifa externa comum**; orientada à Ásia-Pacífico. |
+| **MCCA e CARICOM** | América Central e Caribe; projetos de união aduaneira e mercado comum com implementação incompleta. |
 
 ---
 
@@ -181,9 +241,9 @@ A Defesa Comercial compreende os **3 remédios comerciais** autorizados pela OMC
 | **Abrangência (Seletividade)** | **Seletiva** (por país e/ou exportador específico que pratica dumping). | **Seletiva** (por país/exportador beneficiário do subsídio). | **NÃO SELETIVA (Princípio NMF)** em regra! Atinge o produto de **todas as origens** (exceto *de minimis* p/ países em desenvolvimento: ≤ 3% individual e ≤ 9% conjunto). |
 | **Forma da Medida** | Sobretaxa (*ad valorem* ou específica), limitada à margem de dumping (*lesser duty rule* no Brasil!). | Direito compensatório (*ad valorem* ou específico), limitado ao montante do subsídio. | **Aumento tarifário OU restrição quantitativa (cotas)**! *(Provisória: somente elevação tarifária!)* |
 | **Prazo Máximo Definitivo** | **5 anos**, prorrogável sucessivamente por **revisão de final de período (*sunset review*)**. | **5 anos**, prorrogável sucessivamente por **revisão de final de período**. | **Até 4 anos** (prorrogável até **máximo 8 anos**; países em desenvolvimento até **10 anos**!). Exige **liberalização progressiva** se > 1 ano! |
-| **Prazo Provisório** | Até **4 meses** (ou 6 meses, a pedido de exportadores); não antes de 60 dias do início. | Até **4 meses**; não antes de 60 dias do início. | Até **200 dias** (somente elevação tarifária reembolsável se não confirmada). |
+| **Prazo Provisório** | Até **4 meses** (6, a pedido de exportadores representativos); se aplicada **abaixo** da margem de dumping, 6 e 9 meses. Não antes de 60 dias do início. | Até **4 meses**; não antes de 60 dias do início. | Até **200 dias** (somente elevação tarifária reembolsável se não confirmada). |
 | **Compromisso / Compensação** | Admite **Compromisso de Preços** (suspende investigação); **NÃO exige compensação** ao país exportador. | Admite **Compromisso** (governo elimina subsídio ou exportador revisa preço); **NÃO exige compensação**. | **EXIGE COMPENSAÇÃO comercial** aos membros afetados (ou sujeita-se à **retaliação** após 3 anos se aumento absoluto!). |
-| **Limites *De Minimis*** | Margem de dumping **< 2%** do preço de exportação, ou volume insignificante (**< 3%** individual / **≤ 7%** conjunto). | Subsídio **< 1%** *ad valorem* (países desenvolvidos) ou **< 2%** (países em desenvolvimento). | Países em desenvolvimento excluídos se importações **≤ 3%** individual e **≤ 9%** conjunto. |
+| **Limites *De Minimis*** | Margem de dumping **< 2%** do preço de exportação, ou volume insignificante (**< 3%** das importações, salvo se os países abaixo de 3% somarem, juntos, **mais de 7%**). | Subsídio **< 1%** *ad valorem* (países desenvolvidos) ou **< 2%** (países em desenvolvimento). | Países em desenvolvimento excluídos se importações **≤ 3%** individual e **≤ 9%** conjunto. |
 
 ### 4.3. Classificação dos Subsídios (Acordo SCM e Acordo sobre Agricultura — Caixas da OMC)
 - **No Acordo SCM (produtos industriais):**
@@ -224,9 +284,9 @@ Registro estatístico sistemático (por **partidas dobradas**) de todas as trans
 - **Efeito da Desvalorização Cambial (aumento da taxa R$/US$):** torna exportações brasileiras mais baratas em dólar (estimula $X$) e importações mais caras em real (desestimula $M$). A melhora da balança comercial depende da **Condição de Marshall-Lerner** (soma das elasticidades-preço de $X$ e $M$ em módulo $> 1$); no curto prazo, contratos antigos e rigidez de quantidades podem provocar piora inicial antes da melhora (**Curva J**).
 - **Novo Marco Legal do Câmbio (Lei nº 14.286/2021, em vigor desde 30/12/2022):** consolidou e modernizou 40+ normas cambiais seculares:
   1. **Porte de dinheiro em espécie em viagens internacionais:** limite dispensado de declaração elevado de R$ 10.000 para **US$ 10.000** (ou equivalente); acima disso exige **e-DBV** (sob pena de perdimento do excedente);
-  2. **Pequenas negociações entre pessoas físicas:** autorizada compra e venda eventual e não profissional de moeda estrangeira entre pessoas físicas até o limite de **US$ 500**;
-  3. **Pagamento em moeda estrangeira no País:** ampliadas as hipóteses legais (exportação indireta, contratos de arrendamento mercantil, concessões de infraestrutura/portos/energia, situações regulamentadas pelo CMN);
-  4. **Compensação privada de créditos** entre residentes e não residentes (antes proibida em regra!) passou a ser admitida nas hipóteses regulamentadas pelo BACEN;
+  2. **Pequenas negociações entre pessoas físicas:** autorizada compra e venda eventual e não profissional de moeda estrangeira entre pessoas físicas até o limite de **US$ 500** (art. 19: a lei nem se aplica a essas operações);
+  3. **Pagamento em moeda estrangeira no País (art. 13):** ampliadas as hipóteses legais (exportação indireta, contratos de arrendamento mercantil, concessões de infraestrutura/portos/energia, situações regulamentadas pelo CMN);
+  4. **Compensação privada de créditos (art. 12)** entre residentes e não residentes (antes proibida em regra!) passou a ser admitida nas hipóteses regulamentadas pelo BACEN;
   5. **Internacionalização do Real:** bancos no Brasil podem investir e emprestar no exterior recursos captados no País, e ordens de pagamento em reais a partir do exterior foram simplificadas; contas em moeda estrangeira no Brasil expandidas conforme regulação do CMN/BACEN.
 
 ### 5.3. Modalidades de Pagamento Internacional e Financiamento às Exportações
@@ -241,12 +301,40 @@ Registro estatístico sistemático (por **partidas dobradas**) de todas as trans
 | **4. Remessa Sem Saque (*Open Account*)** | **Mínima** | **Máxima** | Exportador embarca e envia documentos direto ao importador, que remete o pagamento depois (usada entre matriz/filial ou parceiros de longa confiança). |
 
 #### Principais Instrumentos Brasileiros de Financiamento à Exportação
-- **ACC (Adiantamento sobre Contrato de Câmbio):** adiantamento em reais ao exportador na fase **PRÉ-EMBARQUE** (antes da produção/embarque da mercadoria), vinculado a um contrato de câmbio futuro de exportação; isento de IOF e com juros internacionais competitivos.
+- **ACC (Adiantamento sobre Contrato de Câmbio):** adiantamento em reais ao exportador na fase **PRÉ-EMBARQUE** (antes da produção/embarque da mercadoria), vinculado a um contrato de câmbio futuro de exportação; com alíquota zero de IOF e juros internacionais competitivos.
 - **ACE (Adiantamento sobre Cambiais Entregues):** adiantamento na fase **PÓS-EMBARQUE** (o exportador já embarcou a mercadoria, entregou os documentos/cambiais ao banco e antecipa o valor em reais de uma venda a prazo ao exterior).
 - **PROEX (Programa de Financiamento às Exportações — Tesouro Nacional / Banco do Brasil):** duas modalidades:
   1. **PROEX Financiamento:** crédito direto com recursos públicos, prioritariamente a micro, pequenas e médias empresas (MPMEs);
   2. **PROEX Equalização:** o Tesouro paga ao financiador (banco privado/público) o **diferencial de taxas de juros** para igualar o custo do financiamento brasileiro às taxas praticadas no mercado internacional (disponível a empresas de qualquer porte).
 - **BNDES-Exim:** linhas **Pré-embarque** (produção de bens a exportar) e **Pós-embarque** (comercialização no exterior, via refinanciamento ou *buyer's credit* para bens de capital e engenharia).
+
+### 5.4. Evolução do Sistema Monetário Internacional
+
+| Período | Regime | Ponto-chave |
+| :--- | :--- | :--- |
+| **1870–1914** | **Padrão-ouro** | Câmbio fixo pela paridade em ouro; ajuste automático por preços e fluxo de metais (Hume). |
+| **1918–1939** | Entreguerras | Retorno frustrado ao ouro, desvalorizações competitivas e controles. |
+| **1944–1971** | **Bretton Woods** | Padrão **dólar-ouro** (US$ 35 por onça); câmbio **fixo, mas ajustável** em desequilíbrio fundamental; criação do **FMI** e do **BIRD**. **Dilema de Triffin:** a liquidez mundial exigia déficits dos EUA, que minavam a confiança no dólar. |
+| **1971–1973** | Ruptura | Nixon suspende a conversibilidade em ouro (1971); Acordo Smithsoniano; flutuação generalizada (1973). |
+| **Desde 1976** | **Acordo da Jamaica** | Legaliza a **flutuação**, desmonetiza o ouro e deixa cada país escolher o regime. Plaza (1985) e Louvre (1987): coordenação cambial. Euro em 1999. |
+
+- **FMI** = estabilidade monetária e crises de balanço de pagamentos; **BIRD/Banco Mundial** = financiamento do desenvolvimento; **OMC** (1995) = comércio, e **não** nasceu em Bretton Woods.
+- **DES (Direitos Especiais de Saque, 1969):** ativo de reserva criado pelo FMI, com valor dado por cesta de dólar, euro, renminbi, iene e libra. Não é moeda.
+
+### 5.5. Fatores e Determinação da Taxa de Câmbio
+
+- **Oferta de divisas:** exportações, ingresso de capitais, turismo receptivo, captações. **Demanda:** importações, remessas de lucros e juros, viagens, saída de capitais. Mais oferta de dólares **aprecia** o real (a cotação R$/US$ cai).
+- **Fatores:** diferencial de juros, inflação relativa, termos de troca, risco-país, expectativas, renda interna e externa, intervenção do Banco Central.
+- **Paridade do poder de compra (PPC):** absoluta, $E = P/P^*$; relativa, $\%\Delta E \approx \pi - \pi^*$: a moeda do país com mais inflação se deprecia. É relação de **longo prazo**.
+- **Câmbio real:** $e = E \cdot P^*/P$. Se $E$ sobe 5% e a inflação interna supera a externa em 8 pontos, há **apreciação real**, apesar da depreciação nominal.
+- **Paridade coberta de juros:** $F = S \cdot \dfrac{1+i}{1+i^*}$. Com $S = 5{,}00$, $i = 12\%$ e $i^* = 4\%$: $F = 5{,}00 \times 1{,}12/1{,}04 \approx \mathbf{5{,}38}$. **Descoberta:** $i \approx i^* + \text{depreciação esperada} + \text{prêmio de risco}$.
+
+### 5.6. Comissão de Agente, Disponibilidades no Exterior e Seguro de Crédito
+
+- **Comissão de agente** (remuneração do intermediário que promove a venda): **a remeter** (o exportador recebe tudo e depois paga ao agente), **em conta gráfica** (o banco no exterior desconta e paga ao agente na liquidação) ou **a deduzir da fatura** (o importador retém e paga ao agente). *Ligação com o AVA (art. 8º):* a comissão **de venda** suportada pelo comprador integra o valor aduaneiro; a comissão **de compra**, não.
+- **Disponibilidades no exterior:** o exportador **pode manter fora do País** as receitas de exportação de bens e serviços (art. 1º da Lei nº 11.371/2006, na redação da Lei nº 14.286/2021, que revogou as restrições de uso dos antigos §§ 1º e 2º). Não há mais cobertura cambial obrigatória; subsistem as declarações ao Banco Central e à RFB.
+- **Compra de câmbio pelo importador:** pagamento antecipado, à vista ou a prazo, por instituição autorizada; o contrato de câmbio formaliza a troca de moedas, e a **liquidação** é a entrega efetiva.
+- **Seguro de crédito à exportação:** protege o **exportador ou financiador** contra o não pagamento, por risco **comercial** (insolvência, mora), **político** (moratória, guerra, restrição de transferência) ou **extraordinário**. O apoio oficial tem lastro no **Fundo de Garantia à Exportação (FGE)**, conforme a Lei nº 9.818/1999 e a Lei nº 15.359/2026. Não se confunde com o seguro de **transporte**, que cobre a carga.
 
 ---
 
@@ -367,13 +455,41 @@ Os **INCOTERMS (*International Commercial Terms*)**, editados pela Câmara de Co
 | **MRE (Itamaraty)** | Presidência | Condução das negociações comerciais internacionais (OMC, Mercosul, Acordo Mercosul–UE, ALADI) e promoção comercial no exterior (junto à ApexBrasil). |
 | **Órgãos Anuentes** | Ministérios setoriais | Controle administrativo/sanitário/técnico via **LPCO**: **ANVISA** (saúde/medicamentos/alimentos), **MAPA** (produtos agropecuários/animais/vegetais), **INMETRO** (conformidade técnica), **IBAMA** (meio ambiente), **Exército** (produtos controlados/armas), **PF** (produtos químicos), **ANP** (combustíveis). |
 
+### 8.4. Sistema de Transporte, Tipos de Carga e Operadores Logísticos
+
+- **Modais:** **marítimo** (maior volume, menor custo por tonelada, lento), **aéreo** (rápido, caro, alto valor agregado), **rodoviário** (porta a porta, flexível, Mercosul), **ferroviário** (granéis a longa distância), **dutoviário** (fluidos). **Intermodal:** vários modais com um documento para cada trecho; **multimodal:** vários modais com **um único contrato e documento** (Lei nº 9.611/1998).
+- **Navegação:** longo curso (portos brasileiros e estrangeiros), cabotagem (entre portos brasileiros), interior. **Serviço *liner*:** rotas e fretes regulares; ***tramp*:** sem rota fixa, com afretamento (*charter party*).
+- **Frete:** cobrado por peso ou volume, o que for maior (**peso taxável**). Relação usual: marítimo, 1 t = 1 m³; aéreo, 1 t = 6 m³. ***Prepaid*:** pago na origem; ***collect*:** pago no destino.
+- **Tipos de carga:** **geral** (solta ou *break bulk*), **unitizada** (paletes, contêineres de 20 pés = 1 TEU e 40 pés = 2 TEU), **granel** sólido ou líquido (sem embalagem), **neogranel** (lotes homogêneos, como veículos e bobinas), **frigorificada**, **viva**, **de projeto** (peso ou dimensão excepcional) e **perigosa** (classes 1 a 9 da ONU; Código IMDG no mar). ***FCL*:** contêiner de um só dono; ***LCL*:** carga consolidada de vários.
+- **Demurrage × detention:** *demurrage* é a sobre-estadia (do navio, ou do contêiner além do prazo livre); *detention*, a retenção do contêiner fora do terminal.
+
+| Operador | Papel |
+| :--- | :--- |
+| **Armador / transportador** | Opera o navio e emite o conhecimento *master*. |
+| **NVOCC** | Transportador **não operador de navio**: compra espaço, consolida e emite *house B/L*. |
+| **Agente de carga (*freight forwarder*)** | Contrata transporte e consolida **em nome do cliente**. |
+| **Agente marítimo** | Representa o **armador** no porto. |
+| **OTM** | Assume a responsabilidade pelo transporte **multimodal** de ponta a ponta; depende de habilitação na ANTT. |
+| **Operador portuário** | Movimenta e armazena cargas no porto organizado (Lei nº 12.815/2013). |
+| **Operador logístico (3PL/4PL)** | Integra armazenagem, transporte e gestão de estoque; o 4PL coordena os demais prestadores. |
+| **Operador de remessa expressa (*courier*)** | Transporte expresso porta a porta. |
+
+### 8.5. Políticas de Comércio Exterior e Tratamento Administrativo
+
+- **Trajetória brasileira:** substituição de importações (até os anos 1980) → abertura comercial (1988–1994) → TEC (1995) → facilitação (Portal Único desde 2014, OEA) e nova rodada de acordos (UE, EFTA, Singapura).
+- **Tratamento administrativo:** exigências de licença, certificado ou autorização que **não** são tributo. A competência normativa é da **SECEX**; a anuência, do órgão setorial; o controle aduaneiro, da **RFB**.
+- **Importação:** a regra é a **dispensa de licenciamento**; nas exceções, há licença **automática** ou **não automática** (cotas, anuência, material usado, exame de similaridade). No Portal Único, usa-se o módulo **LPCO**, vinculado à **DUIMP**; o **Catálogo de Produtos** descreve a mercadoria.
+- **Exportação:** livre em regra, por **DU-E**; exige LPCO só para produtos controlados (armas, fauna, produtos com cota). Pode ser **direta** ou **indireta** (via comercial exportadora ou *trading*).
+- **Exame de similaridade:** condiciona benefícios fiscais na importação à inexistência de similar nacional com preço, prazo e qualidade equivalentes.
+- **Habilitação:** operar no Siscomex exige habilitação na RFB (Radar), que não se confunde com o registro na SECEX.
+
 ---
 
 ## 9. Síntese Feynman — Revisão Ultra-Rápida de Véspera
 
 - **Teorias:** Smith = vantagem absoluta; Ricardo = **vantagem comparativa (custo de oportunidade)**; Heckscher-Ohlin = dotação de fatores (Stolper-Samuelson: fator abundante ganha, escasso perde); Krugman = **comércio intraindústria + economias de escala + diferenciação**.
 - **OMC:** Consenso positivo na regra geral; **consenso negativo** no OSC. Exceções à NMF: **Art. XXIV** (ZLC/UA), **Cláusula de Habilitação** (SGP/Sul-Sul), tráfico fronteiriço, Art. XX/XXI. GATS: **4 modos** (1 transfronteiriço, 2 consumo exterior, 3 presença comercial, 4 pessoas físicas). Órgão de Apelação só analisa **direito** (hoje paralisado → Brasil usa **MPIA**).
-- **Integração & Mercosul:** Balassa = ZLC → UA → MC → UEM → Total. Viner = Criação (ganho) vs. Desvio (perda). Mercosul é **intergovernamental** (decisões por consenso; sem supranacionalidade): **CMC** (Decisões), **GMC** (Resoluções), **CCM** (Diretrizes). **Bolívia** = membro pleno desde jul/2024. **Acordo Mercosul–UE** assinado em 17/01/2026; **iTA** em vigência provisória desde 1º/05/2026 (Decreto nº 12.953/2026).
+- **Integração & Mercosul:** Balassa = ZLC → UA → MC → UEM → Total. Viner = Criação (ganho) vs. Desvio (perda). Mercosul é **intergovernamental** (decisões por consenso; sem supranacionalidade): **CMC** (Decisões), **GMC** (Resoluções), **CCM** (Diretrizes). **Bolívia** = Estado Parte desde 2024 (4 anos para adotar o acervo). **Acordo Mercosul–UE** assinado em 17/01/2026; **iTA** em vigência provisória desde 1º/05/2026 (Decreto nº 12.953/2026). **Singapura** (Decreto nº 13.081/2026) e **EFTA** (Decreto nº 13.126/2026) também já vigoram para o Brasil. **Olivos**: foro excludente; TPR só reexamina direito.
 - **Defesa Comercial:** DECOM investiga, **GECEX decide**. Antidumping (privado desleal, 5 anos, seletivo, dano material); Compensatórias (subsídio governamental específico, 5 anos, seletivo, dano material); Salvaguardas (**lícito em surto**, **prejuízo grave**, **NMF não seletivo**, 4→8/10 anos, exige **compensação**, permite **cotas**!).
 - **Câmbio & Pagamentos:** BPM6 coloca **reservas dentro da Conta Financeira**! Marco Legal (Lei 14.286/2021): **US$ 10.000** sem e-DBV; US$ 500 entre PFs; compensação privada permitida. Carta de Crédito (UCP 600) = **garantia bancária + autonomia + irrevogável**; Cobrança Documentária = **sem garantia bancária**. ACC = pré-embarque; ACE = pós-embarque.
 - **INCOTERMS 2020:** 7 multimodais (EXW, FCA, CPT, CIP, DAP, DPU, DDP) e 4 aquaviários (FAS, FOB, CFR, CIF). **Grupo C**: paga frete até destino, mas **risco transfere na origem!** Mudanças 2020: DAT→**DPU** (único com descarga no destino pelo vendedor!), **CIP = Cláusula A** vs. **CIF = Cláusula C**, FCA aceita **B/L *on-board***.
@@ -391,7 +507,7 @@ Considere dois países (Alfa e Beta) e dois bens (Café e Aço) em um modelo ric
 - **(B)** Os termos de troca só beneficiarão ambos os países se 1 tonelada de Café for trocada por exatamente 1 tonelada de Aço.
 - **(C)** Alfa tem vantagem comparativa na produção de Aço e Beta tem vantagem comparativa na produção de Café, pois a diferença absoluta de horas é menor no Aço.
 - **(D)** Beta possui vantagem absoluta em Aço, devendo exportar Aço para Alfa em qualquer relação de troca superior a 2 toneladas de Café por tonelada de Aço.
-- **(E)** Alfa tem vantagem comparativa na produção de Café (custo de oportunidade de 0,5 t de Aço, menor que 0,75 t de Aço em Beta) e Beta tem vantagem comparativa na produção de Aço (custo de oportunidade de 1,33 t de Café, menor que 2 t de Café em Alfa), havendo ganhos mútuos se a taxa de troca situar-se entre 0,5 e 0,75 t de Aço por 1 t de Café.
+- **(E)** Alfa tem vantagem comparativa em Café e Beta, em Aço, havendo ganhos mútuos se 1 tonelada de Café for trocada por um valor entre 0,50 e 0,75 tonelada de Aço.
 
 > **Gabarito:** **E**
 >
@@ -403,11 +519,11 @@ Considere dois países (Alfa e Beta) e dois bens (Café e Aço) em um modelo ric
 
 Duas economias industrializadas altamente semelhantes em tecnologia e dotação de capital e trabalho (como Alemanha e França) mantêm intenso comércio bilateral de automóveis, exportando e importando simultaneamente modelos distintos dessa mesma indústria. O modelo teórico que melhor explica esse fenômeno e o teorema que analisa o efeito distributivo interno do comércio sobre fatores abundantes e escassos em economias com dotações distintas são, respectivamente:
 
-- **(A)** Modelo de Heckscher-Ohlin (vantagens fatoriais) e Paradoxo de Leontief.
+- **(A)** Modelo de Heckscher-Ohlin, baseado na diferença de dotação de fatores, e Paradoxo de Leontief.
 - **(B)** Mercantilismo neoclássico e Teorema da Tarifa Ótima para países pequenos.
-- **(C)** Teoria das Vantagens Absolutas de Adam Smith e Teorema de Rybczynski.
+- **(C)** Teoria das Vantagens Absolutas, baseada na produtividade do trabalho, e Teorema de Rybczynski.
 - **(D)** Tese Prebisch-Singer (deterioração dos termos de troca) e Modelo de Ciclo de Vida do Produto de Vernon.
-- **(E)** Nova Teoria do Comércio de Paul Krugman (comércio intraindústria movido por economias de escala, diferenciação de produtos e concorrência monopolística) e Teorema de Stolper-Samuelson (o fator abundante ganha e o fator escasso perde com a abertura comercial).
+- **(E)** Nova Teoria do Comércio, de Paul Krugman, e Teorema de Stolper-Samuelson.
 
 > **Gabarito:** **E**
 >
@@ -419,10 +535,10 @@ Duas economias industrializadas altamente semelhantes em tecnologia e dotação 
 
 O País X, membro da OMC, adotou duas medidas: (1) reduziu a zero o Imposto de Importação para produtos oriundos dos parceiros de uma União Aduaneira da qual faz parte, mantendo tarifa de 15% para terceiros países; e (2) após o desembaraço aduaneiro de bebidas importadas (tendo cobrado o imposto de importação na fronteira), aplicou um tributo interno de consumo de 30% sobre bebidas importadas enquanto cobrava 10% sobre bebidas nacionais similares. À luz dos princípios do GATT/OMC, é correto afirmar que:
 
-- **(A)** Ambas as medidas violam o GATT, pois a cláusula da Nação Mais Favorecida (NMF) não admite exceções para uniões aduaneiras.
+- **(A)** Ambas as medidas violam o GATT, pois a cláusula da Nação Mais Favorecida (NMF) não admite exceções para uniões aduaneiras, e o tributo interno superou a tarifa de fronteira.
 - **(B)** Ambas as medidas são plenamente compatíveis com o GATT, pois a soberania tributária interna não é regulada pela OMC.
-- **(C)** A medida (1) é compatível com a OMC se atendidos os requisitos da exceção do Art. XXIV do GATT (ou da Cláusula de Habilitação para países em desenvolvimento); já a medida (2) viola frontalmente o Princípio do Tratamento Nacional (Art. III do GATT).
-- **(D)** A medida (1) viola o Tratamento Nacional e a medida (2) viola a cláusula da Nação Mais Favorecida.
+- **(C)** A medida (1) é admissível, atendidos os requisitos do Art. XXIV do GATT ou da Cláusula de Habilitação; a medida (2) viola o Tratamento Nacional (Art. III do GATT).
+- **(D)** A medida (1) viola o Tratamento Nacional, por favorecer produtos de sócios do bloco, e a medida (2) viola a cláusula da Nação Mais Favorecida.
 - **(E)** A medida (2) somente violaria o GATT se a alíquota interna de 30% superasse a tarifa consolidada do País X na OMC.
 
 > **Gabarito:** **C**
@@ -437,7 +553,7 @@ Acerca da estrutura institucional da Organização Mundial do Comércio (OMC) e 
 
 - **(A)** No OSC, a adoção de relatórios de painéis exige consenso positivo de todos os membros, permitindo que o país condenado bloqueie isoladamente sua própria condenação.
 - **(B)** O Órgão de Apelação da OMC reexamina amplamente tanto as questões de fato quanto as questões de direito decididas pelo painel, sendo composto por 15 juízes eleitos pela Conferência Ministerial.
-- **(C)** No OSC vigora a regra do consenso negativo (reverso) para criação de painéis, adoção de relatórios e autorização de retaliação; o Órgão de Apelação (7 membros) limita-se a questões de direito e, diante de sua paralisação por falta de quórum, membros como o Brasil passaram a utilizar o mecanismo arbitral interino de apelação (MPIA).
+- **(C)** No OSC, o relatório de painel é adotado salvo consenso em contrário; e o Órgão de Apelação, hoje paralisado, limita-se a questões de direito, o que levou membros como o Brasil a adotar o MPIA.
 - **(D)** A Conferência Ministerial da OMC reúne-se obrigatoriamente a cada 5 anos, e o princípio do single undertaking torna obrigatórios a todos os membros inclusive os Acordos Plurilaterais do Anexo 4.
 - **(E)** É vedada na OMC a denominada retaliação cruzada (cross-retaliation), de modo que uma violação no comércio de bens só pode ser retaliada no próprio setor de bens.
 
@@ -470,8 +586,8 @@ O País A importava autopeças do País C (o produtor mais eficiente do mundo, a
 - **(A)** Criação de comércio (ganho líquido de bem-estar); e livre circulação de bens, serviços, capital e trabalho entre os membros.
 - **(B)** Triangulação comercial; e ausência de Tarifa Externa Comum com dispensa de regras de origem.
 - **(C)** Criação de comércio; e eliminação de tarifas internas mantendo cada país sua própria tarifa externa individual.
-- **(D)** Desvio de comércio; e adoção obrigatória de moeda única e banco central supranacional.
-- **(E)** Desvio de comércio (perda de eficiência alocativa, pois substituiu-se um fornecedor extra-bloco mais eficiente por um parceiro intra-bloco menos eficiente); e livre comércio interno somado à adoção de uma Tarifa Externa Comum (TEC) perante terceiros países.
+- **(D)** Desvio de comércio, por substituição de fornecedor mais eficiente; e adoção obrigatória de moeda única e banco central supranacional.
+- **(E)** Desvio de comércio, com perda de eficiência alocativa; e livre comércio interno somado a uma Tarifa Externa Comum.
 
 > **Gabarito:** **E**
 >
@@ -487,7 +603,7 @@ Sobre a estrutura jurídica e institucional do MERCOSUL, estabelecida pelo Trata
 - **(B)** Pelo Protocolo de Olivos, um Estado Parte que perca uma disputa no Tribunal Permanente de Revisão do Mercosul pode levar o mesmo litígio em grau recursal à OMC.
 - **(C)** O Parlamento do Mercosul (Parlasul) e o Foro Consultivo Econômico-Social (FCES) detêm competência decisória vinculante para aprovar a Tarifa Externa Comum por maioria simples.
 - **(D)** O MERCOSUL não possui personalidade jurídica de direito internacional, não podendo celebrar acordos comerciais com outros blocos econômicos em nome próprio.
-- **(E)** Os órgãos com capacidade decisória do MERCOSUL são o Conselho do Mercado Comum (CMC), que emite Decisões; o Grupo Mercado Comum (GMC), que emite Resoluções; e a Comissão de Comércio do Mercosul (CCM), que emite Diretrizes — todos atuando em caráter intergovernamental e por consenso.
+- **(E)** São órgãos com capacidade decisória o CMC, que emite Decisões, o GMC, que emite Resoluções, e a CCM, que emite Diretrizes, todos de natureza intergovernamental e com decisões por consenso.
 
 > **Gabarito:** **E**
 >
@@ -502,12 +618,12 @@ Considerando o cenário atualizado do MERCOSUL até 2026 — incluindo sua compo
 - **(A)** A Bolívia permanece apenas na condição de Estado Associado, ainda aguardando a ratificação de seu protocolo de adesão pelo Congresso brasileiro.
 - **(B)** O Acordo Mercosul–UE entrou em vigor definitivamente em sua integralidade (incluindo o pilar político) em 2025, dispensando apreciação do Parlamento Europeu e dos parlamentos nacionais europeus.
 - **(C)** Por ser uma união aduaneira perfeita, o MERCOSUL aboliu integralmente a Lista de Exceções à TEC (LETEC) e o Regime de Origem do Mercosul (ROM).
-- **(D)** A Bolívia tornou-se Estado Parte (membro pleno) do MERCOSUL em julho de 2024, dispondo de prazo de até 4 anos para internalizar integralmente a TEC, a NCM e o ROM; e o Acordo Mercosul–UE, assinado em janeiro de 2026, foi estruturado em iTA (Acordo Provisório de Comércio, em vigência provisória desde maio de 2026, promulgado no Brasil pelo Decreto nº 12.953/2026) e EMPA (acordo amplo de parceria).
+- **(D)** A Bolívia é Estado Parte desde 2024, com até 4 anos para adotar o acervo normativo do bloco; e o Acordo Mercosul–UE, assinado em janeiro de 2026, vigora provisoriamente apenas em seu pilar comercial.
 - **(E)** A Venezuela foi reintegrada como Estado Parte ativo do MERCOSUL em 2024, enquanto o Chile tornou-se membro pleno com adoção integral da TEC.
 
 > **Gabarito:** **D**
 >
-> **Comentário:** Alternativa D correta: atualizadíssima até 2026: (1) a Bolívia depositou seu instrumento de ratificação em julho de 2024, tornando-se Estado Parte pleno do Mercosul com prazo de até 4 anos para adotar plenamente o acervo normativo (TEC, NCM, ROM); (2) o Acordo Mercosul–UE foi formalmente assinado em 17/01/2026 e desdobrado em iTA (pilar comercial, de competência exclusiva da UE, em vigência provisória desde 1º/05/2026 — Decreto nº 12.953/2026 no Brasil) e EMPA (acordo amplo sujeito à ratificação completa). Alternativa A incorreta: Bolívia já é membro pleno desde julho/2024. Alternativa C incorreta: o Mercosul continua sendo União Aduaneira IMPERFEITA, mantendo LETEC, exceções BK/BIT e o ROM (atualizado pela Decisão CMC 05/2023). Alternativa B incorreta: apenas o iTA entrou em vigência provisória em maio/2026; o EMPA segue pendente de parecer do TJUE e ratificação nacional. Alternativa E incorreta: Venezuela segue suspensa e Chile é Estado Associado.
+> **Comentário:** Alternativa D correta: (1) a Bolívia depositou o instrumento de ratificação em 08/07/2024 e, com a vigência do Protocolo de Adesão 30 dias depois, tornou-se Estado Parte, com prazo de até 4 anos, contado da vigência, para adotar o acervo normativo (TEC, NCM, ROM); (2) o Acordo Mercosul–UE foi assinado em 17/01/2026 e desdobrado em iTA (pilar comercial, de competência exclusiva da UE, em vigência provisória desde 1º/05/2026 — Decreto nº 12.953/2026 no Brasil) e EMPA (acordo amplo de parceria, sujeito a ratificação por todos os Estados). Alternativa A incorreta: a Bolívia já é Estado Parte, e o Brasil promulgou o Protocolo de Adesão pelo Decreto nº 11.817/2023. Alternativa C incorreta: o Mercosul continua sendo União Aduaneira IMPERFEITA, mantendo LETEC, exceções BK/BIT e o ROM (atualizado pela Decisão CMC 05/2023). Alternativa B incorreta: apenas o iTA vigora, e provisoriamente, desde maio de 2026; o EMPA segue pendente de ratificação, e o Parlamento Europeu pediu parecer ao TJUE. Alternativa E incorreta: Venezuela segue suspensa e Chile é Estado Associado.
 
 ---
 
@@ -518,12 +634,12 @@ A Associação Brasileira da Indústria Química protocolou petição de investi
 - **(A)** A simples comprovação de que o preço de exportação é inferior ao valor normal no país exportador já é suficiente para aplicar o direito antidumping, dispensando prova de dano à indústria doméstica.
 - **(B)** Ao aplicar um direito antidumping definitivo, o Brasil está obrigado pela OMC a oferecer compensação tarifária equivalente ao país exportador sancionado.
 - **(C)** O direito antidumping possui natureza tributária de imposto extrafiscal, devendo observar a anterioridade anual e ser aplicado indistintamente a todas as origens (princípio NMF).
-- **(D)** A investigação técnica é conduzida pelo DECOM (SECEX/MDIC) e a decisão de aplicar o direito antidumping compete ao GECEX (CAMEX); exige-se prova cumulativa de dumping, dano material (ou ameaça/atraso sensível) e nexo causal, vigendo o direito definitivo por até 5 anos (prorrogável via sunset review) e encerrando-se a investigação se a margem de dumping for de minimis (inferior a 2% do preço de exportação).
+- **(D)** O DECOM conduz a investigação e o GECEX decide sobre o direito, que exige dumping, dano e nexo causal e vigora por até 5 anos, prorrogáveis; margem inferior a 2% do preço de exportação encerra o processo.
 - **(E)** É vedada na legislação brasileira a celebração de compromisso de preços com o exportador para suspensão da investigação antidumping.
 
 > **Gabarito:** **D**
 >
-> **Comentário:** Alternativa D correta: retrata com precisão o Decreto nº 8.058/2013: DECOM investiga, GECEX/CAMEX decide (inclusive podendo avaliar interesse público); exige a tríade (dumping + dano + nexo causal); vigência de até 5 anos prorrogável mediante revisão de final de período (sunset review); margem de minimis < 2% do preço de exportação (ou volume insignificante < 3% individual / ≤ 7% conjunto) encerra o processo. Alternativa A incorreta: dumping sem dano e nexo causal não autoriza medida. Alternativa C incorreta: antidumping tem natureza NÃO tributária (independe de anterioridade) e aplicação SELETIVA (por país/exportador). Alternativa B incorreta: compensação comercial é exigida nas Salvaguardas, jamais no Antidumping (que combate prática desleal). Alternativa E incorreta: o compromisso de preços é expressamente previsto no Acordo Antidumping e no Decreto nº 8.058/2013.
+> **Comentário:** Alternativa D correta: retrata o Decreto nº 8.058/2013: DECOM investiga, GECEX/CAMEX decide (inclusive podendo avaliar interesse público); exige a tríade (dumping + dano + nexo causal); vigência de até 5 anos, prorrogável mediante revisão de final de período (sunset review); margem de minimis (< 2% do preço de exportação) encerra o processo, assim como o volume insignificante (< 3% das importações totais, salvo se os países abaixo desse percentual somarem, em conjunto, mais de 7%). Alternativa A incorreta: dumping sem dano e nexo causal não autoriza medida. Alternativa C incorreta: antidumping tem natureza NÃO tributária (independe de anterioridade) e aplicação SELETIVA (por país/exportador). Alternativa B incorreta: compensação comercial é exigida nas Salvaguardas, jamais no Antidumping (que combate prática desleal). Alternativa E incorreta: o compromisso de preços é expressamente previsto no Acordo Antidumping e no Decreto nº 8.058/2013.
 
 ---
 
@@ -531,10 +647,10 @@ A Associação Brasileira da Indústria Química protocolou petição de investi
 
 Um governo estrangeiro concedeu subvenção financeira condicionada exclusivamente ao desempenho exportador de suas siderúrgicas, provocando queda abrupta nas vendas e prejuízo à indústria siderúrgica brasileira. Em paralelo, outro país manteve gastos públicos em pesquisa agronômica e segurança alimentar sem distorção de preços agrícolas. À luz do Acordo SCM, do Acordo sobre Agricultura da OMC e do Decreto nº 10.839/2021, assinale a opção correta.
 
-- **(A)** A subvenção vinculada ao desempenho exportador configura subsídio proibido (presumido específico), passível de combate por medidas compensatórias seletivas no Brasil (após apuração de dano e nexo causal); já os gastos em pesquisa agronômica e segurança alimentar enquadram-se na Caixa Verde da Agricultura, sendo permitidos sem limite.
+- **(A)** A subvenção vinculada à exportação é subsídio proibido, sujeito a medida compensatória após apuração de dano e nexo causal; e os gastos em pesquisa agronômica integram a Caixa Verde.
 - **(B)** A subvenção vinculada ao desempenho exportador deve ser combatida exclusivamente por medidas de salvaguarda aplicadas em base NMF contra todos os países do mundo.
 - **(C)** No Acordo SCM, apenas empresas privadas podem conceder subsídios acionáveis, ao passo que a atuação governamental configura prática de dumping.
-- **(D)** As medidas compensatórias têm vigência máxima improrrogável de 4 anos e não admitem revisão de final de período.
+- **(D)** As medidas compensatórias têm vigência máxima improrrogável de 4 anos, contada da abertura da investigação, e não admitem revisão de final de período.
 - **(E)** No Acordo sobre Agricultura, os pagamentos vinculados à limitação de produção integram a Caixa Vermelha, enquanto os subsídios distorcivos de preço mínimo integram a Caixa Verde.
 
 > **Gabarito:** **A**
@@ -550,7 +666,7 @@ Em decorrência de uma reestruturação logística global, o Brasil registrou um
 - **(A)** A medida de salvaguarda exige apenas a comprovação de dano material simples e deve ser aplicada de forma estritamente seletiva contra o país com maior volume exportado.
 - **(B)** As medidas de salvaguarda definitivas podem ser prorrogadas indefinidamente a cada 5 anos, mediante revisões sucessivas de final de período, sem necessidade de liberalização progressiva.
 - **(C)** A salvaguarda provisória pode ser aplicada por até 1 ano sob a forma de proibição absoluta de importações ou cotas quantitativas.
-- **(D)** A medida de salvaguarda exige comprovação de surto de importações e prejuízo grave (ou ameaça), aplica-se em regra de forma não seletiva (princípio NMF), pode assumir a forma de aumento tarifário ou restrição quantitativa (cotas), exige compensação aos membros afetados e vigora inicialmente por até 4 anos (prorrogável até 8 anos, ou até 10 anos para países em desenvolvimento).
+- **(D)** A medida exige surto de importações e prejuízo grave ou ameaça, aplica-se em regra a todas as origens, admite tarifa ou cota e vigora por até 4 anos, prorrogáveis até 8, ou 10 para países em desenvolvimento.
 - **(E)** Países em desenvolvimento jamais podem ser excluídos da aplicação de uma medida de salvaguarda global, independentemente de sua participação nas importações totais.
 
 > **Gabarito:** **D**
@@ -566,7 +682,7 @@ Uma empresa brasileira exportou café (valor FOB de US$ 10 milhões), pagou juro
 - **(A)** Balança Comercial (Conta Corrente); Serviços (Conta Corrente); Investimento em Carteira (Conta Financeira); e Conta de Reservas fora da Conta Financeira.
 - **(B)** Serviços (Conta Corrente); Renda Primária (Conta Capital); Investimento em Carteira (Conta Financeira); e Ativos de Reserva (Conta Corrente).
 - **(C)** Balança Comercial (Conta Capital); Renda Secundária (Conta Corrente); Investimento Direto (Conta Capital); e Erros e Omissões.
-- **(D)** Balança Comercial (Conta Corrente); Renda Primária (Conta Corrente); Investimento Direto no País — IDP (Conta Financeira); e Ativos de Reserva (integrantes da própria Conta Financeira no BPM6).
+- **(D)** Balança Comercial (Conta Corrente); Renda Primária (Conta Corrente); Investimento Direto (Conta Financeira); e Ativos de Reserva (Conta Financeira).
 - **(E)** Balança Comercial em base CIF (Conta Corrente); Renda Primária (Conta Corrente); Investimento Direto (Conta Financeira); e Transferências Unilaterais (Conta Capital).
 
 > **Gabarito:** **D**
@@ -581,13 +697,13 @@ Sobre os regimes cambiais e as inovações introduzidas no mercado brasileiro pe
 
 - **(A)** O Brasil adota o regime de currency board, mantendo paridade legal fixa entre o Real e o Dólar norte-americano lastreada em 100% nas reservas internacionais.
 - **(B)** A Lei nº 14.286/2021 proibiu integralmente qualquer compensação privada de créditos entre residentes e não residentes e vedou negociações eventuais de moeda estrangeira entre pessoas físicas.
-- **(C)** A Lei nº 14.286/2021 modernizou o mercado de câmbio brasileiro ao elevar para US$ 10.000 o limite de porte em espécie sem declaração em viagens internacionais, permitir a negociação eventual e não profissional entre pessoas físicas até US$ 500, autorizar a compensação privada de créditos nos casos previstos pelo BACEN e ampliar hipóteses de pagamento em moeda estrangeira no País.
+- **(C)** A Lei nº 14.286/2021 elevou para US$ 10.000 o porte em espécie sem declaração, admitiu a negociação eventual entre pessoas físicas até US$ 500 e autorizou a compensação privada nos casos previstos pelo BACEN.
 - **(D)** De acordo com a condição de Marshall-Lerner, uma desvalorização cambial sempre melhora instantaneamente a balança comercial no curtíssimo prazo, inexistindo o efeito da Curva J.
 - **(E)** No regime de câmbio fixo com livre mobilidade de capitais, o Banco Central preserva plena autonomia para conduzir sua política monetária doméstica (taxa básica de juros).
 
 > **Gabarito:** **C**
 >
-> **Comentário:** Alternativa C correta: sintetiza os 4 grandes pilares da Lei nº 14.286/2021 (Marco Legal do Câmbio): limite de porte em espécie de US$ 10.000 sem e-DBV (art. 14), negociação eventual entre PFs até US$ 500 (art. 2º, § 2º), autorização à compensação privada de créditos sob regulamentação do BACEN (art. 12) e ampliação de pagamentos em moeda estrangeira no Brasil (art. 13). Alternativa A incorreta: o Brasil adota câmbio flutuante sujo (flutuação administrada / dirty float). Alternativa B incorreta: fez exatamente o oposto — autorizou ambas as práticas nos limites legais! Alternativa D incorreta: pela Curva J, no curtíssimo prazo a desvalorização pode piorar inicialmente o saldo comercial antes de melhorá-lo (se atendida Marshall-Lerner). Alternativa E incorreta: pelo Trilema de Mundell-Fleming (Trindade Impossível), câmbio fixo + livre mobilidade de capitais elimina a autonomia da política monetária.
+> **Comentário:** Alternativa C correta: sintetiza pilares da Lei nº 14.286/2021 (Marco Legal do Câmbio): limite de porte em espécie de US$ 10.000 sem declaração (art. 14), negociação eventual e não profissional entre pessoas físicas até US$ 500, à qual a lei nem se aplica (art. 19), e autorização à compensação privada de créditos nas hipóteses do regulamento do BACEN (art. 12). A lei também ampliou as hipóteses de estipulação de pagamento em moeda estrangeira no Brasil (art. 13). Alternativa A incorreta: o Brasil adota câmbio flutuante sujo (flutuação administrada / dirty float). Alternativa B incorreta: a lei fez exatamente o oposto, admitindo ambas as práticas nos limites legais. Alternativa D incorreta: pela Curva J, no curtíssimo prazo a desvalorização pode piorar inicialmente o saldo comercial antes de melhorá-lo (se atendida Marshall-Lerner). Alternativa E incorreta: pelo Trilema de Mundell-Fleming (Trindade Impossível), câmbio fixo + livre mobilidade de capitais elimina a autonomia da política monetária.
 
 ---
 
@@ -598,7 +714,7 @@ Uma exportadora brasileira vendeu máquinas para um novo cliente na Ásia sob a 
 - **(A)** O banco confirmador deve bloquear imediatamente o pagamento, pois a Carta de Crédito vincula-se diretamente ao cumprimento material do contrato de compra e venda das mercadorias.
 - **(B)** A Cobrança Documentária (D/P ou D/A) oferece maior garantia bancária ao exportador do que a Carta de Crédito confirmada.
 - **(C)** Na UCP 600, toda Carta de Crédito é presumida revogável, podendo o banco emissor cancelá-la unilateralmente a pedido do importador antes do vencimento.
-- **(D)** Pelo princípio da autonomia e da estrita conformidade documental da UCP 600, os bancos negociam exclusivamente com documentos (e não com mercadorias), razão pela qual o pagamento é devido contra documentos conformes; diferentemente, na Cobrança Documentária (URC 522), os bancos atuam como meros mandatários sem oferecer garantia própria de pagamento.
+- **(D)** O pagamento é devido contra documentos conformes, pois os bancos negociam documentos, e não mercadorias; já na Cobrança Documentária, atuam como mandatários, sem garantir o pagamento.
 - **(E)** Na Remessa Sem Saque (Open Account), o banco do importador assume responsabilidade solidária automática pelo pagamento da fatura comercial.
 
 > **Gabarito:** **D**
@@ -611,15 +727,15 @@ Uma exportadora brasileira vendeu máquinas para um novo cliente na Ásia sob a 
 
 Uma indústria brasileira de médio porte busca capital de giro em reais ANTES do embarque para produzir máquinas que serão exportadas em 180 dias; após o embarque, pretende antecipar o recebimento de uma venda feita a prazo de 120 dias ao importador europeu, além de equalizar a taxa de juros do financiamento externo concedido por banco privado. Os três instrumentos adequados a cada uma dessas necessidades são, respectivamente:
 
-- **(A)** ACC (Adiantamento sobre Contrato de Câmbio — pré-embarque), ACE (Adiantamento sobre Cambiais Entregues — pós-embarque) e PROEX Equalização.
-- **(B)** ACE (pré-embarque), ACC (pós-embarque) e PROEX Financiamento.
+- **(A)** ACC, ACE e PROEX Equalização.
+- **(B)** ACE, ACC e PROEX Financiamento.
 - **(C)** PROEX Equalização, Drawback Restituição e ACC.
 - **(D)** BNDES-Exim Pós-embarque, ACC e Carta de Crédito Stand-by.
 - **(E)** ACE, Cobrança Documentária D/A e Admissão Temporária.
 
 > **Gabarito:** **A**
 >
-> **Comentário:** Alternativa A correta: (1) ACC = Adiantamento sobre Contrato de Câmbio, na fase PRÉ-EMBARQUE (financia a produção do bem a exportar); (2) ACE = Adiantamento sobre Cambiais Entregues, na fase PÓS-EMBARQUE (antecipa recursos após embarque e entrega dos documentos de exportação a prazo); (3) PROEX Equalização = Tesouro Nacional cobre o diferencial de juros do financiamento concedido por instituição financeira privada/pública para torná-lo competitivo no mercado internacional. Alternativa B incorreta: inverte ACC e ACE e cita PROEX Financiamento (crédito direto público) em vez de Equalização. Alternativas C, D e E incorretas: misturam instrumentos de fases ou finalidades totalmente distintas.
+> **Comentário:** Alternativa A correta: (1) ACC = Adiantamento sobre Contrato de Câmbio, na fase PRÉ-EMBARQUE (financia a produção do bem a exportar); (2) ACE = Adiantamento sobre Cambiais Entregues, na fase PÓS-EMBARQUE (antecipa recursos após embarque e entrega dos documentos de exportação a prazo); (3) PROEX Equalização = Tesouro Nacional cobre o diferencial de juros do financiamento concedido por instituição financeira privada/pública para torná-lo competitivo no mercado internacional. Alternativa B incorreta: inverte ACC (pré-embarque) e ACE (pós-embarque) e cita PROEX Financiamento (crédito direto público) em vez de Equalização. Alternativas C, D e E incorretas: misturam instrumentos de fases ou finalidades totalmente distintas.
 
 ---
 
@@ -629,7 +745,7 @@ Um exportador brasileiro vendeu café a granel para um importador alemão sob o 
 
 - **(A)** No contrato CIF Hamburgo, como o vendedor pagou o frete e o seguro até o Porto de Hamburgo, o risco da perda no Oceano Atlântico pertence ao vendedor brasileiro.
 - **(B)** Nos INCOTERMS 2020, tanto o CIF quanto o CIP exigem obrigatoriamente a contratação de seguro mínimo na Cláusula C, diferenciando-se apenas porque o CIF é multimodal e o CIP é marítimo.
-- **(C)** Em ambos os termos (CIF e CIP), o risco transfere-se ao comprador NA ORIGEM (a bordo do navio no porto de embarque no CIF; na entrega ao primeiro transportador no CIP), cabendo ao comprador suportar o risco no trajeto e acionar o seguro; ademais, nos INCOTERMS 2020, o seguro mínimo obrigatório no CIP é a Cláusula A (ampla / all risks), enquanto no CIF manteve-se a Cláusula C (restrita).
+- **(C)** Em ambos os termos, o risco passa ao comprador na origem, a quem cabe suportar a perda e acionar o seguro; e a cobertura mínima é a Cláusula A no CIP e a Cláusula C no CIF.
 - **(D)** O contrato CIP Frankfurt somente poderia ser utilizado se toda a operação ocorresse exclusivamente por via marítima ou aquaviária interior.
 - **(E)** Nos INCOTERMS 2020, a contratação do termo CIF transfere automaticamente a propriedade jurídica da mercadoria ao comprador assim que o navio atraca no porto de destino.
 
@@ -643,7 +759,7 @@ Um exportador brasileiro vendeu café a granel para um importador alemão sob o 
 
 Sobre as regras e inovações dos INCOTERMS 2020 em comparação com a versão 2010, assinale a afirmativa correta.
 
-- **(A)** O termo DAT foi substituído pelo termo DPU (Delivered at Place Unloaded), único Incoterm em que o vendedor tem a obrigação de descarregar a mercadoria no local de destino acordado (que não precisa ser um terminal); e o termo FCA passou a admitir que as partes acordem a emissão de conhecimento de embarque (B/L) com anotação 'on-board' ao vendedor.
+- **(A)** O DPU substituiu o DAT e é o único termo em que o vendedor descarrega no destino; e o FCA admite que se acorde a emissão de B/L 'on-board' ao vendedor.
 - **(B)** O termo EXW obriga o vendedor a realizar o desembaraço aduaneiro de exportação e carregar a mercadoria no veículo coletor enviado pelo comprador.
 - **(C)** O termo DAP obriga o vendedor a descarregar a mercadoria no local de destino e pagar todos os impostos de importação do país comprador.
 - **(D)** Os quatro termos exclusivamente marítimos ou aquaviários nos INCOTERMS 2020 são EXW, FAS, FOB e CIF.
@@ -659,9 +775,9 @@ Sobre as regras e inovações dos INCOTERMS 2020 em comparação com a versão 2
 
 Uma montadora brasileira importou da China, em um único embarque, bicicletas elétricas completamente desmontadas (em regime CKD — todas as peças e componentes reunidos para montagem no Brasil), além de um lote de quadros de automóvel equipados com motor, transmissão e direção, porém faltando apenas os bancos e os pneus. Considerando o Sistema Harmonizado (SH), a NCM e as Regras Gerais para Interpretação (RGI), assinale a opção correta.
 
-- **(A)** Os títulos das Seções e dos Capítulos do SH possuem força legal vinculante absoluta e prevalecem sobre as Notas de Capítulo e os textos das posições.
+- **(A)** Os títulos das Seções e dos Capítulos do SH possuem força legal vinculante e prevalecem sobre as Notas de Capítulo e os textos das posições, segundo a RGI 1.
 - **(B)** A NCM possui 6 dígitos comuns ao Sistema Harmonizado da OMA, sem acréscimo de dígitos próprios pelo Mercosul.
-- **(C)** Pela RGI 2a, tanto as bicicletas apresentadas desmontadas (por montar) quanto os automóveis incompletos que já apresentem no estado em que se encontram as características essenciais do artigo completo classificam-se nas posições correspondentes aos artigos completos/acabados.
+- **(C)** Pela RGI 2a, as bicicletas por montar e os automóveis incompletos, mas já com as características essenciais, classificam-se como os artigos completos.
 - **(D)** As bicicletas desmontadas devem ser classificadas obrigatoriamente peça por peça em suas respectivas posições de partes e acessórios, por força da RGI 1.
 - **(E)** A classificação de artigos desmontados ou inacabados é regida pela RGI 4 (analogia com artigos semelhantes).
 
@@ -675,10 +791,10 @@ Uma montadora brasileira importou da China, em um único embarque, bicicletas el
 
 Na conferência fiscal de duas importações distintas, o Auditor-Fiscal analisou: (Caso I) uma embalagem pronta para venda direta no varejo contendo massa de espaguete crua (posição 19.02), sachê de molho de tomate (posição 21.03) e pacote de queijo ralado (posição 04.06), reunidos para o preparo de uma refeição de espaguete; e (Caso II) um artigo combinado não têxtil reunindo uma lanterna elétrica (posição 85.13) e uma caneta esferográfica (posição 96.08) de igual relevância funcional e comercial, inexistindo Nota de Seção ou Capítulo específica aplicável e sem que qualquer componente confira característica essencial predominante. Aplicando as Regras Gerais para Interpretação do SH, os Casos I e II classificam-se, respectivamente, segundo as:
 
-- **(A)** RGI 3a (posição mais específica para o queijo) e RGI 3b (característica essencial da lanterna elétrica).
-- **(B)** RGI 3b (sortido acondicionado para venda a retalho — característica essencial conferida pelo espaguete, posição 19.02) e RGI 3c (última posição na ordem numérica entre as aplicáveis — posição 96.08).
+- **(A)** RGI 3a (posição mais específica, a do queijo, 04.06) e RGI 3b (característica essencial conferida pela lanterna elétrica, 85.13).
+- **(B)** RGI 3b (característica essencial conferida pelo espaguete, 19.02) e RGI 3c (última posição na ordem numérica, 96.08).
 - **(C)** RGI 3c (última posição na ordem numérica — posição 21.03) e RGI 4 (analogia).
-- **(D)** Classificação separada obrigatória de cada item no Caso I (pois não forma sortido) e RGI 3a no Caso II.
+- **(D)** Classificação separada obrigatória de cada item no Caso I (pois não forma sortido) e RGI 3a (posição mais específica) no Caso II.
 - **(E)** RGI 5a (embalagem de uso prolongado) no Caso I e RGI 2a (artigo inacabado) no Caso II.
 
 > **Gabarito:** **B**
@@ -691,7 +807,7 @@ Na conferência fiscal de duas importações distintas, o Auditor-Fiscal analiso
 
 Uma empresa importou três situações especiais: (1) violinos acompanhados de seus respectivos estojos rígidos moldados para uso prolongado e normalmente vendidos com o instrumento; (2) gás argônio comprimido acondicionado em cilindros metálicos de alta pressão claramente suscetíveis de utilização repetida, sendo os cilindros submetidos ao regime de Admissão Temporária; e (3) comparação de subposições dentro de uma mesma posição no 5º e 6º dígitos. À luz das RGI 5a, 5b, 6 e das Regras Gerais Complementares (RGC-1 e RGC-2) da NCM, é correto afirmar que:
 
-- **(A)** Os estojos de violino classificam-se com os violinos (RGI 5a); os cilindros metálicos reutilizáveis em Admissão Temporária seguem seu próprio regime de classificação separado do gás (RGI 5b c/c RGC-2); e na RGI 6 somente podem ser comparadas subposições do mesmo nível (mesmo número de travessões).
+- **(A)** Os estojos seguem os violinos (RGI 5a); os cilindros em Admissão Temporária seguem regime próprio de classificação (RGC-2); e, na RGI 6, só se comparam subposições do mesmo nível.
 - **(B)** Os estojos de violino classificam-se sempre separadamente dos instrumentos, independentemente de seu valor, e na RGI 6 pode-se comparar diretamente uma subposição de dois travessões com outra de um travessão.
 - **(C)** Pela RGC-2, os cilindros reutilizáveis seguem seu próprio regime de classificação apenas na importação definitiva para consumo, devendo acompanhar a classificação do gás quando submetidos à Admissão Temporária.
 - **(D)** Mesmo quando um estojo de ouro maciço trabalhado contiver um produto comum e conferir a característica essencial ao conjunto, a RGI 5a obriga que o estojo se classifique com o produto interno.
@@ -708,7 +824,7 @@ Uma empresa importou três situações especiais: (1) violinos acompanhados de s
 Durante uma operação de importação, uma empresa utiliza transporte marítimo para insumos industriais e transporte aéreo expresso para peças urgentes de reposição. Comparando o Conhecimento de Embarque Marítimo (Bill of Lading — B/L) e o Conhecimento Aéreo (Air Waybill — AWB), assinale a opção correta.
 
 - **(A)** Tanto o B/L quanto o AWB constituem títulos de crédito negociáveis e transferíveis mediante endosso durante o trajeto internacional.
-- **(B)** O B/L exerce função tríplice (recibo de carga, contrato de transporte e título de crédito representativo da mercadoria, podendo ser negociado por endosso), enquanto o AWB NÃO é título de crédito negociável.
+- **(B)** O B/L é recibo de carga, contrato de transporte e título representativo da mercadoria, negociável por endosso, ao passo que o AWB não é título negociável.
 - **(C)** O House B/L (HBL) é emitido diretamente pelo armador proprietário do navio, ao passo que o Master B/L (MBL) é emitido pelo agente consolidador de cargas (NVOCC).
 - **(D)** O conhecimento de embarque com a anotação 'Clean on Board' indica que o comandante registrou ressalvas expressas de avaria na embalagem no momento do embarque.
 - **(E)** No transporte rodoviário internacional no âmbito do Mercosul, o documento de transporte equivalente ao B/L denomina-se AWB Rodoviário.
@@ -724,7 +840,7 @@ Durante uma operação de importação, uma empresa utiliza transporte marítimo
 Em meio a uma tempestade severa no Atlântico Sul, o comandante de um porta-contêineres determinou intencionalmente o alijamento (lançamento ao mar) de 12 contêineres do convés como medida razoável e extrema para estabilizar a embarcação e evitar o naufrágio total do navio e dos outros 400 contêineres a bordo. Em outra viagem, a infiltração acidental de água de chuva em um único contêiner mal vedado danificou a carga de um único importador. No direito marítimo e no seguro internacional de cargas, os dois eventos caracterizam, respectivamente:
 
 - **(A)** Avaria Particular (prejuízo suportado apenas pelos donos dos 12 contêineres lançados ao mar) e Avaria Grossa (rateada entre todos os embarcadores).
-- **(B)** Avaria Grossa (General Average — prejuízo rateado proporcionalmente entre o armador e os proprietários de todas as cargas salvas e sacrificadas, coberta inclusive pela Cláusula C das Institute Cargo Clauses) e Avaria Particular (prejuízo suportado apenas pelo proprietário da carga danificada ou sua seguradora).
+- **(B)** Avaria Grossa, rateada entre o armador e os proprietários das cargas, e Avaria Particular, suportada pelo dono da carga danificada ou por sua seguradora.
 - **(C)** Avaria Grossa em ambos os casos, sujeita sempre à cobertura exclusiva da Cláusula A das Institute Cargo Clauses.
 - **(D)** Avaria Particular em ambos os casos, excluída de qualquer cobertura securitária das Institute Cargo Clauses.
 - **(E)** Perda total construtiva de responsabilidade ilimitada do importador no primeiro caso e avaria grossa no segundo caso.
@@ -739,9 +855,9 @@ Em meio a uma tempestade severa no Atlântico Sul, o comandante de um porta-cont
 
 No arranjo institucional brasileiro de comércio exterior, quatro atos administrativos distintos precisam ser praticados: (1) alterar alíquotas do Imposto de Importação e conceder Ex-Tarifários para bens de capital sem produção nacional; (2) conceder ato concessório de Drawback Suspensão e conduzir investigação técnica antidumping; (3) exercer o controle aduaneiro na fronteira, decidir sobre valoração aduaneira e arrecadar tributos de importação; e (4) regulamentar operações de compensação privada de créditos cambiais e gerir as reservas internacionais. Os órgãos competentes para os itens (1), (2), (3) e (4) são, respectivamente:
 
-- **(A)** RFB; CAMEX/GECEX; SECEX/MDIC; e MRE (Itamaraty).
-- **(B)** CAMEX (via GECEX); SECEX/MDIC (incluindo o DECOM); RFB (Ministério da Fazenda); e BACEN.
-- **(C)** SECEX/MDIC; RFB; CAMEX/GECEX; e CMN/ANVISA.
+- **(A)** RFB; CAMEX (via GECEX); SECEX/MDIC; e MRE.
+- **(B)** CAMEX (via GECEX); SECEX/MDIC; RFB; e BACEN.
+- **(C)** SECEX/MDIC; RFB; CAMEX (via GECEX); e CMN/ANVISA.
 - **(D)** MRE (Itamaraty); BACEN; SECEX/MDIC; e RFB.
 - **(E)** CAMEX (via GECEX); RFB; SECEX/MDIC; e BNDES.
 
@@ -756,7 +872,7 @@ No arranjo institucional brasileiro de comércio exterior, quatro atos administr
 Um país emergente exportador primário observa queda nos preços internacionais de suas commodities exportadas simultaneamente à elevação dos preços dos bens de capital importados. Em paralelo, uma grande economia global avalia impor uma tarifa de importação capaz de reduzir a demanda mundial e derrubar o preço internacional pago aos exportadores estrangeiros. À luz da economia internacional, assinale a afirmativa correta.
 
 - **(A)** No primeiro caso houve melhora nos termos de troca do país emergente, contrariando a tese de Prebisch-Singer.
-- **(B)** No primeiro caso houve deterioração dos termos de troca (queda da razão Px/Pm, fenômeno associado à tese Prebisch-Singer); no segundo caso, por se tratar de um país grande capaz de influenciar preços mundiais, a imposição de uma tarifa pode gerar ganho de termos de troca que, até certo ponto, supera a perda de peso morto (teoria da tarifa ótima), sob o risco de retaliação comercial.
+- **(B)** No primeiro caso, houve deterioração dos termos de troca; no segundo, a tarifa de um país grande pode gerar ganho de termos de troca superior à perda de peso morto, sob risco de retaliação.
 - **(C)** Tanto para um país pequeno quanto para um país grande, uma tarifa de importação sempre melhora os termos de troca e amplia o bem-estar líquido nacional.
 - **(D)** A imposição de tarifa de importação por um país pequeno transfere o ônus tributário integralmente aos exportadores estrangeiros, sem elevar o preço doméstico para o consumidor local.
 - **(E)** Os termos de troca são definidos como a razão entre o volume físico importado e o volume físico exportado (Qm/Qx), não guardando relação com índices de preços.
@@ -771,7 +887,7 @@ Um país emergente exportador primário observa queda nos preços internacionais
 
 Comparando os blocos regionais (ALADI, USMCA e União Europeia) e o Acordo de Facilitação de Comércio (AFC) da OMC, assinale a afirmativa correta.
 
-- **(A)** A ALADI, instituída pelo Tratado de Montevidéu de 1980 (substituindo a ALALC), opera como área de preferências tarifárias flexível por meio de Acordos de Alcance Regional (AAR) e Acordos de Alcance Parcial (AAP — como o ACE-18 que formaliza o Mercosul na ALADI); o USMCA (que substituiu o NAFTA) é uma Zona de Livre Comércio; a União Europeia (Zona do Euro) atingiu o estágio de União Econômica e Monetária com órgãos supranacionais; e o AFC/OMC incentiva o Guichê Único (Portal Único Siscomex) e o Programa OEA.
+- **(A)** A ALADI, criada em 1980, é uma área de preferências tarifárias com acordos de alcance regional e parcial; o USMCA é uma zona de livre comércio; e o AFC incentiva o guichê único e o OEA.
 - **(B)** A ALADI constitui uma União Econômica e Monetária plena na América Latina, adotando tarifa externa comum única e moeda única regional.
 - **(C)** O USMCA aboliu as regras de origem entre Estados Unidos, Canadá e México por ter adotado uma Tarifa Externa Comum aplicável a terceiros países.
 - **(D)** O Acordo de Facilitação de Comércio (AFC), negociado na Conferência Ministerial de Bali (2013), tem como objetivo principal elevar as tarifas consolidadas dos países em desenvolvimento.
@@ -779,7 +895,7 @@ Comparando os blocos regionais (ALADI, USMCA e União Europeia) e o Acordo de Fa
 
 > **Gabarito:** **A**
 >
-> **Comentário:** Alternativa A correta: articula com precisão os quatro marcos do comércio internacional contemporâneo: (1) ALADI (Tratado de Montevidéu 1980, amparada na Cláusula de Habilitação da OMC, opera por AAR e AAP — ex.: ACE-18 Mercosul); (2) USMCA (em vigor desde 2020, sucedendo o NAFTA) é Zona de Livre Comércio com regras de origem rígidas (ex.: setor automotivo); (3) União Europeia / Zona do Euro é UEM com instituições supranacionais (Comissão, Parlamento, BCE, TJUE); (4) AFC (Bali 2013 / vigor 2017 / Decreto nº 9.326/2018 no Brasil) impulsionou Portal Único, OEA, gestão de risco e consultas prévias. Alternativa B incorreta: ALADI é área de preferências tarifárias flexível, não UEM. Alternativa C incorreta: USMCA não tem TEC e justamente por ser ZLC endureceu as regras de origem. Alternativa D incorreta: o AFC busca desburocratizar, agilizar e baratear procedimentos aduaneiros, não elevar tarifas. Alternativa E incorreta: a União Europeia é justamente o paradigma clássico de supranacionalidade (regulamentos com aplicabilidade direta e competência comercial exclusiva da União).
+> **Comentário:** Alternativa A correta: (1) ALADI (Tratado de Montevidéu 1980, que substituiu a ALALC, amparada na Cláusula de Habilitação da OMC) opera por acordos de alcance regional (AAR) e parcial (AAP, ex.: ACE-18 Mercosul); (2) USMCA (em vigor desde 2020, sucedendo o NAFTA) é Zona de Livre Comércio com regras de origem rígidas (ex.: setor automotivo); (3) AFC (Bali 2013 / vigor 2017 / Decreto nº 9.326/2018 no Brasil) impulsionou Portal Único, OEA, gestão de risco e consultas prévias. Alternativa B incorreta: ALADI é área de preferências tarifárias flexível, não UEM. Alternativa C incorreta: USMCA não tem TEC e justamente por ser ZLC endureceu as regras de origem. Alternativa D incorreta: o AFC busca desburocratizar, agilizar e baratear procedimentos aduaneiros, não elevar tarifas. Alternativa E incorreta: a União Europeia é o paradigma clássico de supranacionalidade (regulamentos com aplicabilidade direta e competência comercial exclusiva da União).
 
 ---
 

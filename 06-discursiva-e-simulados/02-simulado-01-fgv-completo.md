@@ -1,11 +1,11 @@
 # Simulado 01 Completo — Diagnóstico & Calibração (Dia 30 do Cronograma)
 
 > **Concurso:** Auditor-Fiscal da Receita Federal do Brasil (AFRFB) — Edital nº 1/2026-RFB | **Banca:** FGV  
-> **Escala Oficial:** Meia escala proporcional exata na Prova Objetiva (70 questões = 110 pts máx.) + Escala cheia na Prova Discursiva (2 questões = 60 pts máx.) = **170,00 pontos máximos**.
+> **Escala do simulado:** Meia escala proporcional exata na Prova Objetiva (70 questões = 110 pts máx.) + Escala cheia na Prova Discursiva (2 questões = 60 pts máx.) = **170,00 pontos máximos**.
 
 ---
 
-## 1. Folha de Instruções Oficiais e Protocolo de Tempo
+## 1. Folha de Instruções e Protocolo de Tempo
 
 Para reproduzir fielmente o estresse cognitivo do dia **21 de março de 2027**, cumpra rigorosamente os dois turnos abaixo sem consultas e com cronômetro real:
 
@@ -16,7 +16,7 @@ Para reproduzir fielmente o estresse cognitivo do dia **21 de março de 2027**, 
 | **TOTAL DO SIMULADO** | **4h30** | **70 Questões Objetivas + 2 Questões Discursivas** | **170 pts** | **Não zerar nenhuma das 15 disciplinas!** |
 
 ### Gestão Tática de Tempo (Simulado em Meia Escala)
-- **Manhã (2h15 = 135 min):** 00h00–00h05 (leitura estratégica das 2 discursivas) → 00h05–01h10 (65 min para as 30 questões básicas) → 01h10–02h05 (55 min para redigir as 2 discursivas em folha pautada de 30 linhas, calibradas entre 22 e 28 linhas) → 02h05–02h15 (revisão e gabarito).
+- **Manhã (2h15 = 135 min):** 00h00–00h05 (leitura estratégica das 2 discursivas) → 00h05–01h10 (65 min para as 30 questões básicas) → 01h10–02h05 (55 min para redigir as 2 discursivas em folha pautada de 30 linhas, com 20 a 30 linhas cada; meta de 24 a 28) → 02h05–02h15 (revisão e gabarito).
 - **Tarde (2h15 = 135 min):** 00h00–02h00 (120 min para as 40 questões específicas de Peso 2 — média de 3 min/questão, com 2 passadas) → 02h00–02h15 (revisão de cálculos e cartão-resposta).
 
 ### Mapa de Distribuição Proporcional das 15 Disciplinas (Idêntico ao Edital nº 1/2026-RFB)
@@ -38,9 +38,9 @@ Leia o fragmento a seguir:
 
 Com base exclusivamente nas informações e nos recursos semânticos do texto, assinale a afirmativa correta.
 
-- **A)** O verbo 'prescinde' indica que as administrações tributárias modernas passaram a exigir cada vez menos rigor na atividade fiscalizatória.
+- **A)** O verbo 'prescinde' indica que as administrações tributárias modernas passaram a exigir cada vez menos rigor na atividade fiscalizatória, que se tornou dispensável.
 - **B)** O texto defende que a fiscalização repressiva foi substituída integralmente por programas voluntários de conformidade.
-- **C)** A expressão 'não prescinde' significa que o rigor fiscalizatório continua indispensável, embora o foco operacional venha priorizando a conformidade cooperativa e a diferenciação de perfis de contribuintes.
+- **C)** A expressão 'não prescinde' indica que o rigor fiscalizatório segue indispensável, embora o foco operacional se desloque para a conformidade.
 - **D)** O vocábulo 'escusável' equivale semanticamente a 'intencional', caracterizando o contribuinte que usa o não pagamento como vantagem competitiva.
 - **E)** A substituição da conjunção 'contudo' por 'porquanto' preservaria integralmente o valor adversativo estabelecido entre as duas orações.
 
@@ -100,8 +100,8 @@ According to the passage, Pillar Two operates primarily by:
 - **A)** prohibiting developing countries from granting any domestic tax incentives regardless of their effective tax rate.
 - **B)** imposing a flat 15% customs duty on imported goods traded between related multinational subsidiaries.
 - **C)** replacing all national corporate income tax statutes with a single uniform code administered directly by the OECD.
-- **D)** exempting multinational enterprises whose annual consolidated revenues exceed EUR 750 million from cross-border audits.
-- **E)** allowing participating jurisdictions to levy top-up taxes on undertaxed profits of large multinationals, reducing incentives for artificial profit shifting.
+- **D)** exempting multinational enterprises whose annual consolidated revenues exceed EUR 750 million from cross-border audits and top-up assessments.
+- **E)** allowing participating jurisdictions to levy top-up taxes on undertaxed profits, reducing incentives for artificial profit shifting.
 
 #### Questão 07 — `sim1-07` · *Vocabulary in Context and False Cognates*
 
@@ -191,11 +191,11 @@ Sobre a repartição constitucional de competências legislativas em matéria tr
 
 Em outubro de 2026, o Presidente da República editou Medida Provisória majorando alíquotas do Imposto de Renda Pessoa Jurídica (IRPJ) e alterando regras gerais sobre prescrição e decadência tributárias. A referida Medida Provisória somente foi convertida em lei pelo Congresso Nacional em fevereiro de 2027. À luz do art. 62 da CF/88, assinale a alternativa correta.
 
-- **A)** A majoração do IRPJ produz efeitos já em 1º de janeiro de 2027, pois a Medida Provisória foi publicada antes do encerramento de 2026 e o IR não se sujeita à anterioridade nonagesimal.
+- **A)** A majoração do IRPJ produz efeitos já em 1º de janeiro de 2027, pois a Medida Provisória foi publicada antes do encerramento de 2026, o IR não se sujeita à anterioridade nonagesimal e a data da conversão em lei é irrelevante.
 - **B)** É vedada a edição de Medida Provisória para instituir ou majorar qualquer imposto federal, ainda que sujeito a lei ordinária.
 - **C)** A alteração de prescrição e decadência tributárias por Medida Provisória convalida-se integralmente caso o Congresso Nacional a converta em lei por maioria absoluta.
 - **D)** Ambas as normas são válidas e produzem efeitos imediatos a partir da edição da Medida Provisória em outubro de 2026.
-- **E)** A alteração sobre prescrição e decadência tributárias é inconstitucional por versar sobre matéria reservada à lei complementar; quanto à majoração do IRPJ, por não ter sido convertida em lei até o último dia de 2026, somente poderá produzir efeitos a partir do exercício financeiro de 2028.
+- **E)** A alteração sobre prescrição e decadência é inconstitucional, por tratar de matéria reservada à lei complementar, e a majoração do IRPJ, não convertida em lei até o fim de 2026, só produz efeitos em 2028.
 
 #### Questão 15 — `sim1-15` · *Controle de Constitucionalidade — Efeitos e Modulação*
 
@@ -203,7 +203,7 @@ No julgamento de Ação Direta de Inconstitucionalidade (ADI) relativa a benefí
 
 - **A)** A modulação de efeitos exige maioria absoluta dos membros do STF (6 Ministros) e fundamentação em razões de segurança jurídica ou excepcional interesse social.
 - **B)** A decisão definitiva de mérito proferida pelo STF em ADI possui eficácia contra todos e efeito vinculante relativamente aos demais órgãos do Poder Judiciário, à Administração Pública e ao Poder Legislativo em sua função típica de legislar.
-- **C)** A modulação de efeitos em ADI exige maioria de dois terços dos membros do STF (8 Ministros), tendo em vista razões de segurança jurídica ou de excepcional interesse social, e o efeito vinculante não impede o Poder Legislativo de editar nova lei com conteúdo semelhante.
+- **C)** A modulação de efeitos em ADI exige maioria de dois terços dos membros do STF (8 Ministros), por razões de segurança jurídica ou excepcional interesse social, e o efeito vinculante não alcança o Legislativo em sua função de legislar.
 - **D)** A declaração de inconstitucionalidade em controle concentrado possui, como regra absoluta, eficácia ex nunc, sendo vedada sua retroatividade.
 - **E)** O Presidente da República não possui legitimidade ativa para propor ADI, mas pode ajuizar Ação Declaratória de Constitucionalidade (ADC).
 
@@ -225,8 +225,8 @@ A Receita Federal pretende contratar solução tecnológica altamente inovadora 
 Um servidor público federal, por negligência grave e sem qualquer intenção de lesar o erário ou beneficiar terceiros, deixou prescrever crédito não tributário sob sua guarda. Considerando as alterações promovidas pela Lei nº 14.230/2021 na Lei de Improbidade Administrativa (Lei nº 8.429/1992) e o entendimento firmado pelo STF no Tema 1.199, assinale a alternativa correta.
 
 - **A)** A conduta configura ato de improbidade administrativa que causa lesão ao erário na modalidade culposa, nos termos do art. 10 da LIA.
-- **B)** A conduta não configura ato de improbidade administrativa, pois a reforma da Lei nº 14.230/2021 exige a comprovação de dolo específico para todas as modalidades de improbidade, sem prejuízo de eventual responsabilização disciplinar e ressarcimento civil.
-- **C)** A conduta configura ato de improbidade administrativa por violação aos princípios da Administração Pública (art. 11), cujo rol permanece meramente exemplificativo.
+- **B)** A conduta não configura improbidade, pois a Lei nº 14.230/2021 passou a exigir dolo em todas as modalidades, sem prejuízo da responsabilização disciplinar e do ressarcimento civil.
+- **C)** A conduta configura ato de improbidade administrativa por violação aos princípios da Administração Pública (art. 11), cujo rol permanece meramente exemplificativo após a reforma promovida em 2021.
 - **D)** O prazo prescricional para propositura da ação de improbidade administrativa é de 5 anos contados do término do vínculo funcional do servidor.
 - **E)** Segundo o Tema 1.199 do STF, o novo regime prescricional da Lei nº 14.230/2021 retroage integralmente para extinguir ações ajuizadas antes de sua vigência.
 
@@ -237,16 +237,16 @@ Em 2019, a Administração Pública federal concedeu vantagem pecuniária a serv
 - **A)** A anulação de atos administrativos ilegais é prerrogativa exclusiva do Poder Judiciário, cabendo à Administração apenas a revogação.
 - **B)** O prazo decadencial previsto no art. 54 da Lei nº 9.784/1999 é de 10 anos quando envolver efeitos patrimoniais contínuos.
 - **C)** Em caso de efeitos patrimoniais contínuos, o prazo decadencial conta-se da data da ciência pela autoridade auditora, e não da percepção do primeiro pagamento.
-- **D)** A Administração pode revogar o ato ilegal a qualquer tempo com efeitos retroativos (ex tunc), pois não existe prazo decadencial contra ilegalidades administrativas.
-- **E)** Decaiu o direito da Administração de anular o ato administrativo favorável ao destinatário de boa-fé, visto já terem transcorrido mais de cinco anos da data em que foi praticado (art. 54 da Lei nº 9.784/1999), salvo se comprovada má-fé ou inconstitucionalidade flagrante em hipóteses excepcionais reconhecidas pelo STF.
+- **D)** A Administração pode revogar o ato ilegal a qualquer tempo, com efeitos retroativos (ex tunc), pois não existe prazo decadencial contra ilegalidades administrativas.
+- **E)** Decaiu o direito de anular o ato favorável ao servidor de boa-fé, pois transcorreram mais de cinco anos desde o primeiro pagamento (art. 54 da Lei nº 9.784/1999).
 
 #### Questão 19 — `sim1-19` · *Regime Disciplinar — Lei nº 8.112/1990*
 
 Um servidor público federal responde simultaneamente a Processo Administrativo Disciplinar (PAD) e a ação penal pelos mesmos fatos, puníveis administrativamente com demissão. No curso do processo, sobrevém sentença penal absolutória transitada em julgado fundada em insuficiência de provas. Acerca da prescrição disciplinar e da repercussão da sentença penal no PAD, nos termos da Lei nº 8.112/1990, assinale a alternativa correta.
 
-- **A)** A absolvição penal por insuficiência de provas vincula a esfera administrativa e impõe o arquivamento imediato do PAD.
-- **B)** A ação disciplinar para infrações puníveis com demissão prescreve em 5 anos, contados da data da prática do ato, mesmo que o fato somente se torne conhecido pela Administração anos depois.
-- **C)** A absolvição penal por insuficiência de provas não afasta a responsabilidade administrativa, que somente é elidida em caso de absolvição criminal que negue a existência do fato ou sua autoria; ademais, o prazo prescricional da demissão é de 5 anos (ou o da lei penal se o fato também constituir crime), contado da data em que o fato se tornou conhecido.
+- **A)** A absolvição penal por insuficiência de provas vincula a esfera administrativa, por força da coisa julgada criminal, e impõe o arquivamento imediato do PAD.
+- **B)** A ação disciplinar para infrações puníveis com demissão prescreve sempre em 5 anos, contados da data da prática do ato, ainda que o fato só se torne conhecido pela Administração anos depois.
+- **C)** A absolvição por insuficiência de provas não vincula o PAD, e a prescrição corre da data em que o fato se tornou conhecido, observado o prazo da lei penal se a infração também for crime.
 - **D)** A instauração do PAD suspende definitivamente a prescrição disciplinar até o trânsito em julgado administrativo.
 - **E)** Para infrações puníveis com suspensão e advertência, os prazos prescricionais na Lei nº 8.112/1990 são, respectivamente, de 3 anos e 1 ano.
 
@@ -268,10 +268,10 @@ Considere um mercado competitivo em que o governo institui um imposto específic
 Em uma economia fechada descrita pelo modelo IS-LM tradicional (curva IS negativamente inclinada e curva LM positivamente inclinada), o governo decide implementar uma política fiscal expansionista mediante aumento dos gastos públicos financiado por emissão de títulos, mantendo inalterada a oferta real de moeda. Como resultado direto no equilíbrio de curto prazo, observa-se:
 
 - **A)** deslocamento da curva LM para a direita, redução da taxa de juros e expansão do investimento privado.
-- **B)** deslocamento da curva IS para a direita, elevação do produto e da taxa de juros, com redução parcial do investimento privado (efeito crowding-out).
+- **B)** deslocamento da curva IS para a direita, com elevação do produto e dos juros e queda parcial do investimento privado (crowding-out).
 - **C)** deslocamento da curva IS para a esquerda, queda do produto e queda da taxa de juros.
 - **D)** elevação exclusiva do produto, sem qualquer impacto sobre a taxa de juros ou sobre o investimento privado.
-- **E)** redução simultânea do produto e da taxa de juros em razão do aumento da demanda especulativa por moeda.
+- **E)** redução simultânea do produto e da taxa de juros, em razão do aumento da demanda especulativa por moeda e da armadilha da liquidez.
 
 #### Questão 22 — `sim1-22` · *Finanças Públicas — Orçamento, Regra de Ouro e LRF*
 
@@ -281,7 +281,7 @@ A respeito dos princípios orçamentários, da Regra de Ouro constitucional e do
 - **B)** O princípio da unidade orçamentária veda a inclusão do orçamento de investimento das estatais na Lei Orçamentária Anual (LOA).
 - **C)** A Regra de Ouro (art. 167, III, da CF/88) proíbe absolutamente, sem qualquer exceção, que as operações de crédito excedam o montante das despesas de capital.
 - **D)** Os créditos adicionais suplementares destinam-se a despesas para as quais não haja dotação orçamentária específica, dispensando indicação de fonte de recursos.
-- **E)** Na esfera da União, a LRF fixa o limite máximo de 50% da Receita Corrente Líquida (RCL) para a despesa total com pessoal, enquanto para Estados e Municípios o limite global é de 60% da RCL.
+- **E)** Na União, a despesa total com pessoal limita-se a 50% da Receita Corrente Líquida; nos Estados e nos Municípios, o limite global é de 60% dela.
 
 
 ### Administração Geral e Pública (Peso 1)
@@ -292,7 +292,7 @@ A Secretaria Especial da Receita Federal adotou o Balanced Scorecard (BSC) para 
 
 - **A)** foco exclusivo no controle operacional de curto prazo, sendo incompatível com organizações públicas.
 - **B)** perspectivas de Forças, Fraquezas, Oportunidades e Ameaças (matriz SWOT) convertidas diretamente em metas orçamentárias.
-- **C)** perspectivas Financeira, Clientes, Processos Internos e Aprendizado e Crescimento, articuladas em um mapa estratégico por relações de causa e efeito que combinam indicadores de resultado (lagging) e vetores de desempenho (leading).
+- **C)** perspectivas Financeira, Clientes, Processos Internos e Aprendizado e Crescimento, ligadas em um mapa estratégico por relações de causa e efeito.
 - **D)** perspectivas Orçamentária, Hierárquica, Tecnológica e Jurídica, avaliadas de forma estanque e exclusivamente por indicadores financeiros retrospectivos.
 - **E)** substituição integral das metas financeiras por indicadores de clima organizacional na base do mapa estratégico.
 
@@ -300,20 +300,20 @@ A Secretaria Especial da Receita Federal adotou o Balanced Scorecard (BSC) para 
 
 Na evolução da Administração Pública brasileira, a transição do modelo burocrático weberiano para a Administração Pública Gerencial (consolidada no Plano Diretor da Reforma do Aparelho do Estado — PDRAE/1995) promoveu mudança paradigmática caracterizada corretamente por:
 
-- **A)** deslocamento da ênfase do controle rígido a priori de procedimentos (meios) para o controle a posteriori de resultados (fins), mantendo os núcleos fundamentais da burocracia profissional como o mérito e a impessoalidade.
+- **A)** deslocamento da ênfase do controle prévio de procedimentos (meios) para o controle posterior de resultados (fins), mantidos o mérito e a impessoalidade.
 - **B)** retorno à confusão entre patrimônio público e privado como mecanismo de flexibilização contratual.
 - **C)** centralização absoluta das decisões operacionais na cúpula ministerial e extinção de contratos de gestão.
 - **D)** substituição da eficiência pela eficácia meramente formal no cumprimento de regulamentos internos.
-- **E)** eliminação completa dos princípios da impessoalidade, do concurso público e do profissionalismo, considerados obsoletos pelo gerencialismo.
+- **E)** eliminação completa dos princípios da impessoalidade, do concurso público e do profissionalismo, considerados obsoletos e incompatíveis com o gerencialismo.
 
 #### Questão 25 — `sim1-25` · *Governança Pública (Decreto nº 9.203/2017) e Gestão por Processos*
 
 De acordo com a Política de Governança da Administração Pública Federal (Decreto nº 9.203/2017) e com a teoria de Gestão por Processos (BPM), assinale a afirmativa correta.
 
 - **A)** Os processos gerenciais correspondem às atividades operacionais diretas de atendimento ao contribuinte no balcão da Receita Federal.
-- **B)** Os três mecanismos de governança pública previstos no Decreto nº 9.203/2017 são planejamento, execução operacional e auditoria financeira.
+- **B)** Os três mecanismos de governança pública previstos no Decreto nº 9.203/2017 são planejamento, execução operacional e auditoria financeira, cabendo a esta a avaliação de resultados.
 - **C)** Governança e gestão são conceitos idênticos, ambos voltados exclusivamente à execução cotidiana de rotinas administrativas.
-- **D)** No Decreto nº 9.203/2017, os mecanismos para o exercício da governança pública são liderança, estratégia e controle; já em BPM, processos finalísticos (primários) entregam valor diretamente ao cliente/cidadão, enquanto processos de apoio dão suporte aos demais.
+- **D)** Os mecanismos de governança pública do Decreto nº 9.203/2017 são liderança, estratégia e controle, e os processos finalísticos entregam valor diretamente ao cidadão.
 - **E)** Na Gestão por Processos, a estrutura funcional por departamentos verticais isolados elimina os gargalos de handoffs intersetoriais.
 
 
@@ -321,7 +321,7 @@ De acordo com a Política de Governança da Administração Pública Federal (De
 
 #### Questão 26 — `sim1-26` · *SQL — LEFT JOIN, GROUP BY, WHERE vs HAVING e COUNT*
 
-Um Auditor-Fiscal analisa duas tabelas relacionais: `contribuintes (cnpj, uf)` e `autos_infracao (id_auto, cnpj, valor)`. Ele deseja listar todos os CNPJs da UF 'SP' que possuem MENOS de 2 autos de infração lavrados (incluindo aqueles que não possuem nenhum auto de infração). Assinale a consulta SQL que retorna corretamente o resultado esperado.
+Um Auditor-Fiscal analisa duas tabelas relacionais: `contribuintes (cnpj, uf)` e `autos_infracao (id_auto, cnpj, valor)`. Ele deseja listar todos os CNPJs da UF 'SP' que possuem MENOS de 2 autos de infração lavrados (incluindo aqueles que não possuem nenhum auto), exibindo na coluna `qtd` a quantidade correta de autos de cada um, que deve ser 0 para quem não tem autos. Assinale a consulta SQL que retorna corretamente o resultado esperado.
 
 - **A)** SELECT c.cnpj, COUNT(*) AS qtd FROM contribuintes c LEFT JOIN autos_infracao a ON c.cnpj = a.cnpj WHERE c.uf = 'SP' GROUP BY c.cnpj HAVING COUNT(*) < 2;
 - **B)** SELECT c.cnpj, COUNT(a.id_auto) AS qtd FROM contribuintes c INNER JOIN autos_infracao a ON c.cnpj = a.cnpj WHERE c.uf = 'SP' GROUP BY c.cnpj HAVING COUNT(a.id_auto) < 2;
@@ -377,7 +377,7 @@ O valor impresso na saída padrão ao executar esse script será:
 Em projetos de modernização analítica de administrações tributárias que ingerem grandes volumes de notas fiscais eletrônicas (XML), imagens de escâneres portuários e tabelas relacionais de arrecadação, assinale a alternativa que caracteriza corretamente as arquiteturas de armazenamento de dados.
 
 - **A)** Um Data Warehouse tradicional adota a abordagem schema-on-read e armazena nativamente arquivos de vídeo e imagens brutas sem modelagem prévia.
-- **B)** Um Data Lake adota a abordagem schema-on-read, armazenando dados brutos estruturados, semiestruturados e não estruturados, enquanto o Data Warehouse adota schema-on-write com modelagem dimensional (como esquema estrela) otimizada para consultas analíticas OLAP.
+- **B)** Um Data Lake adota schema-on-read e guarda dados brutos de qualquer formato, enquanto o Data Warehouse adota schema-on-write, com modelagem dimensional otimizada para consultas OLAP.
 - **C)** Bancos de dados OLTP são otimizados para consultas agregadas históricas desnormalizadas em esquema estrela, ao passo que Data Warehouses exigem normalização estrita na 3ª Forma Normal para evitar redundância.
 - **D)** A arquitetura Data Lakehouse elimina a necessidade de governança e transações ACID, restringindo-se a arquivos CSV estáticos.
 - **E)** Em um esquema estrela (star schema), as tabelas de dimensão contêm apenas chaves estrangeiras e métricas numéricas aditivas, enquanto a tabela fato armazena atributos textuais descritivos.
@@ -452,10 +452,10 @@ No encerramento do exercício social, uma companhia submeteu determinado equipam
 
 Diante desses dados, o tratamento contábil correto no encerramento do exercício consiste em:
 
-- **A)** reconhecer perda de R$ 50.000,00 diretamente no Patrimônio Líquido sem transitar pela DRE.
+- **A)** reconhecer perda de R$ 50.000,00 diretamente no Patrimônio Líquido, em conta de ajuste de avaliação patrimonial, sem transitar pela DRE.
 - **B)** não reconhecer perda, pois o valor em uso é superior ao valor justo líquido de venda.
 - **C)** reconhecer perda por desvalorização de R$ 80.000,00 no resultado do exercício.
-- **D)** reconhecer perda por desvalorização de R$ 50.000,00 no resultado do exercício, ajustando o valor contábil do ativo para R$ 350.000,00.
+- **D)** reconhecer perda de R$ 50.000,00 no resultado do exercício, reduzindo o valor contábil do ativo a R$ 350.000,00.
 - **E)** reconhecer perda de R$ 30.000,00 diretamente em Outros Resultados Abrangentes (ORA).
 
 #### Questão 33 — `sim1-33` · *CPC 16 — Estoques e Apuração de CMV pelo Critério PEPS*
@@ -518,9 +518,9 @@ Uma companhia possui três processos judiciais tributários em andamento, avalia
 Durante o planejamento da auditoria independente de demonstrações contábeis, o auditor avaliou que o Risco Inerente (RI) e o Risco de Controle (RC) na conta de receitas são elevados devido à fragilidade dos controles internos da entidade auditada. Para manter o Risco de Auditoria (RA) em nível aceitavelmente baixo, conforme a NBC TA 200 (R1), o auditor deverá:
 
 - **A)** alterar diretamente o Risco Inerente da entidade mediante testes de controle adicionais.
-- **B)** reduzir o Risco de Detecção (RD) aceitável, aumentando a natureza, a época (mais próxima ao encerramento) e a extensão dos procedimentos substantivos.
+- **B)** reduzir o Risco de Detecção (RD) aceitável, ajustando a natureza, a época e a extensão dos procedimentos substantivos.
 - **C)** emitir automaticamente opinião adversa antes mesmo de executar os testes substantivos.
-- **D)** eliminar integralmente o Risco de Auditoria a zero mediante revisão de 100% das transações.
+- **D)** eliminar integralmente o Risco de Auditoria, mediante revisão de 100% das transações, de modo a oferecer asseguração absoluta aos usuários.
 - **E)** elevar o Risco de Detecção (RD) aceitável e reduzir a extensão dos procedimentos substantivos.
 
 #### Questão 38 — `sim1-38` · *NBC TA 705 — Modificações na Opinião do Auditor*
@@ -547,18 +547,18 @@ Sobre a confiabilidade das evidências de auditoria (NBC TA 500) e o uso de conf
 
 De acordo com a NBC TA 530 (Amostragem em Auditoria), o risco de amostragem que leva o auditor a concluir, no caso de teste de detalhes, que NÃO existe distorção relevante quando, na verdade, tal distorção EXISTE, afeta diretamente:
 
-- **A)** a eficácia da auditoria, com probabilidade mais alta de levar a uma opinião de auditoria inadequada.
+- **A)** a eficácia da auditoria, com maior probabilidade de levar a uma opinião inadequada.
 - **B)** exclusivamente o risco não resultante de amostragem.
 - **C)** apenas o risco inerente da entidade auditada.
 - **D)** a independência formal da firma de auditoria.
-- **E)** apenas a eficiência da auditoria, gerando trabalho adicional desnecessário.
+- **E)** apenas a eficiência da auditoria, gerando trabalho adicional desnecessário para corrigir a conclusão inicial.
 
 #### Questão 41 — `sim1-41` · *NBC TA 706 — Parágrafo de Ênfase e Parágrafo de Outros Assuntos*
 
 A empresa auditada sofreu incêndio relevante em sua principal fábrica após a data-base do balanço, tendo divulgado adequadamente o evento subsequente em nota explicativa, sem qualquer distorção nas demonstrações contábeis. Para chamar a atenção dos usuários para esse fato fundamental ao entendimento das demonstrações, o auditor independente deve incluir no relatório, nos termos da NBC TA 706:
 
-- **A)** um Parágrafo de Outros Assuntos, pois o fato não modifica a opinião.
-- **B)** um Parágrafo de Ênfase, fazendo clara referência à nota explicativa e declarando que a opinião não está modificada em relação ao assunto enfatizado.
+- **A)** um Parágrafo de Outros Assuntos, pois o fato, embora já divulgado em nota explicativa, não modifica a opinião do auditor.
+- **B)** um Parágrafo de Ênfase, com referência clara à nota explicativa e declaração de que a opinião não está modificada.
 - **C)** uma abstenção parcial de opinião restrita ao ativo imobilizado.
 - **D)** uma nota de rodapé omitindo a referência à nota explicativa da administração.
 - **E)** uma ressalva na opinião de auditoria.
@@ -601,9 +601,9 @@ Sobre as modalidades de suspensão da exigibilidade, extinção e exclusão do c
 Duas sociedades empresárias, solidariamente obrigadas por um mesmo crédito tributário federal, celebraram contrato privado no qual apenas uma delas assumiu a obrigação exclusiva de pagar o tributo. Posteriormente, lei federal concedeu isenção em caráter PESSOAL a uma das codevedoras. Com base nos arts. 123 a 125 do CTN, assinale a opção correta.
 
 - **A)** O pagamento efetuado por um dos obrigados solidários aproveita aos demais apenas se houver prévia concordância da autoridade fiscal.
-- **B)** O contrato privado obriga a Receita Federal a cobrar integralmente o tributo primeiro da sociedade que assumiu o encargo contratual, respeitando o benefício de ordem.
+- **B)** O contrato privado obriga a Receita Federal a cobrar integralmente o tributo primeiro da sociedade que assumiu o encargo contratual, respeitado o benefício de ordem próprio da solidariedade tributária.
 - **C)** A isenção outorgada pessoalmente a uma das obrigadas exonera totalmente a outra codevedora solidária do pagamento do crédito.
-- **D)** As convenções particulares não podem ser opostas à Fazenda Pública para modificar a sujeição passiva; a solidariedade tributária não comporta benefício de ordem; e a isenção pessoal exonera apenas a beneficiada, subsistindo a solidariedade da outra pelo saldo.
+- **D)** As convenções particulares não são oponíveis à Fazenda Pública, não há benefício de ordem na solidariedade, e a isenção pessoal exonera só a beneficiada, mantido o saldo quanto à outra.
 - **E)** A interrupção da prescrição em favor ou contra um dos obrigados solidários produz efeitos apenas em relação ao devedor diretamente citado.
 
 #### Questão 46 — `sim1-46` · *Prescrição Tributária e Causas de Interrupção (Art. 174 CTN)*
@@ -612,7 +612,7 @@ Sobre a prescrição da ação para a cobrança do crédito tributário no Códi
 
 - **A)** A prescrição tributária, diferentemente da decadência, não extingue o crédito tributário, mas apenas suspende sua exigibilidade.
 - **B)** A ação para cobrança do crédito tributário prescreve em 5 anos contados da data do fato gerador.
-- **C)** A prescrição interrompe-se pelo despacho do juiz que ordenar a citação em execução fiscal, pelo protesto judicial, por qualquer ato judicial que constitua em mora o devedor ou por qualquer ato inequívoco, ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+- **C)** A prescrição interrompe-se, entre outras hipóteses, pelo despacho do juiz que ordenar a citação em execução fiscal e pelo protesto extrajudicial da certidão de dívida ativa.
 - **D)** A entrega de declaração pelo contribuinte reconhecendo débito fiscal (DCTF) não constitui o crédito tributário, exigindo lançamento de ofício para iniciar o prazo prescricional.
 - **E)** O despacho do juiz que ordena a citação interrompe a prescrição apenas a partir da efetiva citação pessoal do executado.
 
@@ -620,7 +620,7 @@ Sobre a prescrição da ação para a cobrança do crédito tributário no Códi
 
 Nos termos da Lei Complementar nº 225/2026 (Código de Defesa do Contribuinte), assinale a alternativa correta a respeito da caracterização do devedor contumaz na esfera federal e dos programas de conformidade fiscal.
 
-- **A)** Na esfera federal, a inadimplência substancial que caracteriza o devedor contumaz exige cumulativamente créditos irregulares iguais ou superiores a R$ 15.000.000,00 e equivalentes a mais de 100% do patrimônio conhecido informado na última ECF ou ECD, observando-se processo administrativo prévio com contraditório e ampla defesa.
+- **A)** A inadimplência substancial federal exige, cumulativamente, créditos irregulares de ao menos R$ 15.000.000,00 e superiores a 100% do patrimônio conhecido do sujeito passivo, apurada em processo administrativo prévio.
 - **B)** Os participantes regulares do Programa Confia sujeitam-se ao rito sumário de qualificação como devedor contumaz caso apresentem divergência interpretativa em consulta tributária.
 - **C)** O Selo Sintonia na classificação 'A+' concede isenção integral de IRPJ e CSLL por cinco exercícios consecutivos.
 - **D)** Na esfera federal, basta que o contribuinte possua débitos tributários irregulares superiores a R$ 15.000.000,00 para ser automaticamente enquadrado como devedor contumaz, independentemente de seu patrimônio conhecido.
@@ -644,10 +644,10 @@ Sobre o enquadramento dos segurados no Regime Geral de Previdência Social (RGPS
 A respeito da composição do salário-de-contribuição (art. 28 da Lei nº 8.212/1991) e da jurisprudência vinculante do Supremo Tribunal Federal sobre incidência de contribuição previdenciária patronal, assinale a opção correta.
 
 - **A)** A participação nos lucros ou resultados (PLR) da empresa, paga de acordo com lei específica, integra o salário-de-contribuição para todos os fins.
-- **B)** Segundo o STF (Tema 985), é legítima a incidência de contribuição social patronal sobre o valor satisfeito a título de terço constitucional de férias gozadas; por outro lado, não integram o salário-de-contribuição as férias indenizadas e respectivo adicional constitucional.
+- **B)** Segundo o STF (Tema 985), incide contribuição patronal sobre o terço constitucional de férias gozadas, mas as férias indenizadas e o respectivo adicional não integram o salário-de-contribuição.
 - **C)** O auxílio-alimentação pago habitualmente em dinheiro ao empregado é expressamente excluído do salário-de-contribuição pelo art. 28, § 9º, da Lei nº 8.212/1991.
 - **D)** As diárias para viagens integram integralmente o salário-de-contribuição sempre que excederem 50% da remuneração mensal, mesmo após a Reforma Trabalhista (Lei nº 13.467/2017).
-- **E)** O terço constitucional de férias usufruídas (gozadas) possui natureza puramente indenizatória e, segundo o STF (Tema 985), não sofre incidência da contribuição previdenciária patronal.
+- **E)** O terço constitucional de férias usufruídas (gozadas) possui natureza puramente indenizatória e, segundo o STF (Tema 985), não sofre incidência da contribuição patronal, tal como ocorre com as férias indenizadas.
 
 #### Questão 50 — `sim1-50` · *Financiamento da Seguridade Social — Contribuição Patronal, RAT/FAP e Princípios*
 
@@ -656,18 +656,18 @@ Sobre o financiamento da Seguridade Social (CF/88 e Lei nº 8.212/1991), assinal
 - **A)** A criação ou majoração de benefício da Seguridade Social pode ocorrer sem indicação prévia da fonte de custeio total, desde que aprovada por medida provisória.
 - **B)** É constitucional o limite máximo de 20 salários mínimos na base de cálculo das contribuições destinadas ao Sistema S, conforme tese firmada no Tema 1.079 do STJ.
 - **C)** As contribuições sociais destinadas ao financiamento da Seguridade Social sujeitam-se cumulativamente ao princípio da anterioridade anual e ao princípio da anterioridade nonagesimal.
-- **D)** A contribuição patronal básica sobre a folha de salários das empresas em geral é de 20%, acrescida do RAT/GILRAT (1%, 2% ou 3% conforme o risco da atividade preponderante), cuja alíquota pode ser reduzida em até 50% ou aumentada em até 100% pela aplicação do Fator Acidentário de Prevenção (FAP, que varia de 0,5000 a 2,0000).
+- **D)** A contribuição patronal básica sobre a folha é de 20%, acrescida do GILRAT de 1%, 2% ou 3%, alíquota que o FAP pode reduzir em até 50% ou aumentar em até 100%.
 - **E)** O adicional de 2,5% sobre a base de cálculo das contribuições previdenciárias patronais aplica-se indistintamente a todas as indústrias exportadoras.
 
 #### Questão 51 — `sim1-51` · *Benefícios do RGPS, Carência e EC nº 103/2019*
 
 À luz da Lei nº 8.213/1991 e da Reforma da Previdência (Emenda Constitucional nº 103/2019), assinale a afirmativa correta sobre carência e benefícios do RGPS.
 
-- **A)** O salário-maternidade exige carência de 10 contribuições mensais para a segurada empregada e para a empregada doméstica.
+- **A)** O salário-maternidade exige carência de 10 contribuições mensais para a segurada empregada e para a empregada doméstica, salvo em caso de parto antecipado.
 - **B)** O auxílio por incapacidade temporária comum (doença sem relação acidentária nem grave) exige carência de 24 contribuições mensais.
-- **C)** Após a EC nº 103/2019, a aposentadoria por idade urbana passou a exigir 65 anos tanto para homens quanto para mulheres.
+- **C)** Após a EC nº 103/2019, a aposentadoria por idade urbana passou a exigir 65 anos de idade tanto para homens quanto para mulheres, com 20 anos de contribuição.
 - **D)** A pensão por morte e o auxílio-reclusão independem de qualquer período de carência.
-- **E)** A concessão de auxílio por incapacidade temporária decorrente de acidente de qualquer natureza independe de carência; já na regra permanente da aposentadoria programada (para filiados após a EC nº 103/2019), exigem-se 65 anos de idade e 20 anos de tempo de contribuição para o homem, e 62 anos de idade e 15 anos de tempo de contribuição para a mulher.
+- **E)** O auxílio por incapacidade temporária decorrente de acidente de qualquer natureza independe de carência, ao contrário do auxílio-reclusão.
 
 #### Questão 52 — `sim1-52` · *Retenção de 11% na Cessão de Mão de Obra e Empreitada (Art. 31 Lei 8.212/91)*
 
@@ -675,7 +675,7 @@ A indústria Metalúrgica Gama S.A. contratou empresa prestadora de serviços de
 
 - **A)** Se a prestadora de serviços for optante pela Contribuição Previdenciária sobre a Receita Bruta (CPRB), a alíquota de retenção sobe para 20%.
 - **B)** Caso a contratante realize a retenção e o recolhimento regulares dos 11%, permanece solidariamente responsável pelas eventuais contribuições remanescentes não recolhidas pela prestadora na cessão de mão de obra.
-- **C)** A contratante deve reter 11% do valor bruto da nota fiscal (R$ 11.000,00) e recolher a importância retida em nome da empresa cedente até o dia 20 do mês subsequente ao da emissão da nota fiscal, valor que será compensado pela prestadora quando do recolhimento de suas contribuições previdenciárias.
+- **C)** A contratante deve reter R$ 11.000,00 e recolhê-los em nome da cedente até o dia 20 do mês subsequente ao da emissão da nota, valor compensável pela prestadora com suas contribuições previdenciárias.
 - **D)** A retenção de 11% constitui tributo adicional definitivo a cargo da contratante, não podendo ser compensada pela empresa prestadora de serviços.
 - **E)** A retenção de 11% aplica-se apenas a serviços de construção civil, estando excluídos os serviços de vigilância e limpeza.
 
@@ -684,7 +684,7 @@ A indústria Metalúrgica Gama S.A. contratou empresa prestadora de serviços de
 
 #### Questão 53 — `sim1-53` · *IRPJ — Lucro Real Trimestral, Trava de 30% e Adicional*
 
-Uma sociedade anônima tributada pelo Lucro Real Trimestral apurou, no 1º trimestre de 2026, Lucro Real antes da compensação de prejuízos fiscais no valor de R$ 300.000,00. Sabendo que a empresa possuía saldo acumulado de prejuízos fiscais não operacionais/operacionais compensáveis de períodos anteriores (registrados na Parte B do e-LALUR) no montante de R$ 200.000,00, o valor total do IRPJ devido (alíquota básica + adicional) referente ao 1º trimestre de 2026 é de:
+Uma sociedade anônima tributada pelo Lucro Real Trimestral apurou, no 1º trimestre de 2026, Lucro Real antes da compensação de prejuízos fiscais no valor de R$ 300.000,00. Sabendo que a empresa possuía saldo acumulado de prejuízos fiscais operacionais compensáveis de períodos anteriores (registrados na Parte B do e-LALUR) no montante de R$ 200.000,00, o valor total do IRPJ devido (alíquota básica + adicional) referente ao 1º trimestre de 2026 é de:
 
 - **A)** R$ 46.500,00.
 - **B)** R$ 51.000,00.
@@ -707,7 +707,7 @@ Sobre o Imposto sobre a Renda da Pessoa Física (IRPF) segundo a legislação tr
 Nos termos do Regulamento do IPI (Decreto nº 7.212/2010 — RIPI) e da Constituição Federal, assinale a afirmativa correta acerca do Imposto sobre Produtos Industrializados.
 
 - **A)** O IPI é imposto cuja seletividade em função da essencialidade do produto é meramente facultativa, podendo o legislador dispensá-la.
-- **B)** Caracteriza-se como industrialização, na modalidade de acondicionamento ou reacondicionamento, a operação que altere a apresentação do produto pela colocação de embalagem, ainda que em substituição da original, salvo quando a embalagem colocada se destine apenas ao transporte da mercadoria.
+- **B)** Caracteriza-se como industrialização, na modalidade de acondicionamento, a operação que altere a apresentação do produto pela colocação de embalagem, salvo se destinada apenas ao transporte.
 - **C)** A alteração de alíquotas do IPI por decreto do Poder Executivo excepciona tanto a anterioridade anual quanto a anterioridade nonagesimal.
 - **D)** A mera confecção de vestuário por encomenda direta do consumidor final, em oficina ou residência do confeccionador com trabalho preponderantemente próprio, configura fato gerador do IPI.
 - **E)** Segundo o STF (Tema 906), é inconstitucional a incidência do IPI na revenda no mercado interno de produtos importados pelo estabelecimento importador que não os submeteu a novo processo industrial.
@@ -716,7 +716,7 @@ Nos termos do Regulamento do IPI (Decreto nº 7.212/2010 — RIPI) e da Constitu
 
 A respeito do regime de apuração não cumulativa da Contribuição para o PIS/PASEP e da COFINS (Leis nº 10.637/2002 e nº 10.833/2003) e da tese firmada pelo STJ no Tema 779 (REsp 1.221.170), assinale a opção correta.
 
-- **A)** O conceito de insumo deve ser aferido à luz dos critérios da essencialidade ou relevância, considerando-se a imprescindibilidade ou a importância de determinado item — bem ou serviço — para o desenvolvimento da atividade econômica desempenhada pelo contribuinte.
+- **A)** Insumo é o bem ou serviço essencial ou relevante para o desenvolvimento da atividade econômica do contribuinte, aferida a sua imprescindibilidade ou importância no caso concreto.
 - **B)** As pessoas jurídicas tributadas pelo Lucro Presumido submetem-se obrigatoriamente ao regime não cumulativo de PIS/COFINS com alíquotas de 1,65% e 7,6%.
 - **C)** É legal a cobrança de PIS/COFINS sobre o valor do ICMS destacado na nota fiscal, conforme decisão definitiva do STF no Tema 69.
 - **D)** O conceito de insumo para fins de creditamento de PIS/COFINS é rigorosamente idêntico ao conceito restritivo adotado na legislação do IPI, exigindo contato físico e desgaste direto com o produto fabricado.
@@ -729,15 +729,15 @@ Considerando as normas constitucionais introduzidas pela Emenda Constitucional n
 - **A)** A CBS incide 'por dentro', integrando sua própria base de cálculo e a base de cálculo do IBS.
 - **B)** A CBS adota o princípio da origem, destinando a arrecadação ao ente federado onde se localiza o estabelecimento fabricante.
 - **C)** O Imposto Seletivo incide sobre exportações de minérios e sobre operações com energia elétrica para desestimular o consumo excessivo.
-- **D)** A CBS rege-se pelos princípios da neutralidade e do destino, não integra sua própria base de cálculo nem a do IBS, e sua não cumulatividade plena assegura crédito amplo (exceto uso e consumo pessoal) condicionado à extinção do débito na etapa anterior.
-- **E)** O Imposto Seletivo é tributo de incidência plurifásica e não cumulativa, gerando crédito integral para abatimento da CBS devida na etapa subsequente.
+- **D)** A CBS rege-se pela neutralidade e pelo princípio do destino, não integra a própria base de cálculo e condiciona o crédito do adquirente à extinção do débito.
+- **E)** O Imposto Seletivo é tributo de incidência plurifásica e não cumulativa, gerando crédito integral para o abatimento da CBS devida pelo adquirente na etapa subsequente.
 
 #### Questão 58 — `sim1-58` · *Processo Administrativo Fiscal Federal — Decreto nº 70.235/72 e Lei nº 14.689/23*
 
 Sobre o Processo Administrativo Fiscal (PAF) no âmbito da Receita Federal do Brasil e do Conselho Administrativo de Recursos Fiscais (CARF), nos termos do Decreto nº 70.235/1972 e da Lei nº 14.689/2023, assinale a opção correta.
 
-- **A)** O prazo para apresentação de impugnação ao auto de infração e para interposição de recurso voluntário ao CARF é de 15 dias úteis.
-- **B)** A impugnação tempestiva instaura a fase litigiosa do procedimento e suspende a exigibilidade do crédito tributário; ademais, na hipótese de julgamento de processo administrativo no CARF resolvido favoravelmente à Fazenda Pública pelo voto de qualidade, excluem-se as multas e cancela-se a representação fiscal para fins penais.
+- **A)** O prazo para apresentar impugnação ao auto de infração e para interpor recurso voluntário ao CARF é de 30 dias corridos, sem suspensão no fim do ano.
+- **B)** No CARF, resolvido o julgamento a favor da Fazenda Pública pelo voto de qualidade, excluem-se as multas e cancela-se a representação fiscal para fins penais.
 - **C)** A Lei nº 14.689/2023 extinguiu definitivamente o voto de qualidade no CARF, impondo resolução do empate sempre a favor do contribuinte.
 - **D)** O recurso de ofício da Delegacia da Receita Federal de Julgamento (DRJ) ao CARF é obrigatório em qualquer decisão que exonere o sujeito passivo, independentemente do valor exonerado.
 - **E)** A decisão definitiva favorável ao contribuinte no CARF impede a Fazenda Nacional de discutir a matéria no Poder Judiciário apenas se tomada por unanimidade.
@@ -751,9 +751,9 @@ No sistema multilateral de comércio regido pela Organização Mundial do Comér
 
 - **A)** O Art. XXIV do GATT proíbe que membros da OMC integrem Uniões Aduaneiras como o Mercosul, por violarem a Cláusula NMF.
 - **B)** O princípio do Tratamento Nacional impede que um país cobre Imposto de Importação na fronteira sobre mercadorias estrangeiras.
-- **C)** A Cláusula da Nação Mais Favorecida (Art. I do GATT) proíbe discriminações entre produtos importados após entrarem no mercado interno e produtos nacionais similares.
-- **D)** O Tratamento Nacional (Art. III do GATT) exige que qualquer redução tarifária concedida na fronteira a um país-membro seja imediatamente estendida a todos os demais membros.
-- **E)** A Cláusula NMF (Art. I do GATT) determina que qualquer vantagem ou privilégio aduaneiro concedido a um membro seja estendido imediata e incondicionalmente a todos os demais membros, admitindo exceções como acordos regionais de comércio (Art. XXIV) e a Cláusula de Habilitação; já o Tratamento Nacional (Art. III) veda que produtos importados, após a internalização, recebam tributação interna ou regulamentação menos favorável do que produtos nacionais similares.
+- **C)** A Cláusula da Nação Mais Favorecida (Art. I do GATT) proíbe discriminações entre produtos importados, após entrarem no mercado interno, e produtos nacionais similares.
+- **D)** O Tratamento Nacional (Art. III do GATT) exige que qualquer redução tarifária concedida na fronteira a um país-membro seja imediata e incondicionalmente estendida a todos os demais membros da organização.
+- **E)** A NMF estende a todos os membros, de imediato, a vantagem concedida a um deles, salvo exceções como os acordos regionais; o Tratamento Nacional veda discriminar o importado já internalizado.
 
 #### Questão 60 — `sim1-60` · *Defesa Comercial — Acordo Antidumping da OMC*
 
@@ -761,7 +761,7 @@ Sobre a prática de dumping e a aplicação de medidas antidumping à luz do Aco
 
 - **A)** A regra do menor direito obriga a autoridade investigadora a cobrar o dobro da margem de dumping para punir o exportador estrangeiro.
 - **B)** A simples constatação de que o preço de exportação é inferior ao valor normal no mercado do país exportador basta para autorizar a aplicação imediata de direito antidumping definitivo, dispensando prova de dano.
-- **C)** A aplicação de direito antidumping exige a comprovação cumulativa de três elementos: prática de dumping (preço de exportação inferior ao valor normal), existência de dano (ou ameaça de dano ou atraso sensível) à indústria doméstica e nexo de causalidade entre eles, não podendo o direito aplicado exceder a margem de dumping apurada.
+- **C)** A aplicação de direito antidumping exige dumping, dano à indústria doméstica e nexo causal entre ambos, não podendo o direito exceder a margem de dumping apurada.
 - **D)** O direito antidumping tem vigência permanente e indeterminada, jamais podendo ser extinto por revisão de final de período.
 - **E)** O dumping caracteriza-se obrigatoriamente pela concessão de subvenção financeira governamental direta à empresa exportadora.
 
@@ -772,7 +772,7 @@ Diferenciando o Acordo sobre Subsídios e Medidas Compensatórias (ASCM) do Acor
 - **A)** As medidas de salvaguarda podem ser prorrogadas indefinidamente sem necessidade de liberalização progressiva nem compensação comercial.
 - **B)** A aplicação simultânea de direito antidumping e medida compensatória sobre a mesma situação de subsídio à exportação é incentivada pelo GATT para maximizar a proteção tarifária.
 - **C)** As medidas de salvaguarda combatem práticas desleais de comércio e exigem prova de culpa do país exportador, aplicando-se exclusivamente contra o país infrator.
-- **D)** No ASCM, os subsídios vinculados de direito ou de fato ao desempenho exportador ou ao uso preferencial de bens domésticos sobre importados classificam-se como subsídios proibidos (caixa vermelha), presumindo-se específicos; já as medidas de salvaguarda destinam-se a remediar surto imprevisto de importações em comércio leal que cause prejuízo grave à indústria doméstica, aplicando-se em regra em base não seletiva (NMF).
+- **D)** Subsídios vinculados ao desempenho exportador são proibidos no ASCM, ao passo que as salvaguardas remediam surto de importações leais que cause prejuízo grave.
 - **E)** A aplicação de medida compensatória contra subsídio acionável dispensa o requisito da especificidade do subsídio.
 
 #### Questão 62 — `sim1-62` · *INCOTERMS 2020 (CCI) — Transferência de Riscos, Custos e Seguros*
@@ -780,7 +780,7 @@ Diferenciando o Acordo sobre Subsídios e Medidas Compensatórias (ASCM) do Acor
 A respeito das regras dos INCOTERMS 2020 publicadas pela Câmara de Comércio Internacional (CCI), assinale a alternativa correta.
 
 - **A)** Os termos FOB, CFR e CIF podem ser utilizados indistintamente no transporte aéreo, rodoviário e ferroviário.
-- **B)** Nos INCOTERMS 2020, o termo DPU (Delivered at Place Unloaded) substituiu o antigo DAT; além disso, nos termos CIF e CIP o risco transfere-se ao comprador já no país de origem (embarque/entrega ao transportador), diferenciando-se no nível mínimo obrigatório de seguro (Cláusula C no CIF e Cláusula A — cobertura ampla — no CIP).
+- **B)** Nos termos CIF e CIP, o risco transfere-se ao comprador ainda no país de origem, mas o seguro mínimo exigido do vendedor é mais amplo no CIP do que no CIF.
 - **C)** No termo EXW (Ex Works), cabe ao vendedor realizar o desembaraço aduaneiro de exportação e carregar a mercadoria no veículo do comprador.
 - **D)** No termo DDP (Delivered Duty Paid), o comprador é responsável pelo pagamento do Imposto de Importação e pelo desembaraço de importação no país de destino.
 - **E)** No Incoterm CIF (Cost, Insurance and Freight), o vendedor assume tanto os custos quanto o risco de perda ou avaria da mercadoria até o porto de destino no país do importador.
@@ -793,7 +793,7 @@ Considerando a tipologia clássica dos estágios de integração econômica (Bel
 - **B)** Na União Aduaneira, os países-membros adotam obrigatoriamente moeda única e Banco Central supranacional.
 - **C)** No Mercosul, o Certificado de Origem é totalmente dispensado em todas as operações intrabloco, pois não existem listas de exceções nem regimes especiais nacionais.
 - **D)** A Área de Livre Comércio caracteriza-se pela adoção obrigatória de uma Tarifa Externa Comum (TEC) perante países terceiros.
-- **E)** A União Aduaneira combina a livre circulação interna de bens (alíquota zero intrabloco) com a adoção de uma Tarifa Externa Comum (TEC) frente a terceiros países, estágio em que o Mercosul opera de forma imperfeita devido às listas nacionais de exceções à TEC.
+- **E)** A União Aduaneira soma à livre circulação interna de bens uma Tarifa Externa Comum, estágio em que o Mercosul opera de forma imperfeita, dadas as exceções à TEC.
 
 #### Questão 64 — `sim1-64` · *Sistema Harmonizado (SH), NCM e Regras Gerais de Interpretação (RGI)*
 
@@ -801,7 +801,7 @@ Sobre a estrutura da Nomenclatura Comum do Mercosul (NCM), baseada no Sistema Ha
 
 - **A)** Pela RGI 2a, artigos apresentados desmontados ou por montar nunca podem ser classificados na posição do artigo completo.
 - **B)** Os títulos das Seções, Capítulos e Subcapítulos têm valor jurídico vinculante e determinam diretamente a classificação fiscal das mercadorias.
-- **C)** A NCM é composta por 8 dígitos, sendo os 6 primeiros correspondentes ao Sistema Harmonizado internacional (Capítulo, Posição e Subposição) e os 2 últimos correspondentes aos desdobramentos regionais do Mercosul (Item e Subitem); pela RGI 1, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo.
+- **C)** A NCM tem 8 dígitos: os 6 primeiros vêm do Sistema Harmonizado, e os 2 últimos são desdobramentos do Mercosul (item e subitem).
 - **D)** Na aplicação da RGI 3 para mercadorias classificáveis em duas ou mais posições, aplica-se prioritariamente a última posição em ordem numérica (RGI 3c) antes de analisar a posição mais específica (RGI 3a).
 - **E)** A RGI 6 disciplina a classificação das embalagens e estojos especialmente concebidos para conter determinado artigo.
 
@@ -812,10 +812,10 @@ Sobre a estrutura da Nomenclatura Comum do Mercosul (NCM), baseada no Sistema Ha
 
 A respeito da jurisdição aduaneira no território nacional, segundo a Constituição Federal e o Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a afirmativa correta.
 
-- **A)** A jurisdição dos serviços aduaneiros estende-se por todo o território aduaneiro (Zonas Primária e Secundária) e abrange os portos secos alfandegados localizados na Zona Secundária; ademais, nas áreas portuárias, aeroportuárias e de fronteira, a autoridade aduaneira tem precedência sobre os demais setores da Administração Pública.
+- **A)** A jurisdição dos serviços aduaneiros abrange todo o território aduaneiro, inclusive os portos secos situados na Zona Secundária, e a autoridade aduaneira tem precedência nas áreas de portos e aeroportos.
 - **B)** A Zona de Vigilância Aduaneira corresponde à área interna dos aeroportos alfandegados destinada ao desembarque de passageiros.
 - **C)** O controle aduaneiro sobre o comércio exterior é exercido concorrentemente pelos Estados e pela União.
-- **D)** A jurisdição dos serviços aduaneiros restringe-se exclusivamente à Zona Primária (portos, aeroportos e pontos de fronteira alfandegados), não alcançando a Zona Secundária.
+- **D)** A jurisdição dos serviços aduaneiros restringe-se à Zona Primária (portos, aeroportos e pontos de fronteira alfandegados), não alcançando a Zona Secundária, sujeita apenas à fiscalização estadual.
 - **E)** As águas territoriais brasileiras e o espaço aéreo correspondente integram a Zona Primária do território aduaneiro.
 
 #### Questão 66 — `sim1-66` · *Imposto de Importação — Fato Gerador, Não Incidência e Solidariedade*
@@ -823,7 +823,7 @@ A respeito da jurisdição aduaneira no território nacional, segundo a Constitu
 Sobre o Imposto de Importação (II) no Decreto-Lei nº 37/1966 e no Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a opção correta.
 
 - **A)** Incide o Imposto de Importação sobre a mercadoria estrangeira que tenha sido objeto de pena de perdimento efetivamente apreendida pela Receita Federal.
-- **B)** Na importação por conta e ordem de terceiros, o adquirente de mercadoria de procedência estrangeira responde solidariamente pelo Imposto de Importação com a pessoa jurídica importadora.
+- **B)** Na importação por conta e ordem de terceiro, é responsável solidária pelo Imposto de Importação a pessoa que registra, em seu nome, a declaração de bens adquiridos no exterior por outrem.
 - **C)** O Imposto de Importação sujeita-se rigorosamente à anterioridade anual e à anterioridade nonagesimal quando suas alíquotas são majoradas pelo Poder Executivo.
 - **D)** A mercadoria estrangeira regularmente destruída sob controle aduaneiro, sem ônus para a Fazenda Nacional, permanece sujeita ao recolhimento integral do Imposto de Importação.
 - **E)** Para efeito de cálculo do Imposto de Importação, considera-se ocorrido o fato gerador, como regra geral no despacho para consumo, na data do desembaraço aduaneiro da mercadoria.
@@ -851,7 +851,7 @@ No tocante aos canais de conferência aduaneira no despacho de importação e ao
 
 - **A)** No canal amarelo, a mercadoria é submetida obrigatoriamente ao exame documental e à verificação física da carga.
 - **B)** No canal verde, o sistema registra o desembaraço automático da mercadoria sem exame documental nem verificação física, ficando vedada qualquer fiscalização posterior ou revisão aduaneira.
-- **C)** No canal cinza, realizam-se o exame documental, a verificação física da mercadoria e a aplicação de procedimento especial de controle aduaneiro para apurar indícios de fraude; além disso, a DUIMP no Portal Único Siscomex permite a integração com o Catálogo de Produtos e o módulo LPCO, possibilitando registro antecipado.
+- **C)** No canal cinza, há exame documental, verificação da mercadoria e procedimento especial para apurar indícios de fraude, inclusive quanto ao preço declarado.
 - **D)** O desembaraço aduaneiro é o ato inicial do despacho que autoriza o descarregamento da carga do navio antes do registro da declaração.
 - **E)** No canal vermelho, realiza-se apenas a verificação física da carga, dispensando-se o exame documental.
 
@@ -859,7 +859,7 @@ No tocante aos canais de conferência aduaneira no despacho de importação e ao
 
 Sobre os Regimes Aduaneiros Especiais disciplinados no Regulamento Aduaneiro (Decreto nº 6.759/2009), assinale a alternativa correta.
 
-- **A)** O regime de Trânsito Aduaneiro permite o transporte de mercadoria, sob controle aduaneiro, de um ponto a outro do território aduaneiro com suspensão do pagamento de tributos; já o Entreposto Aduaneiro na importação permite a armazenagem de mercadoria em recinto alfandegado de uso público com suspensão de tributos, podendo inclusive ocorrer sem cobertura cambial.
+- **A)** O Entreposto Aduaneiro na importação permite armazenar mercadoria estrangeira em recinto alfandegado de uso público, com suspensão do pagamento de tributos federais.
 - **B)** No regime de Exportação Temporária para Aperfeiçoamento Passivo, ao retornar ao Brasil o produto industrializado no exterior, incide Imposto de Importação sobre o valor total do bem, inclusive sobre a parcela nacional originalmente exportada.
 - **C)** O RECOF permite a suspensão de tributos apenas sobre insumos destinados integralmente à exportação, vedando a destinação do produto final ao mercado interno.
 - **D)** O regime de Admissão Temporária para Utilização Econômica concede suspensão integral (100%) dos tributos federais durante todo o período de arrendamento de máquinas industriais no País.
@@ -871,15 +871,15 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 
 - **A)** A responsabilidade por infrações à legislação aduaneira exige sempre a comprovação de dolo específico do importador, sendo vedada a responsabilização objetiva.
 - **B)** Considera-se abandonada, sujeitando-se à pena de perdimento, a mercadoria que permanecer em recinto alfandegado de zona primária por mais de 30 dias sem início do despacho de importação.
-- **C)** A multa por classificação incorreta na NCM prevista no art. 711 do Regulamento Aduaneiro corresponde a 50% do valor aduaneiro da mercadoria.
-- **D)** A ocultação do real comprador mediante interposição fraudulenta de terceiros configura dano ao Erário punível com pena de perdimento, a qual é convertida em multa equivalente ao valor aduaneiro da mercadoria (100%) caso esta não seja localizada ou tenha sido consumida.
+- **C)** A multa substitutiva do perdimento corresponde a 50% do valor aduaneiro da mercadoria quando esta já tiver sido revendida no mercado interno.
+- **D)** A interposição fraudulenta de terceiros é dano ao Erário punível com perdimento, convertido em multa equivalente ao valor aduaneiro se a mercadoria não for localizada ou tiver sido consumida.
 - **E)** Na hipótese de abandono de mercadoria por decurso de prazo em recinto alfandegado, é absolutamente vedado ao importador iniciar o despacho antes da efetiva aplicação da pena de perdimento.
 
 
 
 ---
 
-## 4. Gabarito Oficial Resumido (Questões 01 a 70)
+## 4. Gabarito Resumido (Questões 01 a 70)
 
 | Nº | ID | Disciplina | Peso | Gabarito | Nº | ID | Disciplina | Peso | Gabarito |
 |---:|---|---|---:|:---:|---:|---|---|---:|:---:|
@@ -967,13 +967,13 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 
 ### Administração Geral e Pública
 
-- **Questão 23 (`sim1-23` — Gabarito: C):** Gabarito: C. O Balanced Scorecard (Kaplan & Norton) estrutura a estratégia em quatro perspectivas balanceadas — Financeira, Clientes (ou Sociedade/Cidadãos no setor público), Processos Internos e Aprendizado e Crescimento — interligadas por relações de causa e efeito no Mapa Estratégico, combinando indicadores de resultado/ocorrência (lagging) e indicadores de tendência/vetores (leading).
+- **Questão 23 (`sim1-23` — Gabarito: C):** Gabarito: C. O Balanced Scorecard (Kaplan & Norton) estrutura a estratégia em quatro perspectivas balanceadas — Financeira, Clientes (ou Sociedade/Cidadãos no setor público), Processos Internos e Aprendizado e Crescimento — interligadas por relações de causa e efeito no Mapa Estratégico. O modelo combina indicadores de resultado/ocorrência (lagging) e indicadores de tendência/vetores (leading).
 - **Questão 24 (`sim1-24` — Gabarito: A):** Gabarito: A. A Administração Pública Gerencial não rompe com todos os pilares do modelo burocrático weberiano — ela preserva princípios essenciais como profissionalização, mérito, concurso público e impessoalidade —, mas supera suas disfunções (autorreferenciamento, excesso de formalismo e rigidez) ao deslocar o foco do controle prévio de meios/procedimentos para o controle posterior de resultados, descentralização e foco no cidadão-usuário.
 - **Questão 25 (`sim1-25` — Gabarito: D):** Gabarito: D. Consoante o art. 5º do Decreto nº 9.203/2017, os três mecanismos da governança pública são LIDERANÇA, ESTRATÉGIA e CONTROLE (governança direciona, monitora e avalia; gestão planeja, executa e controla no dia a dia). Na classificação clássica de BPM (CBOK), processos primários/finalísticos entregam valor diretamente ao usuário externo; processos de suporte/apoio sustentam os primários; e processos gerenciais medem, monitoram e alinham a organização.
 
 ### Fluência em Dados
 
-- **Questão 26 (`sim1-26` — Gabarito: C):** Gabarito: C. Pegadinha clássica de SQL em concursos fiscais! (1) Para incluir contribuintes com ZERO autos de infração, é obrigatório usar LEFT JOIN a partir de `contribuintes` (eliminando B e E). (2) Em um LEFT JOIN, um contribuinte sem autos gera 1 linha com `a.id_auto IS NULL`: se usarmos `COUNT(*)` (alternativa A), ele contará 1 em vez de 0! Já `COUNT(a.id_auto)` ignora NULLs e retorna corretamente 0 para quem não tem autos. (3) Funções agregadas (`COUNT`) não podem ser usadas na cláusula `WHERE` (erro de sintaxe em D), devendo figurar no `HAVING`.
+- **Questão 26 (`sim1-26` — Gabarito: C):** Gabarito: C. Pegadinha clássica de SQL em concursos fiscais! (1) Para incluir contribuintes com ZERO autos de infração, é obrigatório usar LEFT JOIN a partir de `contribuintes` (eliminando B e E). (2) Em um LEFT JOIN, um contribuinte sem autos gera 1 linha com `a.id_auto IS NULL`: se usarmos `COUNT(*)` (alternativa A), a coluna `qtd` mostrará 1 em vez de 0, embora a lista de CNPJs seja a mesma: a consulta não atende ao pedido de exibir a quantidade correta. Já `COUNT(a.id_auto)` ignora NULLs e retorna corretamente 0 para quem não tem autos. (3) Funções agregadas (`COUNT`) não podem ser usadas na cláusula `WHERE` (erro de sintaxe em D), devendo figurar no `HAVING`.
 - **Questão 27 (`sim1-27` — Gabarito: A):** Gabarito: A. Ordenando por `valor DESC`: 1º SP (500) → rn=1, rk=1, drk=1; 2º RJ (300) → rn=2, rk=2, drk=2; 3º MG (300, empatado com RJ!) → rn=3, rk=2, drk=2; 4º ES (100) → `ROW_NUMBER()` continua sequencial = 4; `RANK()` salta a posição 3 devido ao empate e atribui = 4; `DENSE_RANK()` não gera lacunas nos rankings e atribui = 3. Logo, para ES: (4, 4, 3).
 - **Questão 28 (`sim1-28` — Gabarito: E):** Gabarito: E. Passo a passo verificado: (1) `df['valor'].mean()` ignora valores ausentes (`None`/`NaN`) por padrão (`skipna=True`): média de [100, 400, 200, 300] = 1000 / 4 = 250.0. (2) `fillna(250.0)` substitui o valor ausente na linha de canal 'Cinza' por 250.0. (3) Filtrando `canal == 'Cinza'`, temos os valores [400.0, 250.0]. (4) A soma resulta exatamente em 400.0 + 250.0 = 650.0.
 - **Questão 29 (`sim1-29` — Gabarito: B):** Gabarito: B. Distinção fundamental em Fluência em Dados: Data Lake = repositório centralizado de dados brutos de todos os formatos (estruturados, semiestruturados como XML/JSON, não estruturados como imagens/PDFs) usando schema-on-read; Data Warehouse = dados tratados e modelados previamente (schema-on-write, geralmente em esquema estrela/floco de neve) otimizados para OLAP/BI; Data Lakehouse = combina a flexibilidade/baixo custo do Data Lake com transações ACID, governança e desempenho analítico do DW (ex.: Delta Lake, Iceberg). Em E, os conceitos de tabela fato e dimensão foram invertidos.
@@ -998,19 +998,19 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 
 ### Direito Tributário
 
-- **Questão 42 (`sim1-42` — Gabarito: E):** Gabarito: E. Literalidade da Súmula Vinculante nº 29 do STF: 'É constitucional a adoção, no cálculo do valor de taxa, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra.' Erro em C: Súmula Vinculante 41 — iluminação pública é serviço uti universi (custeado pela COSIP/CIP, art. 149-A, não por taxa). Erro em D: Súmula Vinculante 19 afirma que a taxa de coleta domiciliar de lixo É CONSTITUCIONAL (o que é inconstitucional é limpeza de logradouros públicos!). Erro em A: no RE 643.247 (Tema 16), o STF decidiu que combate a incêndio é serviço uti universi (segurança pública), não podendo ser remunerado por taxa. Erro em B: o poder de polícia exige órgão fiscalizador existente e atuante (ainda que fiscalização potencial/por amostragem — RE 588.322).
+- **Questão 42 (`sim1-42` — Gabarito: E):** Gabarito: E. Literalidade da Súmula Vinculante nº 29 do STF: 'É constitucional a adoção, no cálculo do valor de taxa, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra.' Erro em C: Súmula Vinculante 41 — iluminação pública é serviço uti universi (custeado pela COSIP/CIP, art. 149-A, não por taxa). Erro em D: Súmula Vinculante 19 afirma que a taxa de coleta domiciliar de lixo É CONSTITUCIONAL (o que é inconstitucional é limpeza de logradouros públicos!). Erro em A: no RE 643.247 (Tema 16), o STF vedou aos MUNICÍPIOS instituir taxa de prevenção e combate a incêndios. Atenção: no Tema 1.282 (RE 1.417.155, julgado em 2025), a Corte admitiu taxas ESTADUAIS pela utilização, efetiva ou potencial, desses serviços. Erro em B: o poder de polícia exige órgão fiscalizador existente e atuante (ainda que fiscalização potencial/por amostragem — RE 588.322).
 - **Questão 43 (`sim1-43` — Gabarito: C):** Gabarito: C. Súmula Vinculante nº 57 do STF: 'A imunidade tributária constante do art. 150, VI, d, da CF/88 aplica-se à importação e comercialização, no mercado interno, do livro eletrônico (e-book) e dos suportes exclusivamente utilizados para fixá-los, como leitores de livros eletrônicos (e-readers), ainda que possuam funcionalidades acessórias.' Erro em A: contraria a Súmula Vinculante 52 (permanece imune ao IPTU o imóvel alugado cuja renda é revertida às finalidades essenciais). Erro em B: empresas estatais em regime concorrencial com lucro privado NÃO têm imunidade recíproca (art. 150, § 3º, CF/88). Erro em D: o art. 150, VI, aplica-se apenas a IMPOSTOS.
-- **Questão 44 (`sim1-44` — Gabarito: A):** Gabarito: A. Literalidade do art. 170-A do CTN (incluído pela LC nº 104/2001) e Súmula 212/STJ: a compensação de crédito tributário discutido judicialmente só pode ocorrer após o trânsito em julgado. Erro em D: depósito integral SUSPENDE (art. 151, II); conversão de depósito em renda e remissão EXTINGUEM (art. 156, IV e VI). Erro em E: art. 175, parágrafo único, CTN — a exclusão do crédito NÃO dispensa o cumprimento das obrigações acessórias. Erro em B: art. 155 do CTN — a moratória individual não gera direito adquirido e é revogada de ofício se apurado que o beneficiado não satisfazia as condições. Erro em C: art. 156, XI, prevê dação em pagamento apenas em bens IMÓVEIS.
+- **Questão 44 (`sim1-44` — Gabarito: A):** Gabarito: A. Literalidade do art. 170-A do CTN (incluído pela LC nº 104/2001), na linha do Tema 345/STJ (a vedação vale para ações ajuizadas após a LC nº 104/2001): a compensação de crédito discutido judicialmente só pode ocorrer após o trânsito em julgado. A Súmula 212/STJ, muito citada no assunto, foi cancelada em 2022. Erro em D: depósito integral SUSPENDE (art. 151, II); conversão de depósito em renda e remissão EXTINGUEM (art. 156, IV e VI). Erro em E: art. 175, parágrafo único, CTN — a exclusão do crédito NÃO dispensa o cumprimento das obrigações acessórias. Erro em B: art. 155 do CTN — a moratória individual não gera direito adquirido e é revogada de ofício se apurado que o beneficiado não satisfazia as condições. Erro em C: art. 156, XI, prevê dação em pagamento apenas em bens IMÓVEIS.
 - **Questão 45 (`sim1-45` — Gabarito: D):** Gabarito: D. Três regras literais do CTN: (1) art. 123 — convenções particulares relativas à responsabilidade pelo pagamento de tributos não podem ser opostas à Fazenda Pública; (2) art. 124, parágrafo único — a solidariedade NÃO comporta benefício de ordem; (3) art. 125, II — a isenção ou remissão de crédito exonera todos os obrigados, SALVO se outorgada PESSOALMENTE a um deles, subsistindo, nesse caso, a solidariedade quanto aos demais pelo saldo. Em E: art. 125, III — a interrupção da prescrição em favor ou contra um dos obrigados favorece ou prejudica aos demais.
-- **Questão 46 (`sim1-46` — Gabarito: C):** Gabarito: C. Literalidade integral do art. 174, parágrafo único, incisos I a IV, do CTN (com a redação da LC nº 118/2005). Erro em B: conta-se da CONSTITUIÇÃO DEFINITIVA do crédito tributário (e não do fato gerador). Erro em D: Súmula 436/STJ — a entrega da declaração reconhecendo o débito já constitui o crédito tributário, dispensando outra providência pelo Fisco. Erro em E: pela LC 118/2005, o próprio despacho citatório interrompe a prescrição (e retroage à data da propositura da ação se a demora decorrer do mecanismo judiciário — Súmula 106/STJ). Erro em A: tanto a prescrição quanto a decadência EXTINGUEM o crédito tributário (art. 156, V, CTN).
-- **Questão 47 (`sim1-47` — Gabarito: A):** Gabarito: A. Conforme a LC nº 225/2026 (arts. 11 e ss.), o devedor contumaz caracteriza-se por inadimplência substancial, reiterada e injustificada. No âmbito federal, exige-se cumulativamente débito irregular >= R$ 15 milhões E > 100% do patrimônio conhecido (ativo total na última ECF/ECD), sempre mediante processo administrativo prévio com contraditório e ampla defesa. Erro em B: participantes regulares do Programa Confia NÃO podem ser qualificados como devedores contumazes. Erro em C: o Selo Sintonia 'A+' garante prioridade em restituições/atendimento e o Bônus de Adimplência na CSLL (art. 41 da LC nº 225/2026: desconto no pagamento à vista de 1% no 1º ano com teto de R$ 250 mil, 2% no 2º ano com teto de R$ 500 mil e 3% a partir do 3º ano com teto de R$ 1 milhão, após 12 meses no Confia/Sintonia, vedado ao Simples Nacional — e não isenção integral de IRPJ/CSLL).
+- **Questão 46 (`sim1-46` — Gabarito: C):** Gabarito: C. Art. 174, § 1º, I e II, do CTN. O protesto extrajudicial da CDA entrou com a LC nº 208/2024, e a LC nº 236/2026 renumerou o antigo parágrafo único e acrescentou os incisos V a IX (mediação, arbitragem tributária, extinção da execução sem localizar devedor ou bens, falência ou liquidação extrajudicial e execução fiscal extrajudicial). Erro em B: conta-se da CONSTITUIÇÃO DEFINITIVA do crédito tributário (e não do fato gerador). Erro em D: Súmula 436/STJ — a entrega da declaração reconhecendo o débito já constitui o crédito tributário, dispensando outra providência pelo Fisco. Erro em E: pela LC 118/2005, o próprio despacho citatório interrompe a prescrição (e retroage à data da propositura da ação se a demora decorrer do mecanismo judiciário — Súmula 106/STJ). Erro em A: tanto a prescrição quanto a decadência EXTINGUEM o crédito tributário (art. 156, V, CTN).
+- **Questão 47 (`sim1-47` — Gabarito: A):** Gabarito: A. Conforme a LC nº 225/2026 (arts. 11 e ss.), o devedor contumaz caracteriza-se por inadimplência substancial, reiterada e injustificada. No âmbito federal, exige-se cumulativamente débito irregular >= R$ 15 milhões E > 100% do patrimônio conhecido (ativo total na última ECF/ECD), sempre mediante processo administrativo prévio com contraditório e ampla defesa. Erro em B: enquanto admitido no Confia, o contribuinte NÃO se sujeita à qualificação de devedor contumaz (art. 26, § 5º). Erro em D: falta o segundo requisito (patrimônio conhecido), e não há enquadramento automático. Erro em E: a notificação prévia e o processo são sempre exigidos (art. 12). Erro em C: o Selo Sintonia 'A+' garante prioridade em restituições/atendimento e o Bônus de Adimplência na CSLL (art. 41 da LC nº 225/2026: desconto de 1% na CSLL paga à vista após 12 meses de selo, com mais 1 ponto a cada 12 meses, até 3%, e tetos anuais de R$ 250 mil, R$ 500 mil e R$ 1 milhão, vedado ao Simples Nacional — e não isenção integral de IRPJ/CSLL).
 
 ### Direito Previdenciário
 
-- **Questão 48 (`sim1-48` — Gabarito: E):** Gabarito: E. Conforme o art. 12, V, 'f', da Lei nº 8.212/1991, o titular de firma individual, o diretor não empregado, o membro de conselho de administração de S.A. e o sócio administrador remunerado são CONTRIBUINTES INDIVIDUAIS. Erro em D: art. 201, § 5º, CF/88 veda a filiação como segurado facultativo ao RGPS de pessoa participante de RPPS. Erro em A: empregado doméstico (LC 150/2015) exige trabalho por MAIS de 2 dias por semana (2 dias = diarista / contribuinte individual). Erro em B: art. 12, § 8º, III, Lei 8.212/91 permite ao segurado especial contratar mão de obra temporária à razão de até 120 pessoas/dia no ano civil sem descaracterização. Erro em C: ministro de confissão religiosa é contribuinte individual (art. 12, V, 'c').
+- **Questão 48 (`sim1-48` — Gabarito: E):** Gabarito: E. Conforme o art. 12, V, 'f', da Lei nº 8.212/1991, o titular de firma individual, o diretor não empregado, o membro de conselho de administração de S.A. e o sócio administrador remunerado são CONTRIBUINTES INDIVIDUAIS. Erro em D: art. 201, § 5º, CF/88 veda a filiação como segurado facultativo ao RGPS de pessoa participante de RPPS. Erro em A: empregado doméstico (LC 150/2015) exige trabalho por MAIS de 2 dias por semana (2 dias = diarista / contribuinte individual). Erro em B: art. 12, § 8º, Lei 8.212/91 permite ao segurado especial contratar mão de obra temporária à razão de até 120 pessoas/dia no ano civil sem descaracterização. Erro em C: ministro de confissão religiosa é contribuinte individual (art. 12, V, 'c').
 - **Questão 49 (`sim1-49` — Gabarito: B):** Gabarito: B. No Tema 985 (RE 1.072.485), o STF fixou a tese de que é legítima a incidência da contribuição social patronal sobre o terço constitucional de férias GOZADAS (com modulação de efeitos a partir da publicação da ata em 15/09/2020), ao passo que férias INDENIZADAS e seu terço constitucional não integram o salário-de-contribuição (art. 28, § 9º, 'd', Lei 8.212/91). Erro em A: PLR paga na forma da lei específica (Lei 10.101/00) é excluída (art. 28, § 9º, 'j'). Erro em C: art. 457, § 2º, CLT veda pagamento em dinheiro para fins de isenção; auxílio-alimentação em dinheiro INTEGRA o salário-de-contribuição. Erro em D: após a Lei nº 13.467/2017, diárias para viagem não integram o salário-de-contribuição independentemente do percentual (art. 28, § 9º, 'h').
 - **Questão 50 (`sim1-50` — Gabarito: D):** Gabarito: D. Conforme o art. 22, I e II, da Lei nº 8.212/1991 e art. 10 da Lei nº 10.666/2003, a contribuição patronal é de 20% + GILRAT (1%, 2% ou 3%) multiplicado pelo FAP (0,5000 a 2,0000 — reduz até 50% ou majora até 100%). Erro em C: art. 195, § 6º, CF/88 — contribuições sociais da seguridade sujeitam-se APENAS à anterioridade nonagesimal (não à anual!). Erro em E: o adicional de 2,5% (art. 22, § 1º) incide sobre instituições financeiras e equiparadas. Erro em A: art. 195, § 5º, CF/88 — regra da contrapartida/precedência da fonte de custeio total. Erro em B: no Tema 1.079, o STJ decidiu exatamente o oposto — o teto de 20 salários mínimos NÃO se aplica ao Sistema S!
-- **Questão 51 (`sim1-51` — Gabarito: E):** Gabarito: E. Pelo art. 26, II, da Lei nº 8.213/1991, independem de carência o auxílio por incapacidade temporária e a aposentadoria por incapacidade permanente nos casos de acidente de qualquer natureza ou causa (e doenças previstas em lista). Na regra permanente pós-EC 103/2019 (art. 201, § 7º, I, CF/88 e art. 19 da EC 103/2019): Homem = 65 anos + 20 anos de contribuição (para novos filiados pós-reforma; 15 anos para já filiados); Mulher = 62 anos + 15 anos de contribuição. Erro em D: desde a Lei nº 13.846/2019, o auxílio-reclusão passou a exigir CARÊNCIA DE 24 CONTRIBUIÇÕES MENSAIS (art. 25, IV, Lei 8.213/91)! Erro em A: empregada, doméstica e avulsa têm isenção de carência no salário-maternidade (e no STF ADI 2.110/2.111 declarou-se inconstitucional exigir carência de 10 meses também para contribuinte individual/facultativa!). Erro em B: a carência comum é de 12 contribuições.
+- **Questão 51 (`sim1-51` — Gabarito: E):** Gabarito: E. Pelo art. 26, II, da Lei nº 8.213/1991, independem de carência o auxílio por incapacidade temporária e a aposentadoria por incapacidade permanente nos casos de acidente de qualquer natureza ou causa (e doenças previstas em lista). Erro em C: na regra permanente pós-EC 103/2019 (art. 201, § 7º, I, CF/88 e art. 19 da EC 103/2019): Homem = 65 anos + 20 anos de contribuição (para novos filiados pós-reforma; 15 anos para já filiados); Mulher = 62 anos + 15 anos de contribuição. Erro em D: desde a Lei nº 13.846/2019, o auxílio-reclusão passou a exigir CARÊNCIA DE 24 CONTRIBUIÇÕES MENSAIS (art. 25, IV, Lei 8.213/91)! Erro em A: empregada, doméstica e avulsa têm isenção de carência no salário-maternidade (e no STF ADI 2.110/2.111 declarou-se inconstitucional exigir carência de 10 meses também para contribuinte individual/facultativa!). Erro em B: a carência comum é de 12 contribuições.
 - **Questão 52 (`sim1-52` — Gabarito: C):** Gabarito: C. Regra exata do art. 31 da Lei nº 8.212/1991: a contratante de serviços executados mediante cessão de mão de obra (como vigilância, limpeza, conservação — § 4º) deve reter 11% do valor bruto da nota fiscal ou fatura e recolher em nome da empresa cedente até o dia 20 do mês subsequente ao da emissão da NF (antecipando-se se não houver expediente bancário). Esse valor não é um novo tributo, mas antecipação compensável pela prestadora (§ 1º). Para empresas sujeitas à CPRB, a retenção reduz-se para 3,5% (e não 20%). Além disso, o regime de retenção substituiu a solidariedade na cessão de mão de obra.
 
 ### Legislação Tributária
@@ -1018,9 +1018,9 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 - **Questão 53 (`sim1-53` — Gabarito: A):** Gabarito: A. Cálculo passo a passo segundo o RIR/2018 (Decreto nº 9.580/2018) e Lei nº 8.981/1995: (1) Trava de 30% na compensação de prejuízos fiscais: máximo compensável = 30% × R$ 300.000 = R$ 90.000,00 (como o saldo acumulado é R$ 200.000, compensam-se R$ 90.000 e sobram R$ 110.000 para períodos futuros). (2) Base de cálculo do IRPJ após compensação = R$ 300.000 − R$ 90.000 = R$ 210.000,00. (3) Alíquota básica (15%) = 15% × R$ 210.000 = R$ 31.500,00. (4) Adicional de IRPJ (10% sobre o que exceder R$ 20.000/mês = R$ 60.000 no trimestre) = 10% × (R$ 210.000 − R$ 60.000) = 10% × R$ 150.000 = R$ 15.000,00. (5) IRPJ total devido = R$ 31.500 + R$ 15.000 = R$ 46.500,00!
 - **Questão 54 (`sim1-54` — Gabarito: D):** Gabarito: D. No julgamento da ADI 5.422/DF, o STF declarou inconstitucional a incidência do IRPF sobre valores recebidos a título de alimentos ou pensões alimentícias decorrentes do direito de família (evitando bitributação e por constituírem mínimo existencial, não acréscimo patrimonial novo). Erro em B: 13º salário sujeita-se à tributação EXCLUSIVA na fonte. Erro em C: despesas médicas comprovadas NÃO possuem limite anual de valor (ao contrário das despesas com instrução). Erro em E: o desconto simplificado substitui todas as deduções legais. Erro em A: ganho de capital em imóveis só é isento em hipóteses legais específicas (ex.: único imóvel até R$ 440 mil sem venda nos últimos 5 anos; ou aplicação integral na compra de outro imóvel residencial em 180 dias).
 - **Questão 55 (`sim1-55` — Gabarito: B):** Gabarito: B. Literalidade do art. 4º, IV, do RIPI/2010 (Decreto nº 7.212/2010): acondicionamento ou reacondicionamento é a operação que altere a apresentação do produto pela colocação de embalagem, salvo quando destinada apenas ao transporte. Erro em A: para o IPI, a seletividade é OBRIGATÓRIA (art. 153, § 3º, I, CF/88; no ICMS é facultativa). Erro em C: o IPI é exceção à legalidade (alíquotas) e à anterioridade anual, MAS RESPEITA a anterioridade nonagesimal (noventena)! Erro em D: art. 5º, IV, do RIPI exclui expressamente do conceito de industrialização a confecção de vestuário por encomenda direta do consumidor. Erro em E: no Tema 906 (RE 946.648), o STF decidiu ser CONSTITUCIONAL a incidência do IPI na saída do estabelecimento importador na revenda no mercado interno!
-- **Questão 56 (`sim1-56` — Gabarito: A):** Gabarito: A. Tese literal do Tema 779 do STJ (REsp 1.221.170/PR): rejeitou tanto o critério restritivo do IPI (Instruções Normativas da RFB declaradas ilegais naquele ponto) quanto o critério amplíssimo do IRPJ, firmando a concepção intermediária baseada na ESSENCIALIDADE (elemento estrutural/inseparável do processo produtivo) ou RELEVÂNCIA (item integrável por singularidade da cadeia ou imposição legal). Erro em B: empresas no Lucro Presumido sujeitam-se ao regime CUMULATIVO (0,65% e 3%). Erro em C: no Tema 69 ('Tese do Século'), o STF excluiu o ICMS destacado na nota fiscal da base de cálculo do PIS/COFINS.
+- **Questão 56 (`sim1-56` — Gabarito: A):** Gabarito: A. Síntese da tese do Tema 779 do STJ (REsp 1.221.170/PR): rejeitou tanto o critério restritivo do IPI (Instruções Normativas da RFB declaradas ilegais naquele ponto) quanto o critério amplíssimo do IRPJ, firmando a concepção intermediária baseada na ESSENCIALIDADE (elemento estrutural/inseparável do processo produtivo) ou RELEVÂNCIA (item integrável por singularidade da cadeia ou imposição legal). Erro em B: empresas no Lucro Presumido sujeitam-se ao regime CUMULATIVO (0,65% e 3%). Erro em C: no Tema 69 ('Tese do Século'), o STF excluiu o ICMS destacado na nota fiscal da base de cálculo do PIS/COFINS.
 - **Questão 57 (`sim1-57` — Gabarito: D):** Gabarito: D. Síntese rigorosa da EC 132/2023 e LC 214/2025: a CBS (tributo federal do IVA Dual) observa a neutralidade (art. 2º LC 214/2025) e o princípio do destino, calcula-se 'por fora' (não integra própria base nem a do IBS), possui não cumulatividade plena (art. 47) — vedado crédito sobre uso/consumo pessoal — e condiciona o crédito à extinção efetiva do débito da etapa anterior (fortalecida pelo Split Payment, arts. 31–33). Erro em C e E: o IS NÃO incide sobre exportações, energia elétrica e telecomunicações (art. 153, § 6º, I, CF/88), tem incidência MONOFÁSICA (uma única vez), integra a base da CBS/IBS e NÃO gera crédito.
-- **Questão 58 (`sim1-58` — Gabarito: B):** Gabarito: B. Conforme os arts. 15 e 33 do Decreto nº 70.235/1972, tanto a impugnação (que instaura o contencioso e suspende a exigibilidade — art. 151, III, CTN) quanto o recurso voluntário ao CARF têm prazo de 30 DIAS (contados em dias corridos, não úteis!). E nos termos da Lei nº 14.689/2023 (art. 25, § 9º-A, do Decreto 70.235/72), o voto de qualidade foi restabelecido no CARF, porém nos casos decididos favoravelmente à Fazenda Pública pelo voto de qualidade ficam EXCLUÍDAS AS MULTAS e CANCELADA a representação fiscal para fins penais (além de possibilidade de pagamento sem juros em 90 dias). Erro em D: o recurso de ofício obedece a limite de alçada definido pelo Ministro da Fazenda.
+- **Questão 58 (`sim1-58` — Gabarito: B):** Gabarito: B. Nos termos do art. 25, § 9º-A, do Decreto nº 70.235/1972 (Lei nº 14.689/2023), decidido o processo a favor da Fazenda pelo voto de qualidade, EXCLUEM-SE AS MULTAS e CANCELA-SE a representação fiscal para fins penais. Se o contribuinte manifestar interesse em pagar em 90 dias, também se excluem os juros de mora (art. 25-A). Erro em A: desde a LC nº 227/2026, a impugnação (art. 15) e o recurso voluntário (art. 33) têm prazo de 20 DIAS ÚTEIS, e o curso do prazo se suspende de 20 de dezembro a 20 de janeiro (art. 5º-A). O prazo de 30 dias é o da redação antiga. Erro em C: a lei RESTABELECEU o voto de qualidade. Erro em D: o recurso de ofício depende do limite de alçada fixado pelo Ministro da Fazenda (art. 34, I). Erro em E: a decisão definitiva favorável ao contribuinte vincula a Administração (art. 45), sem exigência de unanimidade.
 
 ### Comércio Internacional
 
@@ -1033,24 +1033,26 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 
 ### Legislação Aduaneira
 
-- **Questão 65 (`sim1-65` — Gabarito: A):** Gabarito: A. Conforme o art. 237 da CF/88 e os arts. 2º, 3º, 4º, 15 e 16 do Regulamento Aduaneiro (Decreto nº 6.759/2009): o território aduaneiro compreende todo o território nacional (Zona Primária = áreas alfandegadas de portos, aeroportos e pontos de fronteira; Zona Secundária = restante do território, inclusive águas territoriais, espaço aéreo e portos secos/EADIs). A jurisdição aduaneira estende-se por TODO o território aduaneiro, com precedência da administração fazendária/aduaneira nas áreas de fronteira, portos e aeroportos (art. 37, XVIII, CF/88 e art. 15 RA). A Zona de Vigilância Aduaneira é demarcada na Zona Secundária (orla marítima e fronteiras terrestres).
-- **Questão 66 (`sim1-66` — Gabarito: B):** Gabarito: B. Consoante o art. 32, parágrafo único, alínea 'c' (e 'd' para encomendante), do Decreto-Lei nº 37/1966 e o art. 95, V e VI, do Regulamento Aduaneiro, respondem SOLIDARIAMENTE pelo Imposto de Importação o adquirente de mercadoria importada por sua conta e ordem e o encomendante predeterminado na importação por encomenda. Erro em E: o aspecto temporal geral do fato gerador do II é a data do REGISTRO DA DI (art. 73, I, RA). Erro em A e D: pelo art. 71, I e III, do RA (art. 1º, § 4º, DL 37/66), NÃO incide II sobre mercadoria destruída sob controle aduaneiro nem sobre mercadoria objeto de pena de perdimento efetiva (exceto se não localizada ou consumida). Erro em C: o II é exceção à legalidade (alíquotas) e a ambas as anterioridades!
+- **Questão 65 (`sim1-65` — Gabarito: A):** Gabarito: A. Conforme o art. 237 da CF/88 e os arts. 2º, 3º, 4º, 15 e 17 do Regulamento Aduaneiro (Decreto nº 6.759/2009): o território aduaneiro compreende todo o território nacional (Zona Primária = áreas alfandegadas de portos, aeroportos e pontos de fronteira; Zona Secundária = restante do território, inclusive águas territoriais, espaço aéreo e portos secos/EADIs). A jurisdição aduaneira estende-se por TODO o território aduaneiro, com precedência da administração fazendária/aduaneira nas áreas de fronteira, portos e aeroportos (art. 37, XVIII, CF/88 e art. 17 RA; DL nº 37/1966, art. 35). A Zona de Vigilância Aduaneira é demarcada na Zona Secundária (orla marítima e fronteiras terrestres).
+- **Questão 66 (`sim1-66` — Gabarito: B):** Gabarito: B. É a redação dada pela LC nº 227/2026 ao art. 32, parágrafo único, III, do DL nº 37/1966. A lei inverteu os papéis: na importação por conta e ordem, quem promove a entrada do bem, e portanto é CONTRIBUINTE, é o adquirente no exterior (art. 31, parágrafo único); a importadora que registra a declaração em seu nome é a RESPONSÁVEL SOLIDÁRIA. O encomendante predeterminado também é responsável solidário (inciso IV). Cuidado: o art. 106, III, do Regulamento Aduaneiro ainda reproduz a regra anterior, que punha o adquirente como solidário. Erro em E: o fato gerador, para efeito de cálculo, ocorre na data do REGISTRO DA DI (art. 73, I, do RA). Erro em A e D: não incide II sobre mercadoria destruída sob controle aduaneiro, sem ônus para a Fazenda, antes de desembaraçada, nem sobre a que sofreu perdimento, salvo se não localizada, consumida ou revendida (art. 71 do RA; art. 1º, § 4º, do DL nº 37/1966). Erro em C: o II é exceção às duas anterioridades (art. 150, § 1º, da CF/88), e o Executivo pode alterar suas alíquotas (art. 153, § 1º).
 - **Questão 67 (`sim1-67` — Gabarito: E):** Gabarito: E. Cálculo rigoroso segundo o art. 8º do AVA/GATT e art. 77 do RA (alterado pelo Decreto nº 11.090/2022): (+) Preço FOB = US$ 100.000; (+) Frete internacional = US$ 8.000; (+) Seguro internacional = US$ 2.000; (+) Comissão de VENDA = US$ 5.000 (art. 8º, § 1º, 'a', i). EXCLUEM-SE: comissão de COMPRA (US$ 3.000 — expressamente excetuada pelo art. 8º, § 1º, 'a', i) e capatazia incorrida em território nacional destacada do frete (US$ 1.500 — excluída pelo Decreto nº 11.090/2022 e IN RFB nº 2.090/2022!). Total = 100.000 + 8.000 + 2.000 + 5.000 = US$ 115.000,00.
-- **Questão 68 (`sim1-68` — Gabarito: C):** Gabarito: C. Os 4 canais de parametrização (IN SRF nº 680/2006 / Portal Único): Verde = desembaraço automático (o que NÃO impede revisão aduaneira em 5 anos!); Amarelo = apenas exame documental; Vermelho = exame documental + verificação física; Cinza = exame documental + verificação física + procedimento especial de combate a fraudes (IN RFB nº 1.986/2020). A DUIMP integra dados aduaneiros, administrativos (LPCO), comerciais e tributários com o Catálogo de Produtos. Erro em D: desembaraço aduaneiro é o ato FINAL pelo qual é registrada a conclusão da conferência aduaneira (art. 571 RA).
-- **Questão 69 (`sim1-69` — Gabarito: A):** Gabarito: A. Definições exatas dos arts. 315 (Trânsito Aduaneiro) e 404/405 (Entreposto Aduaneiro na importação — permite armazenagem com suspensão de tributos, com ou sem cobertura cambial, por até 1 ano prorrogável até 2 ou excepcionalmente 3 anos). Erro em D: utilização econômica exige pagamento proporcional de 1% ao mês ou fração (art. 373 RA). Erro em E: descreve Drawback Suspensão, não Isenção. Erro em B: no aperfeiçoamento passivo (art. 453 RA), o II incide apenas sobre o VALOR AGREGADO (materiais e serviços agregados no exterior), não sobre a parcela nacional exportada! Erro em C: o RECOF permite destinar o produto industrializado tanto à exportação quanto ao mercado interno (recolhendo os tributos na nacionalização).
-- **Questão 70 (`sim1-70` — Gabarito: D):** Gabarito: D. Exata previsão do art. 23, V, §§ 1º e 3º, do Decreto-Lei nº 1.455/1976 e art. 689, XXII e § 1º, do RA. Erro em B: o prazo de abandono em recinto de zona primária sem início de despacho é de 90 DIAS contados da descarga (art. 642, I, RA; 60 dias é interrupção do despacho; 45 dias é zona secundária após vencido o prazo de permanência). Erro em C: a multa do art. 711 do RA (art. 84 MP 2.158-35/01) é de 1% sobre o valor aduaneiro (mínimo R$ 500, teto 10% do valor total da DI). Erro em E: art. 18 da Lei nº 9.779/99 e art. 644 do RA permitem iniciar/retomar o despacho antes de aplicada a pena de perdimento. Erro em A: art. 94, § 2º, DL 37/66 e art. 136 CTN — salvo disposição expressa em contrário, a responsabilidade por infrações independe da intenção do agente.
+- **Questão 68 (`sim1-68` — Gabarito: C):** Gabarito: C. Os 4 canais de parametrização (IN SRF nº 680/2006 / Portal Único): Verde = desembaraço automático (o que NÃO impede revisão aduaneira em 5 anos!); Amarelo = apenas exame documental; Vermelho = exame documental + verificação física; Cinza = exame documental + verificação física + procedimento de combate a fraudes (IN RFB nº 1.986/2020), inclusive quanto ao preço declarado. A DUIMP integra dados aduaneiros, administrativos (LPCO), comerciais e tributários com o Catálogo de Produtos. Erro em D: desembaraço aduaneiro é o ato FINAL pelo qual é registrada a conclusão da conferência aduaneira (art. 571 RA).
+- **Questão 69 (`sim1-69` — Gabarito: A):** Gabarito: A. Definição do art. 404 do RA. A mercadoria pode ficar no regime por até 1 ano, prorrogável até o total de 2 anos e, em situações especiais, até 3 (art. 408). Não confunda com o Trânsito Aduaneiro (art. 315), que suspende tributos no transporte de um ponto a outro do território aduaneiro. Erro em D: utilização econômica exige pagamento proporcional de 1% ao mês ou fração (art. 373 RA). Erro em E: descreve Drawback Suspensão, não Isenção. Erro em B: no aperfeiçoamento passivo (arts. 449 e 455 do RA), o II incide apenas sobre o VALOR AGREGADO (materiais e serviços agregados no exterior), não sobre a parcela nacional exportada! Erro em C: o RECOF permite destinar o produto industrializado tanto à exportação quanto ao mercado interno (recolhendo os tributos na nacionalização).
+- **Questão 70 (`sim1-70` — Gabarito: D):** Gabarito: D. Exata previsão do art. 23, V, §§ 1º e 3º, do Decreto-Lei nº 1.455/1976 e art. 689, XXII e § 1º, do RA. Erro em B: o prazo de abandono em recinto de zona primária sem início de despacho é de 90 DIAS contados da descarga (art. 642, I, RA; 60 dias é interrupção do despacho; 45 dias é zona secundária após vencido o prazo de permanência). Erro em C: a multa substitutiva equivale a 100% do valor aduaneiro (art. 23, § 3º). Atenção: a antiga multa de 1% por erro de NCM (art. 711 do RA) perdeu a base legal com a LC nº 227/2026, que revogou o art. 84 da MP nº 2.158-35/2001 e o art. 69 da Lei nº 10.833/2003. Erro em E: art. 18 da Lei nº 9.779/99 e art. 643 do RA permitem iniciar/retomar o despacho antes de aplicada a pena de perdimento. Erro em A: art. 94, § 2º, DL 37/66 e art. 136 CTN — salvo disposição expressa em contrário, a responsabilidade por infrações independe da intenção do agente.
 
 
 ---
 
-## 6. Espelhos Oficiais de Correção e Modelos Definitivos — Prova Discursiva
+## 6. Espelhos Simulados de Correção e Modelos Definitivos — Prova Discursiva
+
+> Espelhos e pontos por subitem são **simulados pelo curso**. O edital não publica tabela de pontos: avalia acerto, conhecimento do tema, fluência e coerência (item 9.7.5) e exige respostas de 20 a 30 linhas.
 
 ### Espelho e Modelo — Questão Discursiva 1 (Direito Tributário — 30,00 pontos)
 
 | Item | Quesito Avaliado pelo Corretor FGV | Pontuação |
 |---|---|---:|
 | **a.1** | Responder **Não**: consoante os **Temas 881 e 885 do STF**, decisões do Supremo em controle concentrado (ADI/ADC) ou repercussão geral **interrompem automaticamente** os efeitos futuros da coisa julgada anterior em relações tributárias de trato sucessivo, dispensando ação rescisória. | 4,00 |
-| **a.2** | Indicar a condição constitucional para a retomada da cobrança: observância da **irretroatividade** e das **anterioridades anual e nonagesimal** aplicáveis à espécie tributária (no caso de contribuição social, anterioridade nonagesimal do art. 195, § 6º, da CF/88). | 4,00 |
+| **a.2** | Indicar a condição constitucional para a retomada da cobrança: a decisão do STF equivale a lei nova que institui o tributo, observadas a **irretroatividade** e a **anterioridade** aplicável à espécie. Na contribuição para a seguridade social, só a **nonagesimal** (art. 195, § 6º, da CF/88), e não a anual. | 4,00 |
 | **b.1** | Responder **Não é válida**: no **Tema 736 do STF** (RE 796.939 / ADI 4.905), declarou-se inconstitucional a multa isolada de 50% (art. 74, § 17, da Lei nº 9.430/1996) diante da mera negativa de homologação de compensação tributária. | 4,00 |
 | **b.2** | Explicar os fundamentos constitucionais: o pedido de compensação não homologado por mera divergência interpretativa sem má-fé não configura ato ilícito sancionável automaticamente, ofendendo o **direito de petição** e a **proporcionalidade** (mantendo-se a cobrança do principal e juros Selic). | 4,00 |
 | **c.1** | Responder **Não procede**: na **ADI 2.446/DF**, o STF declarou a **constitucionalidade** do art. 116, parágrafo único, do CTN (observada a necessidade de regulamentação procedimental por lei ordinária). | 4,00 |
@@ -1060,13 +1062,13 @@ A respeito das infrações e penalidades aduaneiras previstas no Decreto-Lei nº
 | | **TOTAL MÁXIMO DA QUESTÃO** | **30,00** |
 
 #### Modelo de Resposta Definitiva — Discursiva 1 (Simulado 01)
-> *Extensão calibrada: ~26 linhas na folha definitiva FGV (~310 palavras / ~2.125 caracteres).*
+> *Extensão medida: 261 palavras / 1645 caracteres, ou seja, de 22 linhas (80 caracteres por linha) a 25 linhas (70 caracteres por linha).*
 
-No tocante ao item "a", a coisa julgada obtida em 1998 não continuou impedindo a União de cobrar a contribuição social após o julgamento da ADI pelo STF. Consoante as teses vinculantes firmadas nos Temas 881 e 885 da Repercussão Geral, as decisões proferidas pelo Supremo em controle concentrado ou em sede de repercussão geral interrompem automaticamente os efeitos temporais de sentenças transitadas em julgado em relações tributárias de trato sucessivo, independentemente de ação rescisória. Todavia, a retomada da exigência fiscal pela União deve respeitar estritamente os princípios da irretroatividade e das anterioridades constitucionalmente aplicáveis à espécie tributária — no caso de contribuição para a seguridade social, a anterioridade nonagesimal prevista no art. 195, § 6º, da Constituição Federal.
+No tocante ao item "a", a sentença de 1998 deixou de impedir a cobrança após o julgamento da ADI. Segundo os Temas 881 e 885 da Repercussão Geral, as decisões do STF em controle concentrado ou em repercussão geral interrompem automaticamente os efeitos das decisões transitadas em julgado nas relações tributárias de trato sucessivo, sem necessidade de ação rescisória. A retomada da cobrança deve respeitar, porém, a irretroatividade e a anterioridade aplicável à espécie tributária. No caso de contribuição para a seguridade social, trata-se da anterioridade nonagesimal do art. 195, § 6º, da Constituição Federal.
 
-Quanto ao item "b", não é válida a aplicação da multa isolada de 50% fundada no art. 74, § 17, da Lei nº 9.430/1996. No julgamento do Tema 736 (RE 796.939 e ADI 4.905), o STF declarou a inconstitucionalidade dessa penalidade quando imposta diante da mera negativa de homologação de Declaração de Compensação. Segundo a Corte, o exercício regular do pedido de compensação de boa-fé, ainda que posteriormente glosado por divergência interpretativa, não configura ato ilícito capaz de legitimar sanção pecuniária automática, sob pena de violação ao direito constitucional de petição e ao princípio da proporcionalidade, sem prejuízo da exigência do débito principal e dos juros legais.
+Quanto ao item "b", a multa isolada de 50% não é válida. No Tema 736 da Repercussão Geral (RE 796.939) e na ADI 4.905, o STF declarou inconstitucional a penalidade do art. 74, § 17, da Lei nº 9.430/1996, pois a mera negativa de homologação da compensação não constitui ato ilícito apto a gerar sanção automática. Punir o pedido formulado de boa-fé ofende o direito de petição e a proporcionalidade. Permanece exigível, contudo, o débito indevidamente compensado, com os respectivos acréscimos legais.
 
-Por fim, quanto ao item "c", não procede a alegação defensiva. No julgamento da ADI 2.446/DF, o STF declarou a constitucionalidade do parágrafo único do art. 116 do CTN, assentando que sua operacionalização exige regulamentação procedimental em lei ordinária e que o dispositivo tem alcance preciso: combate exclusivamente a dissimulação — isto é, a evasão ilícita consistente na ocultação simulada de fato gerador já ocorrido, exatamente como praticado pela empresa —, preservando intacta a legitimidade do planejamento tributário lícito (elisão fiscal).
+Por fim, quanto ao item "c", não procede a alegação da empresa. Na ADI 2.446, o STF declarou constitucional o parágrafo único do art. 116 do CTN, cuja aplicação depende dos procedimentos fixados em lei ordinária. Segundo a Corte, a norma autoriza desconsiderar atos praticados para dissimular fato gerador já ocorrido, isto é, para ocultá-lo, como fez a empresa. Não proíbe o planejamento tributário lícito, em que o contribuinte evita, por meios legítimos e sem simulação, a própria ocorrência do fato gerador (elisão fiscal).
 
 ---
 
@@ -1074,24 +1076,24 @@ Por fim, quanto ao item "c", não procede a alegação defensiva. No julgamento 
 
 | Item | Quesito Avaliado pelo Corretor FGV | Pontuação |
 |---|---|---:|
-| **a.1** | Diferenciar corretamente (IN RFB nº 1.861/2018): na **importação por conta e ordem**, a trading importa utilizando **recursos do adquirente** (prestação de serviço); na **importação por encomenda**, a trading importa utilizando **recursos próprios** para revenda ao encomendante predeterminado (vedado adiantamento financeiro, salvo garantia). | 4,00 |
-| **a.2** | Aplicar ao caso: o adiantamento financeiro oculto sem vinculação prévia no Siscomex descaracteriza a importação por conta própria e tipifica **interposição fraudulenta de terceiros** (dano ao Erário — **art. 23, V, do DL nº 1.455/1976** e art. 689, XXII, RA), sujeitando a operação à **pena de perdimento** (ou multa substitutiva de 100% do valor aduaneiro se não localizada/consumida), além de solidariedade pelo II e inaptidão do CNPJ da interposta. | 4,00 |
-| **b.1** | Indicar a penalidade do **subfaturamento puro** (**art. 88 da MP nº 2.158-35/2001** e art. 703 do RA): arbitramento do preço efetivo + **multa administrativa de 100% sobre a diferença** entre o preço declarado e o preço arbitrado/efetivamente praticado, sem prejuízo da exigência da diferença dos tributos e da multa de ofício de 75%. | 4,50 |
-| **b.2** | Distinguir da **falsidade documental** (**art. 105, VI, do DL nº 37/1966** e art. 689, VI, RA): no subfaturamento puro aplica-se a multa de 100% sobre a diferença pelo princípio da especialidade; já quando há **falsificação ou adulteração material/ideológica de documento necessário ao embarque ou desembaraço**, aplica-se a **pena de perdimento** da mercadoria. | 3,50 |
-| **c.1** | Responder **Não procede**: a **Lei nº 14.651/2023** reformou o art. 27 (e incluiu os arts. 27-A e seguintes) do DL nº 1.455/1976, superando a instância única e instituindo o **duplo grau de jurisdição administrativa** no âmbito interno da própria Receita Federal (operacionalizado pelo **Cejul** — Centro de Julgamento de Penalidades Aduaneiras, fora do CARF). | 4,50 |
-| **c.2** | Detalhar instâncias e prazos: **1ª instância** (julgamento monocrático por Auditor-Fiscal), com prazo de **20 dias** da ciência para impugnação (art. 27-A); e **2ª instância** (julgamento colegiado em Câmara Recursal), com prazo de **20 dias** da ciência para recurso voluntário (art. 27-D), sem efeito suspensivo automático quanto à destinação de mercadorias como regra geral. | 3,50 |
+| **a.1** | Diferenciar corretamente (IN RFB nº 1.861/2018, arts. 2º e 3º): na **importação por conta e ordem**, a importadora é contratada para promover o despacho de mercadoria **adquirida no exterior pelo adquirente, com recursos dele**; na **importação por encomenda**, ela importa com **recursos próprios** e revende ao encomendante predeterminado. Desde a IN RFB nº 1.937/2020, os valores que o encomendante antecipa **são considerados recursos próprios do importador** (art. 3º, § 3º): o adiantamento, sozinho, não descaracteriza a encomenda. | 4,00 |
+| **a.2** | Aplicar ao caso: a declaração falsa de conta própria, com omissão da real adquirente que forneceu os recursos, configura **ocultação do real comprador mediante fraude ou simulação / interposição fraudulenta** (dano ao Erário: **art. 23, V, do DL nº 1.455/1976** e art. 689, XXII, do RA), punida com **perdimento** (ou multa equivalente ao valor aduaneiro se a mercadoria não for localizada ou tiver sido consumida ou revendida). O vício está na **ocultação**, e não no adiantamento em si. | 4,00 |
+| **b.1** | Indicar a penalidade do **subfaturamento puro** (**art. 88, parágrafo único, da MP nº 2.158-35/2001** e art. 703 do RA): **multa administrativa de 100% sobre a diferença** entre o preço declarado e o efetivamente praticado (ou o arbitrado, se não for possível apurar o real), sem prejuízo dos tributos sobre a diferença e da multa de ofício (art. 44 da Lei nº 9.430/1996). | 4,50 |
+| **b.2** | Distinguir da **falsidade documental** (**art. 105, VI, do DL nº 37/1966** e art. 689, VI, do RA): a falsificação ou adulteração, material ou ideológica, de documento necessário ao embarque ou desembaraço leva ao **perdimento**, **exceto** a falsidade ideológica **relativa exclusivamente ao preço** que implique subfaturamento, sujeita só à multa (**art. 689, § 3º-A, do RA**, redação do Decreto nº 10.550/2020). | 3,50 |
+| **c.1** | Responder **Não procede**: a **Lei nº 14.651/2023** alterou o art. 27 e incluiu os arts. 27-A a 27-F no DL nº 1.455/1976, instituindo o **duplo grau** no processo de perdimento. O julgamento é feito na própria Receita Federal, pelo **Cejul** (Centro de Julgamento de Penalidades Aduaneiras, Portaria Normativa MF nº 1.005/2023), e não no CARF. | 4,50 |
+| **c.2** | Detalhar instâncias e prazos: **impugnação em 20 dias** da ciência (art. 27-A), com julgamento em **1ª instância** por Auditor-Fiscal, em decisão monocrática; **recurso em 20 dias** (art. 27-D) à **2ª instância**, em Câmara Recursal colegiada, cuja decisão é definitiva. A mercadoria já pode ser destinada após a revelia ou a decisão desfavorável de 1ª instância (art. 27-C, § 2º), ressalvadas as exceções legais. | 3,50 |
 | **E.1** | Estrutura textual, progressão lógica, objetividade e coesão referencial/sequencial. | 3,00 |
 | **E.2** | Domínio da norma culta da Língua Portuguesa e precisão vocabular técnico-jurídica. | 3,00 |
 | | **TOTAL MÁXIMO DA QUESTÃO** | **30,00** |
 
 #### Modelo de Resposta Definitiva — Discursiva 2 (Simulado 01)
-> *Extensão calibrada: ~26 linhas na folha definitiva FGV (305 palavras / 2.110 caracteres).*
+> *Extensão medida: 286 palavras / 1757 caracteres, ou seja, de 23 linhas (80 caracteres por linha) a 26 linhas (70 caracteres por linha).*
 
-No tocante ao item "a", a distinção da IN RFB nº 1.861/2018 reside na origem dos recursos: na importação por conta e ordem, a trading presta serviço utilizando recursos do real adquirente; na importação por encomenda, importa com recursos próprios para revenda ao encomendante predeterminado (vedado adiantamento financeiro, admitida garantia). No caso concreto, o uso de recursos adiantados pela Saúde Plena S.A. sem vinculação prévia no Siscomex, sob falsa declaração de conta própria, tipifica interposição fraudulenta de terceiros (art. 23, V, do DL nº 1.455/1976 e art. 689, XXII, do RA), dano ao Erário punível com pena de perdimento (ou multa substitutiva de 100% do valor aduaneiro se consumida/não localizada), além de inaptidão do CNPJ e solidariedade tributária.
+No tocante ao item "a", na importação por conta e ordem a importadora promove o despacho de mercadoria adquirida no exterior por terceiro, com recursos deste. Na importação por encomenda, importa com recursos próprios, neles incluídos os valores antecipados pelo encomendante, para revenda a este (arts. 2º e 3º da IN RFB nº 1.861/2018). No caso, a falsa declaração de conta própria ocultou a Saúde Plena, real adquirente, e configurou interposição fraudulenta, dano ao Erário (art. 23, V, do Decreto-Lei nº 1.455/1976). A penalidade é o perdimento, convertido em multa equivalente ao valor aduaneiro se os bens não forem localizados ou tiverem sido consumidos ou revendidos.
 
-Quanto ao item "b", caracterizado o subfaturamento puro sem falsidade material do documento quanto à mercadoria, incide a regra específica do art. 88 da MP nº 2.158-35/2001 (art. 703 do RA): arbitra-se o preço efetivamente praticado e aplica-se multa de 100% sobre a diferença entre o valor declarado e o arbitrado, sem prejuízo dos tributos sobre essa diferença e da multa de ofício de 75%. Tal sanção distingue-se da falsificação ou adulteração de documento necessário ao embarque ou desembaraço (art. 105, VI, do DL nº 37/1966), que atrai diretamente a pena de perdimento.
+Quanto ao item "b", ao subfaturamento puro aplica-se a multa administrativa de 100% sobre a diferença entre o preço declarado e o efetivamente praticado, sem prejuízo dos tributos e da multa de ofício (art. 88, parágrafo único, da MP nº 2.158-35/2001 e art. 703 do RA). Já a falsificação ou adulteração de documento necessário ao embarque ou desembaraço acarreta o perdimento (art. 105, VI, do Decreto-Lei nº 37/1966). O art. 689, § 3º-A, do RA exclui dessa pena a falsidade ideológica relativa exclusivamente ao preço, que é a hipótese dos autos.
 
-Por fim, quanto ao item "c", não procede o argumento defensivo. A Lei nº 14.651/2023 reformou o art. 27 e inseriu os arts. 27-A e seguintes no DL nº 1.455/1976, superando a instância única e instituindo o duplo grau administrativo na própria Receita Federal (operacionalizado pelo Cejul, fora do CARF). O rito prevê impugnação em 20 dias para julgamento monocrático em 1ª instância e recurso voluntário em 20 dias para julgamento colegiado em 2ª instância, mantendo-se, em regra, a destinação das mercadorias sem efeito suspensivo automático.
+Por fim, quanto ao item "c", não procede o argumento. A Lei nº 14.651/2023 incluiu os arts. 27-A e seguintes no Decreto-Lei nº 1.455/1976 e instituiu a dupla instância no processo de perdimento. O autuado pode impugnar em 20 dias da ciência e, se vencido na primeira instância, recorrer à segunda em igual prazo, sendo definitiva a decisão desta. O julgamento cabe a órgão da própria Receita Federal. O recurso não impede a destinação da mercadoria, em regra autorizada após a revelia ou a decisão desfavorável de primeira instância.
 
 ---
 
@@ -1129,6 +1131,6 @@ Preencha sua planilha de apuração logo após corrigir o Simulado 01:
 |---|---|
 | **Zerou ou ficou < 40% em qualquer disciplina de Módulo I** (ex.: Inglês, RLM ou Dados) | **Protocolo Anti-Eliminação:** Aloque 45 min diários por 7 dias consecutivos nessa matéria via bateria de 20 questões FGV + flashcards SM-2 até atingir piso seguro de ≥ 60%. Nunca subestime o risco de eliminação por zero! |
 | **Módulo II abaixo de 50 pontos (< 62,5%)** | **Choque de Peso 2:** Redistribua +25% do tempo semanal para as 3 matérias de menor rendimento no Módulo II (cada questão extra acertada na tarde vale o DOBRO da manhã!). Refaça todos os cálculos de Contabilidade (CPC 27, 01, 16, 18, 03) e revisão cirúrgica de Tributário/Aduaneiro. |
-| **Discursiva abaixo de 42/60 pontos (< 70%)** | **Oficina Intensiva:** Pratique **2 estudos de caso completos por semana** do banco de 8 casos da `01-oficina-discursiva-fgv.md` usando folha pautada cronometrada (30 min/questão) e comparando linha a linha com o Espelho Oficial. |
+| **Discursiva abaixo de 42/60 pontos (< 70%)** | **Oficina Intensiva:** Pratique **2 estudos de caso completos por semana** do banco de 8 casos da `01-oficina-discursiva-fgv.md` usando folha pautada cronometrada (30 min/questão) e comparando linha a linha com o espelho simulado. |
 | **Tempo estourou no Turno da Manhã** | **Treino de Corte Seco:** Instale a regra do alarme em 65 min (simulado) / 135 min (prova real) nas básicas. Questão travada por > 2,5 min deve ser pulada e revisitada somente na 2ª passada. |
 | **Total Geral ≥ 125/170 pts (≥ 73,5%) e sem cortes violados** | **Zona Competitiva de Vaga:** Mantenha o ritmo do cronograma, eleve o nível de dificuldade para jurisprudência recente STF/STJ, LC 225/2026, LC 214/2025 e CPCs avançados, mirando **≥ 78%** no Simulado 02 (Dia 50). |

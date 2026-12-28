@@ -10,8 +10,8 @@
     "enunciado": "Considere a tabela DECLARACOES_FISCAIS(id_decl, cnpj_contrib, cod_municipio, nome_municipio, uf_municipio, valor_tributo), cuja chave primária é composta exclusivamente por id_decl, sendo que cada município possui um único código que determina seu nome e sua UF. A respeito das formas normais, essa tabela:",
     "alternativas": {
       "A": "viola a 1FN por conter mais de cinco atributos descritivos.",
-      "B": "viola a 2FN porque nome_municipio depende parcialmente da chave primária.",
-      "C": "está na 2FN, mas viola a 3FN por apresentar dependência funcional transitiva entre atributos não-chave.",
+      "B": "viola a 2FN, porque nome_municipio depende de apenas parte da chave primária da tabela.",
+      "C": "está na 2FN, mas viola a 3FN por dependência transitiva entre atributos não-chave.",
       "D": "está na 3FN e na BCNF, pois a chave primária é simples.",
       "E": "não pode ser normalizada sem destruir a integridade referencial do banco."
     },
@@ -30,12 +30,12 @@
     "alternativas": {
       "A": "SCD Tipo 0, sobrescrevendo o regime apenas no encerramento do exercício fiscal.",
       "B": "SCD Tipo 1, substituindo o regime anterior pelo atual na mesma linha da dimensão.",
-      "C": "SCD Tipo 2, inserindo uma nova linha com nova chave substituta (surrogate key) e atributos de vigência (data_inicio, data_fim, flag_ativo).",
-      "D": "conversão da tabela dim_contribuinte em tabela Fato desnormalizada sem chave primária.",
+      "C": "conversão da tabela dim_contribuinte em tabela Fato desnormalizada sem chave primária.",
+      "D": "SCD Tipo 2, com nova linha, nova chave substituta (surrogate key) e datas de vigência do registro.",
       "E": "eliminação das chaves substitutas, vinculando a tabela Fato diretamente ao nome fantasia da empresa."
     },
-    "gabarito": "C",
-    "comentario": "SCD Tipo 0 mantém valores imutáveis (A falsa). SCD Tipo 1 sobrescreve o dado antigo, destruindo o histórico (B falsa). SCD Tipo 2 (C correta) cria uma nova linha na dimensão com nova surrogate key e janela de vigência (data_inicio, data_fim, flag_ativo), preservando integralmente o histórico dos regimes tributários. D e E violam princípios básicos de modelagem dimensional."
+    "gabarito": "D",
+    "comentario": "SCD Tipo 0 mantém valores imutáveis (A falsa). SCD Tipo 1 sobrescreve o dado antigo, destruindo o histórico (B falsa). SCD Tipo 2 (D correta) cria uma nova linha na dimensão com nova surrogate key e janela de vigência (data_inicio, data_fim, flag_ativo), preservando integralmente o histórico dos regimes tributários. C e E violam princípios básicos de modelagem dimensional."
   },
   {
     "id": "fd-03",
@@ -86,13 +86,13 @@
     "enunciado": "Considere contribuintes(id_contrib) com IDs {1, 2, 3, 4} e notas_fiscais(id_nf, id_contrib, valor) com: (101,1,1000), (102,1,2000), (103,1,1500), (104,2,2000), (105,2,500), (106,3,800). Compare:\nConsulta 1: SELECT c.id_contrib, COUNT(n.id_nf) FROM contribuintes c LEFT JOIN notas_fiscais n ON c.id_contrib = n.id_contrib WHERE n.valor > 1000 GROUP BY c.id_contrib;\nConsulta 2: SELECT c.id_contrib, COUNT(n.id_nf) FROM contribuintes c LEFT JOIN notas_fiscais n ON c.id_contrib = n.id_contrib AND n.valor > 1000 GROUP BY c.id_contrib;\nSobre o número de linhas retornadas:",
     "alternativas": {
       "A": "Ambas retornam 4 linhas, pois ambas utilizam LEFT JOIN.",
-      "B": "A Consulta 1 retorna 2 linhas (id_contrib 1 e 2) e a Consulta 2 retorna 4 linhas (com contagem 0 para os contribuintes 3 e 4).",
+      "B": "A Consulta 2 gera erro de sintaxe, pois condições sobre colunas de valor só podem aparecer na cláusula WHERE, nunca em ON.",
       "C": "A Consulta 1 retorna 4 linhas e a Consulta 2 retorna 2 linhas.",
       "D": "Ambas retornam 3 linhas, excluindo apenas o contribuinte 4 por não possuir notas fiscais.",
-      "E": "A Consulta 2 gera erro de sintaxe porque condições de valor não podem aparecer na cláusula ON."
+      "E": "A Consulta 1 retorna 2 linhas; a Consulta 2 retorna 4, com contagem 0 para os contribuintes 3 e 4."
     },
-    "gabarito": "B",
-    "comentario": "Na Consulta 1, o filtro WHERE n.valor > 1000 é aplicado após o LEFT JOIN, descartando linhas onde n.valor é NULL ou <= 1000 (convertendo efetivamente o LEFT JOIN em INNER JOIN): retorna apenas [(1, 2), (2, 1)] (2 linhas). Na Consulta 2, a condição n.valor > 1000 na cláusula ON filtra apenas a tabela direita durante a junção, preservando todos os contribuintes da esquerda: [(1, 2), (2, 1), (3, 0), (4, 0)] (4 linhas). Gabarito: B."
+    "gabarito": "E",
+    "comentario": "Na Consulta 1, o filtro WHERE n.valor > 1000 é aplicado após o LEFT JOIN, descartando linhas onde n.valor é NULL ou <= 1000 (convertendo efetivamente o LEFT JOIN em INNER JOIN): retorna apenas [(1, 2), (2, 1)] (2 linhas). Na Consulta 2, a condição n.valor > 1000 na cláusula ON filtra apenas a tabela direita durante a junção, preservando todos os contribuintes da esquerda: [(1, 2), (2, 1), (3, 0), (4, 0)] (4 linhas). Predicados adicionais em ON são válidos (B falsa). Gabarito: E."
   },
   {
     "id": "fd-06",
@@ -163,12 +163,12 @@
     "alternativas": {
       "A": "A cláusula HAVING é executada antes do GROUP BY para descartar linhas individuais antes do agrupamento.",
       "B": "É válido utilizar WHERE SUM(valor) > 10000 sempre que a consulta possuir cláusula GROUP BY.",
-      "C": "A cláusula WHERE filtra tuplas antes do agrupamento (GROUP BY), enquanto HAVING filtra grupos resultantes após o agrupamento, podendo usar funções de agregação.",
-      "D": "Um apelido (alias) de coluna definido na lista do SELECT pode ser referenciado livremente na cláusula WHERE do SQL ANSI.",
-      "E": "A cláusula ORDER BY é executada antes de GROUP BY e HAVING."
+      "C": "A cláusula ORDER BY é executada antes de GROUP BY e HAVING.",
+      "D": "Um apelido (alias) de coluna definido na lista do SELECT pode ser referenciado livremente na cláusula WHERE, segundo o SQL ANSI.",
+      "E": "A cláusula WHERE filtra linhas antes do agrupamento, e HAVING filtra grupos depois dele, podendo usar funções de agregação."
     },
-    "gabarito": "C",
-    "comentario": "A ordem lógica ANSI é FROM/JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> DISTINCT -> ORDER BY -> LIMIT. Portanto, WHERE filtra linhas antes do GROUP BY (sem agregações nem aliases do SELECT) e HAVING filtra grupos após o GROUP BY aceitando funções agregadas (C correta). A, B, D e E violam essa ordem."
+    "gabarito": "E",
+    "comentario": "A ordem lógica ANSI é FROM/JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> DISTINCT -> ORDER BY -> LIMIT. Portanto, WHERE filtra linhas antes do GROUP BY (sem agregações nem aliases do SELECT) e HAVING filtra grupos após o GROUP BY aceitando funções agregadas (E correta). A, B, C e D violam essa ordem."
   },
   {
     "id": "fd-10",
@@ -200,13 +200,13 @@
     "enunciado": "Analise o código Python 3 abaixo:\na = [10, 20, 30]\nb = a\nc = a[:]\nb.append(40)\nc.append(50)\nprint(sum(a), sum(c))\nA saída impressa será:",
     "alternativas": {
       "A": "60 110",
-      "B": "100 110",
+      "B": "60 150",
       "C": "100 150",
-      "D": "60 150",
+      "D": "100 110",
       "E": "100 100"
     },
-    "gabarito": "B",
-    "comentario": "b = a cria apenas outra referência (alias) para o mesmo objeto lista em memória; já c = a[:] cria uma cópia rasa independente. Assim, b.append(40) modifica também a, que passa a ser [10, 20, 30, 40] (sum(a) = 100), enquanto c.append(50) altera apenas c para [10, 20, 30, 50] (sum(c) = 110). Gabarito: B."
+    "gabarito": "D",
+    "comentario": "b = a cria apenas outra referência (alias) para o mesmo objeto lista em memória; já c = a[:] cria uma cópia rasa independente. Assim, b.append(40) modifica também a, que passa a ser [10, 20, 30, 40] (sum(a) = 100), enquanto c.append(50) altera apenas c para [10, 20, 30, 50] (sum(c) = 110). Gabarito: D."
   },
   {
     "id": "fd-12",
@@ -218,14 +218,14 @@
     "dificuldade": "Difícil",
     "enunciado": "Considere um DataFrame df no pandas com índice padrão 0, 1, 2, 3 contendo os registros: 0: ('SP', 100), 1: ('SP', 200), 2: ('SP', np.nan), 3: ('RJ', 300), nas colunas ['uf', 'val']. Assinale a alternativa correta sobre o comportamento do pandas:",
     "alternativas": {
-      "A": "df.iloc[0:2] retorna 3 linhas (índices 0, 1 e 2), pois iloc inclui o limite superior.",
+      "A": "Para o grupo 'SP' em df.groupby('uf')['val'], .count() retorna 2, .size() retorna 3 e .mean() retorna 150.0.",
       "B": "df.loc[0:2] retorna apenas 2 linhas (índices 0 e 1), pois loc exclui o limite superior.",
-      "C": "Para o grupo 'SP' em df.groupby('uf')['val'], .count() retorna 2, .size() retorna 3 e .mean() retorna 150.0.",
+      "C": "df.iloc[0:2] retorna 3 linhas (índices 0, 1 e 2), pois iloc inclui o limite superior.",
       "D": "Para o grupo 'SP', .mean() retorna 100.0, pois pandas trata np.nan como zero por padrão.",
-      "E": "df.dropna() substitui automaticamente todos os valores np.nan pela média da coluna."
+      "E": "df.dropna() substitui os valores np.nan pela média da respectiva coluna, sem remover nenhuma linha do DataFrame."
     },
-    "gabarito": "C",
-    "comentario": "A e B invertem a regra do pandas: iloc[0:2] é posicional e EXCLUI o limite superior (2 linhas); loc[0:2] é por rótulo e INCLUI o limite superior (3 linhas). Em C (correta), para 'SP' há 3 linhas no total (size = 3), 2 não nulas (count = 2) e média (100+200)/2 = 150.0 (mean ignora NaN por padrão, invalidando D). E é falsa porque dropna() remove nulos (quem imputa é fillna())."
+    "gabarito": "A",
+    "comentario": "Em A (correta), para 'SP' há 3 linhas no total (size = 3), 2 não nulas (count = 2) e média (100+200)/2 = 150.0 (mean ignora NaN por padrão, invalidando D). B e C invertem a regra do pandas: loc[0:2] é por rótulo e INCLUI o limite superior (3 linhas); iloc[0:2] é posicional e EXCLUI o limite superior (2 linhas). E é falsa porque dropna() remove nulos (quem imputa é fillna())."
   },
   {
     "id": "fd-13",
@@ -275,14 +275,14 @@
     "dificuldade": "Difícil",
     "enunciado": "Em um projeto de detecção de sonegação aduaneira onde apenas 0,8% das Declarações de Importação são fraudulentas, um analista treinou uma árvore de decisão sem limite de profundidade obtendo 99,9% de acurácia no treino e 99,2% de acurácia no teste — porém, ao inspecionar a matriz de confusão do teste, descobriu que o modelo quase nunca identificava fraudes reais. Sobre esse cenário, assinale a alternativa correta.",
     "alternativas": {
-      "A": "A acurácia de 99,2% no teste prova que o modelo atingiu desempenho excelente e está pronto para produção.",
-      "B": "O cenário ilustra o paradoxo da acurácia em classes desbalanceadas combinado com overfitting da árvore sem poda; deve-se avaliar Precisão, Recall, F1/PR-AUC e aplicar técnicas como Stratified k-fold, ajuste de pesos de classe ou algoritmos de ensemble regularizados.",
+      "A": "O caso ilustra o paradoxo da acurácia e o overfitting de árvore sem poda; convém avaliar Recall, Precisão e PR-AUC e ajustar pesos de classe.",
+      "B": "A acurácia de 99,2% no teste prova que o modelo atingiu desempenho excelente e está pronto para produção.",
       "C": "Para resolver o overfitting, deve-se aumentar ainda mais a profundidade máxima da árvore e remover a validação cruzada.",
       "D": "O algoritmo Random Forest reduz o viés treinando árvores sequencialmente sobre os resíduos das anteriores, enquanto o XGBoost treina árvores independentes em paralelo via bagging.",
       "E": "Deve-se aplicar SMOTE (sobreamostragem sintética) em toda a base de dados antes de dividir treino e teste para maximizar a generalização."
     },
-    "gabarito": "B",
-    "comentario": "A é falsa pelo paradoxo da acurácia (prever tudo legítimo gera 99,2% com Recall = 0%). B é correta ao diagnosticar desbalanceamento + overfitting e indicar métricas e práticas corretas. C piora o overfitting. D inverte Random Forest (Bagging/paralelo -> reduz variância) e XGBoost (Boosting/sequencial -> reduz viés). E gera Data Leakage grave (SMOTE só pode ser aplicado dentro do conjunto de treino!)."
+    "gabarito": "A",
+    "comentario": "A é correta ao diagnosticar desbalanceamento + overfitting e indicar métricas e ajustes adequados. B é falsa pelo paradoxo da acurácia (prever tudo legítimo gera 99,2% com Recall = 0%). C piora o overfitting. D inverte Random Forest (Bagging/paralelo -> reduz variância) e XGBoost (Boosting/sequencial -> reduz viés). E gera Data Leakage grave (SMOTE só pode ser aplicado dentro do conjunto de treino!)."
   },
   {
     "id": "fd-16",
@@ -313,10 +313,10 @@
     "dificuldade": "Média",
     "enunciado": "A Receita Federal recebe milhões de eventos de NF-e por minuto em fluxo contínuo e precisa: (I) ingerir e distribuir esse fluxo em tempo real de forma tolerante a falhas; (II) processá-lo rapidamente em memória para cálculos analíticos e ML; e (III) armazenar o histórico consolidado em um Data Lakehouse otimizado para consultas analíticas que agregam apenas 4 colunas de tabelas com 80 colunas e bilhões de linhas. A combinação tecnológica mais adequada para (I), (II) e (III) é, respectivamente:",
     "alternativas": {
-      "A": "MapReduce, CSV e Avro.",
+      "A": "MapReduce, arquivos CSV e Apache Avro.",
       "B": "Apache Kafka, Apache Spark e Apache Parquet.",
       "C": "Apache Parquet, MapReduce e JSON.",
-      "D": "Redis, Hadoop HDFS e CSV.",
+      "D": "Redis, Hadoop HDFS e arquivos CSV compactados.",
       "E": "Apache Avro, Apache Kafka e XML."
     },
     "gabarito": "B",
@@ -333,13 +333,13 @@
     "enunciado": "Um órgão fiscal pretende implantar um assistente baseado em LLM para responder dúvidas de auditores sobre Instruções Normativas recentes da RFB, reduzindo o risco de alucinações, garantindo citação de artigos vigentes e evitando o custo de retreinar os pesos do modelo a cada nova norma publicada. A arquitetura mais recomendada para esse objetivo é:",
     "alternativas": {
       "A": "elevar a temperatura do LLM para 1.5 para que ele deduza novas normas com maior criatividade.",
-      "B": "utilizar RAG (Retrieval-Augmented Generation), indexando as normas em vetores (embeddings) em um banco vetorial para recuperar os trechos pertinentes e injetá-los no contexto do prompt.",
+      "B": "substituir o LLM por um algoritmo K-Means não supervisionado.",
       "C": "desativar o mecanismo de Self-Attention do Transformer para impedir a leitura do contexto.",
-      "D": "realizar pré-treinamento completo (from scratch) do modelo toda semana com o Diário Oficial.",
-      "E": "substituir o LLM por um algoritmo K-Means não supervisionado."
+      "D": "realizar pré-treinamento completo (from scratch) do modelo toda semana com as edições do Diário Oficial da União.",
+      "E": "utilizar RAG, indexando as normas em embeddings para recuperar os trechos pertinentes e injetá-los no prompt."
     },
-    "gabarito": "B",
-    "comentario": "RAG (B correta) mantém uma base documental externa atualizada em embeddings/banco vetorial, recupera os artigos pertinentes à pergunta e injeta no contexto do LLM, reduzindo alucinações e permitindo citações sem custo de retreinamento. A eleva alucinações; C inviabiliza o Transformer; D é financeiramente inviável; E usa algoritmo inadequado."
+    "gabarito": "E",
+    "comentario": "RAG (Retrieval-Augmented Generation; E correta) mantém uma base documental externa atualizada em embeddings/banco vetorial, recupera os artigos pertinentes à pergunta e os injeta no contexto do LLM, reduzindo alucinações e permitindo citações sem custo de retreinamento. A eleva alucinações; B usa algoritmo de clusterização, inadequado; C inviabiliza o Transformer; D é financeiramente inviável."
   },
   {
     "id": "fd-19",
@@ -349,16 +349,16 @@
     "topico": "Segurança da Informação — Assinatura Digital e OWASP",
     "origem": "Inédita Estilo FGV — AFRFB 2027",
     "dificuldade": "Média",
-    "enunciado": "Ao transmitir uma Nota Fiscal Eletrônica (NF-e) assinada digitalmente com certificado ICP-Brasil (e-CNPJ), o emissor gera um resumo criptográfico (hash SHA-256) do XML e cifra esse resumo com sua chave privada. Assinale a alternativa correta sobre as propriedades garantidas por essa assinatura digital e sobre a proteção contra SQL Injection na aplicação receptora.",
+    "enunciado": "Ao transmitir um documento fiscal eletrônico assinado digitalmente com certificado ICP-Brasil (e-CNPJ), o emissor gera um resumo criptográfico (hash, por exemplo SHA-256) do XML e cifra esse resumo com sua chave privada. Assinale a alternativa correta sobre as propriedades garantidas por essa assinatura digital e sobre a proteção contra SQL Injection na aplicação receptora.",
     "alternativas": {
-      "A": "A assinatura digital garante confidencialidade absoluta do conteúdo do XML, impedindo que terceiros leiam os valores da nota.",
-      "B": "A assinatura digital garante autenticidade, integridade e não repúdio, sendo verificada por qualquer interessado com a chave pública do emissor; e a principal defesa contra SQL Injection é o uso de consultas parametrizadas (Prepared Statements).",
+      "A": "A assinatura digital garante a confidencialidade do conteúdo do XML, impedindo que terceiros sem a chave privada do emissor leiam os valores do documento.",
+      "B": "A assinatura digital utiliza criptografia exclusivamente simétrica (AES), compartilhando a chave privada com todos os destinatários.",
       "C": "A função hash SHA-256 permite reverter o resumo criptográfico para recuperar o XML original caso o arquivo seja perdido.",
-      "D": "A assinatura digital utiliza criptografia exclusivamente simétrica (AES), compartilhando a chave privada com todos os destinatários.",
+      "D": "A assinatura garante autenticidade, integridade e não repúdio, e a defesa central contra SQL Injection são as consultas parametrizadas.",
       "E": "Para garantir confidencialidade, o emissor deve cifrar a mensagem usando sua própria chave privada."
     },
-    "gabarito": "B",
-    "comentario": "A assinatura digital (hash + criptografia assimétrica com a chave privada do emissor, validada com sua chave pública) garante Autenticidade, Integridade e Não Repúdio — mas NÃO confidencialidade (A falsa). Hash é unidirecional (C falsa), assinatura não usa chave simétrica nem compartilha chave privada (D falsa), e confidencialidade usa a chave pública do destinatário (E falsa). Prepared Statements neutralizam SQL Injection (B correta)."
+    "gabarito": "D",
+    "comentario": "A assinatura digital (hash + criptografia assimétrica com a chave privada do emissor, validada com sua chave pública) garante Autenticidade, Integridade e Não Repúdio, e consultas parametrizadas (Prepared Statements) neutralizam SQL Injection (D correta). A assinatura NÃO garante confidencialidade (A falsa), não usa chave simétrica nem compartilha a chave privada (B falsa); hash é unidirecional (C falsa); e a confidencialidade usa a chave pública do destinatário (E falsa)."
   },
   {
     "id": "fd-20",
@@ -372,12 +372,107 @@
     "alternativas": {
       "A": "A Receita Federal depende de consentimento prévio e expresso de cada contribuinte para cruzar declarações de Imposto de Renda com dados bancários obtidos legalmente.",
       "B": "Os dados de renda declarada e o número de CPF são classificados expressamente pela LGPD como 'dados pessoais sensíveis'.",
-      "C": "Dados anonimizados, cujo processo de anonimização não possa ser revertido com meios técnicos razoáveis, não são considerados dados pessoais para os fins da LGPD.",
+      "C": "Caso ocorra um incidente de segurança com risco relevante aos titulares, o controlador fica dispensado de comunicar a ANPD quando se tratar de órgão da Administração Direta.",
       "D": "O Poder Público tem autorização irrestrita para comercializar ou transferir bases de dados pessoais de contribuintes a empresas privadas de crédito sem previsão legal.",
-      "E": "Caso ocorra um incidente de segurança com risco relevante aos titulares, o controlador fica dispensado de comunicar a ANPD quando se tratar de órgão da Administração Direta."
+      "E": "Dados anonimizados, cujo processo de anonimização não possa ser revertido com meios técnicos razoáveis, não são considerados dados pessoais para os fins da LGPD."
+    },
+    "gabarito": "E",
+    "comentario": "A é falsa: o tratamento pela RFB independe de consentimento (arts. 7º, II e III, e 23 — obrigação legal e execução de políticas públicas). B é pegadinha clássica: CPF e renda NÃO constam no rol de dados pessoais sensíveis do art. 5º, II da LGPD. C viola o art. 48 (a obrigação de comunicar à ANPD e ao titular aplica-se também ao Poder Público). D viola o art. 26, § 1º. E é correta (art. 12 da LGPD)."
+  },
+  {
+    "id": "fd-21",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "peso": 1,
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026) — Decisão Humana",
+    "origem": "Inédita Estilo FGV — AFRFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "Um auditor-fiscal utiliza solução de IA homologada pela Receita Federal que classifica declarações por risco e recomenda a autuação de determinado contribuinte. À luz da Portaria RFB nº 647/2026, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A recomendação vincula o auditor sempre que a solução atingir o nível de acurácia definido para o caso de uso.",
+      "B": "O auditor pode afastar a recomendação, desde que o curador da solução autorize previamente a divergência.",
+      "C": "A decisão final cabe exclusivamente ao auditor, que deve exercer juízo crítico e independente e responde por ela.",
+      "D": "A homologação da solução pela instituição dispensa o auditor de checar fatos e avaliar vieses do conteúdo gerado.",
+      "E": "A responsabilidade pela decisão passa à Cotec, unidade a quem compete a análise técnica dos casos de uso de IA."
     },
     "gabarito": "C",
-    "comentario": "A é falsa: o tratamento pela RFB independe de consentimento (arts. 7º, II e III, e 23 — obrigação legal e execução de políticas públicas). B é pegadinha clássica: CPF e renda NÃO constam no rol taxativo de dados pessoais sensíveis do art. 5º, II da LGPD. C é correta (art. 12 da LGPD). D viola o art. 26, § 1º. E viola o art. 48 (obrigação de comunicação à ANPD e ao titular aplica-se também ao Poder Público)."
+    "comentario": "C (correta): É a regra do art. 5º, parágrafo único: decisão final e ato administrativo competem exclusivamente ao agente público responsável, que responde pela decisão. A (falsa): As soluções de IA não substituem, não condicionam e nem vinculam o exercício das competências legais (art. 5º, caput); a Portaria não abre exceção por nível de acurácia. B (falsa): O curador monitora a qualidade da solução de IA generativa (art. 12), mas não autoriza nem controla a decisão do agente público, que tem juízo independente (art. 5º, parágrafo único). D (falsa): Os usuários devem revisar, validar, checar fatos e avaliar eventuais vieses (art. 17, II), mesmo em solução homologada; a homologação apenas permite o uso (art. 15). E (falsa): A Cotec realiza a análise técnica dos casos de uso (art. 9º, III), mas a responsabilidade pela decisão permanece com o agente público (art. 5º, parágrafo único)."
+  },
+  {
+    "id": "fd-22",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "peso": 1,
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026) — Governança",
+    "origem": "Inédita Estilo FGV — AFRFB 2027",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma área de negócio da Receita Federal propõe novo caso de uso de IA generativa, destinado ao ambiente produtivo e não enquadrado em tipologia de aprovação automática. Segundo a governança de IA prevista na Portaria RFB nº 647/2026, é correto afirmar que:",
+    "alternativas": {
+      "A": "a área de negócio decide sobre a aceitação dos riscos operacionais, a Cotec faz a análise técnica e o CTSI aprova e prioriza o caso de uso.",
+      "B": "a Cotec aprova e prioriza o caso de uso, o CTSI faz a análise técnica e a área de negócio decide sobre a arquitetura tecnológica da solução.",
+      "C": "o CTSI designa o curador entre os seus membros, a Cotec aceita os riscos operacionais e a área de negócio delibera sobre dilemas éticos.",
+      "D": "a área de negócio aprova o caso de uso por conta própria, cabendo à Cotec e ao CTSI apenas o registro posterior da solução implantada.",
+      "E": "o CTSI aprova somente soluções em estágio experimental, pois as destinadas à produção dependem apenas de análise técnica da Cotec."
+    },
+    "gabarito": "A",
+    "comentario": "A (correta): Negócio aceita os riscos operacionais (art. 7º, I); a Cotec realiza a análise técnica prévia (arts. 9º, III, e 10); o CTSI aprova e prioriza os casos de uso (art. 8º, I). B (falsa): Inverte os papéis: aprovar e priorizar é do CTSI (art. 8º, I); análise técnica e arquitetura são da Cotec (arts. 7º, II, e 9º, III). C (falsa): O curador é servidor da área de negócio (art. 2º, XVII), a quem cabe a designação (art. 11); os riscos operacionais são da área de negócio e os dilemas éticos, do CTSI (art. 7º, I e III). D (falsa): Os casos de uso são submetidos previamente à Cotec, que consolida subsídios para a deliberação do CTSI (art. 10); não se trata de mero registro posterior. E (falsa): É o contrário: a solução em estágio experimental é que pode ser desenvolvida sem a aprovação do CTSI (art. 8º, § 1º)."
+  },
+  {
+    "id": "fd-23",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "peso": 1,
+    "topico": "Política de IA da RFB (Portaria RFB nº 647/2026) — Dados e Contratação",
+    "origem": "Inédita Estilo FGV — AFRFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "Sobre o uso de soluções de IA no ambiente informatizado da Receita Federal e a proteção de dados pessoais e sigilosos, assinale a alternativa correta de acordo com a Portaria RFB nº 647/2026.",
+    "alternativas": {
+      "A": "Toda solução homologada pode receber dados sigilosos, pois a homologação já equivale à autorização expressa exigida pela norma.",
+      "B": "A vedação à inserção de dados pessoais em soluções de IA é absoluta e não pode ser afastada, nem por autorização expressa.",
+      "C": "Soluções públicas de IA da internet, ainda que não homologadas, podem ser usadas, desde que não recebam dados sigilosos.",
+      "D": "A empresa contratada pode aproveitar os dados para calibrar seus próprios modelos de IA, desde que não os ceda a terceiros.",
+      "E": "A inserção de dados pessoais ou sigilosos é, em regra, vedada, salvo autorização expressa, e a Cotec mantém a lista das soluções autorizadas."
+    },
+    "gabarito": "E",
+    "comentario": "E (correta): Reproduz a regra do art. 16, caput, e o dever da Cotec de manter repositório atualizado das soluções autorizadas (art. 16, § 1º). A (falsa): Homologação (art. 15) não se confunde com autorização para dados protegidos: a Cotec mantém relação específica das soluções autorizadas a utilizá-los e das condições de uso (art. 16, § 1º). B (falsa): A própria norma ressalva a hipótese de autorização expressa (art. 16, caput) e excepciona soluções experimentais em estação ou ambiente institucional (art. 16, § 2º). C (falsa): O uso é restrito às soluções desenvolvidas, contratadas ou homologadas pela instituição, em ambiente seguro e sob sua governança (art. 15), qualquer que seja o dado inserido. D (falsa): É vedada a adoção de soluções cujos termos permitam aproveitar dados para treinar, aperfeiçoar ou calibrar modelos próprios ou de terceiros (art. 24, parágrafo único)."
+  },
+  {
+    "id": "fd-24",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "peso": 1,
+    "topico": "Governança e Qualidade de Dados",
+    "origem": "Inédita Estilo FGV — AFRFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "Em uma base cadastral, constatou-se que (I) alguns CPFs têm formato e dígitos verificadores corretos, mas pertencem a pessoa diversa da indicada no registro, e que (II) um mesmo contribuinte aparece em dois registros. Para tratar o problema, o órgão adotou modelo em que um núcleo central fixa padrões mínimos comuns e cada domínio de negócio decide e executa localmente. As dimensões de qualidade comprometidas em I e II e o modelo de governança adotado são, respectivamente:",
+    "alternativas": {
+      "A": "validade, completude e governança centralizada.",
+      "B": "acurácia, unicidade e governança federada.",
+      "C": "validade, unicidade e governança compartilhada.",
+      "D": "acurácia, tempestividade e governança centralizada.",
+      "E": "completude, unicidade e governança federada."
+    },
+    "gabarito": "B",
+    "comentario": "B (correta): O dado não corresponde à realidade (acurácia), há registro duplicado (unicidade) e padrões centrais convivem com decisão local por domínio (governança federada). A (falsa): O CPF atende ao formato e à regra dos dígitos, logo é válido; não há campo ausente (completude); e o modelo não concentra as decisões no núcleo central. C (falsa): A validade está preservada em I; e, na governança compartilhada, decisão e execução são divididas entre a unidade central e as áreas, sem a autonomia por domínio descrita. D (falsa): Duplicidade não é problema de tempestividade (dado disponível e atual quando necessário), e a governança centralizada concentraria as decisões. E (falsa): Em I o campo está preenchido: o defeito é de acurácia, não de completude."
+  },
+  {
+    "id": "fd-25",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Fluência em Dados",
+    "peso": 1,
+    "topico": "Microsoft Fabric (OneLake, Atalhos e Espelhamento)",
+    "origem": "Inédita Estilo FGV — AFRFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "Uma equipe precisa analisar no Microsoft Fabric arquivos em formato Parquet armazenados no Amazon S3, sem copiá-los para o OneLake. A solução adequada é:",
+    "alternativas": {
+      "A": "criar um espelhamento (mirroring), recurso que somente aponta para a origem, sem replicar dados no OneLake.",
+      "B": "provisionar um OneLake para cada workspace, já que cada área de trabalho possui o seu data lake isolado.",
+      "C": "carregar os arquivos por um pipeline do Data Factory, único meio de o Fabric acessar dados de outra nuvem.",
+      "D": "criar no OneLake um atalho (shortcut) para o S3, que dá acesso aos dados na origem, sem duplicá-los.",
+      "E": "instalar o Fabric em servidores próprios, pois a plataforma é oferecida como infraestrutura (IaaS)."
+    },
+    "gabarito": "D",
+    "comentario": "D (correta): Os atalhos dão acesso sem cópia a fontes externas, como ADLS, Amazon S3 e Google Cloud Storage. A (falsa): O espelhamento faz o oposto: replica continuamente os dados da origem para o OneLake. B (falsa): Há um único OneLake por locatário (tenant); os workspaces são organizados dentro dele. C (falsa): O pipeline copiaria os dados, o que o enunciado veda, e não é o único meio: os atalhos também alcançam outras nuvens. E (falsa): O Fabric é oferecido como software como serviço (SaaS), sem infraestrutura para o cliente instalar ou administrar."
   },
   {
     "id": "pt-01",
@@ -389,14 +484,14 @@
     "dificuldade": "Média",
     "enunciado": "Leia a frase abaixo, extraída de um relatório de fiscalização tributária:\n\"Mesmo após a digitalização do SPED, algumas empresas ainda continuam a subfaturar operações interestaduais.\"\nCom base exclusivamente nos marcadores linguísticos presentes no enunciado, assinale a afirmação que representa um pressuposto (e não uma extrapolação ou mero subentendido).",
     "alternativas": {
-      "A": "A digitalização do SPED eliminou totalmente a sonegação nas operações internas.",
-      "B": "Antes da digitalização do SPED, já havia empresas que subfaturavam operações interestaduais.",
+      "A": "Antes da digitalização do SPED, já havia empresas que subfaturavam operações interestaduais.",
+      "B": "A digitalização do SPED eliminou totalmente a sonegação nas operações internas.",
       "C": "A Receita Federal não possui capacidade técnica para auditar operações interestaduais.",
       "D": "Todas as empresas brasileiras praticam subfaturamento quando não há fiscalização presencial.",
       "E": "A digitalização do SPED foi criada exclusivamente para punir crimes interestaduais."
     },
-    "gabarito": "B",
-    "comentario": "Os marcadores linguísticos 'ainda' e 'continuam a' funcionam como gatilhos de pressuposição: afirmar que algumas empresas ainda continuam a subfaturar pressupõe necessariamente que já subfaturavam antes da digitalização do SPED (B correta). As alternativas A, C, D e E são extrapolações ou generalizações indevidas sem respaldo textual."
+    "gabarito": "A",
+    "comentario": "Os marcadores linguísticos 'ainda' e 'continuam a' funcionam como gatilhos de pressuposição: afirmar que algumas empresas ainda continuam a subfaturar pressupõe necessariamente que já subfaturavam antes da digitalização do SPED (A correta). As alternativas B, C, D e E são extrapolações ou generalizações indevidas sem respaldo textual."
   },
   {
     "id": "pt-02",
@@ -430,11 +525,11 @@
       "A": "O período II está gramaticalmente incorreto porque separa o sujeito do predicado por meio de vírgulas.",
       "B": "Ambos os períodos estão gramaticalmente corretos e expressam exatamente o mesmo sentido, sendo as vírgulas meramente estilísticas.",
       "C": "No período I, afirma-se que todos os contribuintes de um universo aderiram à autorregularização; no II, restringe-se o fato a apenas um subconjunto.",
-      "D": "Ambos os períodos estão gramaticalmente corretos, mas o período I restringe a afirmação a um subgrupo de contribuintes, enquanto o período II generaliza a adesão a todo o conjunto referido.",
-      "E": "O período I apresenta erro de pontuação, pois toda oração iniciada pelo pronome relativo 'que' deve vir isolada entre vírgulas."
+      "D": "O período I apresenta erro de pontuação, pois toda oração iniciada pelo pronome relativo 'que' deve vir isolada entre vírgulas.",
+      "E": "Ambos estão corretos, mas I restringe a afirmação a um subgrupo de contribuintes, e II a estende a todo o conjunto referido."
     },
-    "gabarito": "D",
-    "comentario": "Ambos os períodos estão gramaticalmente corretos (duas vírgulas isolando oração explicativa intercalada não violam a regra de sujeito-verbo, invalidando A e E). Em I, a oração adjetiva sem vírgulas é RESTRITIVA (refere-se apenas ao subgrupo que aderiu); em II, com vírgulas, é EXPLICATIVA (generaliza a característica a todo o conjunto mencionado). Gabarito: D (B e C invertem ou negam a diferença semântica)."
+    "gabarito": "E",
+    "comentario": "Ambos os períodos estão gramaticalmente corretos (duas vírgulas isolando oração explicativa intercalada não violam a regra de sujeito-verbo, e a oração restritiva dispensa vírgulas, invalidando A e D). Em I, a oração adjetiva sem vírgulas é RESTRITIVA (refere-se apenas ao subgrupo que aderiu); em II, com vírgulas, é EXPLICATIVA (generaliza a característica a todo o conjunto mencionado). Gabarito: E (B nega e C inverte a diferença semântica)."
   },
   {
     "id": "pt-04",
@@ -466,13 +561,13 @@
     "enunciado": "Assinale a opção em que a concordância verbal com o pronome 'se' está em desacordo com a norma culta da Língua Portuguesa.",
     "alternativas": {
       "A": "Lavraram-se, no primeiro trimestre, mais de trezentos autos de infração aduaneira.",
-      "B": "Trata-se de operações triangulares estruturadas para ocultar o real adquirente.",
+      "B": "Trata-se de operações triangulares estruturadas para ocultar o real adquirente das mercadorias.",
       "C": "Necessita-se de analistas especializados em ciência de dados e aprendizado de máquina.",
-      "D": "Deve-se apurar rigorosamente as divergências identificadas na malha fiscal das pessoas jurídicas.",
+      "D": "Apurou-se com rigor as divergências identificadas na malha fiscal das pessoas jurídicas.",
       "E": "Obedeceu-se integralmente às novas diretrizes de conformidade cooperativa."
     },
     "gabarito": "D",
-    "comentario": "Em A, 'lavrar' é VTD + PA + sujeito plural -> 'Lavraram-se' (correta). Em B, C e E, os verbos são VTI ('tratar de', 'necessitar de', 'obedecer a'), logo 'se' é IIS e o verbo fica na 3ª pessoa do singular (corretas). Em D (gabarito — incorreta), 'apurar' é VTD, portanto 'se' é pronome apassivador e 'as divergências identificadas...' é o sujeito paciente plural (= As divergências devem ser apuradas), exigindo plural no auxiliar: 'Devem-se apurar rigorosamente as divergências...'."
+    "comentario": "Em A, 'lavrar' é VTD + PA + sujeito plural -> 'Lavraram-se' (correta). Em B, C e E, os verbos são VTI ('tratar de', 'necessitar de', 'obedecer a'), logo 'se' é IIS e o verbo fica na 3ª pessoa do singular (corretas). Em D (gabarito — incorreta), 'apurar' é VTD, portanto 'se' é pronome apassivador e 'as divergências identificadas...' é o sujeito paciente plural (= As divergências foram apuradas), exigindo 'Apuraram-se com rigor as divergências...'."
   },
   {
     "id": "pt-06",
@@ -484,14 +579,14 @@
     "dificuldade": "Média",
     "enunciado": "Leia a frase original ambígua: \"O auditor questionou o contador sobre o erro em seu parecer técnico.\" Assinale a alternativa que apresenta uma frase isenta de ambiguidade (considerando clareza referencial e sintática).",
     "alternativas": {
-      "A": "O diretor comunicou ao gerente que sua proposta de fiscalização fora rejeitada.",
+      "A": "O auditor questionou o contador a respeito do erro encontrado no parecer técnico elaborado por este.",
       "B": "A comissão analisou o relatório do contribuinte que apresentou graves falhas metodológicas.",
-      "C": "O auditor questionou o contador a respeito do erro encontrado no parecer técnico elaborado por este.",
+      "C": "O diretor comunicou ao gerente que sua proposta de fiscalização das empresas do setor fora rejeitada.",
       "D": "O juiz proibiu a testemunha de depor na audiência em sua defesa.",
       "E": "A fiscalização do órgão arrecadador surpreendeu o mercado financeiro pela rapidez."
     },
-    "gabarito": "C",
-    "comentario": "A e D mantêm ambiguidade do possessivo 'sua'. B possui ambiguidade do relativo 'que' (o relatório ou o contribuinte apresentou falhas?). E tem ambiguidade entre agente e paciente ('do órgão arrecadador' — fiscalizou ou foi fiscalizado?). C (correta) elimina a ambiguidade ao substituir 'seu' por 'elaborado por este' (retomando o referente mais próximo, 'o contador')."
+    "gabarito": "A",
+    "comentario": "A (correta) elimina a ambiguidade ao substituir 'seu' por 'elaborado por este' (retomando o referente mais próximo, 'o contador'). B possui ambiguidade do relativo 'que' (o relatório ou o contribuinte apresentou falhas?). C e D mantêm ambiguidade do possessivo 'sua'. E tem ambiguidade entre agente e paciente ('do órgão arrecadador' — fiscalizou ou foi fiscalizado?)."
   },
   {
     "id": "pt-07",
@@ -522,14 +617,14 @@
     "dificuldade": "Média",
     "enunciado": "Assinale a opção em que o emprego do acento indicativo de crase está plenamente correto em todas as ocorrências.",
     "alternativas": {
-      "A": "A nova instrução normativa aplica-se à todas as operações realizadas à prazo no comércio eletrônico.",
-      "B": "O contribuinte apresentou recurso à Delegacia de Julgamento visando à revisão da multa aplicada àquela importação.",
+      "A": "O contribuinte apresentou recurso à Delegacia de Julgamento visando à revisão da multa aplicada àquela importação.",
+      "B": "A nova instrução normativa aplica-se à todas as operações realizadas à prazo no comércio eletrônico.",
       "C": "Daqui à duas semanas, os auditores passarão à fiscalizar empresas submetidas à regimes especiais.",
       "D": "O despacho foi entregue à Vossa Senhoria, que determinou o retorno imediato à casa após a diligência.",
       "E": "A empresa permaneceu frente à frente com o fisco, disposta à negociar o parcelamento à vista."
     },
-    "gabarito": "B",
-    "comentario": "Em B (correta): 'apresentou recurso a + a Delegacia' = à Delegacia; 'visar (= objetivar) a + a revisão' = à revisão; 'aplicada a + aquela' = àquela. A erra antes de indefinido ('a todas') e masculino ('a prazo'); C erra antes de tempo futuro, verbo e masculino plural; D erra antes de 'Vossa Senhoria' e 'casa' não especificada; E erra entre palavras repetidas ('frente a frente') e antes de verbo ('a negociar')."
+    "gabarito": "A",
+    "comentario": "Em A (correta): 'apresentou recurso a + a Delegacia' = à Delegacia; 'visar (= objetivar) a + a revisão' = à revisão; 'aplicada a + aquela' = àquela. B erra antes de indefinido ('a todas') e masculino ('a prazo'); C erra antes de tempo futuro, verbo e masculino plural; D erra antes de 'Vossa Senhoria' e 'casa' não especificada; E erra entre palavras repetidas ('frente a frente') e antes de verbo ('a negociar')."
   },
   {
     "id": "pt-09",
@@ -561,10 +656,10 @@
     "enunciado": "Leia o trecho: \"Costuma-se repetir que o aumento de alíquotas eleva mecanicamente a arrecadação pública. Tal premissa, contudo, ignora que cargas excessivas incentivam a informalidade e corroem a própria base tributável, de modo que reformas orientadas à simplificação tendem a produzir ganhos fiscais mais duradouros.\" Assinale a alternativa que apresenta uma inferência logicamente autorizada pelo texto.",
     "alternativas": {
       "A": "O autor defende que qualquer aumento de alíquota inevitavelmente reduz a arrecadação pública.",
-      "B": "Segundo o autor, a crença de que alíquotas maiores geram aumento automático de receita desconsidera efeitos comportamentais sobre a base de cálculo.",
+      "B": "Segundo o autor, a crença de que alíquotas maiores elevam sozinhas a receita desconsidera efeitos sobre a base tributável.",
       "C": "O texto comprova que a informalidade é a única causa da queda de arrecadação em países em desenvolvimento.",
       "D": "Para o autor, reformas de simplificação garantem, com absoluta certeza, o fim da informalidade.",
-      "E": "O autor concorda integralmente com a tese apresentada na primeira frase, apenas acrescentando uma ressalva secundária."
+      "E": "O autor concorda integralmente com a tese apresentada na primeira frase, limitando-se a acrescentar-lhe uma ressalva secundária."
     },
     "gabarito": "B",
     "comentario": "B (correta) sintetiza fielmente o argumento do autor: refuta a visão mecânica de senso comum ('Costuma-se repetir... contudo, ignora...') ao mostrar que cargas excessivas estimulam informalidade e corroem a base. A extrapola ('qualquer aumento', 'inevitavelmente'); C extrapola ('única causa', 'países em desenvolvimento'); D viola o modalizador 'tendem a produzir'; E confunde a voz citada com a voz do autor."
@@ -639,11 +734,11 @@
       "A": "Quando o auditor vir os registros contábeis originais, elaborará o termo de constatação.",
       "B": "Se a empresa mantivesse a escrituração regular, não sofreria o arbitramento do lucro.",
       "C": "Caso o contribuinte requeira o parcelamento no prazo legal, obterá redução da multa de ofício.",
-      "D": "Se o importador intervir tempestivamente no despacho, poderá corrigir a declaração sem perdimento.",
-      "E": "Quando o parecer definitivo vier aos autos, a delegacia proferirá a decisão final."
+      "D": "Quando o parecer definitivo vier aos autos, a delegacia proferirá a decisão final.",
+      "E": "Se o importador intervir tempestivamente no despacho, poderá corrigir a declaração sem perdimento."
     },
-    "gabarito": "D",
-    "comentario": "O verbo 'intervir' deriva de 'vir', cujo futuro do subjuntivo é 'vier'. Logo, o correto em D (gabarito — incorreta) é 'Se o importador intervier tempestivamente...'. As demais estão impecáveis: futuro do subjuntivo de ver = vir (A); imperfeito subjuntivo de manter = mantivesse + futuro do pretérito (B); presente subjuntivo de requerer = requeira (C); futuro do subjuntivo de vir = vier (E)."
+    "gabarito": "E",
+    "comentario": "O verbo 'intervir' deriva de 'vir', cujo futuro do subjuntivo é 'vier'. Logo, o correto em E (gabarito — incorreta) é 'Se o importador intervier tempestivamente...'. As demais estão impecáveis: futuro do subjuntivo de ver = vir (A); imperfeito do subjuntivo de manter = mantivesse + futuro do pretérito (B); presente do subjuntivo de requerer = requeira (C); futuro do subjuntivo de vir = vier (D)."
   },
   {
     "id": "pt-15",
@@ -657,7 +752,7 @@
     "alternativas": {
       "A": "Trata-se de um texto puramente narrativo, cuja finalidade principal é relatar cronologicamente um fato policial sem defender ponto de vista.",
       "B": "Trata-se de um texto injuntivo, pois ordena aos auditores o procedimento técnico de cruzamento de dados.",
-      "C": "O primeiro período traz uma sequência narrativa usada como argumento de exemplificação para sustentar a tese argumentativa formulada no segundo período.",
+      "C": "O primeiro período traz uma sequência narrativa que serve de exemplo para sustentar a tese formulada no segundo período.",
       "D": "O parágrafo é exclusivamente descritivo, limitando-se a caracterizar as empresas de fachada sem estabelecer relação de causa ou conclusão.",
       "E": "O segundo período contradiz o primeiro ao afirmar que a fiscalização física em portos é totalmente dispensável."
     },
@@ -674,14 +769,14 @@
     "dificuldade": "Média",
     "enunciado": "Assinale a alternativa em que todas as concordâncias nominais respeitam a norma culta.",
     "alternativas": {
-      "A": "Seguem anexo ao processo as certidões negativas e os extratos bancários solicitados.",
+      "A": "A auditora estava meio preocupada, mas apresentou provas bastantes para fundamentar a autuação.",
       "B": "Os fiscais ficaram bastantes surpresos com a velocidade da resposta eletrônica.",
       "C": "É proibido a entrada de pessoas não autorizadas na zona primária alfandegada.",
-      "D": "A auditora estava meio preocupada, mas apresentou provas bastantes para fundamentar a autuação.",
+      "D": "Seguem anexo ao processo as certidões negativas e os extratos bancários solicitados.",
       "E": "Elas mesmo conferiram as declarações e declararam-se quites com a obrigação acessória."
     },
-    "gabarito": "D",
-    "comentario": "Em D (correta), 'meio' (= um pouco, advérbio modificando adjetivo) fica invariável, e 'bastantes' (= suficientes, adjetivo modificando o substantivo plural 'provas') varia corretamente! A erra 'anexo' (deve ser 'anexos'); B erra 'bastantes' antes de adjetivo (advérbio invariável: 'bastante surpresos'); C erra 'É proibido a entrada' (com artigo, varia: 'É proibida a entrada'); E erra 'Elas mesmo' (deve ser 'Elas mesmas')."
+    "gabarito": "A",
+    "comentario": "Em A (correta), 'meio' (= um pouco, advérbio modificando adjetivo) fica invariável, e 'bastantes' (= suficientes, adjetivo modificando o substantivo plural 'provas') varia corretamente! B erra 'bastantes' antes de adjetivo (advérbio invariável: 'bastante surpresos'); C erra 'É proibido a entrada' (com artigo, varia: 'É proibida a entrada'); D erra 'anexo' (deve ser 'anexos'); E erra 'Elas mesmo' (deve ser 'Elas mesmas')."
   },
   {
     "id": "pt-17",
@@ -713,13 +808,13 @@
     "enunciado": "Assinale a alternativa que apresenta redação clara, concisa, dotada de paralelismo sintático-semântico e plena correção gramatical.",
     "alternativas": {
       "A": "A Receita Federal tem como metas a simplificação tributária, combater fraudes aduaneiras e que haja transparência fiscal.",
-      "B": "O sistema não só reduz o tempo de desembaraço, mas também aumenta a precisão na seleção de cargas suspeitas.",
+      "B": "O Brasil e a União Europeia assinaram acordos bilaterais; aquele focará na exportação agrícola, e este, na industrial.",
       "C": "A medida visa criar novos mecanismos inovadores para enfrentar de frente o problema da evasão de divisas.",
       "D": "O auditor analisou e respondeu o requerimento protocolado pelo representante legal da importadora.",
-      "E": "O Brasil e a União Europeia assinaram acordos bilaterais; aquele focará na exportação agrícola, e este, na industrial."
+      "E": "O sistema não só reduz o tempo de desembaraço, mas também aumenta a precisão na seleção de cargas suspeitas."
     },
-    "gabarito": "B",
-    "comentario": "B (correta) apresenta paralelismo simétrico ('não só reduz..., mas também aumenta...'), clareza e correção. A quebra o paralelismo misturando substantivo, infinitivo e oração desenvolvida; C contém pleonasmos ('novos... inovadores', 'enfrentar de frente'); D comete erro de regência cruzada ('analisou' é VTD, mas 'responder' no sentido de dar resposta é VTI: 'respondeu ao requerimento'); E erra concordância referencial ('a União Europeia' exige o feminino 'esta', não 'este')."
+    "gabarito": "E",
+    "comentario": "E (correta) apresenta paralelismo simétrico ('não só reduz..., mas também aumenta...'), clareza e correção. A quebra o paralelismo misturando substantivo, infinitivo e oração desenvolvida; B erra concordância referencial ('a União Europeia' exige o feminino 'esta', não 'este'); C contém pleonasmos ('novos... inovadores', 'enfrentar de frente'); D comete erro de regência cruzada ('analisou' é VTD, mas 'responder' no sentido de dar resposta é VTI: 'respondeu ao requerimento')."
   },
   {
     "id": "ing-01",
@@ -732,8 +827,8 @@
     "enunciado": "Read the excerpt:\n\"Over the past decade, revenue authorities have rolled out mandatory real-time electronic invoicing systems, leaving far less room for paper-based tax evasion. Yet digitization alone does not automatically translate into higher compliance, as sophisticated actors have shifted toward complex cross-border arrangements and aggressive tax avoidance. Agencies have deployed machine learning algorithms to flag anomalous refund claims, albeit not without institutional friction: critics warn that opaque scoring models risk embedding algorithmic bias against small businesses. Consequently, policymakers stress that automated risk profiling must remain an aid to human auditors rather than a substitute for legal due process.\"\n\nAccording to the passage as a whole, which statement best captures its central argument?",
     "alternativas": {
       "A": "Real-time electronic invoicing has permanently eliminated all forms of tax evasion and aggressive tax avoidance.",
-      "B": "Although electronic invoicing and machine learning strengthen tax enforcement, automated tools require human oversight and legal safeguards to avoid unfair bias.",
-      "C": "Small businesses are deliberately excluded from electronic invoicing because their cash flows cannot be analyzed by algorithms.",
+      "B": "E-invoicing and machine learning strengthen enforcement, but automated tools still require human oversight and legal safeguards.",
+      "C": "Small businesses are deliberately excluded from electronic invoicing because their erratic cash flows cannot be properly analyzed by algorithms.",
       "D": "Revenue authorities should abandon predictive machine learning models and return exclusively to paper-based tax audits.",
       "E": "Aggressive tax avoidance is illegal only when carried out through domestic shell companies."
     },
@@ -769,14 +864,14 @@
     "dificuldade": "Média",
     "enunciado": "In the sentence \"Revenue authorities across emerging and advanced economies alike have rolled out mandatory real-time electronic invoicing systems to cross-check value-added tax credits against declared liabilities\", the phrasal verb 'rolled out' and the noun 'liabilities' mean, respectively:",
     "alternativas": {
-      "A": "canceled / freedoms.",
-      "B": "implemented / tax obligations.",
-      "C": "postponed / profits.",
+      "A": "implemented / tax obligations.",
+      "B": "canceled / civil freedoms.",
+      "C": "postponed / undistributed profits.",
       "D": "outsourced / assets.",
-      "E": "investigated / penalties."
+      "E": "investigated / late-payment penalties."
     },
-    "gabarito": "B",
-    "comentario": "'Roll out' = lançar/implantar gradualmente (implemented); 'liabilities' = passivos/obrigações tributárias declaradas (tax obligations) — cuidado com o falso cognato 'liberties' (freedoms em A) e o antônimo contábil 'assets' (D). Gabarito: B."
+    "gabarito": "A",
+    "comentario": "'Roll out' = lançar/implantar gradualmente (implemented); 'liabilities' = passivos/obrigações tributárias declaradas (tax obligations) — cuidado com o falso cognato 'liberties' (freedoms em B) e o antônimo contábil 'assets' (D). Gabarito: A."
   },
   {
     "id": "ing-04",
@@ -827,13 +922,13 @@
     "enunciado": "Read the excerpts:\n1. \"Border agencies have stepped up physical inspections in bonded warehouses.\"\n2. \"Bottlenecks drive up costs that importers ultimately pass on to domestic consumers.\"\n3. \"Customs officers must crack down on under-invoicing and origin fraud.\"\n\nThe phrasal verbs 'stepped up', 'pass on to', and 'crack down on' mean, respectively:",
     "alternativas": {
       "A": "reduced / conceal from / tolerate.",
-      "B": "intensified / transfer to / strictly repress.",
-      "C": "suspended / refund to / negotiate with.",
-      "D": "privatized / distribute to / deregulate.",
+      "B": "privatized / distribute to / deregulate.",
+      "C": "suspended / refund to / negotiate directly with.",
+      "D": "intensified / transfer to / strictly repress.",
       "E": "automated / sell to / subsidize."
     },
-    "gabarito": "B",
-    "comentario": "'Step up' = intensificar/reforçar; 'pass on to' = repassar/transferir custos a; 'crack down on' = reprimir rigorosamente. Gabarito: B."
+    "gabarito": "D",
+    "comentario": "'Step up' = intensificar/reforçar; 'pass on to' = repassar/transferir custos a; 'crack down on' = reprimir rigorosamente. Gabarito: D."
   },
   {
     "id": "ing-07",
@@ -846,8 +941,8 @@
     "enunciado": "Read the paragraph:\n\"Predictably, firms have adapted to higher tariffs by rerouting shipments through third countries that enjoy preferential trade agreements—a practice known as transshipment. Consequently, border agencies have stepped up physical inspections in bonded warehouses and tightened enforcement of rules of origin to verify whether substantial transformation genuinely occurred in the exporting nation.\"\n\nAccording to the passage, what is the specific purpose of enforcing rules of origin in response to transshipment?",
     "alternativas": {
       "A": "To calculate the exact maritime insurance cost shown on the bill of lading.",
-      "B": "To prohibit the storage of imported merchandise inside bonded warehouses.",
-      "C": "To confirm whether the exported product actually underwent substantial transformation in the claimed country of origin.",
+      "B": "To prohibit the storage of imported merchandise in bonded warehouses until all customs duties have been paid.",
+      "C": "To confirm whether the product truly underwent substantial transformation in the claimed country of origin.",
       "D": "To eliminate all preferential trade agreements among neighboring nations.",
       "E": "To force domestic consumers to purchase only locally manufactured semiconductors."
     },
@@ -865,13 +960,13 @@
     "enunciado": "Read the excerpt:\n\"Overly rigid customs clearance bottlenecks can disrupt just-in-time supply chains and drive up costs for consumers. The challenge for modern customs officers is therefore twofold: to crack down on under-invoicing and origin fraud while ensuring that legitimate, compliant traders experience swift and predictable border clearance.\"\n\nThe 'twofold' challenge described by the author consists of balancing:",
     "alternativas": {
       "A": "lowering domestic interest rates while raising corporate income taxes.",
-      "B": "rigorous control against customs fraud with fast, predictable clearance for compliant traders.",
+      "B": "subsidizing electric vehicles while eliminating customs duties on consumer goods.",
       "C": "expanding paper documentation while reducing the number of border inspectors.",
-      "D": "imposing countervailing duties on all imports while abolishing anti-dumping rules.",
-      "E": "subsidizing electric vehicles while eliminating customs duties on consumer goods."
+      "D": "imposing countervailing duties on all imported goods while abolishing every existing anti-dumping rule.",
+      "E": "rigorous control against customs fraud with fast, predictable clearance for compliant traders."
     },
-    "gabarito": "B",
-    "comentario": "O trecho explica explicitamente o dilema duplo ('twofold'): reprimir subfaturamento e fraude de origem enquanto se garante desembaraço ágil e previsível ('swift and predictable border clearance') para operadores legítimos e conformes. Gabarito: B."
+    "gabarito": "E",
+    "comentario": "O trecho explica explicitamente o dilema duplo ('twofold'): reprimir subfaturamento e fraude de origem enquanto se garante desembaraço ágil e previsível ('swift and predictable border clearance') para operadores legítimos e conformes. Gabarito: E."
   },
   {
     "id": "ing-09",
@@ -883,14 +978,14 @@
     "dificuldade": "Difícil",
     "enunciado": "In the sentence \"Finding a durable settlement on international digital taxation will require a genuine compromise—one that safeguards sovereign fiscal space without fracturing the digital economy\", the noun 'compromise' is closest in meaning to:",
     "alternativas": {
-      "A": "an unconditional legal obligation.",
+      "A": "an unconditional and binding legal obligation.",
       "B": "a security vulnerability.",
-      "C": "a mutual concession / balanced agreement.",
+      "C": "a scheduled diplomatic appointment.",
       "D": "a financial loss.",
-      "E": "a scheduled diplomatic appointment."
+      "E": "a mutual concession / balanced agreement."
     },
-    "gabarito": "C",
-    "comentario": "Falso cognato clássico FGV: como substantivo em contexto negociado/diplomático, 'compromise' significa acordo equilibrado mediante concessões mútuas (C correta) — não 'compromisso de agenda' (appointment, E) nem 'prejuízo' (loss, D)."
+    "gabarito": "E",
+    "comentario": "Falso cognato clássico FGV: como substantivo em contexto negociado/diplomático, 'compromise' significa acordo equilibrado mediante concessões mútuas (E correta) — não 'compromisso de agenda' (appointment, C) nem 'prejuízo' (loss, D)."
   },
   {
     "id": "ing-10",
@@ -921,8 +1016,8 @@
     "dificuldade": "Média",
     "enunciado": "Read the excerpt:\n\"More than 135 jurisdictions endorsed the OECD's Pillar Two framework, which establishes a 15% global minimum effective tax rate on large multinational groups. Notwithstanding this historic consensus, several developing nations contend that the new rules primarily benefit capital-exporting countries, leaving market jurisdictions with limited fiscal gains unless supplemented by targeted withholding taxes on digital services.\"\n\nAccording to the excerpt, why do several developing nations express reservations about Pillar Two?",
     "alternativas": {
-      "A": "Because it imposes a 15% tax rate exclusively on small domestic digital startups.",
-      "B": "Because they argue its fiscal benefits accrue mainly to capital-exporting countries rather than market jurisdictions.",
+      "A": "Because it imposes a 15% tax rate exclusively on small domestic digital startups, sparing large multinational groups.",
+      "B": "Because they argue its benefits accrue mainly to capital-exporting countries rather than market jurisdictions.",
       "C": "Because fewer than 35 jurisdictions agreed to sign the original consensus.",
       "D": "Because it prohibits the collection of corporate income tax from factories with physical presence.",
       "E": "Because it forces developing nations to abolish the World Trade Organization."
@@ -942,12 +1037,12 @@
     "alternativas": {
       "A": "trade retaliation / past obligation.",
       "B": "multilateral cooperation / absolute certainty.",
-      "C": "a genuine compromise / possibility.",
-      "D": "the digital economy / formal permission.",
+      "C": "the digital economy / formal permission.",
+      "D": "a genuine compromise / possibility.",
       "E": "a unilateral digital levy / prohibition."
     },
-    "gabarito": "C",
-    "comentario": "O pronome substitutivo 'one' retoma o sintagma nominal imediatamente anterior 'a genuine compromise'; e o verbo modal 'could' expressa possibilidade epistêmica ('poderiam desencadear retaliação comercial'). Gabarito: C."
+    "gabarito": "D",
+    "comentario": "O pronome substitutivo 'one' retoma o sintagma nominal imediatamente anterior 'a genuine compromise'; e o verbo modal 'could' expressa possibilidade epistêmica ('poderiam desencadear retaliação comercial'). Gabarito: D."
   },
   {
     "id": "rlm-01",
@@ -961,12 +1056,12 @@
     "alternativas": {
       "A": "Se o importador não subfaturar a mercadoria, então a Receita Federal não aplicará a pena de perdimento.",
       "B": "Se a Receita Federal aplicar a pena de perdimento, então o importador subfaturou a mercadoria.",
-      "C": "O importador não subfatura a mercadoria ou a Receita Federal aplica a pena de perdimento.",
+      "C": "O importador não subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento.",
       "D": "O importador subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento.",
-      "E": "O importador não subfatura a mercadoria e a Receita Federal não aplica a pena de perdimento."
+      "E": "O importador não subfatura a mercadoria ou a Receita Federal aplica a pena de perdimento."
     },
-    "gabarito": "C",
-    "comentario": "Pela equivalência disjuntiva (regra do NEyMAr), P -> Q equivale a ~P v Q ('O importador não subfatura a mercadoria OU a Receita Federal aplica a pena de perdimento') — C correta. A é a inversa (falácia); B é a recíproca (falácia); D é a negação da condicional (P ^ ~Q); E não é equivalente."
+    "gabarito": "E",
+    "comentario": "Pela equivalência disjuntiva (regra do NEyMAr), P -> Q equivale a ~P v Q ('O importador não subfatura a mercadoria OU a Receita Federal aplica a pena de perdimento') — E correta. A é a inversa (falácia); B é a recíproca (falácia); C não é equivalente (~P ^ ~Q); D é a negação da condicional (P ^ ~Q)."
   },
   {
     "id": "rlm-02",
@@ -998,13 +1093,13 @@
     "enunciado": "Considere verdadeiras as premissas: I. \"Todo Auditor-Fiscal aprovado domina Direito Tributário.\" II. \"Algum candidato que domina Direito Tributário é economista.\" Com base exclusivamente nas premissas e nas regras de negação lógica, assinale a alternativa correta.",
     "alternativas": {
       "A": "A negação da premissa I é 'Nenhum Auditor-Fiscal aprovado domina Direito Tributário'.",
-      "B": "Deduz-se necessariamente que algum Auditor-Fiscal aprovado é economista.",
-      "C": "A negação da premissa I é 'Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário'.",
+      "B": "Deduz-se necessariamente das premissas I e II que pelo menos um Auditor-Fiscal aprovado é também economista.",
+      "C": "A negação da premissa II é 'Algum candidato que domina Direito Tributário não é economista'.",
       "D": "Deduz-se necessariamente que todo economista domina Direito Tributário.",
-      "E": "A negação da premissa II é 'Algum candidato que domina Direito Tributário não é economista'."
+      "E": "A negação da premissa I é 'Existe pelo menos um Auditor-Fiscal aprovado que não domina Direito Tributário'."
     },
-    "gabarito": "C",
-    "comentario": "A negação de 'Todo A é B' é 'Algum / Existe pelo menos um A que não é B' (C correta; A falsa). Pelos diagramas de Venn, Economistas pode intersectar Tributário fora de Auditores aprovados (B falsa) e não está necessariamente contido em Tributário (D falsa). A negação de 'Algum X é Y' é 'Nenhum X é Y' (E falsa)."
+    "gabarito": "E",
+    "comentario": "A negação de 'Todo A é B' é 'Algum / Existe pelo menos um A que não é B' (E correta; A falsa). Pelos diagramas de Venn, Economistas pode intersectar Tributário fora de Auditores aprovados (B falsa) e não está necessariamente contido em Tributário (D falsa). A negação de 'Algum X é Y' é 'Nenhum X é Y' (C falsa)."
   },
   {
     "id": "rlm-04",
@@ -1075,12 +1170,12 @@
     "alternativas": {
       "A": "9/10 (90,0%)",
       "B": "1/2 (50,0%)",
-      "C": "9/28 (aprox. 32,14%)",
-      "D": "1/20 (5,0%)",
+      "C": "1/20 (5,0%)",
+      "D": "9/28 (aprox. 32,14%)",
       "E": "9/20 (45,0%)"
     },
-    "gabarito": "C",
-    "comentario": "Pelo Teorema de Bayes: P(F|A) = [0,05 * 0,90] / [0,05 * 0,90 + 0,95 * 0,10] = 0,045 / (0,045 + 0,095) = 0,045 / 0,140 = 45/140 = 9/28 ≈ 32,14%. (Em 1.000 declarações: 45 fraudes com alerta entre 45 + 95 = 140 alertas totais). Gabarito: C."
+    "gabarito": "D",
+    "comentario": "Pelo Teorema de Bayes: P(F|A) = [0,05 * 0,90] / [0,05 * 0,90 + 0,95 * 0,10] = 0,045 / (0,045 + 0,095) = 0,045 / 0,140 = 45/140 = 9/28 ≈ 32,14%. (Em 1.000 declarações: 45 fraudes com alerta entre 45 + 95 = 140 alertas totais). Gabarito: D."
   },
   {
     "id": "rlm-08",
@@ -1130,14 +1225,14 @@
     "dificuldade": "Média",
     "enunciado": "Em um levantamento de produtividade aduaneira, o Grupo A apresentou tempo médio de despacho de 50 horas com desvio padrão de 10 horas; já o Grupo B apresentou tempo médio de 200 horas com desvio padrão de 30 horas. Além disso, sabe-se que a distribuição de faturamento dos contribuintes do país possui forte assimetria positiva (à direita). Com base nesses dados, assinale a alternativa correta.",
     "alternativas": {
-      "A": "O Grupo A é mais homogêneo que o Grupo B, pois seu desvio padrão absoluto (10h) é menor que o de B (30h).",
-      "B": "O Grupo B é mais homogêneo que o Grupo A, pois seu Coeficiente de Variação (15%) é menor que o de A (20%); e na distribuição de faturamento com assimetria positiva espera-se Moda < Mediana < Média.",
+      "A": "O Grupo A é mais homogêneo que o Grupo B, pois seu desvio padrão absoluto (10h) é menor que o de B (30h), o que basta para comparar os grupos.",
+      "B": "Na distribuição com assimetria positiva, a Média é obrigatoriamente menor que a Mediana e menor que a Moda.",
       "C": "Ambos os grupos possuem exatamente a mesma dispersão relativa.",
-      "D": "Na distribuição com assimetria positiva, a Média é obrigatoriamente menor que a Mediana e menor que a Moda.",
+      "D": "O Grupo B é mais homogêneo (CV de 15% contra 20%), e na assimetria positiva espera-se Moda < Mediana < Média.",
       "E": "O Coeficiente de Variação do Grupo B é de 25%, indicando maior dispersão relativa que o Grupo A."
     },
-    "gabarito": "B",
-    "comentario": "CV_A = 10/50 = 20%; CV_B = 30/200 = 15%. Como CV_B < CV_A, o Grupo B é mais homogêneo (menor dispersão relativa). Em distribuições unimodais com assimetria positiva (cauda longa à direita), a média é puxada para cima pelos valores extremos: Moda < Mediana < Média. Gabarito: B."
+    "gabarito": "D",
+    "comentario": "CV_A = 10/50 = 20%; CV_B = 30/200 = 15%. Como CV_B < CV_A, o Grupo B é mais homogêneo (menor dispersão relativa). Em distribuições unimodais com assimetria positiva (cauda longa à direita), a média é puxada para cima pelos valores extremos: Moda < Mediana < Média. Gabarito: D."
   },
   {
     "id": "rlm-11",
@@ -1226,12 +1321,12 @@
     "enunciado": "Em um modelo de Regressão Linear Simples ajustado por Mínimos Quadrados Ordinários para relacionar o número de auditores alocados (X) e a arrecadação recuperada em milhões (Y), obteve-se para os 5 pares (1,2), (2,4), (3,5), (4,4), (5,5) a equação Ŷ = 2,2 + 0,6X e correlação de Pearson r ≈ 0,7746 (com r² = 0,60). Assinale a alternativa correta sobre esse modelo.",
     "alternativas": {
       "A": "O modelo explica exatamente 77,46% da variação total da arrecadação Y.",
-      "B": "Para X = 3, o valor previsto pelo modelo é Ŷ = 4,0 e o resíduo dessa observação (3, 5) é e = +1,0; além disso, 60% da variação de Y é explicada linearmente por X.",
+      "B": "Se r fosse igual a 0, isso provaria que não existe nenhuma relação funcional (nem linear, nem não linear) entre X e Y.",
       "C": "Cada acréscimo de 1 unidade em X provoca uma redução média de 0,6 unidade em Y.",
-      "D": "O coeficiente r ≈ 0,7746 comprova matematicamente relação de causa e efeito exclusiva entre X e Y.",
-      "E": "Se r fosse igual a 0, isso provaria que não existe nenhuma relação funcional (nem linear, nem não linear) entre X e Y."
+      "D": "O coeficiente r ≈ 0,7746 comprova matematicamente uma relação de causa e efeito entre o número de auditores e a arrecadação.",
+      "E": "Para X = 3, o valor previsto é 4,0 e o resíduo da observação (3, 5) é +1,0; além disso, o modelo explica 60% da variação de Y."
     },
-    "gabarito": "B",
-    "comentario": "Para X = 3, Ŷ = 2,2 + 0,6*3 = 4,0; como Y observado = 5, o resíduo é e = Y - Ŷ = 5 - 4,0 = +1,0. Na regressão linear simples, R² = r² = 0,60 indica que 60% da variância de Y é explicada linearmente por X (B correta; A confunde r com R²). C erra o sinal da inclinação (+0,6 é acréscimo); D confunde correlação com causalidade; E ignora relações não lineares quando r = 0."
+    "gabarito": "E",
+    "comentario": "Para X = 3, Ŷ = 2,2 + 0,6*3 = 4,0; como Y observado = 5, o resíduo é e = Y - Ŷ = 5 - 4,0 = +1,0. Na regressão linear simples, R² = r² = 0,60 indica que 60% da variância de Y é explicada linearmente por X (E correta; A confunde r com R²). B ignora relações não lineares quando r = 0; C erra o sinal da inclinação (+0,6 é acréscimo); D confunde correlação com causalidade."
   }
 ]

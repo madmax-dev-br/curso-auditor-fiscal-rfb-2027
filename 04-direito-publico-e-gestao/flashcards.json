@@ -127,7 +127,7 @@
     "topico": "Administração Pública na CF/88 (Acumulação)",
     "prioridade": "Alta",
     "frente": "Quais são as hipóteses constitucionais de acumulação remunerada de cargos públicos (art. 37, XVI) e como incide o teto remuneratório sobre elas?",
-    "verso": "Havendo compatibilidade de horários: (a) 2 cargos de professor; (b) 1 cargo de professor + 1 cargo técnico ou científico (ex.: Auditor-Fiscal + professor!); (c) 2 cargos/empregos privativos de profissionais de saúde regulamentados. Segundo o STF (RE 612.975), o teto remuneratório aplica-se ISOLADAMENTE a cada vínculo acumulável!",
+    "verso": "Havendo compatibilidade de horários: (a) 2 cargos de professor; (b) 1 cargo de professor + 1 cargo de QUALQUER NATUREZA (redação da EC 138/2025; antes, só técnico ou científico); (c) 2 cargos/empregos privativos de profissionais de saúde regulamentados. Segundo o STF (RE 612.975), o teto remuneratório aplica-se ISOLADAMENTE a cada vínculo acumulável!",
     "dica_fgv": "A FGV tenta dizer que o teto incide sobre o somatório dos dois cargos acumuláveis — ERRADO segundo o STF (incide isoladamente em cada vínculo lícito)!",
     "tags": ["direito-constitucional", "acumulacao-cargos", "teto"]
   },
@@ -204,7 +204,7 @@
     "topico": "Modulação e Coisa Julgada Tributária (Temas 881 e 885)",
     "prioridade": "Crítica",
     "frente": "Qual o quórum para modulação de efeitos no STF (art. 27, Lei 9.868/99) e o que decidiram os Temas 881 e 885 sobre coisa julgada tributária?",
-    "verso": "Modulação exige maioria de 2/3 dos membros do STF (8 Ministros), por segurança jurídica ou excepcional interesse social. Nos Temas 881 e 885 (2023), o STF fixou que decisão posterior em ADI/ADC ou Repercussão Geral faz cessar AUTOMATICAMENTE (sem ação rescisória!) os efeitos futuros da coisa julgada individual em relações tributárias de trato continuado, respeitadas irretroatividade e anterioridades.",
+    "verso": "Modulação exige maioria de 2/3 dos membros do STF (8 Ministros), por segurança jurídica ou excepcional interesse social. Nos Temas 881 e 885 (2023), o STF fixou que decisão posterior em ADI/ADC ou Repercussão Geral faz cessar AUTOMATICAMENTE (sem ação rescisória!) os efeitos futuros da coisa julgada individual em relações tributárias de trato continuado, respeitadas a irretroatividade e a anterioridade aplicável à natureza do tributo.",
     "dica_fgv": "Tema 881/885 é certeza em concursos fiscais FGV! Lembre: cessa automaticamente para o FUTURO, dispensa rescisória, respeita anterioridade!",
     "tags": ["direito-constitucional", "modulacao", "temas-881-885", "stf"]
   },
@@ -249,7 +249,7 @@
     "prioridade": "Alta",
     "frente": "Qual o alcance da Súmula Vinculante nº 13 sobre nepotismo e qual a principal exceção reconhecida pelo STF?",
     "verso": "Veda nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade até o 3º GRAU (inclusive nepotismo cruzado) para cargo em comissão, confiança ou função gratificada (independe de lei formal). EXCEÇÃO STF: cargos de natureza POLÍTICA (ex.: Ministro, Secretário Estadual/Municipal), salvo fraude, troca de favores ou manifesta inaptidão técnica!",
-    "dica_fgv": "Atenção aos graus de parentesco: cunhado é afim de 2º grau (PROIBIDO); tio e sobrinho são colaterais de 3º grau (PROIBIDOS); primo é 4º grau (NÃO abrangido pela SV 13)!",
+    "dica_fgv": "Tema 1.000 (nepotismo em cargo político): julgamento NÃO concluído até dez/2026. Atenção aos graus de parentesco: cunhado é afim de 2º grau (PROIBIDO); tio e sobrinho são colaterais de 3º grau (PROIBIDOS); primo é 4º grau (NÃO abrangido pela SV 13)!",
     "tags": ["direito-administrativo", "nepotismo", "sv-13"]
   },
   {
@@ -358,7 +358,7 @@
     "topico": "Improbidade Administrativa: Dolo e Retroatividade (STF Tema 1.199)",
     "prioridade": "Crítica",
     "frente": "Após a Lei nº 14.230/2021 e o Tema 1.199 do STF, ainda existe improbidade culposa? A extinção da culpa e os novos prazos prescricionais retroagem?",
-    "verso": "NÃO existe mais improbidade culposa em nenhuma modalidade — exige-se DOLO ESPECÍFICO em todos os arts. 9º, 10 e 11! Segundo o STF (Tema 1.199): (1) a revogação da culpa RETROAGE para processos em curso SEM trânsito em julgado, mas NÃO rescinde coisa julgada; (2) os novos prazos prescricionais (8 anos / 4 anos intercorrente) são IRRETROATIVOS!",
+    "verso": "NÃO existe mais improbidade culposa em nenhuma modalidade — exige-se DOLO ESPECÍFICO em todos os arts. 9º, 10 e 11! Segundo o STF (Tema 1.199): (1) a revogação da culpa RETROAGE para processos em curso SEM trânsito em julgado, mas NÃO rescinde coisa julgada; (2) o novo regime prescricional é IRRETROATIVO (marcos correm da publicação da lei)!",
     "dica_fgv": "Pegadinha clássica FGV: misturar retroatividade da culpa com retroatividade da prescrição! Guarde: culpa = retroage (sem coisa julgada); prescrição = NÃO retroage!",
     "tags": ["direito-administrativo", "improbidade", "tema-1199", "lei-14230"]
   },
@@ -380,7 +380,7 @@
     "topico": "Improbidade: Prescrição (Art. 23)",
     "prioridade": "Crítica",
     "frente": "Qual o prazo de prescrição geral e de prescrição intercorrente na Lei de Improbidade Administrativa após a Lei nº 14.230/2021?",
-    "verso": "Prescrição geral: 8 ANOS, contados a partir da OCORRÊNCIA DO FATO (ou do dia em que cessou a permanência em infrações permanentes). Prescrição intercorrente: 4 ANOS (metade do prazo geral), recomeçando a correr após cada marco interruptivo (ajuizamento da ação, sentença condenatória, acórdão).",
+    "verso": "Prescrição geral: 8 ANOS, contados a partir da OCORRÊNCIA DO FATO (ou do dia em que cessou a permanência em infrações permanentes). Prescrição intercorrente: a lei previa METADE (4 anos), mas o STF (ADI 7.236, 2026) afastou a redução: após cada marco interruptivo (ajuizamento, sentença condenatória, acórdão), os 8 ANOS recomeçam POR INTEIRO, com teto global de 20 anos.",
     "dica_fgv": "Cuidado! Na Lei 8.112 (PAD) a prescrição corre da CIÊNCIA do fato; na Lei de Improbidade (art. 23) os 8 anos correm da OCORRÊNCIA DO FATO!",
     "tags": ["direito-administrativo", "improbidade", "prescricao"]
   },
@@ -402,8 +402,8 @@
     "topico": "Lei 14.133/2021: Contratação Direta (Arts. 74 e 75)",
     "prioridade": "Crítica",
     "frente": "Quais as principais novidades da Lei nº 14.133/2021 em Inexigibilidade (art. 74) e Dispensa Emergencial (art. 75, VIII)?",
-    "verso": "Inexigibilidade (rol exemplificativo): incluiu o Credenciamento (IV) e aquisição/locação de imóvel único (V); nos serviços técnicos intelectuais (III), retirou a expressão 'natureza singular' e VEDOU publicidade e divulgação! Dispensa por emergência/calamidade (art. 75, VIII): prazo máximo ampliado para 1 ANO da ocorrência, VEDADAS prorrogação e recontratação da mesma empresa!",
-    "dica_fgv": "Lembre também da dispensa por valor (art. 75, I e II): originalmente R$ 100 mil (obras/engenharia/manutenção veículos) e R$ 50 mil (outros serviços/compras), atualizados anualmente pelo IPCA-E (art. 182) e em DOBRO para consórcios públicos e agências executivas!",
+    "verso": "Inexigibilidade (rol exemplificativo): incluiu o Credenciamento (IV) e aquisição/locação de imóvel único (V); nos serviços técnicos intelectuais (III), retirou a expressão 'natureza singular' e VEDOU publicidade e divulgação! Dispensa por emergência/calamidade (art. 75, VIII): prazo máximo ampliado para 1 ANO da ocorrência, VEDADAS prorrogação e recontratação da mesma empresa com base na MESMA emergência para superar 1 ano (STF, ADI 6.890)!",
+    "dica_fgv": "Lembre também da dispensa por valor (art. 75, I e II): em 2026, R$ 130.984,20 (obras/engenharia/manutenção de veículos) e R$ 65.492,11 (outros serviços/compras), pelo Decreto 12.807/2025, com atualização anual pelo IPCA-E (art. 182; confira os valores de 2027) e em DOBRO para consórcios públicos e agências executivas!",
     "tags": ["direito-administrativo", "lei-14133", "contratacao-direta"]
   },
   {
@@ -665,9 +665,9 @@
     "disciplina": "Economia e Finanças Públicas",
     "topico": "LRF: Renúncia de Receita (Art. 14)",
     "prioridade": "Crítica",
-    "frente": "Quais os requisitos do art. 14 da LRF para conceder renúncia de receita tributária e quais impostos estão excetuados?",
+    "frente": "Quais os requisitos do art. 14 da LRF para conceder, ampliar ou prorrogar renúncia de receita tributária e quais impostos estão excetuados?",
     "verso": "Exige: (1) estimativa do impacto orçamentário-financeiro no exercício de início e nos 2 seguintes; + (2) atender ao menos UMA condição: (I) considerada na estimativa de receita da LOA sem afetar metas fiscais OU (II) medidas de compensação (aumento permanente de receita via alíquota/base/novo tributo). EXCEÇÕES (art. 14, §3º): alterações de alíquotas de II, IE, IPI e IOF, e cancelamento de débito inferior aos custos de cobrança!",
-    "dica_fgv": "Atenção ao conectivo: estimativa trienal + (LOA OU compensação)! E II, IE, IPI, IOF dispensam o art. 14!",
+    "dica_fgv": "LC 224/2025: incluiu a PRORROGAÇÃO e o art. 14-A (benefício a PJ: vigência máxima de 5 anos, metas e transparência). Atenção ao conectivo: estimativa trienal + (LOA OU compensação)! E II, IE, IPI, IOF dispensam o art. 14!",
     "tags": ["economia", "lrf", "renuncia-receita"]
   },
   {
@@ -688,8 +688,8 @@
     "topico": "Novo Arcabouço Fiscal (LC nº 200/2023)",
     "prioridade": "Crítica",
     "frente": "Quais são os 4 parâmetros numéricos fundamentais do Regime Fiscal Sustentável da União (LC nº 200/2023)?",
-    "verso": "1) Banda de tolerância da meta de resultado primário: ±0,25% do PIB; 2) Crescimento real da despesa primária vinculado à receita primária ajustada: 70% (se meta cumprida) ou 50% (se meta descumprida); 3) Limites anticíclicos de crescimento real anual da despesa: PISO de 0,6% e TETO de 2,5%; 4) Piso mínimo de investimentos públicos: 0,6% do PIB (corrigido pelo IPCA).",
-    "dica_fgv": "Revogou o Teto de Gastos (EC 95/2016)! Se 70% da receita der 3,5%, trava no TETO de 2,5%; se a receita cair (-2%), segura no PISO de 0,6%!",
+    "verso": "1) Banda de tolerância da meta de resultado primário: ±0,25% do PIB; 2) Crescimento real da despesa primária vinculado à receita primária ajustada: 70% (se meta cumprida) ou 50% (se meta descumprida); 3) Limites anticíclicos de crescimento real anual da despesa: PISO de 0,6% e TETO de 2,5%; 4) Piso mínimo de investimentos públicos: 0,6% do PIB estimado no PLOA.",
+    "dica_fgv": "Substituiu o Teto de Gastos (EC 95/2016)! Se 70% da receita der 3,5%, trava no TETO de 2,5%; se a receita cair (-2%), segura no PISO de 0,6%! Limitadores extras: 2% (LC 239/2026) e 1,80% (EC 143/2026), só nas hipóteses que preveem.",
     "tags": ["economia", "arcabouco-fiscal", "lc-200-2023"]
   },
   {

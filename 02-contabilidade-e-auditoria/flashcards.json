@@ -182,8 +182,8 @@
     "topico": "Patrimônio Líquido — Reserva Legal",
     "prioridade": "Crítica",
     "frente": "Quais são o percentual, o limite obrigatório e o limite facultativo da Reserva Legal (Lei 6.404/76, art. 193)?",
-    "verso": "Percentual: 5% do Lucro Líquido do Exercício (após absorver prejuízos acumulados). Limite obrigatório: 20% do Capital Social REALIZADO. Limite facultativo: a companhia pode deixar de constituir quando (Reserva Legal + Reservas de Capital) exceder 30% do Capital Social.",
-    "dica_fgv": "Fique atento ao 'Capital a Integralizar'! O teto de 20% incide sobre o Capital Social REALIZADO (Subscrito menos A Integralizar). Finalidade exclusiva: compensar prejuízos ou aumentar capital.",
+    "verso": "Percentual: 5% do Lucro Líquido do Exercício (após absorver prejuízos acumulados). Limite obrigatório: 20% do Capital Social (a lei diz só \"capital social\"; em prova, use o REALIZADO). Limite facultativo: a companhia pode deixar de constituir quando (Reserva Legal + Reservas de Capital) exceder 30% do Capital Social.",
+    "dica_fgv": "Fique atento ao 'Capital a Integralizar'! Pelo critério da doutrina e das bancas, o teto de 20% incide sobre o Capital Social REALIZADO (Subscrito menos A Integralizar). Finalidade exclusiva: compensar prejuízos ou aumentar capital.",
     "tags": ["patrimonio-liquido", "reserva-legal", "lei-6404"]
   },
   {
@@ -258,9 +258,9 @@
     "disciplina": "Contabilidade Geral e Avançada",
     "topico": "DFC (CPC 03) — Classificação de Juros e Dividendos",
     "prioridade": "Crítica",
-    "frente": "Qual a classificação ENCORAJADA pelo CPC 03 (R2) no Brasil para juros pagos, juros recebidos, dividendos recebidos e dividendos pagos?",
+    "frente": "Qual a classificação ENCORAJADA pelo CPC 03 (R2) (exercícios até 2026) para juros pagos, juros recebidos, dividendos recebidos e dividendos pagos?",
     "verso": "Classificação ENCORAJADA (CPC 03, item 34A): Juros pagos, Juros recebidos e Dividendos/JCP recebidos = Atividades OPERACIONAIS. Dividendos/JCP pagos = Atividades de FINANCIAMENTO. (Alternativas permitidas: juros pagos em Financiamento; juros/dividendos recebidos em Investimento; dividendos pagos em Operacional).",
-    "dica_fgv": "Na ausência de indicação diferente no enunciado da FGV, aplique sempre a classificação ENCORAJADA pelo CPC 03: só Dividendos Pagos vão em Financiamento; os outros 3 vão em Operacionais!",
+    "dica_fgv": "Se o enunciado silenciar, use a classificação ENCORAJADA: só Dividendos Pagos em Financiamento. MUDA com o CPC 51 (exercícios desde 01/01/2027): juros e dividendos PAGOS = Financiamento; juros e dividendos RECEBIDOS = Investimento, sem escolha para empresas em geral!",
     "tags": ["dfc", "cpc-03", "juros", "dividendos"]
   },
   {
@@ -271,7 +271,7 @@
     "prioridade": "Crítica",
     "frente": "No Método Indireto da DFC, qual o sinal dos ajustes para variações de Ativos Operacionais e Passivos Operacionais, e para Ganho/Perda na venda de Imobilizado?",
     "verso": "Ativo Operacional (Clientes, Estoques, Desp. Antecipadas): SINAL INVERSO (aumentou = subtrai; diminuiu = soma). Passivo Operacional (Fornecedores, Salários/Tributos a Pagar): MESMO SINAL (aumentou = soma; diminuiu = subtrai). Ganho na venda de imobilizado = SUBTRAI do LL; Perda/Depreciação = SOMA ao LL.",
-    "dica_fgv": "O Método Indireto muda APENAS o FCO! O FCI e o FCF são sempre idênticos nos métodos Direto e Indireto. E na venda de imobilizado, o valor INTEGRAL recebido entra no FCI!",
+    "dica_fgv": "Até 2026 parte-se do lucro líquido; com o CPC 51 (exercícios desde 01/01/2027), do lucro operacional. O Método Indireto muda APENAS o FCO! O FCI e o FCF são sempre idênticos nos métodos Direto e Indireto. E na venda de imobilizado, o valor INTEGRAL recebido entra no FCI!",
     "tags": ["dfc", "metodo-indireto", "cpc-03"]
   },
   {
@@ -292,7 +292,7 @@
     "topico": "DVA (CPC 09) — Pegadinhas Clássicas de Classificação",
     "prioridade": "Crítica",
     "frente": "Na DVA (CPC 09), onde entram: (1) FGTS; (2) INSS patronal; (3) Aluguéis pagos; (4) Aluguéis recebidos; (5) PECLD; (6) JCP?",
-    "verso": "(1) FGTS = Distribuição: Pessoal. (2) INSS patronal = Distribuição: Governo (Impostos, Taxas e Contribuições). (3) Aluguéis pagos = Distribuição: Remuneração de Capitais de Terceiros. (4) Aluguéis recebidos = Valor Adicionado Recebido em Transferência. (5) PECLD = Receitas (item 1). (6) JCP = Distribuição: Remuneração de Capitais Próprios.",
+    "verso": "(1) FGTS = Distribuição: Pessoal. (2) INSS patronal = Distribuição: Governo (Impostos, Taxas e Contribuições). (3) Aluguéis pagos não capitalizados (curto prazo/baixo valor) = Distribuição: Remuneração de Capitais de Terceiros; com direito de uso (CPC 06), depreciação no item 4 e juros em Capitais de Terceiros. (4) Aluguéis recebidos = Valor Adicionado Recebido em Transferência. (5) PECLD = Receitas (item 1). (6) JCP = Distribuição: Remuneração de Capitais Próprios.",
     "dica_fgv": "A pegadinha mais recorrente da FGV em DVA é jogar INSS patronal em Pessoal ou Aluguel pago em Insumos de Terceiros — ambos errados!",
     "tags": ["dva", "cpc-09", "distribuicao-riqueza"]
   },
@@ -325,7 +325,7 @@
     "topico": "CPC 18 / CPC 15 — Mais-Valia, Goodwill e Compra Vantajosa",
     "prioridade": "Crítica",
     "frente": "Qual o tratamento contábil da Mais-Valia, do Goodwill (no BP Individual vs. Consolidado) e da Compra Vantajosa?",
-    "verso": "Mais-Valia: amortizada/realizada conforme depreciação ou baixa do ativo subjacente, ajustando o resultado de MEP. Goodwill: NÃO amortiza (só impairment anual sem reversão); fica em INVESTIMENTOS no BP Individual e vai para INTANGÍVEL no BP Consolidado. Compra Vantajosa (Preço < VJ dos ativos líquidos): GANHO IMEDIATO na DRE!",
+    "verso": "Mais-Valia: amortizada/realizada conforme depreciação ou baixa do ativo subjacente, ajustando o resultado de MEP. Goodwill: NÃO amortiza (em controladas, impairment anual sem reversão); fica em INVESTIMENTOS no BP Individual e vai para INTANGÍVEL no BP Consolidado. Compra Vantajosa (Preço < VJ dos ativos líquidos): GANHO IMEDIATO na DRE!",
     "dica_fgv": "Custos de transação (advogados/auditores) em Combinação de Negócios (CPC 15) são SEMPRE DESPESA na DRE — jamais entram no Goodwill!",
     "tags": ["cpc-15", "cpc-18", "goodwill", "mais-valia", "compra-vantajosa"]
   },
@@ -424,7 +424,7 @@
     "topico": "CPC 25 — Mensuração de Provisões (Valor Esperado vs. Desfecho Mais Provável)",
     "prioridade": "Alta",
     "frente": "Quando usar o Valor Esperado (média ponderada) vs. o Desfecho Mais Provável (moda) vs. Ponto Médio na mensuração de provisões?",
-    "verso": "Grande população de itens (ex.: garantias de milhares de produtos): Valor Esperado (média ponderada pelas probabilidades). Obrigação ÚNICA (ex.: processo judicial isolado): desfecho individual mais provável. Faixa contínua de valores igualmente prováveis: ponto médio da faixa.",
+    "verso": "Grande população de itens (ex.: garantias de milhares de produtos): Valor Esperado (média ponderada pelas probabilidades). Obrigação ÚNICA (ex.: processo judicial isolado): em regra de prova, o desfecho individual mais provável (o CPC 25, item 40, manda considerar também os outros desfechos). Faixa contínua de valores igualmente prováveis: ponto médio da faixa.",
     "dica_fgv": "A FGV adora dar 1 processo único com 3 valores (ex.: 60% de R$ 100k, 30% de R$ 200k, 10% de R$ 300k) para o candidato fazer média ponderada por erro — em obrigação única usa-se o mais provável (R$ 100k)!",
     "tags": ["cpc-25", "mensuracao", "valor-esperado"]
   },
@@ -597,29 +597,29 @@
     "id": "fc-aud-07",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Espectro de Risco Inerente e Risco Significativo",
+    "topico": "NBC TA 315 (R2) — Espectro de Risco Inerente e Risco Significativo",
     "prioridade": "Crítica",
-    "frente": "Na NBC TA 315 (R1), como devem ser avaliados RI e RC, quais os 5 fatores de risco inerente e o que é Risco Significativo?",
+    "frente": "Na NBC TA 315 (R2), como devem ser avaliados RI e RC, quais os 5 fatores de risco inerente e o que é Risco Significativo?",
     "verso": "RI e RC devem ser avaliados SEPARADAMENTE! Os 5 fatores de risco inerente são: Complexidade, Subjetividade, Mudança, Incerteza e Suscetibilidade a distorção por viés da administração ou fraude. Risco Significativo é o risco inerente próximo ao limite superior do espectro de risco inerente (ou definido como tal em outra NBC TA, como fraude em receita).",
     "dica_fgv": "Se o auditor NÃO planejar testar a eficácia operacional dos controles, avalia RC no máximo — fazendo o RDR igual à avaliação do RI!",
-    "tags": ["nbc-ta-315-r1", "risco-inerente", "risco-significativo"]
+    "tags": ["nbc-ta-315-r2", "risco-inerente", "risco-significativo"]
   },
   {
     "id": "fc-aud-08",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Componentes do Controle Interno (COSO)",
+    "topico": "NBC TA 315 (R2) — Componentes do Controle Interno (COSO)",
     "prioridade": "Alta",
-    "frente": "Quais são os 5 componentes do Sistema de Controle Interno na NBC TA 315 (R1) / COSO?",
+    "frente": "Quais são os 5 componentes do Sistema de Controle Interno na NBC TA 315 (R2) / COSO?",
     "verso": "1. Ambiente de Controle (base — 'tom no topo', integridade, governança); 2. Processo de Avaliação de Riscos da Entidade; 3. Processo da Entidade para Monitorar o Sistema de Controle Interno; 4. Sistema de Informação e Comunicação; 5. Atividades de Controle (autorizações, reconciliações, segregação de funções, controles de TI).",
     "dica_fgv": "A segregação de funções (separar autorização, custódia e registro contábil) pertence às ATIVIDADES DE CONTROLE; já a integridade e cultura ética pertencem ao AMBIENTE DE CONTROLE!",
-    "tags": ["nbc-ta-315-r1", "controle-interno", "coso"]
+    "tags": ["nbc-ta-315-r2", "controle-interno", "coso"]
   },
   {
     "id": "fc-aud-09",
     "modulo": "Módulo II - Conhecimentos Específicos",
     "disciplina": "Auditoria",
-    "topico": "NBC TA 315 (R1) — Afirmações da Administração",
+    "topico": "NBC TA 315 (R2) — Afirmações da Administração",
     "prioridade": "Crítica",
     "frente": "Qual a diferença prática entre as afirmações de Ocorrência, Existência, Integridade e Corte (Cut-off)?",
     "verso": "Ocorrência: transações/eventos registrados realmente ocorreram (testa superavaliação na DRE). Existência: ativos/passivos/PL realmente existem na data do BP (testa superavaliação no BP). Integridade: todas as transações e saldos que deveriam estar registrados foram registrados (testa SUBAVALIAÇÃO/OMISSÃO). Corte (Cut-off): transações registradas no período contábil correto (competência).",
@@ -755,7 +755,7 @@
     "prioridade": "Crítica",
     "frente": "Quem tem responsabilidade primária pela prevenção/detecção de fraudes, quais os 3 vértices do Triângulo da Fraude e quais os 2 riscos significativos presumidos pela NBC TA 240?",
     "verso": "Responsabilidade primária: Administração e Responsáveis pela Governança (não o auditor!). Triângulo da Fraude: (1) Incentivo/Pressão; (2) Oportunidade percebida; (3) Racionalização/Atitude. Dois riscos significativos presumidos: (1) fraude no reconhecimento de receitas; (2) burla de controles pela administração.",
-    "dica_fgv": "O risco de não detectar fraude da ADMINISTRAÇÃO é maior do que fraude de empregados, pois a administração pode manipular registros e burlar controles diretamente!",
+    "dica_fgv": "Na NBC TA 240 (R2), para períodos iniciados desde 01/01/2027, PAA sobre fraude leva subtítulo que deixe isso claro. O risco de não detectar fraude da ADMINISTRAÇÃO é maior do que fraude de empregados, pois a administração pode manipular registros e burlar controles diretamente!",
     "tags": ["nbc-ta-240", "fraude", "triangulo-da-fraude"]
   },
   {
@@ -766,7 +766,7 @@
     "prioridade": "Crítica",
     "frente": "Como o relatório do auditor trata: (1) incerteza relevante de continuidade bem divulgada; (2) incerteza relevante mal divulgada; (3) uso inadequado do pressuposto de continuidade?",
     "verso": "(1) Bem divulgada: Opinião NÃO modificada + seção separada obrigatória 'Incerteza relevante relacionada com a continuidade operacional' (NÃO é Parágrafo de Ênfase!). (2) Mal divulgada: Opinião com Ressalva ou Adversa. (3) Pressuposto inadequado (empresa será liquidada, mas DCs feitas em continuidade): Opinião ADVERSA (mesmo se divulgado em notas!).",
-    "dica_fgv": "A FGV insiste na pegadinha antiga de colocar incerteza relevante de continuidade em Parágrafo de Ênfase — hoje tem SEÇÃO PRÓPRIA (NBC TA 570)!",
+    "dica_fgv": "A FGV insiste na pegadinha antiga de colocar incerteza relevante de continuidade em Parágrafo de Ênfase — hoje tem SEÇÃO PRÓPRIA (NBC TA 570)! Na NBC TA 570 (R1), para períodos iniciados desde 01/01/2027, há seção de continuidade MESMO sem incerteza relevante.",
     "tags": ["nbc-ta-570", "continuidade-operacional", "relatorio"]
   },
   {
@@ -797,9 +797,9 @@
     "disciplina": "Auditoria",
     "topico": "NBC TA 540 e 550 — Estimativas Contábeis e Partes Relacionadas",
     "prioridade": "Média",
-    "frente": "Como o auditor avalia viés da administração em estimativas (NBC TA 540 R1) e como classifica transações significativas fora do curso normal com partes relacionadas (NBC TA 550)?",
-    "verso": "Na NBC TA 540 (R1), o auditor revisa retrospectivamente as estimativas do período anterior para identificar indicadores de possível viés da administração (viés isolado não é necessariamente distorção, mas exige avaliação de fraude). Na NBC TA 550, transações significativas com partes relacionadas FORA do curso normal de negócios são SEMPRE tratadas como RISCOS SIGNIFICATIVOS!",
-    "dica_fgv": "Na NBC TA 540 (R1), assim como na 315 (R1), o auditor também deve avaliar RI e RC SEPARADAMENTE para as estimativas contábeis.",
+    "frente": "Como o auditor avalia viés da administração em estimativas (NBC TA 540 R2) e como classifica transações significativas fora do curso normal com partes relacionadas (NBC TA 550)?",
+    "verso": "Na NBC TA 540 (R2), o auditor revisa retrospectivamente as estimativas do período anterior para identificar indicadores de possível viés da administração (viés isolado não é necessariamente distorção, mas exige avaliação de fraude). Na NBC TA 550, transações significativas com partes relacionadas FORA do curso normal de negócios são SEMPRE tratadas como RISCOS SIGNIFICATIVOS!",
+    "dica_fgv": "Na NBC TA 540 (R2), assim como na 315 (R2), o auditor também deve avaliar RI e RC SEPARADAMENTE para as estimativas contábeis.",
     "tags": ["nbc-ta-540", "nbc-ta-550", "estimativas", "partes-relacionadas"]
   },
   {
@@ -875,7 +875,7 @@
     "topico": "Auditoria Fiscal — Presunções Legais de Omissão de Receitas (RIR/2018)",
     "prioridade": "Crítica",
     "frente": "Quais são as 5 principais presunções legais relativas de omissão de receitas na auditoria fiscal da RFB (RIR/2018 e Lei 9.430/96)?",
-    "verso": "1. Saldo credor de caixa ('estouro de caixa'); 2. Falta de escrituração de pagamentos efetuados; 3. Manutenção no passivo de obrigações já pagas ou inexigíveis ('Passivo Fictício'); 4. Suprimentos de caixa sem comprovação cumulativa de origem e efetiva entrega; 5. Depósitos bancários de origem não comprovada (Lei 9.430/96, art. 42).",
+    "verso": "1. Saldo credor de caixa ('estouro de caixa'); 2. Falta de escrituração de pagamentos efetuados; 3. Manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada ('Passivo Fictício'); 4. Suprimentos de caixa sem comprovação cumulativa de origem e efetiva entrega; 5. Depósitos bancários de origem não comprovada (Lei 9.430/96, art. 42; RIR/2018, art. 299).",
     "dica_fgv": "Presunções legais relativas (juris tantum) INVERTEM O ÔNUS DA PROVA para o contribuinte! No suprimento de caixa, provar só o contrato ou só a entrega NÃO basta — exige comprovação CUMULATIVA de origem + efetiva entrega!",
     "tags": ["auditoria-fiscal", "omissao-de-receita", "presuncoes-legais"]
   },

@@ -3,11 +3,26 @@
 > **Raio-X Estratégico no Edital nº 1/2026-RFB**
 > - **Módulo:** Módulo I — Conhecimentos Básicos (Manhã)
 > - **Questões / Peso:** 6 questões × Peso 1 = **6 pontos** (10% dos Básicos; 2,7% da nota objetiva total)
-> - **Perfil FGV:** A FGV é a banca mais tradicional do Brasil em Administração Pública (afinal, a EBAPE/FGV formou grande parte da doutrina gerencial brasileira!). Cobra cenários realistas envolvendo **gestores públicos federais**, diferenciando com rigor cirúrgico **modelos de administração pública (Patrimonialista, Burocrático, Gerencial/PDRAE 1995, NGP)**, **Governança Pública (Decreto 9.203/2017 e TCU)**, **Gestão de Riscos (ISO 31000/COSO)**, **LAI (Lei 12.527/2011)**, **Governo Digital (Lei 14.129/2021)**, **Ética (Decreto 1.171/94)** e ferramentas clássicas de Administração Geral (BSC, SWOT, OKR, Herzberg/Vroom, BPMN/PDCA, PMBOK 7ª/Scrum/Kanban).
+> - **Perfil FGV:** A FGV é a banca mais tradicional do Brasil em Administração Pública (afinal, a EBAPE/FGV formou grande parte da doutrina gerencial brasileira!). Cobra cenários realistas envolvendo **gestores públicos federais**, diferenciando com rigor cirúrgico **modelos de administração pública (Patrimonialista, Burocrático, Gerencial/PDRAE 1995, Nova Governança Pública)**, **Governança Pública (Decreto 9.203/2017 e TCU)**, **Gestão de Riscos (ISO 31000/COSO)**, **LAI (Lei 12.527/2011)**, **Governo Digital (Lei 14.129/2021)**, **Ética (Decreto 1.171/94)** e ferramentas clássicas de Administração Geral (BSC, SWOT, OKR, Herzberg/Vroom, BPMN/PDCA, PMBOK 7ª/Scrum/Kanban).
 
 ---
 
 ## 1. Administração Geral: PODC, Estratégia, Estruturas e Cultura
+
+### 1.0 Evolução das Teorias da Administração
+
+| Abordagem | Autores | Ênfase e ideias-chave | Crítica / pegadinha |
+| :--- | :--- | :--- | :--- |
+| **Clássica — Administração Científica** | **Taylor** (Ford, Gantt, Gilbreth) | **Tarefa**, de baixo para cima: tempos e movimentos, padronização, *the one best way*, seleção e treinamento, incentivo salarial (***homo economicus***) | Mecanicismo, visão de sistema fechado |
+| **Clássica — Teoria Clássica** | **Fayol** (Gulick: POSDCORB) | **Estrutura**, de cima para baixo: funções POCCC (prever, organizar, comandar, coordenar, controlar) e **14 princípios** (divisão do trabalho, unidade de **comando** ≠ unidade de **direção**, cadeia escalar) | Prescritiva, ignora a organização informal |
+| **Burocrática** | **Weber** | **Estrutura** e regras: autoridade **racional-legal** (≠ tradicional e carismática), impessoalidade, hierarquia, mérito, formalização, previsibilidade | **Disfunções** (Merton): apego às normas, excesso de papel, resistência à mudança |
+| **Relações Humanas** | **Mayo** (Hawthorne, 1924–1932), Lewin | **Pessoas**: grupos informais, normas sociais, recompensas não materiais (***homo social***) | Visão ingênua, ausência de conflito |
+| *Comportamental (desdobramento)* | McGregor, Simon, Likert | **Teoria X** (controle) × **Teoria Y** (confiança); *homem administrativo*: racionalidade limitada, solução **satisfatória** | — |
+| **Sistêmica** | **Bertalanffy**; Katz e Kahn | **Sistema aberto**: entradas, processamento, saídas, *feedback*; **homeostase**, **entropia negativa**, **sinergia**, **equifinalidade** (vários caminhos para o mesmo fim) | Abstração elevada |
+| **Contingencial** | **Burns e Stalker**, **Woodward**, **Lawrence e Lorsch**, **Chandler** | **Não há um único melhor modelo; tudo depende** do ambiente e da tecnologia | Relação "se-então", não de causa rígida |
+
+- **Contingência em detalhe:** *Burns e Stalker* — ambiente estável → estrutura **mecânica**; ambiente dinâmico → **orgânica**. *Woodward* — **tecnologia** de produção determina a estrutura. *Lawrence e Lorsch* — **diferenciação** × **integração**. *Chandler* — **a estrutura segue a estratégia**.
+- **Tarefa → estrutura → pessoas → ambiente e tecnologia** é a linha do tempo das ênfases. Uma teoria não elimina a anterior: a burocracia segue presente no Estado gerencial.
 
 ### 1.1 Processo Administrativo (PODC) e os "Es" do Desempenho
 - **Funções Administrativas (PODC — Teoria Neoclássica):**
@@ -74,6 +89,11 @@
   - *Métodos:* Escalas gráficas (simples, sujeito a vieses), Escolha forçada (blocos de frases — reduz efeito halo!), Incidentes críticos (extremos positivos/negativos), Pesquisa de campo (com especialista de RH), **Avaliação 360º** (múltiplas fontes: superior, pares, subordinados, autoavaliação e clientes internos/externos — reduz viés individual, mas exige maturidade cultural).
   - *Erros/Vieses Clássicos FGV:* **Efeito Halo** (generalizar uma característica positiva para toda a avaliação) / **Efeito Horn** (generalizar uma característica negativa); **Tendência Central** (dar notas médias a todos); **Leniência/Complacência** (notas altas demais) vs **Rigor**; **Recenticidade** (avaliar apenas fatos recentes); **Efeito Contraste** (comparar um servidor com o avaliado imediatamente anterior).
 
+- **Comunicação organizacional:** emissor → **codificação** → canal → **decodificação** → receptor → ***feedback***. **Fluxos:** descendente (ordens), ascendente (relatos, sugestões), horizontal (pares), diagonal; **formal** × **informal** ("rádio-peão": rápida e não eliminável, deve ser monitorada). **Barreiras:** *filtragem* (emissor manipula), *percepção seletiva* (receptor vê o que quer), sobrecarga, ruído, semântica. Canal **rico** (face a face) para mensagens ambíguas; canal **pobre** (e-mail, norma) para rotinas.
+- **Trabalho em equipe:** **grupo** (desempenho = soma das partes, responsabilidade individual) × **equipe** (sinergia, propósito comum, responsabilidade **mútua**). **Estágios (Tuckman):** formação → conflito (*storming*) → normatização → desempenho → dissolução. Riscos: ***groupthink*** (busca de consenso sufoca a crítica) e **folga social**. Conflito de **tarefa** moderado pode ser funcional; o de **relacionamento** é disfuncional.
+- **Planejamento da força de trabalho:** compara **demanda** futura (quantidade e perfil, segundo estratégia e processos) com a **oferta** atual (quadro, aposentadorias, rotatividade), identifica **lacunas** e define concurso, remoção, capacitação, automação ou redesenho. Não se confunde com lotação histórica. O **PGD** (Programa de Gestão e Desempenho) substitui o controle de frequência pelo de **entregas**.
+- **Gestão do desempenho:** ciclo **contínuo** — pactuar metas → acompanhar e dar *feedback* → avaliar → desenvolver e reconhecer. A **avaliação** é só uma etapa.
+
 ### 2.2 Gestão de Processos (BPM), Qualidade e Ferramentas
 - **BPM (Business Process Management — CBOK):** Gestão ponta a ponta de processos interfuncionais que geram valor ao cidadão/cliente. Tipos de processos: **Finalísticos/Primários** (entregam valor direto ao cidadão, ex.: fiscalização e desembaraço aduaneiro), **de Apoio/Suporte** (RH, TI, logística) e **Gerenciais** (planejamento, controle).
   - **Modelagem:** **AS-IS** (estado atual) → análise/redesenho → **TO-BE** (estado futuro desejado).
@@ -90,7 +110,16 @@
   - **5W2H:** Plano de ação (*What, Why, Where, When, Who, How, How much*).
   - **Matriz GUT:** Priorização pela multiplicação **G**ravidade × **U**rgência × **T**endência (notas de 1 a 5).
 
+- **Racionalização de processos:** eliminar etapas sem valor, combinar, reordenar, simplificar e só então **automatizar** (automatizar processo ruim só acelera o erro). ***Lean*** ataca desperdícios (espera, retrabalho, excesso); **Seis Sigma** reduz **variabilidade** com o **DMAIC** (definir, medir, analisar, melhorar, controlar).
+
+### 2.2-A Gestão por Resultados, Metas e Indicadores
+- **Objetivo** (o que se quer, qualitativo) × **meta** (objetivo quantificado e com prazo). Metas **SMART:** específicas, mensuráveis, atingíveis, relevantes, temporais. **APO** (Drucker): objetivos **negociados** entre superior e subordinado.
+- **Cadeia de valor dos indicadores:** insumo → processo → **produto** (entrega) → **resultado** → **impacto**. *Eficiência* relaciona insumo e produto; *eficácia*, meta e entrega; *efetividade*, resultado e impacto. Ex.: nº de fiscalizações = produto; redução da sonegação = impacto.
+- **Bom indicador:** validade, confiabilidade, simplicidade, disponibilidade, economicidade, comparabilidade.
+- **Monitoramento** (contínuo, durante a execução, detecta desvios) × **avaliação** (pontual e aprofundada, julga mérito e causalidade): *ex ante*, de processo, de resultados, de impacto (exige **contrafactual**).
+
 ### 2.3 Gestão de Projetos: PMBOK (6ª vs 7ª Ed.) e Métodos Ágeis (Scrum / Kanban)
+*Prioridade baixa: gestão de projetos não consta expressamente do programa desta disciplina no edital; estude como apoio à gestão de processos e à inovação. O PMI lançou a 8ª edição do PMBOK em nov/2025 (fontes secundárias indicam 6 princípios e 7 domínios).*
 - **Projeto:** Esforço **temporário** (início e fim definidos), **único** (produto/serviço/resultado exclusivo) e de **elaboração progressiva** — diferente de **Operação** (contínua e repetitiva). **Programa** = grupo de projetos relacionados gerenciados coordenadamente; **Portfólio** = projetos/programas agrupados para atingir objetivos estratégicos.
 - **PMBOK 6ª Edição vs 7ª Edição (Atenção FGV!):**
   - *PMBOK 6ª Ed.:* Baseado em **processos prescritivos** — **5 Grupos de Processos** (Iniciação, Planejamento, Execução, Monitoramento & Controle, Encerramento) × **10 Áreas de Conhecimento** (Integração, Escopo, Cronograma, Custos, Qualidade, Recursos, Comunicações, Riscos, Aquisições, Partes Interessadas).
@@ -111,13 +140,16 @@
 
 ### 3.1 Evolução dos Modelos de Administração Pública no Brasil — Clássico Absoluto FGV!
 
-| Dimensão | Patrimonialismo | Burocracia (Weber / DASP 1936) | Gerencialismo (PDRAE 1995 / EC 19/98) | Nova Governança Pública (NGP) |
+| Dimensão | Patrimonialismo | Burocracia (Weber / Reforma de 1936, DASP 1938) | Gerencialismo (PDRAE 1995 / EC 19/98) | Nova Governança Pública *(não confundir com Nova **Gestão** Pública — NGP/NPM, que é o gerencialismo)* |
 | :--- | :--- | :--- | :--- | :--- |
 | **Foco / Controle** | Interesses do soberano/elites; sem separação público × privado. | **Processos / Meios**; controle rígido ***a priori*** (prévio). | **Resultados / Eficiência**; controle ***a posteriori***; cidadão-cliente. | **Valor Público / Redes / Coprodução**; *accountability* e transparência. |
 | **Marcos no Brasil** | Colônia, Império e República Velha (coronelismo, nepotismo, prebendas). | Era Vargas — **DASP (1938)** e Reforma de 1936 (concurso, mérito, profissionalização). | Precursor: **DL 200/1967** (descentralização para Adm Indireta). Consolidação: **PDRAE (1995, Bresser-Pereira / MARE)** e **EC 19/1998**. | Século XXI — Governo Aberto, LAI (2011), Decreto 9.203/2017, Lei 14.129/2021. |
 | **Características & Disfunções** | Corrupção, fisiologismo, clientelismo, cargos como propriedade pessoal. | Racional-legal, impessoalidade, hierarquia, especialização. **Disfunções (Merton):** autorreferência, formalismo excessivo (*paperwork*), rigidez, ineficiência. | **Não extingue a burocracia** — aproveita o mérito/impessoalidade e flexibiliza meios! Contratos de gestão, agências executivas/reguladoras, descentralização. **4 Setores do PDRAE:** (1) Núcleo Estratégico; (2) **Atividades Exclusivas** (ex.: **Fiscalização Tributária — RFB**!); (3) Serviços Não Exclusivos (**publicização** → OS!); (4) Produção para o Mercado (**privatização**). | Redes interorganizacionais, colaboração Estado-Sociedade-Mercado, **Accountability** (Horizontal = freios/contrapesos TCU/MP; Vertical = eleições; Societal = controle social/imprensa/ONGs). |
 
 *Evolução do Gerencialismo (Fases Internacionais):* **Gerencialismo Puro** (corte de gastos/eficiência econômica pura) → **Consumerism** (foco na qualidade e no cidadão-consumidor/escolha) → **Public Service Orientation — PSO** (foco no **cidadão portador de direitos**, equidade, *accountability* e participação!).
+
+- **Valor público (Mark Moore):** o gestor público cria valor quando entrega o que a sociedade considera valioso. **Triângulo estratégico:** (1) **valor** público a entregar; (2) **legitimidade e apoio** do ambiente autorizador; (3) **capacidade operacional**. No Decreto 9.203/2017, são produtos e resultados que respondem a necessidades de interesse público e modificam aspectos da sociedade.
+- **Participação × controle social:** *participação* influencia a decisão (conselhos, conferências, audiências e consultas públicas, orçamento participativo, ouvidorias); *controle social* fiscaliza a ação estatal. **Accountability** = transparência + **justificação** (*answerability*) + **responsabilização** (*enforcement*). **Transparência** sozinha não basta.
 
 ### 3.2 Governança Pública (Decreto nº 9.203/2017 e TCU) e Gestão de Riscos (ISO 31000 / COSO)
 - **Governança vs Gestão (Referencial Básico de Governança do TCU):**
@@ -152,10 +184,16 @@
 
   - *Atenção:* **Jamais** podem ser objeto de restrição de acesso informações necessárias à tutela judicial ou administrativa de direitos fundamentais, nem sobre **violações de direitos humanos** praticadas por agentes públicos (art. 21)! E a LAI **não afasta** hipóteses legais específicas de sigilo, como o **sigilo fiscal (art. 198 CTN)**!
 - **Lei do Governo Digital (Lei nº 14.129/2021):** Princípios de desburocratização, autosserviço, plataforma única (**gov.br**), interoperabilidade de sistemas, **CPF como número suficiente para identificação do cidadão** nos bancos de dados públicos (art. 28), presunção de boa-fé, dados abertos, laboratórios de inovação e observância rigorosa da LGPD (Lei 13.709/2018).
-- **Ética no Serviço Público (Decreto nº 1.171/1994 e Conduta RFB):**
+  - **Alcance (art. 2º):** Administração direta federal dos três Poderes, TCU e MPU; indireta federal que preste serviço público; **Estados, DF e Municípios só se adotarem** a lei por ato próprio. **Digital não elimina o presencial** (art. 3º, II e XVI; art. 14).
+  - **Componentes essenciais (art. 18):** Base Nacional de Serviços Públicos, Cartas de Serviços ao Usuário e Plataformas de Governo Digital (com ferramenta de solicitação e **painel de monitoramento** — art. 20). **Governança, gestão de riscos e auditoria interna** do digital: arts. 47 a 49.
+- **Transformação digital × digitização:** *digitizar* = converter papel em arquivo; *digitalizar* = usar tecnologia no processo; **transformar** = redesenhar serviço, processo e cultura a partir da **necessidade do usuário**. **Multicanal** (canais coexistem isolados) × ***omnichannel*** (canais **integrados**: começa no app e termina no balcão sem repetir dados). Princípio ***once only***: o cidadão informa uma vez, e os órgãos compartilham.
+- **Foco no usuário (Lei 13.460/2017):** serviço adequado, **Carta de Serviços** (requisitos, etapas, prazo, canais), **ouvidoria** (resposta em 30 dias + 30), **conselhos de usuários** e avaliação anual de satisfação. **Lei 13.726/2018 (Desburocratização):** dispensa reconhecimento de firma e autenticação de cópia, e veda exigir documento expedido por **outro órgão do mesmo Poder** (salvo antecedentes criminais, dados de pessoa jurídica e outras hipóteses legais). **Lei 15.263/2025:** Política Nacional de **Linguagem Simples** em todos os Poderes e entes (frases curtas, ordem direta, palavras comuns).
+- **Experiência do usuário:** jornada, *personas*, testes de usabilidade; **UX** (experiência completa) ≠ **UI** (interface). Acessibilidade = uso autônomo por pessoas com deficiência (Lei 13.146/2015).
+- **Inovação e redesenho de serviços:** *incremental* × *radical/disruptiva*; inovação **aberta** (com parceiros externos). ***Design thinking*:** **empatia → definição → ideação → prototipação → teste** (não linear). **MVP** = menor versão que permite aprender com usuários reais. Tecnologias: **RPA** (automatiza tarefas repetitivas baseadas em regras), **IA** (padrões, previsão, triagem), *analytics* e APIs. Toda incorporação exige avaliação de risco, LGPD, supervisão humana e capacitação.
+- **Ética no Serviço Público (Decreto nº 1.171/1994 e Conduta RFB)** *(prioridade baixa: não consta expressamente do programa desta disciplina)*:
   - *Regras Deontológicas (Seção I):* A moralidade não se limita à distinção entre bem e mal — exige que o fim seja sempre o **bem comum**! **O equilíbrio entre a legalidade e a finalidade** consolida a moralidade! **A função pública integra-se à vida particular** do servidor: fatos e atos verificados na vida privada podem acrescer ou diminuir seu bom conceito na vida funcional! Deixar o cidadão esperando em fila causando dano moral é grave desrespeito ético!
   - *Comissão de Ética (Capítulo II):* **A ÚNICA pena aplicável ao servidor público pela Comissão de Ética é a CENSURA**, cuja fundamentação constará do respectivo parecer, **assinado por todos os seus integrantes**, com ciência do faltoso! *(A Comissão de Ética **NÃO** aplica advertência, suspensão ou demissão!)*
-  - *Código de Conduta da RFB e Conflito de Interesses (Lei nº 12.813/2013 + Decreto 10.889/2021):* Rigoroso dever de preservação do **sigilo fiscal**, impedimento de consultoria tributária privada ou assessoria a contribuintes, vedação de recebimento de **presentes** (brindes institucionais sem valor comercial relevante permitidos dentro dos limites do Decreto 10.889/2021 — até 1% do teto remuneratório se distribuídos genericamente a título de cortesia/divulgação) e quarentena de 6 meses para ocupantes de cargos da alta administração (DAS 5/6 ou equivalentes com acesso a informações privilegiadas).
+  - *Código de Conduta da RFB e Conflito de Interesses (Lei nº 12.813/2013 + Decreto 10.889/2021):* Rigoroso dever de preservação do **sigilo fiscal**, impedimento de consultoria tributária privada ou assessoria a contribuintes, vedação de recebimento de **presentes** (brindes institucionais sem valor comercial relevante permitidos dentro dos limites do Decreto 10.889/2021 — valor **inferior a 1% do teto remuneratório** e distribuição generalizada, como cortesia ou divulgação (art. 5º, VI e §4º)) e quarentena de 6 meses para ocupantes de cargos da alta administração (DAS 5/6 ou equivalentes com acesso a informações privilegiadas).
 
 ---
 
@@ -164,7 +202,7 @@
 1. **BSC Público × Privado:** No privado, o lucro (Financeira) fica no topo; na Receita Federal, a **Sociedade/Cidadão** fica no topo e o Orçamento/Financeiro é a base que viabiliza tudo!
 2. **Herzberg e Vroom:** Salário e ar-condicionado são **higiênicos** (só evitam reclamação — **não motivam**!); o que motiva é o trabalho desafiador, autonomia e reconhecimento! E para Vroom, motivação é **multiplicação** ($V \times E \times I$): se um fator zerar, a motivação zera!
 3. **PMBOK 7ª, EAP e Scrum:** A EAP quebra **entregas** (não tarefas); o Caminho Crítico tem **folga zero**; o PMBOK 7ª trocou processos fixos por **12 princípios e 8 domínios de valor**; no Scrum o PO prioriza valor, o SM remove impedimentos e a Daily dura **15 min**; no Kanban o segredo é **limitar o WIP**.
-4. **Evolução Estatal Brasileira:** **Patrimonialista** (confusão público/privado) → **Burocrático** (DASP 1936, controle *a priori* de meios) → **Gerencial** (PDRAE 1995 Bresser-Pereira, controle *a posteriori* por resultados, RFB está nas **Atividades Exclusivas**!) → **Governança Pública** (Decreto 9.203/2017: mecanismos **Liderança, Estratégia e Controle**).
+4. **Evolução Estatal Brasileira:** **Patrimonialista** (confusão público/privado) → **Burocrático** (DASP 1938, controle *a priori* de meios) → **Gerencial** (PDRAE 1995 Bresser-Pereira, controle *a posteriori* por resultados, RFB está nas **Atividades Exclusivas**!) → **Governança Pública** (Decreto 9.203/2017: mecanismos **Liderança, Estratégia e Controle**).
 5. **LAI e Ética em números exatos:** LAI responde em **20 + 10 dias**, sem exigir motivo; sigilos = **25 (Ultrassecreta) / 15 (Secreta) / 5 (Reservada)** e **100 anos** (pessoais). Na Ética (Decreto 1.171/94), a Comissão só aplica **CENSURA**, e a vida privada do servidor reflete no conceito funcional!
 
 ---
@@ -178,7 +216,7 @@ A Secretaria Especial da Receita Federal do Brasil elaborou seu mapa estratégic
 - **B)** o fator I constitui uma Força interna e o fator II configura uma Ameaça externa, demandando estratégia de manutenção.
 - **C)** na Matriz BCG, uma unidade estratégica de negócio com alta participação relativa de mercado e baixa taxa de crescimento é classificada como "Abacaxi".
 - **D)** os OKRs (Objectives and Key Results) substituem o BSC por exigirem metas estritamente anuais, sigilosas e vinculadas automaticamente à punição salarial caso não atinjam 100%.
-- **E)** o fator I constitui uma Oportunidade (ambiente externo) e o fator II configura uma Fraqueza (ambiente interno), recomendando-se estratégia de crescimento/reforço; além disso, no BSC público, a missão/valor ao cidadão ocupa o topo, atuando a perspectiva orçamentário-financeira como suporte ou restrição.
+- **E)** o fator I é uma Oportunidade e o fator II é uma Fraqueza; no BSC público, a missão ocupa o topo, e a perspectiva financeira atua como suporte ou restrição.
 
 **Gabarito: E**
 - **A) Incorreta:** No setor público, o topo do BSC é a **Missão / Sociedade / Cidadão**, e a perspectiva financeira/orçamentária funciona como restrição ou viabilizadora (ao contrário do setor privado lucrativo).
@@ -192,9 +230,9 @@ A Secretaria Especial da Receita Federal do Brasil elaborou seu mapa estratégic
 ### Questão 02 (`agp-02`) — Estruturas Organizacionais, Cultura e Clima
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Para implantar o novo sistema nacional da Contribuição sobre Bens e Serviços (CBS), determinado órgão fazendário adotou temporariamente uma estrutura organizacional em que Auditores-Fiscais de diversas coordenações técnicas (Arrecadação, Fiscalização, Tecnologia e Tributação) passaram a responder simultaneamente ao chefe de sua coordenação permanente e ao gerente do projeto da CBS. Paralelamente, consultores observaram que os servidores compartilhavam crenças profundas e inconscientes de aversão ao risco, embora a pesquisa anual indicasse melhora passageira na satisfação com o ambiente de trabalho após a adoção do teletrabalho. Esses três elementos descrevem, respectivamente:
-- **A)** estrutura linear (preservando a unidade de comando); artefatos visíveis; cultura organizacional.
+- **A)** estrutura linear, que preserva a unidade de comando; artefatos visíveis da cultura organizacional; cultura organizacional.
 - **B)** estrutura divisional geográfica; valores esposados; cultura organizacional.
-- **C)** estrutura matricial (quebrando o princípio da unidade de comando via dupla subordinação); pressupostos básicos subjacentes da cultura organizacional (Edgar Schein); clima organizacional.
+- **C)** estrutura matricial, com dupla subordinação; pressupostos básicos da cultura organizacional; clima organizacional.
 - **D)** estrutura linha-staff; clima organizacional; artefatos visíveis.
 - **E)** estrutura funcional pura; pressupostos básicos; eficiência alocativa.
 
@@ -210,11 +248,11 @@ Para implantar o novo sistema nacional da Contribuição sobre Bens e Serviços 
 ### Questão 03 (`agp-03`) — Teorias da Motivação: Herzberg e Vroom
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Uma delegacia fazendária modernizou todas as instalações físicas, instalou cadeiras ergonômicas de alto padrão e concedeu reajuste salarial linear à equipe. Embora as reclamações dos servidores tenham desaparecido completamente, a chefia notou que o nível de engajamento proativo e motivação intrínseca para superar metas permaneceu estagnado. Em outra equipe, um servidor altamente capacitado desmotivou-se totalmente ao perceber que, mesmo alcançando desempenho excepcional, não havia qualquer chance real de receber a promoção prometida pela chefia. À luz das teorias de **Frederick Herzberg** e **Victor Vroom**, os dois cenários explicam-se, respectivamente, por:
-- **A)** atuação exclusiva sobre fatores higiênicos/extrínsecos — que apenas eliminam a insatisfação sem gerar motivação real (Herzberg); e **instrumentalidade** igual a zero, zerando a força motivacional na fórmula multiplicativa $M = V \times E \times I$ (Vroom).
+- **A)** atuação apenas sobre fatores higiênicos, que eliminam a insatisfação sem motivar (Herzberg); e instrumentalidade nula, que zera a força motivacional (Vroom).
 - **B)** atuação exclusiva sobre fatores motivacionais (Herzberg); e valência igual a zero (Vroom).
 - **C)** frustração-regressão de necessidades fisiológicas (Herzberg); e expectativa igual a zero (Vroom).
 - **D)** ausência de enriquecimento salarial (Herzberg); e teoria da equidade de Adams.
-- **E)** insuficiência de fatores higiênicos (Herzberg); e alta instrumentalidade com baixa necessidade de afiliação (Vroom).
+- **E)** insuficiência de fatores higiênicos, que manteve a equipe insatisfeita (Herzberg); e alta instrumentalidade com baixa valência, que reduz a força motivacional (Vroom).
 
 **Gabarito: A**
 - **A) Correta:** Clássico absoluto da FGV: (1) Para **Herzberg**, salário e condições físicas são **fatores higiênicos (extrínsecos)** — melhorá-los remove a *insatisfação*, mas leva apenas ao estado neutro (não gera motivação intrínseca, que exige fatores motivacionais como autonomia, reconhecimento e enriquecimento do cargo!); (2) Na **Teoria da Expectativa de Vroom** ($M = V \times E \times I$), a crença na relação **Desempenho → Recompensa** é a **Instrumentalidade**! Se o servidor acredita que excelente desempenho não levará à promoção ($I = 0$), a motivação total cai a **zero**!
@@ -231,7 +269,7 @@ Um chefe de equipe da Receita Federal lidera uma servidora recém-empossada que 
 - **A)** Delegar; e efeito de tendência central.
 - **B)** Compartilhar (alta tarefa e baixo relacionamento); e efeito de recenticidade.
 - **C)** Determinar (baixa tarefa e baixo relacionamento); e efeito horn.
-- **D)** Persuadir (alta orientação para tarefa e alta orientação para relacionamento/apoio); e **efeito halo**.
+- **D)** Persuadir (alta tarefa e alto relacionamento); e efeito halo.
 - **E)** Laissez-faire; e efeito de rigor excessivo.
 
 **Gabarito: D**
@@ -247,7 +285,7 @@ Um chefe de equipe da Receita Federal lidera uma servidora recém-empossada que 
 *(FGV — Inédita, Estilo AFRFB 2027)*
 Durante o mapeamento do processo de despacho aduaneiro de importação na notação **BPMN**, a equipe inseriu um losango (*gateway*) indicando que, após o registro da declaração, o sistema deve disparar **simultaneamente** a verificação documental no setor A e a inspeção física de contêineres no setor B, só avançando quando ambas forem concluídas. Em seguida, para investigar os atrasos no despacho, a equipe decidiu: (1) identificar os 20% de tipos de erros cadastrais responsáveis por 80% do tempo total de atraso; e (2) classificar sistematicamente as causas-raiz desses atrasos em categorias como Método, Máquina, Mão de obra e Medida. O *gateway* BPMN e as duas ferramentas da qualidade descritas são, respectivamente:
 - **A)** Gateway Exclusivo (XOR); Histograma; e 5W2H.
-- **B)** Gateway Paralelo (AND); **Diagrama de Pareto**; e **Diagrama de Ishikawa** (Espinha de Peixe / Causa e Efeito).
+- **B)** Gateway Paralelo (AND); Diagrama de Pareto; e Diagrama de Ishikawa.
 - **C)** Gateway Inclusivo (OR); Carta de Controle; e Matriz GUT.
 - **D)** Gateway Paralelo (AND); Diagrama de Dispersão; e Ciclo PDCA.
 - **E)** Gateway Exclusivo (XOR); Diagrama de Pareto; e Fluxograma.
@@ -268,14 +306,14 @@ Acerca das práticas modernas de Gestão de Projetos (PMBOK 6ª e 7ª edições,
 - **B)** o Caminho Crítico representa a sequência mais curta de atividades do projeto, sendo composto por tarefas com máxima folga de cronograma.
 - **C)** o método Kanban exige obrigatoriamente a divisão do trabalho em *Sprints* fixas de 2 semanas e a designação formal de um *Product Owner*.
 - **D)** no Scrum, a *Daily Scrum* é uma reunião semanal de 2 horas liderada pelo *Scrum Master* para apresentar o incremento pronto aos clientes externos.
-- **E)** o PMBOK 7ª edição deslocou o foco de processos prescritivos para um sistema de entrega de valor estruturado em 12 princípios e 8 domínios de desempenho; no Scrum, o *Product Owner* maximiza o valor do produto gerenciando o *Product Backlog*; e no Kanban, o foco central é o fluxo contínuo e puxado com limitação do trabalho em progresso (WIP).
+- **E)** o PMBOK 7ª edição estrutura-se em 12 princípios e 8 domínios de desempenho, e o Kanban privilegia o fluxo puxado, com limitação do trabalho em progresso (WIP).
 
 **Gabarito: E**
 - **A) Incorreta:** A EAP/WBS é orientada às **entregas** (não a atividades diárias) e obedece à **Regra dos 100%** (tudo que integra o escopo do projeto deve constar da EAP!).
 - **B) Incorreta:** Exatamente o inverso! O Caminho Crítico é a sequência **mais LONGA** (que define a duração mínima do projeto) e suas atividades têm **folga ZERO**!
 - **C) Incorreta:** Kanban **não exige** Sprints fixas nem papéis prescritos como Product Owner (características do Scrum!).
 - **D) Incorreta:** A *Daily Scrum* é **diária**, dura no máximo **15 minutos** e é para os **Developers** (apresentar o incremento aos stakeholders ocorre na *Sprint Review*!).
-- **E) Correta:** Síntese rigorosa dos três frameworks mais cobrados pela FGV: (1) PMBOK 7ª Ed. = entrega de valor, **12 princípios + 8 domínios de desempenho**; (2) Scrum = **PO** responsável pelo valor e *Product Backlog*; (3) Kanban = fluxo visual contínuo e puxado com **limite de WIP** (*Work in Progress*).
+- **E) Correta:** Síntese correta dos dois referenciais: (1) PMBOK 7ª Ed. = entrega de valor, **12 princípios + 8 domínios de desempenho**; (2) Kanban = fluxo visual contínuo e puxado com **limite de WIP** (*Work in Progress*).
 
 ---
 
@@ -284,7 +322,7 @@ Acerca das práticas modernas de Gestão de Projetos (PMBOK 6ª e 7ª edições,
 No Plano Diretor da Reforma do Aparelho do Estado (PDRAE — 1995), elaborado sob coordenação de Luiz Carlos Bresser-Pereira, foram definidos quatro setores de atuação estatal com regimes de propriedade e formas de administração distintas. Considerando o modelo gerencial brasileiro e a evolução histórica da Administração Pública:
 - **A)** a Reforma Gerencial de 1995 eliminou integralmente todos os princípios da administração burocrática weberiana, inclusive o concurso público e a impessoalidade.
 - **B)** no PDRAE (1995), as atividades de fiscalização tributária e aduaneira exercidas pela Receita Federal integram o setor de **Serviços Não Exclusivos**, devendo ser transferidas a Organizações Sociais mediante publicização.
-- **C)** o Decreto-Lei nº 200/1967 representou o primeiro grande ensaio de descentralização administrativa (precursor do gerencialismo), enquanto o PDRAE (1995) enquadrou a fiscalização tributária no setor de **Atividades Exclusivas de Estado** (propriedade estatal e administração gerencial), preservando princípios básicos da burocracia (como mérito e impessoalidade) e migrando do controle rígido *a priori* de processos para o controle *a posteriori* de resultados.
+- **C)** o DL 200/1967 foi precursor do modelo gerencial no Brasil, e o PDRAE situou a fiscalização tributária nas Atividades Exclusivas, com ênfase no controle a posteriori de resultados.
 - **D)** a criação do DASP em 1938 marcou o apogeu do modelo patrimonialista no Brasil, institucionalizando a confusão entre a coisa pública e o patrimônio privado.
 - **E)** o controle exercido diretamente pelos cidadãos, pela imprensa e por conselhos populares sobre os governantes denomina-se *accountability* horizontal.
 
@@ -300,8 +338,8 @@ No Plano Diretor da Reforma do Aparelho do Estado (PDRAE — 1995), elaborado so
 ### Questão 08 (`agp-08`) — Governança Pública (Decreto nº 9.203/2017 e Referencial TCU)
 *(FGV — Inédita, Estilo AFRFB 2027)*
 Com base na Política de Governança da Administração Pública Federal instituída pelo Decreto nº 9.203/2017 e no Referencial Básico de Governança do Tribunal de Contas da União (TCU), assinale a alternativa correta:
-- **A)** os três mecanismos para o exercício da governança pública expressamente previstos no art. 5º do Decreto nº 9.203/2017 são **liderança, estratégia e controle**, enquanto a governança no referencial do TCU compreende as funções de **avaliar, direcionar e monitorar**.
-- **B)** governança e gestão são conceitos sinônimos, cabendo aos mesmos agentes operacionais executar rotinas diárias e definir as diretrizes estratégicas superiores do órgão.
+- **A)** os mecanismos da governança pública, no Decreto nº 9.203/2017, são liderança, estratégia e controle, e o TCU atribui à governança as funções de avaliar, direcionar e monitorar.
+- **B)** governança e gestão são conceitos sinônimos, cabendo aos mesmos agentes operacionais executar as rotinas diárias, controlar os processos e definir as diretrizes estratégicas superiores do órgão.
 - **C)** os princípios da governança pública previstos no Decreto nº 9.203/2017 limitam-se à legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).
 - **D)** o Decreto nº 9.203/2017 aplica-se exclusivamente às empresas públicas e sociedades de economia mista federais, não abrangendo a administração direta nem autarquias.
 - **E)** o mecanismo de "controle" no Decreto nº 9.203/2017 restringe-se à auditoria punitiva externa exercida pelo Poder Judiciário.
@@ -321,8 +359,8 @@ No âmbito do Comitê de Gestão de Riscos de uma Superintendência da Receita F
 - **A)** todas as três diretrizes estão corretas.
 - **B)** apenas a diretriz 1 está correta.
 - **C)** apenas as diretrizes 2 e 3 estão corretas.
-- **D)** apenas a diretriz 3 está correta, pois na ISO 31000 risco é o "efeito da incerteza nos objetivos" (podendo ser positivo ou negativo) e o risco remanescente após os controles denomina-se **risco residual** (sendo inerente o risco antes dos controles).
-- **E)** nenhuma das diretrizes está correta, pois a ISO 31000 veda o compartilhamento ou transferência de riscos por órgãos públicos.
+- **D)** apenas a diretriz 3 está correta, pois risco abrange efeitos positivos e negativos, e o remanescente após os controles é o risco residual.
+- **E)** nenhuma das diretrizes está correta, pois a ISO 31000 veda a órgãos públicos o compartilhamento ou a transferência de riscos, admitindo apenas evitá-los ou reduzi-los.
 
 **Gabarito: D**
 - **A) Incorreta:** As diretrizes 1 e 2 contêm dois erros clássicos de prova FGV.
@@ -337,7 +375,7 @@ No âmbito do Comitê de Gestão de Riscos de uma Superintendência da Receita F
 *(FGV — Adaptada, Estilo AFRFB 2027)*
 Um jornalista protocolou pedido de acesso à informação perante órgão público federal solicitando planilhas estatísticas agregadas (sem dados sigilosos individuais) sobre arrecadação aduaneira. O atendente condicionou o protocolo à apresentação de justificativa escrita explicando o motivo jornalístico do pedido e informou que o órgão teria 30 dias prorrogáveis por mais 30 dias para responder. Em outro expediente, uma autoridade classificou documento como **secreto** com prazo de restrição de 25 anos e negou acesso a informações relativas a violações graves de direitos humanos sob alegação de sigilo institucional. À luz da Lei nº 12.527/2011:
 - **A)** a exigência de motivação do pedido é legítima para prevenir abusos; e o prazo de resposta de 30+30 dias está correto.
-- **B)** são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação (art. 10, §3º); o prazo legal de resposta é de **20 dias, prorrogável por mais 10 dias** mediante justificativa expressa (art. 11); o prazo máximo de classificação **secreta é de 15 anos** (25 anos é para ultrassecreta); e não pode ser negado acesso a informações sobre violações de direitos humanos (art. 21).
+- **B)** não se pode exigir motivo; o prazo é de 20 dias, prorrogável por 10; o grau secreto vale até 15 anos; e informações sobre violação de direitos humanos não admitem restrição.
 - **C)** o prazo de resposta é de 15 dias improrrogáveis; e a classificação secreta tem prazo máximo de 5 anos, prorrogável indefinidamente.
 - **D)** informações pessoais relativas à intimidade, vida privada, honra e imagem têm prazo máximo de restrição de 25 anos, dependendo sempre de classificação formal pelo Ministro de Estado.
 - **E)** o recurso contra negativa de acesso deve ser interposto no prazo de 30 dias diretamente ao Supremo Tribunal Federal.
@@ -356,14 +394,14 @@ Um jornalista protocolou pedido de acesso à informação perante órgão públi
 Acerca dos princípios, regras e instrumentos instituídos pela Lei do Governo Digital (Lei nº 14.129/2021), assinale a alternativa correta:
 - **A)** a lei autoriza os órgãos federais a exigirem do cidadão a apresentação física repetida de certidões já constantes em bases de dados oficiais de outros órgãos federais, em homenagem ao princípio da segurança documental.
 - **B)** a prestação digital de serviços públicos suprime integralmente o direito ao atendimento presencial para cidadãos com dificuldade de acesso tecnológico.
-- **C)** a lei estabelece o número de inscrição no Cadastro de Pessoas Físicas (CPF) como número suficiente para identificação do cidadão nos bancos de dados de serviços públicos, fomenta a oferta de serviços em plataforma única digital, dados abertos e interoperabilidade, observando rigorosamente a proteção de dados pessoais (LGPD).
+- **C)** o CPF é número suficiente para identificar o cidadão nos bancos de dados de serviços públicos, e a lei fomenta plataforma única digital, dados abertos e interoperabilidade.
 - **D)** a Lei nº 14.129/2021 aplica-se exclusivamente aos órgãos do Poder Executivo federal, sendo vedada sua aplicação aos Estados, ao DF e aos Municípios mesmo mediante atos normativos próprios.
 - **E)** o princípio da transparência ativa na Lei nº 14.129/2021 autoriza a publicação irrestrita de dados pessoais sensíveis e fiscais dos contribuintes em formato aberto.
 
 **Gabarito: C**
-- **A) Incorreta:** Contraria diretamente o princípio da **eliminação de formalidades e exigências cujo custo econômico/social seja superior ao risco** e o compartilhamento de dados já disponíveis em bases governamentais (art. 3º e art. 25)!
-- **B) Incorreta:** A lei assegura a manutenção de atendimento presencial quando necessário para inclusão digital e acessibilidade (art. 3º IX e art. 27).
-- **C) Correta:** Sintetiza fielmente os pilares da **Lei nº 14.129/2021**: **CPF como número suficiente** de identificação (art. 28), plataforma única digital (art. 18), interoperabilidade, dados abertos (art. 29) e respeito à LGPD (art. 3º XXIII).
+- **A) Incorreta:** Contraria diretamente o princípio da **eliminação de formalidades e exigências cujo custo econômico/social seja superior ao risco** e o compartilhamento de dados já disponíveis em bases governamentais (art. 3º)!
+- **B) Incorreta:** A lei assegura a manutenção de atendimento presencial quando necessário para inclusão digital e acessibilidade (art. 3º, II e XVI, e art. 14).
+- **C) Correta:** Sintetiza fielmente os pilares da **Lei nº 14.129/2021**: **CPF como número suficiente** de identificação (art. 28), plataforma única digital (arts. 3º II e 18), interoperabilidade, dados abertos (art. 29) e respeito à LGPD (art. 3º XVII).
 - **D) Incorreta:** Art. 2º, III: aplica-se aos Estados, DF e Municípios desde que adotem os comandos da lei por meio de atos normativos próprios.
 - **E) Incorreta:** Dados abertos e transparência ativa preservam integralmente os sigilos legais (fiscal, bancário) e a LGPD!
 
@@ -375,7 +413,7 @@ Um servidor público federal do Poder Executivo apresentou-se reiteradamente emb
 - **A)** condutas praticadas na vida privada fora do expediente são absolutamente irrelevantes para o Código de Ética, e a Comissão de Ética agiu corretamente ao aplicar suspensão de 15 dias.
 - **B)** no Código de Ética (Decreto nº 1.171/1994), a moralidade administrativa limita-se estritamente ao cumprimento formal da legalidade, sendo dispensável avaliar a finalidade voltada ao bem comum.
 - **C)** a Comissão de Ética pode aplicar advertência, censura e suspensão de até 30 dias, desde que o parecer seja assinado apenas pelo seu Presidente.
-- **D)** a função pública integra-se à vida particular do servidor (fatos da conduta privada podem acrescer ou diminuir seu bom conceito na vida funcional) e deixar o cidadão em espera injustificada/procrastinação constitui grave desrespeito ético; todavia, a Comissão de Ética extrapolou sua competência, pois a **única pena aplicável pela Comissão de Ética é a CENSURA**, fundamentada em parecer assinado por todos os seus integrantes, com ciência do faltoso.
+- **D)** a conduta privada repercute no conceito funcional e a procrastinação é falta ética, mas a Comissão extrapolou sua competência, pois só pode aplicar a pena de censura.
 - **E)** o servidor público federal pode aceitar presentes de alto valor comercial oferecidos por contribuintes fiscalizados, desde que não haja pedido explícito de favorecimento.
 
 **Gabarito: D**

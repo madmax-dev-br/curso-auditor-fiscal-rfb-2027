@@ -18,7 +18,7 @@
     "prioridade": "Crítica",
     "frente": "Qual a diferença essencial entre Porto Seco, CLIA e REDEX quanto à zona, licitação e alfandegamento?",
     "verso": "Todos ficam em Zona Secundária. Porto Seco: alfandegado, exige concessão/permissão com LICITAÇÃO. CLIA: alfandegado, outorgado por LICENÇA (sem licitação). REDEX: recinto NÃO alfandegado (sob controle aduaneiro), exclusivo para EXPORTAÇÃO.",
-    "dica_fgv": "Guarde o trio: Porto Seco = licita; CLIA = licença; REDEX = não alfandegado e só exporta!",
+    "dica_fgv": "Guarde o trio: Porto Seco = licita; CLIA = licença; REDEX = não alfandegado e só exporta! As MPs do CLIA (320/2006 e 612/2013) caducaram; subsistem os já licenciados.",
     "tags": ["aduaneiro", "recintos", "porto-seco", "clia", "redex"]
   },
   {
@@ -27,9 +27,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Precedência Aduaneira",
     "prioridade": "Alta",
-    "frente": "Em que consiste a precedência da autoridade aduaneira na Zona Primária (art. 16 do RA / art. 35 do DL 37/66)?",
-    "verso": "Nas áreas de Zona Primária, a autoridade aduaneira (RFB) tem precedência sobre as demais autoridades que ali exerçam atribuições (PF, ANVISA, MAPA), garantindo prioridade operacional no controle aduaneiro sem criar subordinação hierárquica.",
-    "dica_fgv": "Precedência aduaneira existe na ZONA PRIMÁRIA (não implica hierarquia funcional sobre outros órgãos).",
+    "frente": "Em que consiste a precedência da autoridade aduaneira (art. 17 do RA / art. 35 do DL 37/66) e onde ela se aplica?",
+    "verso": "Nas áreas de portos, aeroportos, pontos de fronteira e recintos alfandegados (e em outras áreas autorizadas para carga, trânsito ou passageiros procedentes do exterior ou a ele destinados), a autoridade aduaneira tem precedência sobre as demais que ali exerçam atribuições (PF, ANVISA, MAPA), sem criar subordinação hierárquica.",
+    "dica_fgv": "Não se limita à zona primária: alcança também recintos alfandegados de zona secundária. E precedência não é hierarquia.",
     "tags": ["aduaneiro", "jurisdicao", "precedencia", "zona-primaria"]
   },
   {
@@ -38,9 +38,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Controle de Veículos e Manifesto de Carga",
     "prioridade": "Alta",
-    "frente": "Qual a tolerância legal na falta de mercadorias a granel apurada na conferência final de manifesto (art. 661 do RA)?",
-    "verso": "Diferenças para menos até o limite de 5% em mercadorias a granel dispensam a exigência do Imposto de Importação correspondente à quebra e a aplicação de penalidade.",
-    "dica_fgv": "A banca costuma trocar 5% por 2% ou 10%, ou afirmar que a responsabilidade objetiva impede qualquer tolerância em granéis.",
+    "frente": "Quais são as tolerâncias aplicáveis a diferenças de mercadoria a granel (II, IPI e multa por ponto percentual)?",
+    "verso": "II: até 1% não se exige; acima de 1%, exige-se sobre TODA a diferença (art. 72, §§ 3º e 4º, RA). IPI: tolerância de 1%, cobrando-se só o que exceder (art. 238, § 4º). Multa de R$ 5.000,00 por ponto percentual (transporte aquaviário): só acima de 5% (art. 728, IV, 'a'). IBS/CBS: percentual fixado em regulamento (art. 77 da LC 214/2025).",
+    "dica_fgv": "A banca mistura os dois números: 1% é do imposto; 5% é da multa. Falta de 4% paga II, mas não paga a multa por ponto percentual.",
     "tags": ["aduaneiro", "manifesto", "graneis", "extravio"]
   },
   {
@@ -71,9 +71,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Remessas Internacionais — Lei nº 14.902/2024",
     "prioridade": "Crítica",
-    "frente": "Quais são as alíquotas atuais do Imposto de Importação no Programa Remessa Conforme (Lei nº 14.902/2024)?",
-    "verso": "Empresas no Remessa Conforme (PRC): até US$ 50 = 20% de II; de US$ 50,01 a US$ 3.000 = 60% de II com parcela a deduzir de US$ 20,00 (+ ICMS). Empresas fora do PRC: 60% integral sem parcela a deduzir.",
-    "dica_fgv": "A FGV vai testar o cálculo prático: compra de US$ 100 no PRC = 60% × 100 − 20 = US$ 40 de II! A isenção até US$ 50 acabou em 2024!",
+    "frente": "Quais são as alíquotas do Imposto de Importação no Programa Remessa Conforme desde 12/05/2026 (Portaria MF nº 1.342/2026)?",
+    "verso": "Pessoa física em empresa do PRC: até US$ 50 = ZERO de II; de US$ 50,01 a US$ 3.000 = 60% com parcela a deduzir de US$ 30,00 (+ ICMS). Empresas fora do PRC: 60% sem parcela a deduzir. A Lei nº 15.502/2026 ainda autoriza o Ministro da Fazenda a fixar 30% na faixa superior.",
+    "dica_fgv": "Compra de US$ 100 no PRC = 60% × 100 − 30 = US$ 30 de II. Os 20% até US$ 50 e a dedução de US$ 20 (Lei nº 14.902/2024) valeram até 11/05/2026!",
     "tags": ["aduaneiro", "remessa-conforme", "lei-14902", "rts"]
   },
   {
@@ -106,7 +106,7 @@
     "prioridade": "Crítica",
     "frente": "O que ocorre com o PIS/PASEP-Importação e a COFINS-Importação em 1º de janeiro de 2027 sob a Reforma Tributária (LC nº 214/2025)?",
     "verso": "Em 1º/01/2027 (art. 126 ADCT e art. 542 LC 214/2025), PIS/PASEP-Importação e COFINS-Importação são formalmente EXTINTOS, passando a incidir plenamente a CBS-Importação (com fato gerador no desembaraço aduaneiro e base = Valor Aduaneiro + II + IS + taxas/demais tributos, excluídos IBS/CBS).",
-    "dica_fgv": "Lembre-se do contraste: PIS/COFINS-Importação tinham base = Valor Aduaneiro puro (RE 559.937); a CBS-Importação inclui II e IS na base, mas é calculada 'por fora' com crédito financeiro amplo!",
+    "dica_fgv": "Contraste: PIS/COFINS-Importação tinham base = Valor Aduaneiro puro (RE 559.937); a base da CBS inclui II, IS, Taxa Siscomex, AFRMM, CIDE e antidumping, mas exclui IPI, ICMS, ISS e os próprios IBS/CBS (art. 69 da LC 214/2025)!",
     "tags": ["aduaneiro", "reforma-tributaria", "lc-214", "cbs-importacao"]
   },
   {
@@ -115,9 +115,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "AFRMM (Lei nº 14.301/2022)",
     "prioridade": "Crítica",
-    "frente": "Qual a natureza jurídica, o fato gerador e as alíquotas VIGENTES do AFRMM após a Lei nº 14.301/2022 (BR do Mar)?",
-    "verso": "Natureza: CIDE (STF). Fato gerador: início efetivo da descarga em porto brasileiro. Base: frete aquaviário. Alíquotas vigentes: 8% longo curso (era 25%!), 8% cabotagem (era 10%!), 40% fluvial/lacustre granéis líquidos N/NE, e 8% fluvial/lacustre granéis sólidos e outras cargas N/NE.",
-    "dica_fgv": "Pegadinha quase certa: cobrar a alíquota antiga de 25% no longo curso! Desde a Lei nº 14.301/2022 é 8%!",
+    "frente": "Qual a natureza jurídica, o fato gerador e as alíquotas VIGENTES do AFRMM (Leis nº 10.893/2004 e 14.301/2022 e LC nº 227/2026)?",
+    "verso": "Natureza: CIDE (STF). Fato gerador: início efetivo da descarga em porto brasileiro; no LONGO CURSO, considera-se ocorrido na data do registro da declaração de importação (LC nº 227/2026). Base: frete aquaviário. Alíquotas: 8% longo curso (era 25%), 8% cabotagem (era 10%), 40% fluvial/lacustre granéis líquidos N/NE e 8% fluvial/lacustre granéis sólidos e outras cargas N/NE.",
+    "dica_fgv": "Duas pegadinhas: a alíquota antiga de 25% no longo curso e o momento do fato gerador, que mudou em 2026 para o longo curso (registro da DI).",
     "tags": ["aduaneiro", "afrmm", "lei-14301", "aliquotas"]
   },
   {
@@ -138,7 +138,7 @@
     "topico": "Valoração Aduaneira — Ordem dos Métodos",
     "prioridade": "Crítica",
     "frente": "Quais são os 6 métodos do AVA-GATT em ordem obrigatória e qual a ÚNICA inversão permitida?",
-    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Critérios Razoáveis (Residual). Única inversão: entre o 4º e o 5º métodos, EXCLUSIVAMENTE a pedido do importador (art. 4º do AVA).",
+    "verso": "1º Valor de Transação; 2º Mercadorias Idênticas; 3º Mercadorias Similares; 4º Valor Dedutivo; 5º Valor Computado; 6º Critérios Razoáveis (Residual). Única inversão: entre o 4º e o 5º métodos, a pedido do importador (art. 4º do AVA) e, no Brasil, só com a aquiescência da autoridade aduaneira (reserva do art. 83 do RA).",
     "dica_fgv": "A Aduana NUNCA pode inverter 4º e 5º de ofício, nem se inverte 2º e 3º!",
     "tags": ["aduaneiro", "valoracao", "ava-gatt", "metodos"]
   },
@@ -160,7 +160,7 @@
     "topico": "Valoração Aduaneira — Capatazia (Decreto nº 11.090/2022)",
     "prioridade": "Crítica",
     "frente": "Os gastos de capatazia (descarga/manuseio — THC destino) incorridos no porto brasileiro integram o Valor Aduaneiro?",
-    "verso": "NÃO! O Decreto nº 11.090/2022 alterou o art. 77 do Regulamento Aduaneiro para EXCLUIR expressamente os gastos relativos à descarga da mercadoria do veículo de transporte internacional no território nacional (capatazia no porto brasileiro).",
+    "verso": "NÃO, desde que destacados do custo de transporte. O Decreto nº 11.090/2022 alterou o art. 77, II, do Regulamento Aduaneiro para excluir os gastos de carga, descarga e manuseio incorridos no território nacional e destacados do custo de transporte.",
     "dica_fgv": "Cuidado com questões antigas pré-2022! Hoje a regra normativa expressa no art. 77 do RA EXCLUI a capatazia no Brasil do valor aduaneiro.",
     "tags": ["aduaneiro", "valoracao", "capatazia", "decreto-11090"]
   },
@@ -247,9 +247,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Revisão Aduaneira",
     "prioridade": "Crítica",
-    "frente": "Qual é o prazo decadencial e o termo inicial expresso da Revisão Aduaneira na importação (art. 54 DL 37/66 e art. 638, § 1º, RA)?",
-    "verso": "5 (cinco) anos contados da DATA DO REGISTRO da Declaração de Importação correspondente — e NÃO da data do desembaraço, da entrega ou do 1º dia do exercício seguinte!",
-    "dica_fgv": "Pegadinha mortal! No CTN (art. 173, I) conta-se do 1º dia do exercício seguinte; na Revisão Aduaneira (art. 638, § 1º, RA), conta-se da DATA DO REGISTRO da DI!",
+    "frente": "Qual é o prazo e o termo inicial expresso da Revisão Aduaneira na importação (art. 54 DL 37/66 e art. 638, § 2º, RA)?",
+    "verso": "5 (cinco) anos contados da DATA DO REGISTRO da Declaração de Importação correspondente — e NÃO da data do desembaraço, da entrega ou do 1º dia do exercício seguinte! Considera-se concluída na ciência da exigência ao interessado (§ 3º).",
+    "dica_fgv": "No CTN (art. 173, I) conta-se do 1º dia do exercício seguinte; na Revisão Aduaneira (art. 638, § 2º, I, RA), da DATA DO REGISTRO da DI. Na exportação, do registro de exportação.",
     "tags": ["aduaneiro", "revisao-aduaneira", "decadencia"]
   },
   {
@@ -259,8 +259,8 @@
     "topico": "Programa OEA (IN RFB nº 2.318/2026)",
     "prioridade": "Crítica",
     "frente": "Como a IN RFB nº 2.318/2026 (alinhada à LC nº 225/2026) estruturou as modalidades e níveis do Programa OEA?",
-    "verso": "Duas modalidades principais (cumuláveis), de adesão voluntária: (1) OEA-Segurança (OEA-S — cadeia logística, inclui transportadores, agentes, depositários, agências marítimas) e (2) OEA-Conformidade (OEA-C — compliance tributário/aduaneiro), subdividido em 3 níveis: Essencial, Qualificado e Referência.",
-    "dica_fgv": "Atualização quente de 2026! OEA é sempre voluntário, dá alta taxa de canal verde, despacho sobre águas e dispensa garantia no trânsito/admissão temporária.",
+    "verso": "Duas modalidades cumuláveis, de adesão voluntária: (1) OEA-Segurança (OEA-S — toda a cadeia logística: transportadores, agentes, depositários, agências marítimas etc.) e (2) OEA-Conformidade (OEA-C — só importador e exportador), em 3 níveis: Essencial (exclusivo de comercial exportadora), Qualificado (antigo OEA-C) e Referência (exige Confia ou A+ no Sintonia).",
+    "dica_fgv": "OEA é voluntário, precário e sem prazo final, com revalidação a cada 4 anos; devedor contumaz não entra. O pagamento diferido dos tributos (art. 38 da LC 225/2026) é benefício do nível Referência.",
     "tags": ["aduaneiro", "oea", "in-2318", "compliance"]
   },
   {
@@ -303,8 +303,8 @@
     "topico": "RECOF e RECOF-SPED vs. Drawback",
     "prioridade": "Crítica",
     "frente": "Qual a principal diferença estratégica entre RECOF/RECOF-SPED e Drawback, e o que diferencia o RECOF-SPED do RECOF tradicional?",
-    "verso": "Enquanto o Drawback exige destinação à exportação, o RECOF permite industrializar insumos importados/nacionais com suspensão destinando o produto final à exportação OU ao mercado interno (pagando os tributos dos insumos). O RECOF-SPED dispensa sistema informatizado próprio dedicado, utilizando a EFD (Bloco K do SPED).",
-    "dica_fgv": "Sempre que o enunciado mencionar industrialização com suspensão permitindo venda tanto no mercado externo quanto no interno, pense em RECOF / RECOF-SPED!",
+    "verso": "Drawback Suspensão: insumos vinculados ao compromisso de exportar o produto final. RECOF: industrializa com suspensão e admite exportação OU mercado interno (pagando os tributos dos insumos), mas exige exportar por ano ao menos 50% do valor das mercadorias admitidas (metade disso no 1º ano) e aplicar 70% delas na produção (IN RFB 2.126/2022, art. 13). O RECOF-SPED dispensa sistema informatizado próprio e usa a EFD (Bloco K do SPED).",
+    "dica_fgv": "Industrialização com suspensão e venda nos dois mercados = RECOF / RECOF-SPED. Mas é falso dizer que o RECOF dispensa compromisso de exportação: há mínimo anual de 50%!",
     "tags": ["aduaneiro", "recof", "recof-sped", "regimes-especiais"]
   },
   {
@@ -314,7 +314,7 @@
     "topico": "Entreposto Aduaneiro (Importação e Exportação)",
     "prioridade": "Alta",
     "frente": "Quais os prazos do Entreposto Aduaneiro na Importação e o que caracteriza a modalidade Extraordinária na Exportação?",
-    "verso": "Importação: armazenagem sem cobertura cambial (consignação) por até 1 ano, prorrogável até 2 anos (excepcionalmente 3 anos). Exportação Extraordinária: exclusiva de trading companies (DL nº 1.248/72), dá direito imediato aos benefícios fiscais de exportação desde o depósito, com prazo de 180 dias.",
+    "verso": "Importação: armazenagem COM ou SEM cobertura cambial (art. 407 do RA) por até 1 ano, prorrogável até 2 anos (excepcionalmente 3 anos). Exportação Extraordinária: exclusiva de trading companies (DL nº 1.248/72), dá direito aos benefícios fiscais de incentivo à exportação antes do embarque, com prazo de 180 dias.",
     "dica_fgv": "Guarde o número mágico: Entreposto na Exportação Extraordinário = 180 dias e EXCLUSIVO para trading companies!",
     "tags": ["aduaneiro", "entreposto-aduaneiro", "trading"]
   },
@@ -325,7 +325,7 @@
     "topico": "Exportação Temporária e Aperfeiçoamento Passivo",
     "prioridade": "Alta",
     "frente": "Na Exportação Temporária para Aperfeiçoamento Passivo, sobre qual base incidem os tributos quando a mercadoria retorna ao Brasil?",
-    "verso": "Os tributos incidem EXCLUSIVAMENTE sobre o valor agregado no exterior (materiais estrangeiros incorporados + mão de obra + frete e seguro de retorno), não tributando o valor original da mercadoria nacional exportada (e há isenção se for reparo gratuito em garantia).",
+    "verso": "Os tributos incidem só sobre o valor agregado no exterior: calcula-se o tributo sobre o produto resultante e deduz-se o que incidiria sobre a mercadoria exportada, se importada do país da operação (art. 455 do RA). No conserto, reparo ou restauração, tributa-se o material empregado (art. 456).",
     "dica_fgv": "A FGV tenta dizer que o II incide sobre o valor total do produto reimportado. Errado: incide SÓ sobre o valor agregado!",
     "tags": ["aduaneiro", "exportacao-temporaria", "aperfeicoamento-passivo"]
   },
@@ -336,7 +336,7 @@
     "topico": "Depósitos Especiais: DE, DAF, DAC e DF",
     "prioridade": "Crítica",
     "frente": "Diferencie em uma frase cada um dos 4 regimes de depósito: DE, DAF, DAC e DF.",
-    "verso": "DE (Depósito Especial, até 5 anos): peças de reposição para máquinas/veículos estrangeiros. DAF (Depósito Afiançado, até 5 anos): peças/provisões sem cobertura cambial para aeronaves/embarcações em transporte internacional. DAC (até 1 ano): ficção de exportação de bem nacional depositado no Brasil à ordem de comprador estrangeiro (fora da suspensão da LC 214 por ser exportação!). DF (Depósito Franco): fluxo de países limítrofes com terceiros (exige acordo + lei).",
+    "verso": "DE (Depósito Especial, até 5 anos): peças de reposição para máquinas/veículos estrangeiros. DAF (Depósito Afiançado, até 5 anos): peças/provisões sem cobertura cambial para aeronaves/embarcações em transporte internacional. DAC (até 1 ano): ficção de exportação de bem nacional depositado no Brasil à ordem de comprador estrangeiro (fora da suspensão da LC 214 por ser exportação!). DF (Depósito Franco): fluxo de países limítrofes com terceiros (exige acordo ou convênio internacional).",
     "dica_fgv": "DE = máquinas/veículos; DAF = aviões/navios; DAC = ficção de exportação; DF = países limítrofes (Paraguai/Bolívia)!",
     "tags": ["aduaneiro", "deposito-especial", "daf", "dac", "deposito-franco"]
   },
@@ -380,8 +380,8 @@
     "topico": "Interposição Fraudulenta de Terceiros",
     "prioridade": "Crítica",
     "frente": "Diferencie interposição fraudulenta comprovada e presumida (art. 23, V e § 2º, DL 1.455/76) e cite suas 3 consequências principais.",
-    "verso": "Comprovada: ocultação dolosa do real adquirente/vendedor/responsável mediante fraude ou simulação. Presumida (presunção relativa): não comprovação da origem, disponibilidade e transferência dos recursos empregados. Consequências: (1) perdimento da mercadoria (ou multa de 100% do VA se não localizada); (2) inaptidão do CNPJ; (3) multa de 10% do valor da operação (mín. R$ 5.000) por cessão de nome (art. 33 Lei 11.488/07).",
-    "dica_fgv": "A presunção do § 2º é RELATIVA (juris tantum) — o importador pode elidi-la comprovando origem, disponibilidade e transferência dos recursos!",
+    "verso": "Comprovada: ocultação dolosa do real adquirente/vendedor/responsável mediante fraude ou simulação. Presumida (presunção relativa): não comprovação da origem, disponibilidade e transferência dos recursos. Consequências: (1) perdimento da mercadoria (ou multa de 100% do VA se não localizada, consumida ou revendida); (2) multa de 10% do valor da operação (mín. R$ 5.000) por cessão de nome (art. 33 Lei 11.488/07); (3) inaptidão do CNPJ se não comprovados os recursos (art. 81 Lei 9.430/96).",
+    "dica_fgv": "A presunção é RELATIVA. E cuidado: a cessão de nome, por si, gera a multa de 10%, mas NÃO a inaptidão (art. 33, parágrafo único, da Lei 11.488/2007).",
     "tags": ["aduaneiro", "interposicao-fraudulenta", "perdimento", "cessao-nome"]
   },
   {
@@ -391,8 +391,8 @@
     "topico": "Subvaloração vs. Subfaturamento",
     "prioridade": "Crítica",
     "frente": "Qual a diferença fundamental entre Subvaloração e Subfaturamento quanto à causa e à penalidade aplicável?",
-    "verso": "Subvaloração: erro/divergência técnica na apuração do valor aduaneiro sem fraude documental → ajuste pelos métodos do AVA-GATT + diferença de tributos + multa de ofício de 75% (NÃO cabe perdimento!). Subfaturamento: fraude documental (fatura falsa/adulterada) → dano ao Erário → Pena de Perdimento (art. 689, VI, RA) ou multa substitutiva de 100% do VA (além da previsão da multa de 100% sobre a diferença de preço do art. 88 MP 2.158-35/01 e RFFP).",
-    "dica_fgv": "Tema nº 1 para a Prova Discursiva! Deixe cristalino que subvaloração nunca gera perdimento e subfaturamento é fraude documental.",
+    "verso": "Subvaloração: erro técnico na apuração do valor aduaneiro, sem fraude → ajuste pelo AVA-GATT + diferença de tributos + multa de ofício de 75% (sem perdimento). Subfaturamento: fraude no preço. Se a falsidade for IDEOLÓGICA e só quanto ao preço → multa de 100% da diferença (art. 88 MP 2.158-35/01) + tributos + multa de ofício, sem perdimento (art. 689, § 3º-A, RA). Se a fatura for MATERIALMENTE falsa → perdimento (art. 689, VI) ou multa de 100% do VA.",
+    "dica_fgv": "Tema nº 1 para a Discursiva! O erro mais comum é dizer que todo subfaturamento gera perdimento: o Decreto nº 10.550/2020 excluiu a falsidade ideológica referente exclusivamente ao preço.",
     "tags": ["aduaneiro", "subfaturamento", "subvaloracao", "discursiva"]
   },
   {
@@ -412,9 +412,9 @@
     "disciplina": "Legislação Aduaneira",
     "topico": "Tabela de Multas Aduaneiras",
     "prioridade": "Crítica",
-    "frente": "Quais os percentuais/valores das 5 multas aduaneiras mais cobradas: NCM incorreta, falta de LI/LPCO, cessão de nome, diferença de preço (art. 88) e atraso de informação de carga?",
-    "verso": "NCM incorreta = 1% VA (mín. R$ 500); Falta de LI/LPCO = 30% VA; Cessão de nome = 10% valor da operação (mín. R$ 5.000); Fraude de preço (art. 88 MP 2.158-35) = 100% da diferença de preço; Atraso/falta de informação de carga = R$ 5.000.",
-    "dica_fgv": "Decore o quinteto: 1% (NCM) · 10% (cessão) · 30% (falta LI) · 100% (dif. preço) · R$ 5.000 (info carga)!",
+    "frente": "Quais os percentuais/valores das multas aduaneiras mais cobradas: falta de LI/LPCO, cessão de nome, diferença de preço (art. 88) e atraso de informação de carga? E a multa de 1% por NCM incorreta?",
+    "verso": "Falta de LI/LPCO = 30% VA; Cessão de nome = 10% do valor da operação (mín. R$ 5.000); Diferença de preço (art. 88 MP 2.158-35) = 100% da diferença; Atraso/falta de informação de carga = R$ 5.000. A multa de 1% do VA por classificação incorreta foi REVOGADA pelo art. 181 da LC nº 227/2026.",
+    "dica_fgv": "Decore: 10% (cessão) · 30% (falta de LI) · 100% (dif. preço) · R$ 5.000 (info de carga). O art. 711 do RA ainda traz o 1%, mas a base legal (art. 84 da MP 2.158-35) não existe mais.",
     "tags": ["aduaneiro", "multas", "decoreba", "ncm", "lpco"]
   },
   {
@@ -435,8 +435,8 @@
     "topico": "Processo Administrativo Aduaneiro — CEJUL (Lei nº 14.651/2023)",
     "prioridade": "Crítica",
     "frente": "Como funciona hoje o rito administrativo da pena de perdimento após a Lei nº 14.651/2023, em comparação com o PAF tributário (Decreto nº 70.235/72)?",
-    "verso": "Perdimento (art. 27 DL 1.455/76, redação Lei nº 14.651/2023): acabou a instância única! Agora tem DUPLO GRAU no CEJUL — impugnação em 20 dias (1ª instância monocrática, ENAJ/CEJUL) + recurso voluntário em 20 dias às Câmaras Recursais do CEJUL (2ª instância colegiada; permite destinação antecipada após 1ª instância). PAF Tributário: impugnação em 30 dias (DRJ) + recurso em 30 dias (CARF).",
-    "dica_fgv": "A FGV vai testar se você ainda acha que perdimento é 'instância única do Delegado'! Hoje é DUPLO GRAU no CEJUL com prazo de 20 dias!",
+    "verso": "Perdimento (DL 1.455/76, redação da Lei nº 14.651/2023): acabou a instância única! DUPLO GRAU no CEJUL — impugnação em 20 dias CORRIDOS (1ª instância monocrática, Enaj) + recurso em 20 dias às Câmaras Recursais (2ª instância colegiada; permite destinação após a 1ª decisão desfavorável). PAF Tributário (LC nº 227/2026): impugnação em 20 dias ÚTEIS (DRJ) + recurso em 20 dias ÚTEIS (CARF), com prazos suspensos de 20/12 a 20/01.",
+    "dica_fgv": "Dois erros de material antigo: 'instância única do Delegado' no perdimento e '30 dias' no PAF. Hoje o número é 20 nos dois; muda a contagem: corridos x úteis!",
     "tags": ["aduaneiro", "paf", "cejul", "lei-14651", "perdimento"]
   },
   {
@@ -589,8 +589,8 @@
     "topico": "MERCOSUL — Composição Atualizada e Bolívia (2024)",
     "prioridade": "Crítica",
     "frente": "Qual é a composição atualizada de Estados Partes do MERCOSUL e qual o status da Bolívia e da Venezuela?",
-    "verso": "Estados Partes ativos: Brasil, Argentina, Paraguai, Uruguai e BOLÍVIA (tornou-se Estado Parte pleno em julho de 2024, com prazo de até 4 anos para internalizar integralmente a TEC, NCM e ROM). Venezuela permanece SUSPENSA. Chile, Peru, Colômbia, Equador, Guiana, Suriname e Panamá são Estados Associados.",
-    "dica_fgv": "Não caia em questão desatualizada dizendo que a Bolívia é apenas Estado Associado ou 'em processo de adesão': ela é Estado Parte desde julho de 2024!",
+    "verso": "Estados Partes ativos: Brasil, Argentina, Paraguai, Uruguai e BOLÍVIA (ratificação depositada em 08/07/2024, com vigência 30 dias depois; até 4 anos, contados da vigência, para adotar TEC, NCM e ROM). Venezuela permanece SUSPENSA. Chile, Peru, Colômbia, Equador, Guiana, Suriname e Panamá são Estados Associados.",
+    "dica_fgv": "Não caia em questão desatualizada dizendo que a Bolívia é apenas Estado Associado ou 'em processo de adesão': ela é Estado Parte desde 2024!",
     "tags": ["comex", "mercosul", "bolivia", "atualidades"]
   },
   {
@@ -600,8 +600,8 @@
     "topico": "Acordo MERCOSUL–União Europeia (2026)",
     "prioridade": "Crítica",
     "frente": "Qual o status jurídico atualizado em 2026 do Acordo MERCOSUL–União Europeia e qual a diferença entre iTA e EMPA?",
-    "verso": "Assinado oficialmente em 17/01/2026 e desdobrado em dois instrumentos: (1) iTA (Interim Trade Agreement) — núcleo comercial (competência exclusiva da UE), em VIGÊNCIA PROVISÓRIA desde 1º/05/2026 (promulgado no Brasil pelo Decreto nº 12.953/2026); e (2) EMPA (Partnership Agreement) — acordo amplo (político/cooperação), pendente de parecer do TJUE e ratificação nacional europeia.",
-    "dica_fgv": "Atualidade quentíssima de 2026! A separação entre iTA (vigência provisória) e EMPA (ratificação pelos parlamentos nacionais) é a chave do tema.",
+    "verso": "Assinado em 17/01/2026 e desdobrado em dois instrumentos: (1) iTA (Interim Trade Agreement) — núcleo comercial (competência exclusiva da UE), em VIGÊNCIA PROVISÓRIA desde 1º/05/2026 (Decreto nº 12.953/2026); e (2) EMPA (Partnership Agreement) — acordo amplo (político/cooperação), pendente de ratificação nacional; quando vigorar, substituirá o iTA. O Parlamento Europeu pediu parecer ao TJUE.",
+    "dica_fgv": "A separação entre iTA (vigência provisória) e EMPA (ratificação nacional) é a chave. Outros acordos de 2026 já em vigor para o Brasil: Singapura (Decreto 13.081) e EFTA (Decreto 13.126).",
     "tags": ["comex", "mercosul-ue", "ita", "empa", "2026"]
   },
   {
@@ -644,7 +644,7 @@
     "topico": "Defesa Comercial — Antidumping (Requisitos e Prazos)",
     "prioridade": "Crítica",
     "frente": "Quais os 3 requisitos do Antidumping, qual a margem de minimis, o prazo definitivo e sua natureza jurídica?",
-    "verso": "Requisitos: (1) dumping (preço de exportação < valor normal — prática privada desleal); (2) dano material (ou ameaça/atraso sensível); (3) nexo causal. De minimis: margem < 2% do preço de exportação (ou volume < 3% individual / ≤ 7% conjunto). Prazo definitivo: até 5 anos, prorrogável sucessivamente por sunset review. Natureza: NÃO tributária, aplicação SELETIVA, sem compensação.",
+    "verso": "Requisitos: (1) dumping (preço de exportação < valor normal — prática privada desleal); (2) dano material (ou ameaça/atraso sensível); (3) nexo causal. De minimis: margem < 2% do preço de exportação. Volume insignificante: < 3% das importações, salvo se os países abaixo de 3% somarem mais de 7%. Prazo definitivo: até 5 anos, prorrogável por sunset review. Natureza: NÃO tributária, aplicação SELETIVA, sem compensação.",
     "dica_fgv": "Antidumping admite Compromisso de Preços e no Brasil segue a regra do menor direito (lesser duty rule — suficiente para eliminar o dano)!",
     "tags": ["comex", "antidumping", "decreto-8058", "sunset-review"]
   },
@@ -699,7 +699,7 @@
     "topico": "Novo Marco Legal do Câmbio (Lei nº 14.286/2021)",
     "prioridade": "Crítica",
     "frente": "Quais as 4 maiores inovações do Novo Marco Legal do Câmbio (Lei nº 14.286/2021)?",
-    "verso": "1) Porte de espécie em viagens sem e-DBV elevado para US$ 10.000; 2) Negociação eventual e não profissional entre pessoas físicas autorizada até US$ 500; 3) Permissão de compensação privada de créditos entre residentes e não residentes (nos casos regulados pelo BACEN); 4) Ampliação de pagamentos em moeda estrangeira no País e internacionalização do Real.",
+    "verso": "1) Porte de espécie em viagens sem declaração até US$ 10.000 (art. 14); 2) Negociação eventual e não profissional entre pessoas físicas até US$ 500, fora do alcance da lei (art. 19); 3) Compensação privada de créditos entre residentes e não residentes nas hipóteses do regulamento do BACEN (art. 12); 4) Mais hipóteses de pagamento em moeda estrangeira no País (art. 13) e internacionalização do Real. Além disso, o exportador pode manter as receitas no exterior.",
     "dica_fgv": "Guarde os dois valores-chave da Lei nº 14.286/2021: US$ 10.000 (porte viagem) e US$ 500 (câmbio eventual entre PFs)!",
     "tags": ["comex", "marco-cambio", "lei-14286", "bacen"]
   },

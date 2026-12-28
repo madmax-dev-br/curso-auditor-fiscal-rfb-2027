@@ -10,15 +10,15 @@
 | :--- | :--- | :--- |
 | **Órgão / Cargo** | Receita Federal do Brasil (RFB) — **Auditor-Fiscal (AFRFB)** | Nível superior em qualquer área de formação |
 | **Publicação do Edital** | 18 de dezembro de 2026 | Janela exata de ~93 dias até a prova; este curso comprime o ciclo ótimo nos 60 dias decisivos |
-| **Banca Organizadora** | Fundação Getulio Vargas (FGV) | Reincidência direta do estilo RFB 2023 + SEFAZ-MG/BA/AM/PE/MT |
-| **Vagas Imediatas** | **30 vagas** para AFRFB (+ Cadastro de Reserva; total do edital: 146 vagas somando 116 ATRFB) | Seletividade extrema: margem de erro muito menor que em 2023 (230 vagas) |
+| **Banca Organizadora** | Fundação Getulio Vargas (FGV) | Reincidência direta do estilo RFB 2023 + SEFAZ-MG/BA/AM/MT |
+| **Vagas** | **30 vagas** para AFRFB (18 de ampla concorrência, 2 PcD, 8 para pessoas negras, 1 indígena e 1 quilombola). O edital soma 146 vagas com as 116 de ATRFB e **não prevê cadastro de reserva** | Seletividade extrema: margem de erro muito menor que em 2023 (230 vagas) |
 | **Remuneração Inicial** | **R$ 22.921,71** (+ Bônus de Eficiência e Produtividade da Carreira) | Maior atratividade da área fiscal federal — atrai a elite já em ritmo de SEFAZ/TCU/CGU |
-| **Inscrições / Taxa** | 21/12/2026 (16h) a 04/02/2027 (16h) · R$ 230,00 | Aplicação em todas as capitais brasileiras e no Distrito Federal |
-| **Data das Provas** | **21 de março de 2027** (Domingo, dois turnos) | Manhã (08h–12h): 4h · Intervalo (12h–15h): 3h · Tarde (15h–19h): 4h |
+| **Inscrições / Taxa** | 21/12/2026 (16h) a **04/02/2027 (16h)** · R$ 230,00, pagos até **05/02/2027** · isenção: pedidos **até 05/01/2027** | Provas em todas as capitais e no Distrito Federal |
+| **Data das Provas** | **21 de março de 2027** (domingo, dois turnos) · locais divulgados em 15/03/2027 | Manhã 08h–12h, **portão fecha 7h30** · Tarde 15h–19h, **portão fecha 14h30** |
 | **Nota Máxima (1ª Etapa)** | **280 pontos** (220 Objetiva + 60 Discursiva) | Objetiva = 78,57% · Discursiva = 21,43% |
 | **Critérios de Eliminação** | ≥ **50%** no Módulo I (30/60) **E** ≥ **50%** no Módulo II (80/160) **E** **não zerar nenhuma das 15 disciplinas** **E** ≥ **50%** na Discursiva (30/60) | **4 travas independentes.** Uma única disciplina zerada elimina até quem fez 200/220 pontos |
-| **Cláusula de Barreira (Discursiva)** | Corrigidas **4× o número de vagas** por cargo/modalidade (+ quantitativo adicional de ação afirmativa de gênero) | Para entrar no corte das ~120 correções (+ ação afirmativa), o corte na Objetiva tende a superar fortemente o mínimo de 50% |
-| **2ª Etapa** | Curso de Formação Profissional (CFP presencial em São Paulo, eliminatório) + Investigação Social | Exige foco exclusivo na 1ª Etapa agora; classificação na 1ª Etapa define nomeação |
+| **Cláusula de Barreira (Discursiva)** | Corrigidas **120 discursivas** (72 da ampla, 8 PcD, 32 de pessoas negras, 4 indígenas e 4 quilombolas) **+ 45 adicionais para mulheres** | O corte na Objetiva para chegar à correção tende a ficar bem acima do mínimo de 50% |
+| **Depois das provas** | Pesquisa de Vida Pregressa e **Curso de Formação Profissional** (240h, presencial em São Paulo, eliminatório e com prova), com convocação só dos **30** classificados | Exige foco na 1ª etapa agora |
 
 ---
 
@@ -69,8 +69,8 @@ Um erro grave é usar planejamentos reciclados do concurso da Receita Federal de
 
 | Dimensão | RFB 2022/2023 (Edital nº 1/2022) | RFB 2026/2027 (Edital nº 1/2026) | O que Mudou na Prática |
 | :--- | :--- | :--- | :--- |
-| **Vagas AFRFB** | 230 imediatas (172 ampla) | **30 imediatas** (+ CR) | Nota de corte proporcionalmente mais alta; margem mínima para falhas |
-| **Pesos na Objetiva** | **Peso 1 uniforme** (140q = 140 pts) | **Mód. I Peso 1 (60 pts) / Mód. II Peso 2 (160 pts)** = 220 pts | Participação das Específicas na nota final saltou de **30,0%** (60/200) para **57,14%** (160/280)! |
+| **Vagas AFRFB** | 230 imediatas (172 ampla) | **30**, sem cadastro de reserva | Nota de corte proporcionalmente mais alta; margem mínima para falhas |
+| **Pesos na Objetiva** | **Peso 1 uniforme** (140q = 140 pts) | **Mód. I Peso 1 (60 pts) / Mód. II Peso 2 (160 pts)** = 220 pts | As Específicas passaram de **42,9%** (60/140) para **72,7%** (160/220) da nota **objetiva** |
 | **Turno da Discursiva** | Tarde (junto com 60 Específicas) | **Manhã** (junto com 60 Básicas em 4h) | O candidato agora escreve discursivas de cabeça fresca às 08h–12h, mas sob pressão de tempo com Português FGV + Dados |
 | **Constitucional e Administrativo** | No bloco específico (Tarde) | Migrados para **Módulo I (Peso 1, Manhã, 8q cada)** | Caíram de relevância relativa: não merecem mais 15% do seu tempo em 60 dias |
 | **Auditoria e Contabilidade** | 8q cada em peso unitário | **Contabilidade 12q Peso 2 (24 pts)** + **Auditoria 10q Peso 2 (20 pts)** | Contabilidade + Auditoria agora valem **44 pontos (15,71% da nota final)** |
@@ -79,9 +79,9 @@ Um erro grave é usar planejamentos reciclados do concurso da Receita Federal de
 | **Direito Tributário** | CTN + CF/88 clássico | CTN + CF/88 + **LC 225/2026 (Código de Defesa do Contribuinte)** | Tema quente tanto para Peso 2 quanto para a Discursiva |
 | **Fluência em Dados** | 10q (estreia em 2023: SQL, Python, BI, ML) | **10q expandidas**: + IA Generativa, LLMs, Microsoft Fabric, **Portaria RFB 647/2026** | Subiu a régua técnica; virou filtro decisivo na manhã |
 
-### 3.1. Perfil Comparado da Banca FGV na Área Fiscal (RFB 2023 + SEFAZ-MG, BA, AM, PE e MT)
+### 3.1. Perfil Comparado da Banca FGV na Área Fiscal (RFB 2023 + SEFAZ-MG, BA, AM e MT)
 
-Analisando a jurisprudência de provas recentes da FGV na área fiscal (**RFB 2023, SEFAZ-MG 2023, SEFAZ-BA 2022, SEFAZ-AM 2022, SEFAZ-PE 2022 e SEFAZ-MT 2023**), emergem **7 padrões estruturais invariantes** da banca:
+Analisando a jurisprudência de provas recentes da FGV na área fiscal (**RFB 2023, SEFAZ-MG 2023, SEFAZ-BA 2022, SEFAZ-AM 2022 e SEFAZ-MT 2023**), este curso destaca **7 padrões** da banca:
 
 1. **Casuística sobre Memorização Pura (Direito Tributário, Previdenciário e Aduaneiro):** A FGV raramente pergunta *"O que diz o art. 135 do CTN?"*. Ela cria a história da *Sociedade Alfa Ltda.*, narrando que o sócio-gerente encerrou irregularmente as atividades em março de 2024, deixou de recolher IRPJ declarado em DCTF e transferiu o estabelecimento para a *Beta S.A.*, e pergunta qual tese do STJ (Súmulas 430, 435, 436, 554) resolve a responsabilidade.
 2. **Língua Portuguesa Autoral e Imprevisível (O "Pântano FGV"):** A FGV não cobra decoreba de gramática normativa tradicional; cobra **semântica fina, pressuposição, valor lógico de conectivos, reescrita sem perda de sentido e tipos textuais** em questões com 2 alternativas quase idênticas. O antídoto não é reler gramáticas de 900 páginas, mas **dissecar 200+ questões FGV recentes** para mapear o raciocínio específico do examinador da FGV.
@@ -89,7 +89,7 @@ Analisando a jurisprudência de provas recentes da FGV na área fiscal (**RFB 20
 4. **Auditoria Literal das NBC TA com Enunciados Situacionais:** Nas provas da RFB 2023 e SEFAZ-MG/MT, a FGV pega situações reais de auditoria (limitação de escopo relevante e generalizada, incerteza relevante de continuidade operacional, risco de detecção × risco de distorção relevante, procedimentos analíticos substantivos) e exige a exata classificação segundo as **NBC TA 200, 240, 315, 330, 500, 530, 570, 700, 705 e 706**.
 5. **Aduaneiro e Comex com Precisão de Prazos, Regimes e AVA-GATT:** Cobrança pesada de **Despacho Aduaneiro** (canais verde/amarelo/vermelho/cinza, revisão aduaneira, interposição fraudulenta e pena de perdimento — art. 689 do Regulamento Aduaneiro), **Regimes Aduaneiros Especiais** (Admissão Temporária, Drawback Suspensão/Isenção/Restituição, RECOF, Entreposto Aduaneiro), **INCOTERMS 2020** (ponto exato de transferência de risco vs. custo) e **Métodos de Valoração Aduaneira do AVA-GATT** (aplicação sucessiva estrita dos 6 métodos e exclusões do art. 8º).
 6. **Fluência em Dados com Código Executável no Enunciado:** Em RFB 2023 e provas fiscais recentes (SEFAZ-MG/MT, CVM, STN), a FGV coloca **trechos reais de SQL** (`JOIN`, `GROUP BY`, `HAVING`, funções de janela `OVER (PARTITION BY ...)`), **snippets em Python/Pandas e R** (slicing, `groupby`, `merge`, `apply`, manipulação de `NaN`), métricas de **Machine Learning** (matriz de confusão, precisão, recall, F1-score, *overfitting*, AUC-ROC) e agora **governança e riscos de IA Generativa** (alucinação, RAG, *prompt injection*, Portaria RFB 647/2026).
-7. **Notas de Corte Comprimidas na FGV:** Diferentemente de bancas literais onde a nota de corte beira 88–92%, na **RFB 2023 (FGV)** o corte de ampla concorrência para correção da discursiva ficou em **61,4% na objetiva** (86/140), o último dentro das 172 vagas imediatas fez ~**66,4%** na objetiva (93/140) e o 1º colocado geral atingiu **78%** na soma final (156/200). Para **2027 (30 vagas)**, com concorrência mais madura e menos vagas, projetamos a seguinte **régua-alvo de segurança**:
+7. **Notas de corte da FGV costumam ficar abaixo das de bancas literais:** as projeções publicadas por cursos preparatórios para a **RFB 2023** situaram o corte da objetiva da ampla concorrência na faixa de **61% a 66%** (86 a 93 de 140). São estimativas sobre resultado preliminar, e o formato mudou (agora há peso 2 e 30 vagas), então servem só de referência. Para **2027**, este curso adota, como **meta de estudo e não como previsão**, a seguinte **régua-alvo de segurança**:
    - **Meta para ter a Discursiva corrigida:** ≥ **72% a 76%** da Objetiva (**158 a 168 pontos / 220**), sendo ≥ **42/60 (70%) no Módulo I** e ≥ **118/160 (73,75% = 59/80 questões) no Módulo II**.
    - **Meta para disputar as 30 Vagas Imediatas:** ≥ **76% a 80%** na Objetiva (**168 a 176 / 220**) + ≥ **80% a 85%** na Discursiva (**48 a 51 / 60**) = **216 a 227 pontos de 280 (77% a 81% global)**.
 
@@ -127,7 +127,7 @@ $$\text{Prioridade de Alocação} = \frac{\text{Pontos Reais na Nota Final (Obj 
 
 ## 5. As 10 Prioridades Absolutas para Quem Só Tem 60 Dias
 
-Se você seguir rigorosamente estas 10 regras de corte de escopo, sua chance estatística de chegar competitivo no dia 21/03/2027 multiplica-se:
+Se você seguir rigorosamente estas 10 regras de corte de escopo, você concentra o esforço onde estão os pontos:
 
 1. **Nunca deixe uma disciplina "para o último mês" sem ter garantido o piso anti-zero:** todas as 15 matérias entram no ciclo até o Dia 28, de modo que nos 32 dias finais você apenas consolida e aprofunda.
 2. **Trate Comércio Internacional e Auditoria como "cofres de pontos rápidos":** somam **44 pontos (15,71% do concurso)** com programas muito mais enxutos do que Contabilidade ou Legislação Tributária. Quem acerta 85%+ em ambas cria um colchão imediato no Módulo II.
@@ -135,13 +135,13 @@ Se você seguir rigorosamente estas 10 regras de corte de escopo, sua chance est
    - **LC 214/2025** (CBS, IS, base por fora, destino, não cumulatividade plena, *split payment*, cashback, cesta básica, transição 2026–2033);
    - **LC 225/2026** (Código de Defesa do Contribuinte, presunção de boa-fé, Confia/Sintonia/OEA, Devedor Contumaz ≥ R$ 15 mi e > 100% do patrimônio conhecido);
    - **Fluência em Dados 2026** (SQL analítico, Pandas/R, Microsoft Fabric, LLMs/RAG/alucinação e Portaria RFB nº 647/2026).
-4. **Escreva pelo menos 8 discursivas cronometradas (4 de Tributário + 4 de Aduaneiro) no papel pautado de 30 linhas** antes do dia da prova — sempre aferindo pelo Espelho Oficial de 30,00 pontos.
+4. **Escreva pelo menos 8 discursivas cronometradas (4 de Tributário + 4 de Aduaneiro) no papel pautado de 30 linhas** antes do dia da prova — sempre aferindo pelo espelho simulado de 30,00 pontos do curso.
 5. **Corte o perfeccionismo em Economia, Administração e Estatística Avançada:** não gaste 15 horas em demonstrações matemáticas de microeconomia ou em teorias obscuras de liderança valendo 1 ponto quando 15 horas em Contabilidade/Aduaneiro valem 12+ pontos.
-6. **Faça no mínimo 35% a 45% do seu tempo total resolvendo questões no padrão FGV** (meta global do curso: **2.200+ questões** na Trilha 6h; **1.500+** na Trilha 4h; **3.000+** na Trilha 8h+).
+6. **Faça no mínimo 35% a 45% do seu tempo total resolvendo questões no padrão FGV** (meta do cronograma: **3.070 questões** na Trilha 6h; **~2.050** na 4h; **~4.100** na 8h+). O banco do curso tem 414 questões; o restante vem de provas anteriores da FGV.
 7. **Estude Português exclusivamente pela lente da FGV:** abandone gramáticas enciclopédicas; resolva e disseque questões FGV de 2022–2026 todos os dias alternados.
 8. **Converta cada erro de questão em um Flashcard SM-2 ou ficha no Caderno de Erros no mesmo dia:** errar em janeiro/fevereiro é ouro; repetir o mesmo erro no dia 21/03/2027 é inadmissível.
-9. **Simule o estresse real da manhã (60 Básicas + 2 Discursivas em 4h) e da tarde (80 Específicas em 4h)** nos Dias 30 e 50 sem pausas artificiais.
-10. **Proteja o sono de 7h30–8h como parte obrigatória da carga horária:** em 60 dias, privação de sono destrói exatamente a consolidação hipocampal de prazos, exceções e lançamentos contábeis.
+9. **Treine o ritmo real.** Os Simulados dos Dias 30 e 50 são **meias provas** (30 básicas + 2 discursivas e 40 específicas, 2h15 por turno). Para um ensaio em tamanho real (60 + 80), use no portal *Questões & Simulador → Simulado personalizado* com 140 questões, de preferência num domingo antes do Dia 50.
+10. **Proteja o sono de 7h30–8h como parte obrigatória da carga horária:** em 60 dias, dormir pouco prejudica justamente a fixação de prazos, exceções e lançamentos contábeis.
 
 ---
 

@@ -1328,7 +1328,7 @@
       {
         "disciplina": "Simulado 01 — Calibração",
         "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
-        "atividade": "Conferência preliminar de gabarito oficial e cálculo do Boletim FGV (Peso 1, Peso 2, trava dos 50% e checagem de zeros)",
+        "atividade": "Conferência preliminar de gabarito e cálculo do Boletim FGV (Peso 1, Peso 2, trava dos 50% e checagem de zeros)",
         "duracaoMin": 60,
         "tipo": "revisao"
       },
@@ -1342,7 +1342,7 @@
     ],
     "metaQuestoes": 70,
     "metaFlashcards": 25,
-    "tecnicaDoDia": "Inoculação de Estresse: reproduzir condições reais de prova (caneta preta, folha pautada, Suspiro Fisiológico)"
+    "tecnicaDoDia": "Inoculação de Estresse: reproduzir as condições de prova (caneta azul ou preta, folha pautada, Suspiro Fisiológico)"
   },
   {
     "dia": 31,
@@ -1906,7 +1906,7 @@
       {
         "disciplina": "Discursiva — Direito Tributário",
         "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
-        "atividade": "Correção cirúrgica imediata das 30 básicas + Autoavaliação rigorosa do Estudo de Caso 7 pelo Espelho Oficial de 30,00 pts",
+        "atividade": "Correção cirúrgica imediata das 30 básicas + Autoavaliação rigorosa do Estudo de Caso 7 pelo espelho simulado de 30,00 pts",
         "duracaoMin": 95,
         "tipo": "revisao"
       },
@@ -2101,7 +2101,7 @@
       {
         "disciplina": "Simulado 02 — Reta Final",
         "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
-        "atividade": "TURNO MANHÃ CRONOMETRADO (2h15): 30 Questões Módulo I Nível Difícil + 2 Discursivas Inéditas (Direito Tributário e Legislação Aduaneira, 20–30 linhas) — modo prova real!",
+        "atividade": "TURNO MANHÃ CRONOMETRADO (2h15): 30 Questões Módulo I Nível Difícil + 2 Discursivas Inéditas (Direito Tributário e Legislação Aduaneira, 20–30 linhas) — sem consulta e sem pausa!",
         "duracaoMin": 135,
         "tipo": "simulado"
       },
@@ -2115,7 +2115,7 @@
       {
         "disciplina": "Simulado 02 — Reta Final",
         "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
-        "atividade": "Apuração do Boletim Oficial FGV (comparação de evolução Simulado 01 → Simulado 02 nas 15 disciplinas e nas 4 travas eliminatórias)",
+        "atividade": "Apuração do boletim no padrão FGV (comparação de evolução Simulado 01 → Simulado 02 nas 15 disciplinas e nas 4 travas eliminatórias)",
         "duracaoMin": 60,
         "tipo": "revisao"
       },
@@ -2129,7 +2129,7 @@
     ],
     "metaQuestoes": 70,
     "metaFlashcards": 25,
-    "tecnicaDoDia": "Ensaio Geral Completo: testar alimentação de intervalo, caneta preta e protocolo de chute calibrado"
+    "tecnicaDoDia": "Ensaio Geral Completo: testar alimentação de intervalo, caneta azul ou preta e protocolo de chute calibrado"
   },
   {
     "dia": 51,

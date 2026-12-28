@@ -16,7 +16,7 @@
 7. [Demonstração do Valor Adicionado — DVA (CPC 09)](#7-demonstracao-do-valor-adicionado--dva-cpc-09)
 8. [Contabilidade Avançada — CPCs de Altíssima Cobrança FGV](#8-contabilidade-avancada--cpcs-de-altissima-cobranca-fgv)
 9. [Análise Econômico-Financeira de Balanços](#9-analise-economico-financeira-de-balancos)
-10. [Estudos de Caso Reais Estilo FGV, Armadilhas Numéricas e Resumos Feynman](#10-estudos-de-caso-reais-estilo-fgv-armadilhas-numericas-e-resumos-feynman)
+10. [Estudos de Caso Estilo FGV, Armadilhas Numéricas e Resumos Feynman](#10-estudos-de-caso-estilo-fgv-armadilhas-numericas-e-resumos-feynman)
 11. [Caderno de 25 Questões Estilo FGV Comentadas Alternativa por Alternativa](#11-caderno-de-25-questoes-estilo-fgv-comentadas-alternativa-por-alternativa)
 
 ---
@@ -29,6 +29,10 @@ O CPC 00 (R2), vigente desde 2020 (NBC TG Estrutura Conceitual), **não é um pr
 
 - **Usuários Primários:** Investidores existentes e potenciais, mutuantes (credores por empréstimos) e outros credores.
   - *Pegadinha FGV:* Governo, Fisco, empregados e público em geral **não** são usuários primários (podem usar os relatórios, mas os relatórios de propósito geral não são direcionados prioritariamente a eles). A própria administração da entidade também não é usuária primária, pois pode obter informações internas diretamente.
+
+- **Entidade que Reporta × Pessoa Jurídica (CPC 00 R2, itens 3.10–3.14):** entidade que reporta é a que **é obrigada ou escolhe** elaborar demonstrações contábeis — e **não precisa ser uma pessoa jurídica**. Pode ser **parte** de uma entidade (ex.: uma filial ou divisão) ou **mais de uma** (ex.: grupo econômico).
+  - DCs **consolidadas** = controladora + controladas como uma única entidade que reporta; **não consolidadas (individuais)** = só a controladora; **combinadas** = duas ou mais entidades **sem** relação controladora–controlada entre si.
+  - *Pegadinha:* o grupo econômico não tem personalidade jurídica nem CNPJ próprio, mas **é** entidade que reporta. O princípio da entidade separa o patrimônio dela do patrimônio dos sócios.
 
 #### Características Qualitativas da Informação Contábil Útil
 
@@ -85,7 +89,7 @@ $$\text{Ativo} + \text{Despesas} = \text{Passivo} + \text{PL} + \text{Receitas}$
 
 | Grupo de Contas | Natureza do Saldo | Aumenta a... | Diminui a... | Contas Retificadoras (Natureza Inversa) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Ativo** | **Devedora** | Débito (D) | Crédito (C) | **Credora:** Depreciação/Amortização/Exaustão Acumulada, PECLD (Perdas Estimadas em Créditos de Liquidação Duvidosa), Perda por Impairment, Juros a Transcorrer (AVP de clientes), Duplicatas Descontadas (no CPC 48, classificada no Passivo, atenção!). |
+| **Ativo** | **Devedora** | Débito (D) | Crédito (C) | **Credora:** Depreciação/Amortização/Exaustão Acumulada, PECLD (Perdas Estimadas em Créditos de Liquidação Duvidosa), Perda por Impairment, Juros a Transcorrer (AVP de clientes). *(Duplicatas Descontadas **não** entram aqui: pelo CPC 48 são **Passivo**!)* |
 | **Passivo** | **Credora** | Crédito (C) | Débito (D) | **Devedora:** Encargos Financeiros a Transcorrer (Juros a Apropriar sobre empréstimos/debêntures), Custos de Transação a Amortizar sobre passivos financeiros. |
 | **Patrimônio Líquido** | **Credora** | Crédito (C) | Débito (D) | **Devedora:** Capital Social a Integralizar, Ações em Tesouraria, Gastos com Emissão de Ações, Prejuízos Acumulados, AAP devedor (negativo). |
 | **Receitas** | **Credora** | Crédito (C) | Débito (D) | **Devedora:** Deduções da Receita Bruta (Devoluções de Vendas, Abatimentos, Descontos Incondicionais concedidos, Tributos sobre Vendas). |
@@ -137,11 +141,49 @@ Uma empresa realizou em dezembro de X1:
 > - Lançamento 2 (`D - CMV / C - Estoques`): **Fato Modificativo Diminutivo**.
 > Quando analisada como **operação única conjunta** (com lucro ou prejuízo): **Fato Misto** (aumentativo se preço > CMV; diminutivo se preço < CMV; permutativo se preço = CMV). Leia exatamente o que o enunciado pergunta!
 
+### 2.4 Livros Obrigatórios, SPED Contábil (ECD) e Balancete de Verificação
+
+- **Livro Diário:** obrigatório para o empresário e a sociedade empresária (Código Civil, art. 1.180); registra **todos** os fatos em **ordem cronológica**, com data, contas debitada e creditada, histórico e valor. É livro **principal/cronológico**.
+- **Livro Razão:** organiza os mesmos lançamentos **por conta** (livro sistemático). Exigido pela ITG 2000 (R1) e, no lucro real, pela legislação do IRPJ. O **razonete (conta T)** é sua versão didática.
+- **Livros auxiliares** (Caixa, Contas a Receber etc.) podem detalhar o Diário, que admite escrituração **resumida** por totais de até um mês se houver auxiliares autenticados. **Livros sociais** da S.A. (registro de ações, atas) estão no art. 100 da Lei 6.404/76.
+- **ECD (SPED Contábil — Decreto 6.022/2007 e IN RFB 2.003/2021):** versão digital do Diário e do Razão e de seus auxiliares, balancetes e balanços, assinada digitalmente e transmitida, em regra, até o **último dia útil de junho** do ano seguinte. O recibo de transmissão **comprova a autenticação** do livro. *Não confunda com a ECF, que apura IRPJ/CSLL e **recupera** os dados da ECD.*
+
+**Balancete de verificação:** relação de todas as contas do Razão com seus saldos (2 colunas) ou com saldo inicial, movimento e saldo final (4, 6 ou 8 colunas), elaborada periodicamente e antes do encerramento do resultado. Testa a igualdade **total de saldos devedores = total de saldos credores**.
+
+> **Pegadinha:** o balancete "fechar" **não prova** que a escrituração está certa. Ele **não detecta** lançamento omitido, lançado em duplicidade, com D e C invertidos, em conta errada de mesma natureza ou com valor errado nos dois lados. Ele **só acusa** o que quebra as partidas dobradas (ex.: débito de 540 com crédito de 450; saldo transportado para a coluna errada).
+
+### 2.5 Operações Financeiras, Receitas/Despesas Antecipadas e Folha de Pagamento
+
+#### Juros transcorridos × juros a transcorrer
+Empréstimo de **R$ 100.000** (valor de resgate) contratado em 01/11/X1 por 4 meses, com juros prefixados de **R$ 8.000** descontados na liberação:
+- **Contratação:** `D - Bancos 92.000 | D - Encargos Financeiros a Transcorrer (retif. Passivo) 8.000 | C - Empréstimos 100.000`.
+- **31/12/X1 (2 de 4 meses, critério linear):** `D - Despesa Financeira 4.000 / C - Encargos Financeiros a Transcorrer 4.000` → passivo líquido = $100.000 - 4.000 = \mathbf{R\$\ 96.000}$.
+- *Rigor do CPC 48/CPC 12:* apropriação **exponencial** pela taxa efetiva — $i = (100/92)^{1/4} - 1 \approx 2,11\%$ a.m., despesa de X1 ≈ **R$ 3.917**. Use o linear só se o enunciado mandar ou se não houver taxa.
+- **Pós-fixado:** não há encargo a transcorrer; juros e variação monetária são reconhecidos conforme **transcorrem** (`D - Despesa Financeira / C - Juros a Pagar` ou `C - Empréstimos`). Dívida de US$ 10.000 com dólar de 5,00 para 5,20 → **variação cambial passiva de R$ 2.000**.
+- **Operação ativa (aplicação prefixada):** espelho — `D - Aplicações (valor de resgate) / C - Bancos / C - Receitas Financeiras a Transcorrer (retif. Ativo)`; a receita é apropriada pelo tempo. IRRF sobre o rendimento é **Ativo** (*IRRF a Recuperar*), não despesa, se compensável.
+
+#### Despesas e receitas antecipadas
+- **Despesa antecipada** (seguro, aluguel, assinatura pagos antes): **Ativo**, apropriada ao resultado pelo decurso do prazo.
+- **Receita antecipada** (cliente paga antes da entrega): **Passivo** — *Adiantamento de Clientes / Passivo de Contrato* (CPC 47). Vira receita só na transferência do controle: `D - Adiantamento de Clientes / C - Receita`.
+
+#### Folha de pagamento (exemplo conferido)
+Salários brutos de **R$ 100.000**; INSS retido dos empregados R$ 9.000; IRRF R$ 6.000; FGTS 8%; encargos patronais ao INSS de 27,8% (20% + RAT 2% + terceiros 5,8%):
+
+| Item | Quem suporta | Lançamento |
+| :--- | :--- | :--- |
+| Salários brutos | Empresa (despesa) | `D - Despesa de Salários 100.000 / C - Salários a Pagar 100.000` |
+| INSS e IRRF **retidos** | **Empregado** (não é despesa nova!) | `D - Salários a Pagar 15.000 / C - INSS a Recolher 9.000 / C - IRRF a Recolher 6.000` |
+| FGTS 8% | Empresa | `D - Despesa de FGTS 8.000 / C - FGTS a Recolher 8.000` |
+| INSS **patronal** 27,8% | Empresa | `D - Despesa de INSS 27.800 / C - INSS a Recolher 27.800` |
+
+- **Despesa total da empresa** = $100.000 + 8.000 + 27.800 = \mathbf{R\$\ 135.800}$; **líquido a pagar aos empregados** = $100.000 - 9.000 - 6.000 = \mathbf{R\$\ 85.000}$; **INSS a Recolher** = $9.000 + 27.800 = \mathbf{R\$\ 36.800}$.
+- **Férias (+1/3) e 13º**, com seus encargos, são apropriados à razão de **1/12 por mês** (competência). **Adiantamento salarial** é Ativo até o desconto na folha. **Salário-família** é pago pela empresa mas custeado pela Previdência: reduz o INSS a recolher, não é despesa.
+
 ---
 
 ## 3. Operações com Mercadorias, Estoques (CPC 16) e Tributos (incluindo CBS/IBS)
 
-### 3.1 Mensuração Inicial e Subsequente de Estoques (CPC 16 R1)
+### 3.1 Mensuração Inicial e Subsequente de Estoques (CPC 16 R1 / NBC TG 16 R2)
 
 - **Regra de Mensuração Subsequente:** Os estoques devem ser mensurados pelo **menor valor entre o CUSTO e o VALOR REALIZÁVEL LÍQUIDO (VRL)**.
   - $\text{VRL} = \text{Preço de venda estimado no curso normal dos negócios} - \text{Custos estimados de conclusão} - \text{Gastos estimados necessários para efetuar a venda (ex.: comissões, fretes de venda)}$.
@@ -220,10 +262,15 @@ Tema **inédito e altamente provável no Edital 2026/2027 da RFB**!
 
 - **Compõem o custo inicial do imobilizado:**
   1. Preço de aquisição + tributos não recuperáveis − descontos comerciais/abatimentos;
-  2. Custos diretamente atribuíveis para colocar o ativo no local e condições de operar (preparo do local, frete, manuseio, instalação, montagem, honorários profissionais, **testes de funcionamento** — *atenção à alteração de 2022 do CPC 27:* receitas da venda de itens produzidos durante os testes **não são mais deduzidas** do custo do imobilizado; vão para o resultado como receita/custo!);
+  2. Custos diretamente atribuíveis para colocar o ativo no local e condições de operar (preparo do local, frete, manuseio, instalação, montagem, honorários profissionais, **testes de funcionamento** — *atenção à Revisão CPC nº 19/2021, item 20A do CPC 27, em vigor desde 01/01/2022:* receitas da venda de itens produzidos durante os testes **não são mais deduzidas** do custo do imobilizado; vão para o resultado como receita/custo!);
   3. **Estimativa inicial dos custos de desmontagem, remoção e restauração do local** (em contrapartida a uma **Provisão** no Passivo — CPC 25, trazida a valor presente!).
   4. **Custos de empréstimos** diretamente atribuíveis a **ativos qualificáveis** (CPC 20 — ativo que leva tempo substancial para ficar pronto para uso/venda).
 - **NÃO compõem o custo:** abertura de nova instalação, publicidade/promoção de novo produto, treinamento de pessoal, custos administrativos gerais, perdas operacionais iniciais, custo de realocação/reorganização.
+- **Gastos subsequentes — gasto de capital × gasto do período (CPC 27, itens 12–14):**
+  - **Reparo, conservação e manutenção de rotina** (peças de pequeno valor, mão de obra, lubrificação) → **Despesa** quando incorridos: apenas mantêm a capacidade normal.
+  - **Substituição de componente relevante, reforma ou melhoria** que gere benefícios econômicos futuros → **Ativa** o novo custo **e baixa** o valor contábil da parte substituída (mesmo que ela não fosse depreciada em separado).
+  - **Inspeção geral periódica obrigatória** (ex.: aeronave, forno) → ativada como componente e depreciada até a próxima inspeção.
+  - *Pegadinha fiscal:* ativar o que é reparo **aumenta** o lucro do ano; lançar como despesa o que é melhoria **reduz** o lucro tributável.
 - **Reavaliação:** Proibida no Brasil desde a Lei 11.638/07! (No CPC 27 internacional existe, mas no Brasil só se aplica o **Método de Custo**!).
 
 ### 4.2 Depreciação, Amortização e Exaustão
@@ -248,10 +295,9 @@ Seja $\text{VD} = \text{Custo} - \text{Valor Residual}$ (**Valor Depreciável**)
 > **Alteração de Vida Útil ou Valor Residual (CPC 23):** É **mudança de estimativa contábil** -> efeito **PROSPECTIVO** (não refaz anos anteriores! Toma-se o **Valor Contábil Atual** menos o novo Valor Residual e divide-se pela **vida útil remanescente**).
 
 #### Exemplo Numérico Resolvido — Depreciação + Mudança de Estimativa + Teste de Impairment (CPC 01)
-Uma máquina foi adquirida em 01/01/X1 por **R$ 540.000**, com valor residual de **R$ 40.000** e vida útil de **5 anos**, depreciada pelo método da **Soma dos Dígitos Decrescente**.
+Uma máquina foi adquirida em 01/01/X1 por **R$ 490.000**, com valor residual de **R$ 40.000** e vida útil de **5 anos**, depreciada pelo método da **Soma dos Dígitos Decrescente**.
 1. **Cálculo em X1 e X2:**
-   - Valor Depreciável = $540.000 - 40.000 = 500.000$. Soma dos dígitos ($n=5$): $S = \frac{5 \times 6}{2} = 15$.
-   - Depreciação X1 = $\frac{5}{15} \times 500.000 = \text{R\$ } 166.666,67$. (Para números exatos em prova, suponhamos Custo = R$ 490.000, VR = R$ 40.000 -> VD = **R$ 450.000**):
+   - Valor Depreciável = $490.000 - 40.000 = \mathbf{R\$\ 450.000}$. Soma dos dígitos ($n=5$): $S = \frac{5 \times 6}{2} = 15$.
      - Depreciação X1 = $\frac{5}{15} \times 450.000 = \mathbf{R\$\ 150.000}$.
      - Depreciação X2 = $\frac{4}{15} \times 450.000 = \mathbf{R\$\ 120.000}$.
      - Depreciação Acumulada ao final de X2 = $150.000 + 120.000 = \mathbf{R\$\ 270.000}$.
@@ -328,12 +374,12 @@ Uma máquina foi adquirida em 01/01/X1 por **R$ 540.000**, com valor residual de
 
 | Reserva de Lucros | Base Legal | Regras e Limites Cobrados pela FGV | Entra no Limite do Art. 199 (≤ Capital Social)? |
 | :--- | :--- | :--- | :---: |
-| **Reserva Legal** | Art. 193 | **5%** do Lucro Líquido do Exercício (após compensar prejuízos acumulados). **Limite obrigatório:** **20% do Capital Social realizado**. **Limite facultativo:** pode deixar de constituir se $\text{Reserva Legal} + \text{Reservas de Capital} > \mathbf{30\%}$ do Capital Social. Uso: só compensar prejuízos ou aumentar capital. | **SIM** |
+| **Reserva Legal** | Art. 193 | **5%** do Lucro Líquido do Exercício (após compensar prejuízos acumulados). **Limite obrigatório:** **20% do Capital Social** *(a lei diz só "capital social"; doutrina e bancas adotam o **realizado** — use-o quando o enunciado trouxer capital a integralizar)*. **Limite facultativo:** pode deixar de constituir se $\text{Reserva Legal} + \text{Reservas de Capital} > \mathbf{30\%}$ do Capital Social. Uso: só compensar prejuízos ou aumentar capital. | **SIM** |
 | **Reserva Estatutária** | Art. 194 | Criada pelo estatuto (indica finalidade, critério e limite máximo). Não pode prejudicar o dividendo obrigatório (art. 198). | **SIM** |
 | **Reserva para Contingências** | Art. 195 | Perda provável futura (ex.: geada, seca, enchente — evento **futuro**; **não** confundir com Provisão CPC 25 que tem evento passado e é Passivo!). Reversível quando cessar o motivo ou ocorrer a perda. | **NÃO** |
 | **Reserva de Incentivos Fiscais** | Art. 195-A | Destinação da parcela do lucro líquido decorrente de doações ou subvenções governamentais para investimentos (CPC 07). Pode ser excluída da base de cálculo do dividendo obrigatório. | **NÃO** |
 | **Reserva de Retenção de Lucros** | Art. 196 | Baseada em orçamento de capital aprovado em AGO (prazo até 5 anos, salvo projeto maior). | **SIM** |
-| **Reserva de Lucros a Realizar** | Art. 197 | Parcela do dividendo obrigatório que exceder o lucro líquido financeiramente realizado (ex.: ganho positivo de MEP ainda não recebido em dividendos ou venda com recebimento após o exercício seguinte). Só pode ser usada para pagar dividendo obrigatório quando realizada! | **NÃO** |
+| **Reserva de Lucros a Realizar** | Art. 197 | Parcela do dividendo obrigatório que exceder a parcela **realizada** do lucro líquido (ex.: ganho positivo de MEP ainda não recebido em dividendos ou venda com recebimento após o exercício seguinte). Só pode ser usada para pagar dividendo obrigatório quando realizada! | **NÃO** |
 | **Reserva Especial de Dividendo Obrigatório Não Distribuído** | Art. 202, §§4º-5º | Quando a situação financeira da companhia for incompatível com a distribuição do dividendo obrigatório. | **SIM** (doutrina/exame: atenção ao mnemônico **CIL** no texto literal do art. 199!) |
 
 > **Mnemônico de Ouro — Art. 199 da Lei 6.404/76:**
@@ -344,7 +390,7 @@ Uma máquina foi adquirida em 01/01/X1 por **R$ 540.000**, com valor residual de
 
 #### Exemplo Numérico Resolvido — Reserva Legal (Limites de 20% e 30%)
 Cia. Beta S.A. apresenta em 31/12/X1 antes da destinação do resultado:
-- Capital Social Subscrito: R$ 1.000.000 | `(-)` Capital a Integralizar: (R$ 200.000) -> **Capital Social Realizado = R$ 800.000**! *(Armadilha FGV! O art. 193 exige 20% do Capital Social **realizado**!)*
+- Capital Social Subscrito: R$ 1.000.000 | `(-)` Capital a Integralizar: (R$ 200.000) -> **Capital Social Realizado = R$ 800.000**! *(Armadilha de prova: o art. 193 fala apenas em "capital social", mas o critério adotado pela doutrina e pelas bancas é o capital **realizado**!)*
 - Saldo anterior de Reserva Legal: R$ 150.000
 - Saldo de Reservas de Capital: R$ 100.000
 - Lucro Líquido do Exercício (LLE): R$ 400.000 (sem prejuízos acumulados).
@@ -409,11 +455,37 @@ Receita Bruta de Vendas e Serviços
     - **ALTERAM o total do PL:** Lucro/Prejuízo do exercício, ORA (AAP), integralização de capital em dinheiro/bens, distribuição de dividendos/JCP, compra ou revenda de ações em tesouraria, emissão de bônus de subscrição/ágio, ajustes de exercícios anteriores (CPC 23).
     - **NÃO ALTERAM o total do PL (permutas internas do PL):** constituição de reservas de lucros (sai de Lucros Acumulados, entra em Reserva), reversão de reservas para Lucros Acumulados, aumento de capital com reservas (sai de Reserva, entra em Capital Social), absorção de prejuízo com reservas!
 
+### 5.5 AFAC, Partes Beneficiárias, Dividendo Obrigatório e JCP
+
+- **Adiantamento para Futuro Aumento de Capital (AFAC):** se for **irrevogável, sem possibilidade de devolução** e conversível em quantidade **fixa** de ações → **PL** (logo após o capital social). Se **houver qualquer possibilidade de devolução** → **Passivo Não Circulante**. Nunca é receita.
+- **Partes beneficiárias (Lei 6.404/76, arts. 46–51):** títulos negociáveis, sem valor nominal, **estranhos ao capital social**, que dão **direito eventual de crédito** de participação nos lucros anuais (no máximo **10%**). **Companhia aberta não pode emiti-las.** Alienação onerosa → **Reserva de Capital**; a participação anual nos lucros → 4ª dedução da cascata do art. 190.
+- **Reversão e utilização de reservas:** contingências, incentivos, retenção e lucros a realizar revertem para **Lucros Acumulados** quando cessa o motivo (a de contingências revertida **volta à base** do dividendo). **Ordem de absorção do prejuízo (art. 189, par. único):** lucros acumulados → reservas de lucros → **reserva legal, por último entre as de lucros**; só depois as reservas de capital (art. 200, I).
+- **Dividendo mínimo obrigatório (art. 202):** o que o **estatuto** fixar. **Estatuto omisso:** **50% do lucro líquido ajustado** = LLE − reserva legal − constituição (+ reversão) da reserva de contingências. Se a assembleia alterar o estatuto omisso para regular a matéria, o piso é **25%** do lucro ajustado.
+  - *Exemplo (estatuto omisso):* LLE 400.000; reserva legal 20.000; constituição de contingências 30.000; reversão de contingências 10.000 → ajustado = $400 - 20 - 30 + 10 = 360$ mil → dividendo = **R$ 180.000**.
+  - Contabilização: no encerramento, o **mínimo obrigatório** é **Passivo** (`D - Lucros Acumulados / C - Dividendos a Pagar`); a parcela proposta **acima** do mínimo fica destacada no **PL** até a aprovação da assembleia (ICPC 08 R1).
+- **Juros sobre Capital Próprio (Lei 9.249/95, art. 9º):** calculados pela TJLP sobre contas do PL; dedutíveis até o **maior** entre 50% do lucro do período e 50% de lucros acumulados + reservas de lucros. Podem ser **imputados ao dividendo obrigatório**. **IRRF de 17,5% desde 2026** (LC 224/2025; antes, 15%). Na contabilidade societária têm a natureza de **distribuição de lucros** (PL), não de despesa financeira.
+
+### 5.6 CPC 51 (IFRS 18) — O que Muda a partir de 01/01/2027
+
+O **CPC 51 / NBC TG 51** (Resolução CVM nº 237/2025; norma do CFC de 13/11/2025) **substitui o CPC 26 / NBC TG 26** nos exercícios iniciados **a partir de 01/01/2027**, com reapresentação do comparativo de 2026. As DCs de 31/12/2026 ainda seguem o CPC 26.
+
+| Ponto | CPC 26 (até 2026) | CPC 51 (desde 2027) |
+| :--- | :--- | :--- |
+| **Estrutura da DRE** | Sem categorias obrigatórias | **5 categorias:** operacional (**residual**), investimento, financiamento, tributos sobre o lucro e operações descontinuadas |
+| **Subtotais exigidos** | Resultado antes das receitas e despesas financeiras etc. | **Lucro operacional**; **lucro antes de financiamento e tributos sobre o lucro**; **lucro líquido** |
+| **Resultado de MEP** | Linha própria, em geral antes do resultado financeiro | Categoria **investimento** — **fora** do lucro operacional |
+| **Receita de caixa e equivalentes** | Resultado financeiro | Categoria **investimento** (regra geral) |
+| **Métricas próprias (ex.: "EBITDA ajustado")** | Sem disciplina | **Medidas de desempenho definidas pela administração** divulgadas em **nota única**, com conciliação ao subtotal mais próximo |
+
+- Bancos, seguradoras e afins, cuja atividade principal é **investir em ativos** ou **financiar clientes**, classificam essas receitas e despesas como **operacionais**.
+- **Não mudam** o reconhecimento, a mensuração nem o valor do **lucro líquido**: é norma de **apresentação e divulgação**.
+- **Na prova (21/03/2027):** o edital não cita a NBC TG 26 nem a NBC TG 51 pelo número. Siga a **norma e o exercício indicados no enunciado**; se ele silenciar sobre a data e pedir "CPC 26"/"Lei 6.404", use a coluna da esquerda.
+
 ---
 
 ## 6. Demonstração dos Fluxos de Caixa — DFC (CPC 03 R2) — Campeã da FGV
 
-> **ALERTA MÁXIMO:** A DFC cai em **praticamente 100%** das provas fiscais da FGV (RFB 2023, SEFAZ-MG, SEFAZ-BA, SEFAZ-PE, SEFAZ-AM, SEFAZ-MT). Dominar a classificação dos 3 fluxos e a conciliação dos métodos Direto e Indireto garante de 2 a 4 pontos líquidos (Peso 2)!
+> **ALERTA MÁXIMO:** A DFC é dos temas mais recorrentes em provas fiscais da FGV e cada questão vale **2 pontos** aqui (Peso 2). Domine a classificação dos 3 fluxos e a conciliação entre os métodos Direto e Indireto. **As regras de 6.2 a 6.4 são as do CPC 03 (R2) para exercícios até 2026; o que muda com o CPC 51 (exercícios iniciados a partir de 01/01/2027) está em 6.5!**
 
 ### 6.1 Conceito de Caixa e Equivalentes de Caixa
 
@@ -433,9 +505,9 @@ Receita Bruta de Vendas e Serviços
 
 #### Classificação de Juros e Dividendos (CPC 03 R2 — Pegadinha Nº 1 da FGV!)
 
-| Item | Regra **Encorajada** pelo CPC 03 (Brasil — padrão FGV!) | Alternativa **Permitida** pelo CPC 03 (IAS 7) |
+| Item | Regra **Encorajada** pelo CPC 03 (exercícios até 2026 — padrão FGV!) | Alternativa **Permitida** pelo CPC 03 (IAS 7) |
 | :--- | :---: | :---: |
-| **Juros Pagos** | **Operacional** *(ou Financiamento — atenção: o CPC 03 encoraja **Operacional** para juros pagos e recebidos e dividendos recebidos!)* | **Financiamento** |
+| **Juros Pagos** | **Operacional** | **Financiamento** |
 | **Juros Recebidos** | **Operacional** | **Investimento** |
 | **Dividendos / JCP Recebidos** | **Operacional** *(Atenção: embora o CPC 03 encoraje Operacional, algumas questões de concurso aceitam Investimento se citarem expressamente a alternativa; na omissão da banca, siga a tabela encorajada pelo CPC 03: **Operacional**!)* | **Investimento** |
 | **Dividendos / JCP Pagos** | **Financiamento** *(encorajado no Brasil!)* | **Operacional** |
@@ -529,9 +601,26 @@ Considere as demonstrações completas da **Cia. Alfa S.A.** (em R$ mil):
 - **Pagamentos de IR/CSLL:** $\text{Desp. IR } (55) + \text{IR a Pagar}_{X0} (20) - \text{IR a Pagar}_{X1} (35) = \mathbf{-40}$
 - **FCO (Método Direto):** $+740 - 370 - 110 - 20 - 40 = \mathbf{+200}$ *(Exatamente igual ao Método Indireto!)*
 
+### 6.5 DFC a partir de 2027 — Mudanças do CPC 51 no CPC 03
+
+A **Revisão CPC nº 28/2025** (Resolução CVM nº 238/2025) ajusta o CPC 03 e é aplicada **junto com o CPC 51** (exercícios iniciados desde 01/01/2027):
+
+| Item | Até 2026 (encorajado) | Desde 2027 (**obrigatório** para empresas em geral) |
+| :--- | :---: | :---: |
+| Ponto de partida do método indireto | Lucro líquido *(ou lucro antes dos tributos)* | **Lucro operacional** |
+| Juros pagos | Operacional | **Financiamento** |
+| Dividendos/JCP pagos | Financiamento | **Financiamento** |
+| Juros recebidos | Operacional | **Investimento** |
+| Dividendos/JCP recebidos | Operacional | **Investimento** |
+
+- Acabou a **escolha de política** entre classificação encorajada e alternativa; só entidades cuja atividade principal é investir em ativos ou financiar clientes têm regras próprias.
+- *Efeito na Cia. Alfa (6.4):* os R$ 20 de juros pagos sairiam do FCO para o FCF → FCO = **+220**, FCI = −195, FCF = **+110**; a variação total continua **+135**.
+
 ---
 
 ## 7. Demonstração do Valor Adicionado — DVA (CPC 09)
+
+> **Versão vigente: CPC 09 (R1)** (Resolução CVM nº 199/2024 — exercícios iniciados a partir de 01/01/2024). A estrutura abaixo já segue o R1; a novidade mais cobrável é o reflexo do **CPC 06 (R2)** nos aluguéis (armadilha 2).
 
 A DVA evidencia a **riqueza criada (gerada)** pela entidade e a forma como essa riqueza foi **distribuída** entre os agentes econômicos. É **obrigatória para companhias abertas** (Lei 6.404/76, art. 176, V) e elaborada pelo **Regime de Competência** (não pelo regime de caixa!).
 
@@ -543,7 +632,7 @@ BLOCO I — GERAÇÃO DE VALOR ADICIONADO
    1.1 Vendas de mercadorias, produtos e serviços (INCLUI tributos s/ vendas!)
    1.2 Outras receitas (ex.: ganho na venda de imobilizado)
    1.3 Receitas relativas à construção de ativos próprios
-   1.4 (+/-) Provisão/Reversão de PECLD (atenção FGV: entra no item 1!)
+   1.4 (+/-) Constituição/Reversão de PECLD (atenção FGV: entra no item 1!)
 2. (-) INSUMOS ADQUIRIDOS DE TERCEIROS (INCLUI tributos recuperáveis e não recuperáveis contidos no CMV/serviços!)
    2.1 Custos dos produtos/mercadorias/serviços vendidos (sem mão de obra própria nem depreciação!)
    2.2 Materiais, energia, serviços de terceiros e outros (ex.: frete de terceiros, auditoria, publicidade, seguros)
@@ -560,25 +649,23 @@ BLOCO I — GERAÇÃO DE VALOR ADICIONADO
 BLOCO II — DISTRIBUIÇÃO DO VALOR ADICIONADO (DEVE SER IGUAL AO ITEM 7!)
 8.1 PESSOAL (Remuneração direta, Benefícios, FGTS — ATENÇÃO: INSS patronal NÃO vai aqui, vai em GOVERNO!)
 8.2 IMPOSTOS, TAXAS E CONTRIBUIÇÕES (Federais, Estaduais, Municipais — INCLUSIVE INSS patronal, IR/CSLL, ICMS/PIS/COFINS líquidos!)
-8.3 REMUNERAÇÃO DE CAPITAIS DE TERCEIROS (Juros / despesas financeiras, Aluguéis pagos, Royalties/franquias)
+8.3 REMUNERAÇÃO DE CAPITAIS DE TERCEIROS (Juros / despesas financeiras, Aluguéis de curto prazo/baixo valor, Royalties/franquias)
 8.4 REMUNERAÇÃO DE CAPITAIS PRÓPRIOS (JCP, Dividendos, Lucros Retidos / Prejuízo do Exercício, Participação de Não Controladores)
 ```
 
 ### 7.2 As 6 Maiores Armadilhas da FGV em DVA!
 1. **FGTS vs. INSS Patronal:** **FGTS** vai para **Pessoal** (benefício direto do empregado); **INSS patronal** vai para **Impostos, Taxas e Contribuições (Governo)**!
-2. **Aluguéis Pagos vs. Aluguéis Recebidos:** Aluguel **pago** vai em **Distribuição → Remuneração de Capitais de Terceiros** (não é insumo de terceiros!). Aluguel **recebido** vai em **Valor Adicionado Recebido em Transferência** (item 6).
+2. **Aluguéis Pagos vs. Aluguéis Recebidos:** Aluguel **pago** vai em **Distribuição → Remuneração de Capitais de Terceiros** (não é insumo de terceiros!) — mas, no CPC 09 (R1), só o aluguel **não capitalizado** (curto prazo, baixo valor ou variável). Se o contrato gerou **direito de uso (CPC 06)**, não há "aluguel": a **depreciação** do direito de uso vai no **item 4** e os **juros** do passivo vão em **Capitais de Terceiros**. Aluguel **recebido** vai em **Valor Adicionado Recebido em Transferência** (item 6), salvo se a locação for o objeto da entidade (aí é Receita, item 1).
 3. **Tributos na Compra e na Venda:** Diferentemente da DRE (que mostra Receita Líquida e CMV sem tributos recuperáveis), na DVA a **Receita inclui os tributos incidentes** e os **Insumos incluem os tributos embutidos na compra** (recuperáveis ou não), de modo que a diferença (tributo devido líquido) apareça naturalmente na distribuição para o **Governo**!
 4. **PECLD:** entra no **Item 1 (Receitas)** como redução (ou reversão positiva), e **NÃO** no Item 2 (Insumos)!
 5. **Depreciação:** entra no **Item 4** (entre Valor Adicionado Bruto e Líquido), e **NÃO** como insumo!
-6. **Juros sobre Capital Próprio (JCP):** embora dedutível no IRPJ como despesa financeira, na DVA vai para **Remuneração de Capitais Próprios** (como dividendos!), nunca em Capitais de Terceiros!
-
----
+6. **Juros sobre Capital Próprio (JCP):** embora dedutível no IRPJ como despesa financeira, na DVA vai para **Remuneração de Capitais Próprios** (como dividendos!), nunca em Capitais de Terceiros! *(Só entram o JCP e os dividendos imputados ao resultado do **próprio exercício**; os pagos com reservas de anos anteriores não são distribuição da riqueza deste período.)*
 
 ---
 
 ## 8. Contabilidade Avançada — CPCs de Altíssima Cobrança FGV
 
-### 8.1 Investimentos em Coligadas, Controladas e Empreendimentos Controlados em Conjunto — MEP (CPC 18 R2) e Combinação de Negócios (CPC 15 R1)
+### 8.1 Investimentos em Coligadas, Controladas e Empreendimentos Controlados em Conjunto — MEP (CPC 18 / NBC TG 18 R4) e Combinação de Negócios (CPC 15 R1)
 
 #### Quando aplicar o Método da Equivalência Patrimonial (MEP)?
 - **Controlada** (controle individual — poder de dirigir atividades relevantes + exposição a retornos variáveis + capacidade de usar o poder para afetar retornos, CPC 36): **MEP** no balanço individual e **Consolidação** no consolidado.
@@ -594,7 +681,7 @@ Ao adquirir participação avaliada pelo MEP (ou controle em combinação de neg
 1. **Valor Patrimonial Contábil:** `% participação × PL Contábil da investida` na data da aquisição.
 2. **Mais-Valia (ou Menos-Valia) de Ativos Líquidos:** `% participação × (Valor Justo dos ativos líquidos identificáveis − PL Contábil)`. **É amortizada/realizada** conforme os ativos subjacentes são depreciados, vendidos ou baixados (afetando o resultado de MEP!).
 3. **Ágio por Expectativa de Rentabilidade Futura (*Goodwill*):** $\text{Preço Pago} - \text{Valor Justo dos Ativos Líquidos Adquiridos}$.
-   - **NÃO é amortizado**! Sujeito a teste anual de impairment (CPC 01), cuja perda **nunca** pode ser revertida.
+   - **NÃO é amortizado**! Na aquisição de **controle**, sujeita-se a teste anual de impairment (CPC 01), cuja perda **nunca** pode ser revertida. *(Na **coligada**, o goodwill não é testado em separado: testa-se o investimento inteiro, como ativo único, e a perda desse investimento **admite reversão** — CPC 18, item 42.)*
    - **Classificação no BP (Pegadinha Nº 1 da FGV!):**
      - No **Balanço Individual** da controladora (ou na aquisição de coligada): o *goodwill* fica **embutido na conta Investimentos** (ANC → Investimentos)!
      - No **Balanço Consolidado** (aquisição de controlada — CPC 15/36): o *goodwill* é reclassificado para o subgrupo **Ativo Intangível** (ANC → Intangível)!
@@ -696,6 +783,14 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
   - **Custos de Transação** (comissões bancárias, estruturação de debêntures): contabilizados como **conta RETIFICADORA do Passivo** (`D - Custos de Transação a Amortizar / C - Caixa`), reduzindo o valor líquido captado e sendo apropriados ao resultado como despesa financeira ao longo do prazo pela **taxa efetiva**!
   - **Perdas de Crédito Esperadas (PCE — *Impairment* CPC 48):** modelo prospectivo (não espera mais ocorrer inadimplência!). Para recebíveis comerciais (Clientes), usa-se abordagem simplificada (**perda esperada para toda a vida útil** — PECLD).
 
+#### Debêntures — conceito, prêmio, deságio e custos de transação
+**Debênture** é título de dívida emitido pela companhia (Lei 6.404/76, arts. 52 e ss.) que confere **direito de crédito** — é **Passivo**, não capital; se conversível em ações, separa-se o componente patrimonial (CPC 39).
+- **Acima do par (prêmio):** o prêmio fica no **Passivo** e reduz a despesa financeira ao longo do prazo. **Abaixo do par (deságio):** o deságio é **retificadora do Passivo** e aumenta a despesa ao longo do prazo.
+- *Exemplo:* valor nominal R$ 1.000.000; prêmio R$ 60.000; custos de transação R$ 40.000; juros nominais de R$ 100.000/ano por 3 anos.
+  - `D - Bancos 1.020.000 | D - Custos de Transação a Amortizar 40.000 | C - Debêntures 1.000.000 | C - Prêmio na Emissão a Apropriar 60.000` → passivo inicial líquido = **R$ 1.020.000**.
+  - **Encargo financeiro total** dos 3 anos = $300.000 + 40.000 - 60.000 = \mathbf{R\$\ 280.000}$, distribuído pela **taxa efetiva** (não linearmente).
+- *Pegadinha:* prêmio na emissão de debêntures **não é** reserva de capital (deixou de ser com a Lei 11.638/07), diferentemente do **ágio na emissão de ações**.
+
 ### 8.6 Provisões, Passivos Contingentes e Ativos Contingentes (CPC 25)
 
 **Provisão:** é um **Passivo** de **prazo ou valor incertos**. Exige cumulativamente 3 requisitos: (1) **obrigação presente** (legal ou não formalizada/construtiva) resultante de **evento passado**; (2) saída **provável** ($> 50\%$) de recursos; e (3) **estimativa confiável**.
@@ -709,7 +804,7 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
 
 - **Mensuração da Provisão (Pegadinha Matemática FGV!):**
   - **Grande população de itens** (ex.: garantias de 10.000 produtos): usa-se o **Valor Esperado** (média ponderada pelas probabilidades!).
-  - **Obrigação ÚNICA** (ex.: um processo judicial isolado): usa-se o **desfecho individual mais provável** (a moda!).
+  - **Obrigação ÚNICA** (ex.: um processo judicial isolado): o **desfecho individual mais provável** (a moda!) costuma ser a melhor estimativa — regra de prova. *(Ressalva do CPC 25, item 40: consideram-se também os outros desfechos; se eles forem, na maioria, muito maiores ou muito menores que o mais provável, a melhor estimativa será um valor maior ou menor.)*
   - **Faixa contínua de valores igualmente prováveis** (ex.: entre R$ 100.000 e R$ 200.000, mesma chance): usa-se o **ponto médio** (R$ 150.000)!
   - **Reembolso por terceiro (ex.: seguradora):** só reconhece como **Ativo separado** se for **praticamente certo** (nunca compensa no BP; na DRE a despesa pode ser apresentada líquida do reembolso!).
   - **Proibido provisionar:** prejuízos operacionais futuros! **Obrigatório provisionar:** contratos onerosos (pelo menor custo líquido de saída) e reestruturação (somente quando houver plano formal detalhado **E** expectativa válida criada nos afetados!).
@@ -744,6 +839,37 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
   - Receitas e Despesas → **Taxa da data da transação** (ou **taxa média** do período);
   - Patrimônio Líquido (Capital/Reservas) → **Taxa Histórica**;
   - Diferença de conversão → **PL → AAP (ORA)** (Ajuste Acumulado de Conversão — reciclável para DRE na venda da investida!).
+
+### 8.8 Ativo Mantido para Venda (CPC 31), Valor Justo (CPC 46), Subvenções (CPC 07) e Políticas/Erros (CPC 23)
+
+#### CPC 31 — Ativo Não Circulante Mantido para Venda e Operação Descontinuada
+- **Classifica-se** quando o valor será recuperado **principalmente pela venda**, e não pelo uso: ativo disponível para venda **imediata** nas condições atuais + venda **altamente provável** (plano firme, busca ativa de comprador, preço razoável e conclusão esperada em até **12 meses**).
+- **Mensura-se** pelo **menor** entre **valor contábil** e **valor justo menos despesas de venda**; **cessa a depreciação**; apresenta-se **separado no Ativo Circulante**. Ganho posterior só até o limite das perdas acumuladas já reconhecidas.
+- *Exemplo:* máquina com custo 800.000 e depreciação acumulada 300.000; valor justo 480.000; despesas de venda 20.000 → $\min(500.000;\ 460.000) = 460.000$ → **perda de R$ 40.000** no resultado.
+- **Operação descontinuada:** componente baixado ou mantido para venda que representa **importante linha separada de negócios ou área geográfica**. Na DRE aparece em **linha única, líquida de tributos**, após o resultado das operações continuadas. Ativo que será **abandonado** não é "mantido para venda".
+
+#### CPC 46 — Mensuração do Valor Justo
+- É **preço de saída** em transação **ordenada** entre participantes do mercado, na data da mensuração, no **mercado principal** (o de maior volume) ou, na falta dele, no **mais vantajoso**.
+- **Custos de transação não ajustam** o valor justo (servem só para achar o mercado mais vantajoso); **custos de transporte ajustam**, se a localização for característica do ativo.
+  - *Exemplo (sem mercado principal):* mercado A: preço 260, transporte 20, transação 30 → líquido 210; mercado B: preço 250, transporte 20, transação 10 → líquido **220** (mais vantajoso). Valor justo = $250 - 20 = \mathbf{230}$ (não 220!).
+- **Ativo não financeiro:** considera o **melhor uso possível** (*highest and best use*) pelos participantes do mercado.
+- **Hierarquia dos inputs:** **Nível 1** = preço cotado **sem ajuste**, em mercado ativo, para ativo **idêntico**; **Nível 2** = dados **observáveis** direta ou indiretamente que não sejam Nível 1 (similares, curvas de juros); **Nível 3** = dados **não observáveis** (modelos da entidade). A classificação segue o input **significativo de nível mais baixo**.
+
+#### CPC 07 — Subvenção e Assistência Governamentais
+- **Reconhece-se** só com **razoável segurança** de que a entidade cumprirá as condições **e** receberá a subvenção. Vai ao **resultado** ao longo dos períodos em que se reconhecem as despesas que ela compensa — **nunca direto no PL**; enquanto as condições não são cumpridas, fica no **Passivo**.
+- **Relacionada a ativo depreciável:** receita na proporção da depreciação. *Ex.:* subvenção de R$ 500.000 para máquina com vida útil de 5 anos → R$ 100.000/ano. No BP: **receita diferida no Passivo** ou **dedução do valor do ativo**.
+- **Depois** de transitar pela DRE, a assembleia **pode** destinar o valor à **Reserva de Incentivos Fiscais** (art. 195-A), excluindo-o da base do dividendo obrigatório.
+- **Lado fiscal (Lei 14.789/2023):** desde 2024 a receita de subvenção é tributada, e a pessoa jurídica habilitada pode apurar **crédito fiscal de 25%** sobre as subvenções para **investimento**. Constituir a reserva, por si só, não afasta a tributação.
+
+#### CPC 23 — Política Contábil, Estimativa e Erro
+
+| Situação | Exemplo | Tratamento |
+| :--- | :--- | :--- |
+| **Mudança de política contábil** | PEPS → média ponderada; PPI do custo para valor justo | **Retrospectivo** (ajusta o saldo de abertura de Lucros Acumulados e o comparativo), salvo regra de transição própria ou impraticabilidade |
+| **Mudança de estimativa** | Vida útil, valor residual, método de depreciação, PECLD | **Prospectivo** (resultado do período da mudança e dos futuros) |
+| **Retificação de erro** de período anterior | Omissão de despesa, erro de cálculo, fraude | **Reapresentação retrospectiva** — contra Lucros Acumulados, **nunca** na DRE do ano em que se descobre |
+
+- Mudança **voluntária** de política só se gerar informação **confiável e mais relevante**. Na dúvida entre política e estimativa, trata-se como **estimativa**. Adotar política para fato **novo ou antes irrelevante** não é mudança de política.
 
 ---
 
@@ -781,19 +907,27 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
 > - A **Liquidez Corrente AUMENTA** de $2,0$ para $\frac{150}{50} = \mathbf{3,0}$!
 > *(Regra geral: somar o mesmo valor a AC e PC puxa a LC para mais perto de 1; subtrair o mesmo valor de AC e PC afasta a LC de 1!)*
 
+### 9.3 Análise Vertical, Análise Horizontal e Números-Índice
+
+- **Vertical (estrutura):** cada item ÷ base do **mesmo** período — no BP, o **Ativo Total**; na DRE, a **Receita Líquida**.
+- **Horizontal (evolução):** o mesmo item **entre períodos**: $\frac{\text{Valor atual}}{\text{Valor da base}} - 1$. **Base fixa (encadeada):** sempre o primeiro ano; **base móvel (anual):** o ano imediatamente anterior.
+- *Exemplo:* Receita X1 = 1.000, X2 = 1.200, X3 = 1.500; CMV X1 = 600, X3 = 1.050. Horizontal X3 em base fixa = **+50%** (índice 150); em base móvel = $1.500/1.200 - 1 = \mathbf{+25\%}$. Vertical do CMV: 60% em X1 e 70% em X3 → a margem bruta **caiu** de 40% para 30%, embora a receita tenha crescido.
+- **Crescimento real:** com inflação acumulada de 20% no período, $\frac{1{,}50}{1{,}20} - 1 = \mathbf{+25\%}$ reais (e **não** 50% − 20% = 30%!).
+- *Limites:* base zero ou negativa torna o percentual horizontal sem significado; variação alta em item irrelevante não é, por si, achado.
+
 ---
 
-## 10. Estudos de Caso Reais Estilo FGV, Armadilhas Numéricas e Resumos Feynman
+## 10. Estudos de Caso Estilo FGV, Armadilhas Numéricas e Resumos Feynman
 
-### 10.1 Casos Clássicos de Provas FGV (RFB 2023 · SEFAZ-MG · SEFAZ-BA · SEFAZ-AM · SEFAZ-PE · SEFAZ-MT)
+### 10.1 Casos Resolvidos no Estilo FGV (elaborados para o curso — não são questões oficiais)
 
-1. **Caso RFB 2023 — DFC com Venda de Imobilizado a Prazo + Equivalência Patrimonial:**
+1. **DFC com Venda de Imobilizado a Prazo + Equivalência Patrimonial:**
    - *Cenário:* Uma empresa vendeu um terreno (valor contábil R$ 300.000) por R$ 400.000 para recebimento integral em 18 meses, e reconheceu receita de MEP de R$ 80.000 sobre coligada que distribuiu dividendos de R$ 20.000 (efetivamente recebidos no ano).
    - *Solução Cirúrgica:* (a) No **FCO (Método Indireto)**: subtrai o ganho de R$ 100.000 da venda do terreno e subtrai a receita de MEP de R$ 80.000; soma os **R$ 20.000 de dividendos recebidos** (regra encorajada CPC 03: Operacional!). (b) No **FCI**: entra **ZERO** pela venda do terreno, pois o recebimento só ocorrerá em 18 meses (não entrou caixa no exercício!).
-2. **Caso SEFAZ-MG/BA — Propriedade para Investimento (CPC 28) Mensurada a Valor Justo:**
+2. **Propriedade para Investimento (CPC 28) Mensurada a Valor Justo:**
    - *Cenário:* Imóvel alugado a terceiros comprado por R$ 1.000.000 (vida útil 25 anos), política contábil = Valor Justo. No fim do ano, valor justo = R$ 1.150.000.
    - *Solução Cirúrgica:* **NÃO deprecia!** Reconhece ganho de **R$ 150.000 direto no Resultado (DRE)** — nunca em AAP!
-3. **Caso SEFAZ-PE/MT — CPC 47 (Alocação de Preço em Pacote com 2 Obrigações):**
+3. **CPC 47 (Alocação de Preço em Pacote com 2 Obrigações):**
    - *Cenário:* Venda de equipamento + manutenção de 2 anos por preço fechado de R$ 90.000. Preços individuais (*standalone*): equipamento = R$ 80.000; manutenção = R$ 20.000 (Total standalone = R$ 100.000 → desconto de 10% rateado proporcionalmente!).
    - *Solução Cirúrgica:* Alocação: Equipamento = $\frac{80}{100} \times 90.000 = \mathbf{R\$\ 72.000}$ (reconhecido na entrega); Manutenção = $\frac{20}{100} \times 90.000 = \mathbf{R\$\ 18.000}$ (Passivo de Contrato / Receita Diferida apropriada ao longo dos 2 anos = R$ 9.000/ano!).
 
@@ -801,14 +935,14 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
 
 | # | Armadilha Numérica da FGV | Antídoto Instantâneo |
 | :-: | :--- | :--- |
-| 1 | Esquecer de abater **Capital a Integralizar** no cálculo do limite de 20% da Reserva Legal | Base do teto de 20% = **Capital Social REALIZADO** (Subscrito − A Integralizar)! |
+| 1 | Esquecer de abater **Capital a Integralizar** no cálculo do limite de 20% da Reserva Legal | Base do teto de 20% (critério de prova) = **Capital Social REALIZADO** (Subscrito − A Integralizar)! |
 | 2 | Somar **Goodwill** como despesa de amortização anual no MEP | *Goodwill* **NUNCA amortiza**; apenas a **Mais-Valia** de bens depreciáveis/vendidos é realizada! |
 | 3 | Jogar variação de valor justo de **PPI (CPC 28)** ou de ativo **VJR (CPC 48)** em **AAP (PL)** | PPI a Valor Justo e Ativo Financeiro **VJR** vão **DIRETO NA DRE**! Só **VJORA** vai para AAP! |
 | 4 | Somar **custos de transação** em ativo financeiro **VJR** ou em **combinação de negócios (CPC 15)** | Em ambos os casos, custos de transação são **DESPESA IMEDIATA na DRE**! |
 | 5 | Incluir **desconto financeiro obtido** ou **frete sobre vendas** no custo do estoque | Só **desconto incondicional/comercial** e **frete sobre compras** entram no estoque! |
 | 6 | Depreciar sobre o **Custo Total** esquecendo o **Valor Residual** (ou começar só quando entrar em operação) | Deprecia-se **$\text{Custo} - \text{Valor Residual}$**, a partir de quando está **disponível para uso**! |
 | 7 | Calcular **Impairment** comparando Valor Contábil com o *menor* entre VJ e Valor em Uso | Valor Recuperável é o **MAIOR** entre VJ líquido de venda e Valor em Uso! |
-| 8 | Jogar **INSS patronal** em "Pessoal" ou **Aluguel pago** em "Insumos" na **DVA** | **FGTS** = Pessoal; **INSS patronal** = Governo; **Aluguel pago** = Capitais de Terceiros! |
+| 8 | Jogar **INSS patronal** em "Pessoal" ou **Aluguel pago** em "Insumos" na **DVA** | **FGTS** = Pessoal; **INSS patronal** = Governo; **Aluguel pago** (não capitalizado pelo CPC 06) = Capitais de Terceiros! |
 | 9 | Lançar **Dividendos recebidos de coligada (MEP)** como Receita na DRE | No MEP, dividendo recebido **reduz a conta Investimentos** (o lucro já entrou na DRE via REP)! |
 | 10 | Descontar **Ativo/Passivo Fiscal Diferido (CPC 32)** a valor presente ou colocá-lo no Circulante | Tributos diferidos **NUNCA têm AVP** e são **SEMPRE Não Circulantes**! |
 
@@ -833,7 +967,7 @@ A classificação dos **Ativos Financeiros** depende de dois testes: (1) **Model
 - **(B)** Para que um recurso econômico seja enquadrado na definição de ativo, exige-se que a entidade detenha sua propriedade jurídica e que seja provável o fluxo de benefícios econômicos futuros.
 - **(C)** Para atender à característica qualitativa de melhoria denominada compreensibilidade, fenômenos econômicos excessivamente complexos devem ser excluídos dos relatórios financeiros.
 - **(D)** A Administração Tributária (Fisco) e a própria diretoria da entidade são classificadas expressamente pelo CPC 00 (R2) como usuários primários dos relatórios financeiros para fins gerais.
-- **(E)** A neutralidade, componente da representação fidedigna, é apoiada pelo exercício da prudência, que consiste em cautela ao fazer julgamentos sob incerteza, sem permitir subavaliação intencional de ativos ou superavaliação de passivos.
+- **(E)** A neutralidade, componente da representação fidedigna, é apoiada pela prudência, entendida como cautela nos julgamentos sob incerteza, sem subavaliar ativos nem superavaliar passivos.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-01)</strong></summary>
@@ -895,7 +1029,7 @@ Uma sociedade comercial iniciou o mês de dezembro com estoque zero e efetuou as
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-04)</strong></summary>
 
-**Gabarito: D. Pelo critério PEPS (Primeiro que Entra, Primeiro que Sai): na venda de 120 un. no Dia 15, baixam-se primeiro as 100 un. do Dia 02 (R$ 40) e mais 20 un. do Dia 08 (R$ 60) -> CMV = (100 × 40) + (20 × 60) = 4.000 + 1.200 = R$ 5.200. Estoque Final (custo) em 31/12: 80 un. restantes do Dia 08 (80 × 60 = 4.800) + 60 un. do Dia 25 (60 × 70 = 4.200) = 140 un. ao custo total de R$ 9.000. Mensuração pelo VRL (CPC 16): VRL unitário = Preço estimado (65) - Despesas de venda (5) = R$ 60,00/un. VRL total = 140 × 60 = R$ 8.400. Como o menor valor entre Custo (9.000) e VRL (8.400) é o VRL, reconhece-se Perda por Redução ao VRL = 9.000 - 8.400 = R$ 600, resultando em Estoque Final líquido no BP de R$ 8.400! A) Ignorou o teste de VRL. C) Calculou pela Média Ponderada Móvel (MPM: CMV 6.000 e EF 8.200 < VRL 8.400). B) Misturou MPM com perda do PEPS. E) Descontou incorretamente o preço ou aplicou VRL errado.**
+**Gabarito: D. Pelo critério PEPS (Primeiro que Entra, Primeiro que Sai): na venda de 120 un. no Dia 15, baixam-se primeiro as 100 un. do Dia 02 (R$ 40) e mais 20 un. do Dia 08 (R$ 60) -> CMV = (100 × 40) + (20 × 60) = 4.000 + 1.200 = R$ 5.200. Estoque Final (custo) em 31/12: 80 un. restantes do Dia 08 (80 × 60 = 4.800) + 60 un. do Dia 25 (60 × 70 = 4.200) = 140 un. ao custo total de R$ 9.000. Mensuração pelo VRL (CPC 16): VRL unitário = Preço estimado (65) - Despesas de venda (5) = R$ 60,00/un. VRL total = 140 × 60 = R$ 8.400. Como o menor valor entre Custo (9.000) e VRL (8.400) é o VRL, reconhece-se Perda por Redução ao VRL = 9.000 - 8.400 = R$ 600, resultando em Estoque Final líquido no BP de R$ 8.400! A) Ignorou o teste de VRL. C) Calculou pela Média Ponderada Móvel (MPM: CMV 6.000 e EF 8.200 < VRL 8.400). B) Misturou MPM com perda do PEPS. E) Deduziu a comissão em dobro (VRL de 55 -> 140 × 55 = 7.700; perda de 1.300).**
 
 </details>
 
@@ -922,7 +1056,7 @@ Considerando a sistemática da Contribuição sobre Bens e Serviços (CBS) insti
 
 ### Questão 06 (`cg-06`) — CPC 27 — Mensuração Inicial do Ativo Imobilizado *(Estilo FGV / SEFAZ-BA · Nível: Média)*
 
-Em 01/01/X1, uma indústria adquiriu um equipamento produtivo incorrendo nos seguintes gastos e eventos: preço de aquisição líquido de tributos recuperáveis = R$ 400.000; frete e instalação na fábrica = R$ 30.000; custos com testes de funcionamento do equipamento = R$ 20.000; venda de amostras produzidas durante a fase de testes = R$ 8.000; treinamento dos operadores da máquina = R$ 15.000; valor presente da obrigação contratual de desmontagem e restauração do local ao final da vida útil = R$ 50.000. De acordo com a redação atualizada do CPC 27 (alteração vigente desde 2022), o valor inicial a ser reconhecido no Ativo Imobilizado é:
+Em 01/01/X1, uma indústria adquiriu um equipamento produtivo incorrendo nos seguintes gastos e eventos: preço de aquisição líquido de tributos recuperáveis = R$ 400.000; frete e instalação na fábrica = R$ 30.000; custos com testes de funcionamento do equipamento (já excluído o custo das amostras produzidas) = R$ 20.000; receita com a venda dessas amostras = R$ 8.000; treinamento dos operadores da máquina = R$ 15.000; valor presente da obrigação contratual de desmontagem e restauração do local ao final da vida útil = R$ 50.000. De acordo com a redação atualizada do CPC 27 (alteração vigente desde 2022), o valor inicial a ser reconhecido no Ativo Imobilizado é:
 
 - **(A)** R$ 450.000.
 - **(B)** R$ 492.000.
@@ -933,7 +1067,7 @@ Em 01/01/X1, uma indústria adquiriu um equipamento produtivo incorrendo nos seg
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-06)</strong></summary>
 
-**Gabarito: E. Conforme o CPC 27, itens 16–20 (com a revisão de 2022 — Revisão de Pronunciamentos Técnicos nº 20): integram o custo do imobilizado o preço de aquisição (400.000), frete/instalação (30.000), custos de testes (20.000) e a estimativa inicial a valor presente dos custos de desmontagem e restauração (50.000, em contrapartida a Provisão no Passivo) -> Total = 400.000 + 30.000 + 20.000 + 50.000 = R$ 500.000. Pontos-chave FGV: (i) pela alteração de 2022 do CPC 27, receitas líquidas da venda de itens produzidos durante os testes (R$ 8.000) NÃO podem mais ser deduzidas do custo do imobilizado — devem ir para o resultado (DRE); (ii) gastos com treinamento de pessoal (R$ 15.000) são SEMPRE despesa na DRE. A) Esqueceu os custos de desmontagem (50k). B) Aplicou a regra antiga deduzindo a venda das amostras dos testes (500k - 8k = 492k). D) Somou treinamento e abateu amostras. C) Ativou indevidamente o treinamento (500k + 15k = 515k).**
+**Gabarito: E. Conforme o CPC 27, itens 16–20 (com o item 20A, incluído pela Revisão CPC nº 19/2021 e vigente desde 01/01/2022): integram o custo do imobilizado o preço de aquisição (400.000), frete/instalação (30.000), custos de testes (20.000) e a estimativa inicial a valor presente dos custos de desmontagem e restauração (50.000, em contrapartida a Provisão no Passivo) -> Total = 400.000 + 30.000 + 20.000 + 50.000 = R$ 500.000. Pontos-chave FGV: (i) pela alteração de 2022 do CPC 27, a receita da venda de itens produzidos durante os testes (R$ 8.000) NÃO pode mais ser deduzida do custo do imobilizado — receita e custo desses itens (medido pelo CPC 16) vão para o resultado (DRE); (ii) gastos com treinamento de pessoal (R$ 15.000) são SEMPRE despesa na DRE. A) Esqueceu os custos de desmontagem (50k). B) Aplicou a regra antiga deduzindo a venda das amostras dos testes (500k - 8k = 492k). D) Somou o treinamento e abateu as amostras (500k + 15k - 8k = 507k). C) Ativou indevidamente o treinamento (500k + 15k = 515k).**
 
 </details>
 
@@ -958,7 +1092,7 @@ Uma máquina industrial foi adquirida por R$ 350.000, com valor residual estimad
 
 ---
 
-### Questão 08 (`cg-08`) — CPC 04 (Intangível) e CPC 28 (Propriedade para Investimento) *(Estilo FGV / SEFAZ-PE · Nível: Média)*
+### Questão 08 (`cg-08`) — CPC 04 (Intangível) e CPC 28 (Propriedade para Investimento) *(Estilo FGV / Área Fiscal · Nível: Média)*
 
 Durante o exercício de X1, a Cia. Solaris incorreu nos seguintes eventos: (1) gastou R$ 80.000 na fase de pesquisa de um novo algoritmo proprietário; (2) gastou R$ 120.000 na fase de desenvolvimento do mesmo algoritmo, após comprovar integralmente os seis critérios técnicos e financeiros de reconhecimento previstos no CPC 04; (3) adquiriu, em 01/01/X1, um edifício comercial por R$ 800.000 (vida útil de 20 anos) destinado exclusivamente a auferir aluguéis de terceiros, adotando o método do Valor Justo para mensuração subsequente (CPC 28). Em 31/12/X1, o valor justo do edifício foi avaliado em R$ 890.000. Considerando exclusivamente esses três eventos (e ignorando receitas de aluguel e tributos), o impacto líquido na Demonstração do Resultado do Exercício (DRE) de X1 foi:
 
@@ -979,7 +1113,7 @@ Durante o exercício de X1, a Cia. Solaris incorreu nos seguintes eventos: (1) g
 
 ### Questão 09 (`cg-09`) — Patrimônio Líquido — Reserva Legal (Lei nº 6.404/76) *(Estilo FGV / SEFAZ-AM · Nível: Média)*
 
-Antes da destinação do resultado de X1, o Patrimônio Líquido da Cia. Boreal S.A. apresentava os seguintes saldos: Capital Social Subscrito = R$ 600.000; (-) Capital Social a Integralizar = (R$ 100.000); Reserva de Capital (ágio na emissão de ações) = R$ 50.000; Reserva Legal = R$ 92.000; Lucro Líquido do Exercício (sem prejuízos acumulados anteriores) = R$ 300.000. De acordo com o art. 193 da Lei nº 6.404/76, o valor que a companhia está OBRIGADA a destinar à Reserva Legal no exercício de X1 é:
+Antes da destinação do resultado de X1, o Patrimônio Líquido da Cia. Boreal S.A. apresentava os seguintes saldos: Capital Social Subscrito = R$ 600.000; (-) Capital Social a Integralizar = (R$ 100.000); Reserva de Capital (ágio na emissão de ações) = R$ 50.000; Reserva Legal = R$ 92.000; Lucro Líquido do Exercício (sem prejuízos acumulados anteriores) = R$ 300.000. De acordo com o art. 193 da Lei nº 6.404/76, calculando-se os limites sobre o capital social realizado, o valor que a companhia está OBRIGADA a destinar à Reserva Legal no exercício de X1 é:
 
 - **(A)** R$ 0 (dispensada pelo limite facultativo de 30%).
 - **(B)** R$ 28.000.
@@ -990,7 +1124,7 @@ Antes da destinação do resultado de X1, o Patrimônio Líquido da Cia. Boreal 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-09)</strong></summary>
 
-**Gabarito: E. Pelo art. 193 da Lei nº 6.404/76: (1) Base dos 5%: 5% × 300.000 = R$ 15.000. (2) Limite Obrigatório (20% do Capital Social REALIZADO): Capital Realizado = Subscrito (600.000) - A Integralizar (100.000) = R$ 500.000! Logo, 20% × 500.000 = R$ 100.000. Como o saldo atual da Reserva Legal já é R$ 92.000, faltam apenas R$ 8.000 (100.000 - 92.000) para atingir o limite obrigatório! (3) Verificação do Limite Facultativo (30% do Capital Social Realizado = 150.000): Reserva Legal (92.000) + Reservas de Capital (50.000) = R$ 142.000. Como 142.000 NÃO excede 150.000, a companhia NÃO está dispensada de constituir a reserva! Assim, a destinação obrigatória é exatamente R$ 8.000. A) Achou erroneamente que atingiu 30%. C) Calculou errado a diferença. D) Esqueceu de abater o Capital a Integralizar (usou 20% de 600k = 120k, alocando os 15k inteiros!). B) Calculou 120k - 92k = 28k.**
+**Gabarito: E. Pelo art. 193 da Lei nº 6.404/76: (1) Base dos 5%: 5% × 300.000 = R$ 15.000. (2) Limite Obrigatório (20% do Capital Social REALIZADO): Capital Realizado = Subscrito (600.000) - A Integralizar (100.000) = R$ 500.000! Logo, 20% × 500.000 = R$ 100.000. Como o saldo atual da Reserva Legal já é R$ 92.000, faltam apenas R$ 8.000 (100.000 - 92.000) para atingir o limite obrigatório! (3) Verificação do Limite Facultativo (30% do Capital Social Realizado = 150.000): Reserva Legal (92.000) + Reservas de Capital (50.000) = R$ 142.000. Como 142.000 NÃO excede 150.000, a companhia NÃO está dispensada de constituir a reserva! Assim, a destinação obrigatória é exatamente R$ 8.000. A) Achou erroneamente que atingiu 30%. C) Calculou errado a diferença. (O texto do art. 193 diz apenas "capital social"; o uso do capital realizado é o critério da doutrina, por isso o enunciado o fixou.) D) Esqueceu de abater o Capital a Integralizar (usou 20% de 600k = 120k, alocando os 15k inteiros!). B) Calculou 120k - 92k = 28k.**
 
 </details>
 
@@ -1036,7 +1170,7 @@ A Cia. Ônix S.A. iniciou o exercício de X1 com Patrimônio Líquido total de R
 
 ### Questão 12 (`cg-12`) — DFC (CPC 03) — Método Indireto (Fluxo Operacional) *(Estilo FGV / RFB 2023 · Nível: Difícil)*
 
-A Cia. Meridian S.A. adota a classificação encorajada pelo CPC 03 (R2) para elaboração de sua Demonstração dos Fluxos de Caixa (DFC). No exercício de X1, apresentou as seguintes informações (em R$ mil): Lucro Líquido do Exercício = 180; Despesa de Depreciação = 40; Receita de Equivalência Patrimonial (coligada) = 35; Dividendos efetivamente recebidos da coligada em dinheiro = 15; Perda na venda de imobilizado = 10; Aumento no saldo de Clientes = 50; Redução no saldo de Estoques = 20; Redução no saldo de Fornecedores = 15; Aumento no saldo de Salários a Pagar = 25. Com base exclusivamente nesses dados, o Caixa Líquido Gerado pelas Atividades Operacionais (FCO) de X1 foi de:
+A Cia. Meridian S.A. adota a classificação encorajada pelo CPC 03 (R2) para elaboração de sua Demonstração dos Fluxos de Caixa (DFC). No exercício de X1, anterior à vigência do CPC 51, apresentou as seguintes informações (em R$ mil): Lucro Líquido do Exercício = 180; Despesa de Depreciação = 40; Receita de Equivalência Patrimonial (coligada) = 35; Dividendos efetivamente recebidos da coligada em dinheiro = 15; Perda na venda de imobilizado = 10; Aumento no saldo de Clientes = 50; Redução no saldo de Estoques = 20; Redução no saldo de Fornecedores = 15; Aumento no saldo de Salários a Pagar = 25. Com base exclusivamente nesses dados, o Caixa Líquido Gerado pelas Atividades Operacionais (FCO) de X1 foi de:
 
 - **(A)** R$ 175 mil.
 - **(B)** R$ 225 mil.
@@ -1047,7 +1181,7 @@ A Cia. Meridian S.A. adota a classificação encorajada pelo CPC 03 (R2) para el
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-12)</strong></summary>
 
-**Gabarito: D. Resolução pelo Método Indireto (padrão encorajado CPC 03, item 34A): Parte do Lucro Líquido = +180. Ajustes que não afetam caixa / pertencem a FCI: (+) Depreciação +40; (-) Receita de MEP -35; (+) Perda na venda de imobilizado +10 -> Lucro Ajustado = 180 + 40 - 35 + 10 = 195. Variações no Capital de Giro: Aumento de Clientes (+50 no Ativo -> sinal inverso) = -50; Redução de Estoques (-20 no Ativo -> sinal inverso) = +20; Redução de Fornecedores (-15 no Passivo -> mesmo sinal) = -15; Aumento de Salários a Pagar (+25 no Passivo -> mesmo sinal) = +25 -> Soma do giro = -50 + 20 - 15 + 25 = -20. Por fim, Dividendos efetivamente recebidos de coligada entram na DFC como entrada nas Atividades Operacionais (classificação encorajada pelo CPC 03, item 34A): +15! FCO Total = 195 - 20 + 15 = R$ 190 mil! A) Esqueceu de somar os dividendos recebidos (+15). C) Subtraiu a perda de venda de imobilizado em vez de somar ou inverteu sinal. B) Não excluiu a receita de MEP (-35). E) Inverteu o sinal da redução de estoques ou de fornecedores.**
+**Gabarito: D. Resolução pelo Método Indireto (padrão encorajado CPC 03, item 34A): Parte do Lucro Líquido = +180. Ajustes que não afetam caixa / pertencem a FCI: (+) Depreciação +40; (-) Receita de MEP -35; (+) Perda na venda de imobilizado +10 -> Lucro Ajustado = 180 + 40 - 35 + 10 = 195. Variações no Capital de Giro: Aumento de Clientes (+50 no Ativo -> sinal inverso) = -50; Redução de Estoques (-20 no Ativo -> sinal inverso) = +20; Redução de Fornecedores (-15 no Passivo -> mesmo sinal) = -15; Aumento de Salários a Pagar (+25 no Passivo -> mesmo sinal) = +25 -> Soma do giro = -50 + 20 - 15 + 25 = -20. Por fim, Dividendos efetivamente recebidos de coligada entram na DFC como entrada nas Atividades Operacionais (classificação encorajada pelo CPC 03, item 34A): +15! FCO Total = 195 - 20 + 15 = R$ 190 mil! A) Esqueceu de somar os dividendos recebidos (+15). C) Não excluiu a receita de MEP e ainda esqueceu os dividendos (180 + 40 + 10 - 20 = 210). B) Não excluiu a receita de MEP (190 + 35 = 225). E) Parou nos ajustes ao lucro, sem excluir o MEP e sem o capital de giro nem os dividendos (180 + 40 + 10 = 230). Atenção: nos exercícios iniciados a partir de 01/01/2027 (CPC 51 e Revisão CPC nº 28), o método indireto parte do lucro operacional e os dividendos recebidos passam a Investimento.**
 
 </details>
 
@@ -1055,7 +1189,7 @@ A Cia. Meridian S.A. adota a classificação encorajada pelo CPC 03 (R2) para el
 
 ### Questão 13 (`cg-13`) — DFC (CPC 03) — Fluxos de Investimento e Financiamento *(Estilo FGV / SEFAZ-MG · Nível: Difícil)*
 
-A Cia. Vértice S.A. segue a classificação encorajada pelo CPC 03 (R2) e realizou, em X1, as seguintes transações: (1) comprou equipamento por R$ 300.000, pagando R$ 120.000 à vista e financiando R$ 180.000 via arrendamento (sem amortizações em X1); (2) vendeu terreno (valor contábil R$ 100.000) por R$ 150.000, recebendo R$ 90.000 à vista em X1 e o restante em X2; (3) concedeu empréstimo em dinheiro de R$ 70.000 a uma controlada; (4) emitiu debêntures captando R$ 400.000 em caixa; (5) pagou R$ 110.000 relativos a empréstimo bancário, sendo R$ 80.000 de principal e R$ 30.000 de juros; (6) pagou dividendos aos acionistas de R$ 60.000; (7) recomprou ações próprias para tesouraria por R$ 40.000 à vista; (8) aplicou R$ 50.000 em CDB com liquidez diária e vencimento em 60 dias. Os fluxos líquidos das Atividades de Investimento (FCI) e de Financiamento (FCF) em X1 foram, respectivamente:
+A Cia. Vértice S.A. segue a classificação encorajada pelo CPC 03 (R2) e realizou, em X1 (exercício anterior à vigência do CPC 51), as seguintes transações: (1) comprou equipamento por R$ 300.000, pagando R$ 120.000 à vista e financiando R$ 180.000 via arrendamento (sem amortizações em X1); (2) vendeu terreno (valor contábil R$ 100.000) por R$ 150.000, recebendo R$ 90.000 à vista em X1 e o restante em X2; (3) concedeu empréstimo em dinheiro de R$ 70.000 a uma controlada; (4) emitiu debêntures captando R$ 400.000 em caixa; (5) pagou R$ 110.000 relativos a empréstimo bancário, sendo R$ 80.000 de principal e R$ 30.000 de juros; (6) pagou dividendos aos acionistas de R$ 60.000; (7) recomprou ações próprias para tesouraria por R$ 40.000 à vista; (8) aplicou R$ 50.000 em CDB com liquidez diária e vencimento em 60 dias. Os fluxos líquidos das Atividades de Investimento (FCI) e de Financiamento (FCF) em X1 foram, respectivamente:
 
 - **(A)** Consumido de R$ 100.000 e Gerado de R$ 220.000.
 - **(B)** Consumido de R$ 150.000 e Gerado de R$ 190.000.
@@ -1066,7 +1200,7 @@ A Cia. Vértice S.A. segue a classificação encorajada pelo CPC 03 (R2) e reali
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-13)</strong></summary>
 
-**Gabarito: A. Analisando cada item pelo CPC 03 (R2) — padrão encorajado: Atividades de Investimento (FCI): (1) pagamento efetivo pelo equipamento = -120.000 (a parcela de 180k financiada via arrendamento não envolve caixa e vai só para Notas Explicativas!); (2) recebimento efetivo pela venda do terreno = +90.000 (os 60k a receber em X2 não entraram no caixa em X1!); (3) concessão de empréstimo a terceiros/controlada = -70.000 (FCI!). Soma FCI = -120.000 + 90.000 - 70.000 = -R$ 100.000 (consumido). Atividades de Financiamento (FCF): (4) emissão de debêntures = +400.000; (5) amortização do PRINCIPAL de empréstimo = -80.000 (os R$ 30.000 de juros pagos vão em Atividades Operacionais pela regra encorajada CPC 03, item 34A!); (6) pagamento de dividendos = -60.000 (encorajado em FCF); (7) aquisição de ações em tesouraria = -40.000 (FCF!). Soma FCF = +400.000 - 80.000 - 60.000 - 40.000 = +R$ 220.000 (gerado). Item (8): CDB com vencimento em 60 dias e liquidez diária é Equivalente de Caixa -> movimentação interna de caixa, NÃO entra em nenhum fluxo! B) Incluiu CDB no FCI e juros pagos no FCF. C) Colocou empréstimo concedido (-70k) no FCF em vez de FCI. D) Lançou os 300k inteiros da máquina no FCI. E) Esqueceu ações em tesouraria no FCF.**
+**Gabarito: A. Analisando cada item pelo CPC 03 (R2) — padrão encorajado: Atividades de Investimento (FCI): (1) pagamento efetivo pelo equipamento = -120.000 (a parcela de 180k financiada via arrendamento não envolve caixa e vai só para Notas Explicativas!); (2) recebimento efetivo pela venda do terreno = +90.000 (os 60k a receber em X2 não entraram no caixa em X1!); (3) concessão de empréstimo a terceiros/controlada = -70.000 (FCI!). Soma FCI = -120.000 + 90.000 - 70.000 = -R$ 100.000 (consumido). Atividades de Financiamento (FCF): (4) emissão de debêntures = +400.000; (5) amortização do PRINCIPAL de empréstimo = -80.000 (os R$ 30.000 de juros pagos vão em Atividades Operacionais pela regra encorajada CPC 03, item 34A!); (6) pagamento de dividendos = -60.000 (encorajado em FCF); (7) aquisição de ações em tesouraria = -40.000 (FCF!). Soma FCF = +400.000 - 80.000 - 60.000 - 40.000 = +R$ 220.000 (gerado). Item (8): CDB com vencimento em 60 dias e liquidez diária é Equivalente de Caixa -> movimentação interna de caixa, NÃO entra em nenhum fluxo! B) Incluiu CDB no FCI e juros pagos no FCF. C) Colocou empréstimo concedido (-70k) no FCF em vez de FCI. D) Usou os valores totais da máquina e do terreno, e não os pagos/recebidos em X1 (-300k + 150k - 70k = -220k). E) Esqueceu ações em tesouraria no FCF (+260k). Com o CPC 51 (exercícios desde 01/01/2027), os juros pagos passarão a Financiamento.**
 
 </details>
 
@@ -1093,7 +1227,7 @@ Para elaborar a DFC pelo Método Direto, extraíram-se os seguintes dados do exe
 
 ### Questão 15 (`cg-15`) — DVA (CPC 09) — Geração e Distribuição de Riqueza *(Estilo FGV / RFB 2023 · Nível: Difícil)*
 
-Uma companhia aberta apurou em X1 os seguintes valores para elaboração de sua Demonstração do Valor Adicionado (DVA — CPC 09): Receita Bruta de Vendas (incluindo ICMS de R$ 90.000) = R$ 500.000; CMV (incluindo ICMS recuperável da compra de R$ 36.000) = R$ 200.000; energia elétrica e serviços de terceiros = R$ 40.000; constituição de PECLD = R$ 10.000; depreciação = R$ 30.000; receitas financeiras = R$ 20.000; salários = R$ 60.000; FGTS = R$ 5.000; INSS patronal = R$ 15.000; aluguéis pagos a terceiros = R$ 25.000; juros sobre empréstimos = R$ 10.000; despesa de IR/CSLL = R$ 18.000; dividendos/JCP distribuídos = R$ 30.000; lucros retidos = R$ 23.000. Os valores do Valor Adicionado Total a Distribuir, da parcela distribuída a Pessoal e da parcela distribuída ao Governo (Impostos, Taxas e Contribuições) são, respectivamente:
+Uma companhia aberta apurou em X1 os seguintes valores para elaboração de sua Demonstração do Valor Adicionado (DVA — CPC 09 R1): Receita Bruta de Vendas (incluindo ICMS de R$ 90.000) = R$ 500.000; CMV (incluindo ICMS recuperável da compra de R$ 36.000) = R$ 200.000; energia elétrica e serviços de terceiros = R$ 40.000; constituição de PECLD = R$ 10.000; depreciação = R$ 30.000; receitas financeiras = R$ 20.000; salários = R$ 60.000; FGTS = R$ 5.000; INSS patronal = R$ 15.000; aluguéis pagos a terceiros em contratos de curto prazo, não capitalizados pelo CPC 06 = R$ 25.000; juros sobre empréstimos = R$ 10.000; despesa de IR/CSLL = R$ 18.000; dividendos/JCP do próprio exercício = R$ 30.000; lucros retidos = R$ 23.000. Os valores do Valor Adicionado Total a Distribuir, da parcela distribuída a Pessoal e da parcela distribuída ao Governo (Impostos, Taxas e Contribuições) são, respectivamente:
 
 - **(A)** R$ 240.000; R$ 80.000; R$ 72.000.
 - **(B)** R$ 240.000; R$ 65.000; R$ 87.000.
@@ -1104,7 +1238,7 @@ Uma companhia aberta apurou em X1 os seguintes valores para elaboração de sua 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-15)</strong></summary>
 
-**Gabarito: B. Bloco I (Geração): 1. Receitas = Vendas Brutas (500.000) - PECLD (10.000) = R$ 490.000; 2. Insumos de Terceiros = CMV c/ ICMS (200.000) + Energia/Serviços (40.000) = R$ 240.000 (ATENÇÃO: aluguéis pagos NÃO são insumos, são remuneração de capitais de terceiros!); 3. VA Bruto = 490.000 - 240.000 = R$ 250.000; 4. (-) Depreciação = -30.000 -> 5. VA Líquido = R$ 220.000; 6. (+) VA Recebido em Transferência (Receitas Financeiras) = +20.000 -> 7. VA Total a Distribuir = R$ 240.000! Bloco II (Distribuição): Pessoal = Salários (60.000) + FGTS (5.000) = R$ 65.000 (FGTS vai em Pessoal!). Governo = ICMS líquido (90.000 - 36.000 = 54.000) + INSS Patronal (15.000 — vai em Governo!) + IR/CSLL (18.000) = R$ 87.000! Conferência total: Pessoal (65.000) + Governo (87.000) + Capitais de Terceiros (Aluguéis 25.000 + Juros 10.000 = 35.000) + Capitais Próprios (Dividendos/JCP 30.000 + Lucros Retidos 23.000 = 53.000) = R$ 240.000! A) Erro clássico de jogar INSS patronal (15k) em Pessoal. C) Jogou aluguéis pagos (25k) erroneamente em Insumos. D e E) Jogaram FGTS (5k) erroneamente em Governo.**
+**Gabarito: B. Bloco I (Geração): 1. Receitas = Vendas Brutas (500.000) - PECLD (10.000) = R$ 490.000; 2. Insumos de Terceiros = CMV c/ ICMS (200.000) + Energia/Serviços (40.000) = R$ 240.000 (ATENÇÃO: aluguéis não capitalizados NÃO são insumos, são remuneração de capitais de terceiros! Se o contrato tivesse gerado direito de uso, haveria depreciação no item 4 e juros em capitais de terceiros.); 3. VA Bruto = 490.000 - 240.000 = R$ 250.000; 4. (-) Depreciação = -30.000 -> 5. VA Líquido = R$ 220.000; 6. (+) VA Recebido em Transferência (Receitas Financeiras) = +20.000 -> 7. VA Total a Distribuir = R$ 240.000! Bloco II (Distribuição): Pessoal = Salários (60.000) + FGTS (5.000) = R$ 65.000 (FGTS vai em Pessoal!). Governo = ICMS líquido (90.000 - 36.000 = 54.000) + INSS Patronal (15.000 — vai em Governo!) + IR/CSLL (18.000) = R$ 87.000! Conferência total: Pessoal (65.000) + Governo (87.000) + Capitais de Terceiros (Aluguéis 25.000 + Juros 10.000 = 35.000) + Capitais Próprios (Dividendos/JCP 30.000 + Lucros Retidos 23.000 = 53.000) = R$ 240.000! A) Erro clássico de jogar INSS patronal (15k) em Pessoal. C) Jogou aluguéis pagos (25k) erroneamente em Insumos. D e E) Jogaram FGTS (5k) erroneamente em Governo.**
 
 </details>
 
@@ -1129,7 +1263,7 @@ Em 01/01/X1, a Cia. Alfa adquiriu 30% do capital votante da Cia. Beta (passando 
 
 ---
 
-### Questão 17 (`cg-17`) — CPC 15 — Combinação de Negócios (Compra Vantajosa e Custos de Transação) *(Estilo FGV / SEFAZ-PE · Nível: Média)*
+### Questão 17 (`cg-17`) — CPC 15 — Combinação de Negócios (Compra Vantajosa e Custos de Transação) *(Estilo FGV / Área Fiscal · Nível: Média)*
 
 A Cia. Nacional adquiriu 100% das ações da Cia. Alvo, obtendo seu controle, mediante pagamento à vista de R$ 850.000. Para viabilizar a operação, a Cia. Nacional pagou ainda R$ 30.000 de honorários advocatícios e de consultoria diretamente relacionados à combinação de negócios. Na data da aquisição, os ativos identificáveis da Cia. Alvo tinham valor justo de R$ 1.300.000 e seus passivos identificáveis tinham valor justo de R$ 380.000. De acordo com o CPC 15 (R1), na data da aquisição, o efeito líquido da combinação de negócios sobre o Resultado (DRE) da adquirente é:
 
@@ -1155,13 +1289,13 @@ A Cia. Controladora detém 80% do capital da Cia. Controlada. Em 31/12/X1, antes
 - **(A)** R$ 1.500.000; R$ 870.000; R$ 480.000; R$ 1.600.000.
 - **(B)** R$ 1.500.000; R$ 850.000; R$ 500.000; R$ 1.600.000.
 - **(C)** R$ 1.500.000; R$ 870.000; R$ 480.000; R$ 1.500.000.
-- **(D)** R$ 1.500.000; R$ 830.000; R$ 460.000; R$ 1.600.000.
+- **(D)** R$ 1.500.000; R$ 890.000; R$ 460.000; R$ 1.600.000.
 - **(E)** R$ 1.600.000; R$ 870.000; R$ 480.000; R$ 2.000.000.
 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-18)</strong></summary>
 
-**Gabarito: A. Consolidação (CPC 36): (1) Receita Consolidada = 1.000.000 + 600.000 - 100.000 (eliminação venda intercompanhia) = R$ 1.500.000. (2) Lucro Não Realizado (LNR) nos estoques da Controlada: lucro na venda intercompanhia = 100.000 - 60.000 = 40.000; como 50% permaneceram no estoque, LNR = 50% × 40.000 = R$ 20.000. No consolidado, elimina-se 100% do LNR dos estoques: Estoques Consolidados = 300.000 + 200.000 - 20.000 = R$ 480.000. (3) CMV Consolidado = 600.000 + 350.000 - 100.000 (receita intercompanhia) + 20.000 (eliminação LNR que reduziu estoque) = R$ 870.000! (Prova real: da venda intercompanhia de 100k com custo 60k, apenas metade foi vendida a terceiros, logo o CMV real consolidado dessa parte deve ser 30k; somados os CMVs individuais, havia 60k na Controladora + 50k na Controlada = 110k -> ajustando -100k + 20k = -80k, sobram exatamente 30k!). (4) PL Consolidado Total = PL Controladora (1.500.000) + Participação de Não Controladores no PL da Controlada (20% × 500.000 = 100.000) = R$ 1.600.000! B) Não eliminou o LNR de 20k. C) Esqueceu de incluir a PNC (100k) dentro do PL Consolidado Total. D) Eliminou 40k de LNR em vez de 20k. E) Não eliminou receita intercompanhia nem o investimento contra o PL da controlada.**
+**Gabarito: A. Consolidação (CPC 36): (1) Receita Consolidada = 1.000.000 + 600.000 - 100.000 (eliminação venda intercompanhia) = R$ 1.500.000. (2) Lucro Não Realizado (LNR) nos estoques da Controlada: lucro na venda intercompanhia = 100.000 - 60.000 = 40.000; como 50% permaneceram no estoque, LNR = 50% × 40.000 = R$ 20.000. No consolidado, elimina-se 100% do LNR dos estoques: Estoques Consolidados = 300.000 + 200.000 - 20.000 = R$ 480.000. (3) CMV Consolidado = 600.000 + 350.000 - 100.000 (receita intercompanhia) + 20.000 (eliminação LNR que reduziu estoque) = R$ 870.000! (Prova real: da venda intercompanhia de 100k com custo 60k, apenas metade foi vendida a terceiros, logo o CMV real consolidado dessa parte deve ser 30k; somados os CMVs individuais, havia 60k na Controladora + 50k na Controlada = 110k -> ajustando -100k + 20k = -80k, sobram exatamente 30k!). (4) PL Consolidado Total = PL Controladora (1.500.000) + Participação de Não Controladores no PL da Controlada (20% × 500.000 = 100.000) = R$ 1.600.000! B) Não eliminou o LNR de 20k. C) Esqueceu de incluir a PNC (100k) dentro do PL Consolidado Total. D) Eliminou os 40k de lucro da venda, e não só os 20k não realizados (CMV 890k; estoques 460k). E) Não eliminou receita intercompanhia nem o investimento contra o PL da controlada.**
 
 </details>
 
@@ -1180,7 +1314,7 @@ Em 01/01/X1, a Cia. Logística Sul (arrendatária) celebrou contrato de arrendam
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-19)</strong></summary>
 
-**Gabarito: E. Pelo CPC 06 (R2), modelo único do arrendatário: em 01/01/X1 reconhece-se Ativo de Direito de Uso = R$ 317.000 e Passivo de Arrendamento = R$ 317.000. No final do Ano 1 (31/12/X1): (1) Depreciação Linear do Ativo de Direito de Uso (prazo do contrato, 4 anos) = 317.000 / 4 = R$ 79.250. (2) Despesa Financeira (juros de 10% sobre o passivo inicial) = 10% × 317.000 = R$ 31.700. (3) Despesa Total na DRE no Ano 1 = 79.250 + 31.700 = R$ 110.950! (4) Pagamento da 1ª parcela de R$ 100.000: quita os juros de R$ 31.700 e amortiza o principal em 100.000 - 31.700 = R$ 68.300 (essa amortização do principal de R$ 68.300 vai para Atividades de Financiamento — FCF — na DFC!). (5) Saldo do Passivo em 31/12/X1 = 317.000 + 31.700 - 100.000 = R$ 248.700! A) Tratou como antigo arrendamento operacional linear. C) Esqueceu os juros no saldo do passivo e na DFC. D) Omitiu juros na DRE e trocou juros por principal no FCF. B) Errou a soma da depreciação com os juros.**
+**Gabarito: E. Pelo CPC 06 (R2), modelo único do arrendatário: em 01/01/X1 reconhece-se Ativo de Direito de Uso = R$ 317.000 e Passivo de Arrendamento = R$ 317.000. No final do Ano 1 (31/12/X1): (1) Depreciação Linear do Ativo de Direito de Uso (prazo do contrato, 4 anos) = 317.000 / 4 = R$ 79.250. (2) Despesa Financeira (juros de 10% sobre o passivo inicial) = 10% × 317.000 = R$ 31.700. (3) Despesa Total na DRE no Ano 1 = 79.250 + 31.700 = R$ 110.950! (4) Pagamento da 1ª parcela de R$ 100.000: quita os juros de R$ 31.700 e amortiza o principal em 100.000 - 31.700 = R$ 68.300 (essa amortização do principal de R$ 68.300 vai para Atividades de Financiamento — FCF — na DFC!). (5) Saldo do Passivo em 31/12/X1 = 317.000 + 31.700 - 100.000 = R$ 248.700! A) Tratou como antigo arrendamento operacional linear. C) Esqueceu os juros no saldo do passivo e na DFC. D) Omitiu juros na DRE e trocou juros por principal no FCF. B) Calculou os juros sobre o total nominal das parcelas (10% × 400.000 = 40.000; 79.250 + 40.000 = 119.250).**
 
 </details>
 
@@ -1199,7 +1333,7 @@ Em 01/07/X1, a TechCorp S.A. firmou contrato com um cliente vendendo um pacote i
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-20)</strong></summary>
 
-**Gabarito: D. Pelo CPC 47 (Etapa 4 — alocação proporcional aos preços de venda individuais/standalone): Soma dos preços individuais = 150.000 + 50.000 = R$ 200.000. Proporções: Software = 150.000 / 200.000 = 75%; Suporte = 50.000 / 200.000 = 25%. Alocação do preço da transação (R$ 180.000): Software = 75% × 180.000 = R$ 135.000 (obrigação satisfeita em um momento específico -> 100% reconhecida em 01/07/X1); Suporte = 25% × 180.000 = R$ 45.000 (obrigação satisfeita ao longo de 24 meses -> R$ 1.875/mês). Em X1 transcorreram 6 meses (julho a dezembro): Receita de Suporte em X1 = (6/24) × 45.000 = R$ 11.250. Logo, Receita Total em X1 = 135.000 + 11.250 = R$ 146.250! Passivo de Contrato em 31/12/X1 (18 meses restantes) = 45.000 - 11.250 = R$ 33.750! A) Reconheceu tudo à vista pelo regime de caixa. C) Alocou todo o desconto ao suporte sem rateio proporcional. B) Errou na proporção ou nos meses. E) Esqueceu de apropriar os 6 meses de suporte de X1.**
+**Gabarito: D. Pelo CPC 47 (Etapa 4 — alocação proporcional aos preços de venda individuais/standalone): Soma dos preços individuais = 150.000 + 50.000 = R$ 200.000. Proporções: Software = 150.000 / 200.000 = 75%; Suporte = 50.000 / 200.000 = 25%. Alocação do preço da transação (R$ 180.000): Software = 75% × 180.000 = R$ 135.000 (obrigação satisfeita em um momento específico -> 100% reconhecida em 01/07/X1); Suporte = 25% × 180.000 = R$ 45.000 (obrigação satisfeita ao longo de 24 meses -> R$ 1.875/mês). Em X1 transcorreram 6 meses (julho a dezembro): Receita de Suporte em X1 = (6/24) × 45.000 = R$ 11.250. Logo, Receita Total em X1 = 135.000 + 11.250 = R$ 146.250! Passivo de Contrato em 31/12/X1 (18 meses restantes) = 45.000 - 11.250 = R$ 33.750! A) Reconheceu tudo à vista pelo regime de caixa. C) Alocou todo o desconto ao suporte sem rateio proporcional. B) Apropriou 4 meses de suporte em vez de 6 (135.000 + 7.500 = 142.500). E) Esqueceu de apropriar os 6 meses de suporte de X1.**
 
 </details>
 
@@ -1226,7 +1360,7 @@ Em 01/01/X1, a Cia. Capital adquiriu dois lotes de ações listadas em bolsa (se
 
 ### Questão 22 (`cg-22`) — CPC 25 — Provisões, Passivos Contingentes e Mensuração *(Estilo FGV / SEFAZ-MT · Nível: Média)*
 
-Em 31/12/X1, a Cia. Industrial Vega avaliou quatro situações contingentes com base no CPC 25: (1) um processo tributário individual (obrigação única) com perda julgada PROVÁVEL, estimando-se 60% de chance de desembolso de R$ 200.000 e 40% de chance de desembolso de R$ 350.000; (2) garantia legal de defeitos sobre um lote de 1.000 equipamentos vendidos (grande população), estimando-se que 80% não terão defeito, 15% terão defeito leve (custo de R$ 400/un.) e 5% terão defeito grave (custo de R$ 2.000/un.); (3) um processo cível de R$ 120.000 com perda julgada POSSÍVEL; (4) uma ação judicial movida pela própria Cia. Vega contra um fornecedor com ganho julgado PROVÁVEL de R$ 90.000. O valor total das Provisões a ser reconhecido no Passivo em 31/12/X1 é:
+Em 31/12/X1, a Cia. Industrial Vega avaliou quatro situações contingentes com base no CPC 25: (1) um processo tributário individual (obrigação única) com perda julgada PROVÁVEL, estimando-se 60% de chance de desembolso de R$ 200.000 e 40% de chance de desembolso de R$ 350.000, tendo a administração concluído, após considerar os demais desfechos possíveis, que o desfecho individual mais provável é a melhor estimativa; (2) garantia legal de defeitos sobre um lote de 1.000 equipamentos vendidos (grande população), estimando-se que 80% não terão defeito, 15% terão defeito leve (custo de R$ 400/un.) e 5% terão defeito grave (custo de R$ 2.000/un.); (3) um processo cível de R$ 120.000 com perda julgada POSSÍVEL; (4) uma ação judicial movida pela própria Cia. Vega contra um fornecedor com ganho julgado PROVÁVEL de R$ 90.000. O valor total das Provisões a ser reconhecido no Passivo em 31/12/X1 é:
 
 - **(A)** R$ 360.000.
 - **(B)** R$ 420.000.
@@ -1237,7 +1371,7 @@ Em 31/12/X1, a Cia. Industrial Vega avaliou quatro situações contingentes com 
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-22)</strong></summary>
 
-**Gabarito: A. Aplicando rigorosamente o CPC 25: (1) Processo tributário (OBRIGAÇÃO ÚNICA, perda provável): pelo item 40 do CPC 25, na obrigação única usa-se o DESFECHO INDIVIDUAL MAIS PROVÁVEL (60% -> R$ 200.000), e não a média ponderada! (2) Garantia sobre 1.000 equipamentos (GRANDE POPULAÇÃO): pelo item 39 do CPC 25, usa-se o VALOR ESPERADO (média ponderada) = (1.000 × 80% × 0) + (1.000 × 15% × 400) + (1.000 × 5% × 2.000) = 0 + 60.000 + 100.000 = R$ 160.000! (3) Processo cível com perda POSSÍVEL = Passivo Contingente -> NÃO reconhece no BP (apenas divulga em Notas Explicativas). (4) Ação com ganho PROVÁVEL = Ativo Contingente -> NÃO reconhece no BP (só reconheceria se fosse praticamente certo; apenas divulga em Notas). Total de Provisões no Passivo = 200.000 + 160.000 = R$ 360.000! B) Erro clássico de calcular valor esperado para obrigação única (260k + 160k = 420k). C) Provisionou também o passivo contingente possível (360k + 120k = 480k). D) Compensou o ativo contingente de 90k (360k - 90k = 270k). E) Somou média ponderada + passivo possível.**
+**Gabarito: A. Aplicando rigorosamente o CPC 25: (1) Processo tributário (OBRIGAÇÃO ÚNICA, perda provável): pelo item 40 do CPC 25, na obrigação única o DESFECHO INDIVIDUAL MAIS PROVÁVEL pode ser a melhor estimativa (60% -> R$ 200.000), como concluiu a administração, e não a média ponderada! (O mesmo item manda considerar os outros desfechos possíveis, que podem ajustar a estimativa.) (2) Garantia sobre 1.000 equipamentos (GRANDE POPULAÇÃO): pelo item 39 do CPC 25, usa-se o VALOR ESPERADO (média ponderada) = (1.000 × 80% × 0) + (1.000 × 15% × 400) + (1.000 × 5% × 2.000) = 0 + 60.000 + 100.000 = R$ 160.000! (3) Processo cível com perda POSSÍVEL = Passivo Contingente -> NÃO reconhece no BP (apenas divulga em Notas Explicativas). (4) Ação com ganho PROVÁVEL = Ativo Contingente -> NÃO reconhece no BP (só reconheceria se fosse praticamente certo; apenas divulga em Notas). Total de Provisões no Passivo = 200.000 + 160.000 = R$ 360.000! B) Erro clássico de calcular valor esperado para obrigação única (260k + 160k = 420k). C) Provisionou também o passivo contingente possível (360k + 120k = 480k). D) Compensou o ativo contingente de 90k (360k - 90k = 270k). E) Somou média ponderada + passivo possível (420k + 120k = 540k).**
 
 </details>
 
@@ -1294,7 +1428,7 @@ A Cia. Delta apresenta os seguintes dados patrimoniais e de resultado: Receita L
 <details>
 <summary><strong>Ver Gabarito e Comentário Completo (cg-25)</strong></summary>
 
-**Gabarito: B. Cálculo passo a passo: (1) Liquidez Seca = (AC - Estoques - Despesas Antecipadas) / PC = (400.000 - 140.000 - 20.000) / 200.000 = 240.000 / 200.000 = 1,20! (Atenção: Despesas Antecipadas também são deduzidas na Liquidez Seca!). (2) ROA = Margem Líquida (160k / 2.000k = 8%) × Giro do Ativo (2.000k / 1.000k = 2,0x) = 16% (ou direto: 160k / 1.000k = 16%). (3) ROE (DuPont) = ROA (16%) × Alavancagem (AT / PL = 1.000k / 500k = 2,0x) = 32% (ou direto: 160k / 500k = 32%). (4) Ciclo Operacional = PME (50) + PMR (40) = 90 dias; Ciclo Financeiro = CO (90) - PMP (60) = 30 dias! A) Esqueceu de deduzir Despesas Antecipadas na LS e confundiu Ciclo Operacional (90d) com Financeiro (30d). C) Confundiu Margem Líquida (8%) com ROA. D) Esqueceu de deduzir Despesas Antecipadas na LS (260k/200k = 1,30). E) Calculou Liquidez Corrente (2,00) e errou o Ciclo Financeiro.**
+**Gabarito: B. Cálculo passo a passo: (1) Liquidez Seca = (AC - Estoques - Despesas Antecipadas) / PC = (400.000 - 140.000 - 20.000) / 200.000 = 240.000 / 200.000 = 1,20! (Atenção: Despesas Antecipadas também são deduzidas na Liquidez Seca!). (2) ROA = Margem Líquida (160k / 2.000k = 8%) × Giro do Ativo (2.000k / 1.000k = 2,0x) = 16% (ou direto: 160k / 1.000k = 16%). (3) ROE (DuPont) = ROA (16%) × Alavancagem (AT / PL = 1.000k / 500k = 2,0x) = 32% (ou direto: 160k / 500k = 32%). (4) Ciclo Operacional = PME (50) + PMR (40) = 90 dias; Ciclo Financeiro = CO (90) - PMP (60) = 30 dias! A) Esqueceu de deduzir Despesas Antecipadas na LS e confundiu Ciclo Operacional (90d) com Financeiro (30d). C) Confundiu Margem Líquida (8%) com ROA. D) Esqueceu de deduzir Despesas Antecipadas na LS (260k/200k = 1,30). E) Usou a Liquidez Corrente (2,00) e, no Ciclo Financeiro, somou o PMP e subtraiu o PMR (50 + 60 - 40 = 70).**
 
 </details>
 
