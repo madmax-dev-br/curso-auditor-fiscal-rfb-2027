@@ -1,0 +1,952 @@
+[
+  {
+    "id": "adu-01",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Jurisdição Aduaneira e Zonas de Controle",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Durante uma operação de repressão ao contrabando no litoral brasileiro, embarcação de bandeira estrangeira foi interceptada navegando nas águas territoriais brasileiras, fora da área dos portos alfandegados, enquanto uma aeronave de pequeno porte cruzava irregularmente o espaço aéreo sobre faixa de fronteira demarcada pelo Ministro da Fazenda. À luz do Decreto nº 6.759/2009 (Regulamento Aduaneiro), é correto afirmar que:",
+    "alternativas": {
+      "A": "Tanto as águas territoriais quanto o espaço aéreo integram a zona primária, por representarem o primeiro contato físico de veículos estrangeiros com o território aduaneiro.",
+      "B": "A zona primária nos portos alfandegados abrange exclusivamente a área terrestre do cais, pertencendo toda a área aquática, inclusive a bacia de evolução portuária, à zona secundária.",
+      "C": "As águas territoriais integram a zona primária e o espaço aéreo integra a zona secundária, ao passo que a Zona de Vigilância Aduaneira constitui uma terceira zona autônoma distinta das anteriores.",
+      "D": "Nos aeroportos alfandegados, a zona primária abrange tanto a área terrestre quanto o espaço aéreo imediatamente sobreposto à pista de pouso e decolagem.",
+      "E": "As águas territoriais e o espaço aéreo integram a zona secundária, podendo a faixa de fronteira referida compor a Zona de Vigilância Aduaneira, igualmente situada na zona secundária."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: conforme o art. 3º, II, do Regulamento Aduaneiro (Decreto nº 6.759/2009), a zona secundária compreende o restante do território aduaneiro, nela incluídas as águas territoriais e o espaço aéreo; ademais, pelo art. 4º, a Zona de Vigilância Aduaneira (ZVA) é demarcada na zona secundária (na orla marítima ou na faixa de fronteira). Alternativa A incorreta: águas territoriais e espaço aéreo são zona secundária, nunca primária. Alternativa C incorreta: águas territoriais não são zona primária e a ZVA não é terceira zona autônoma, mas parcela da zona secundária. Alternativa D incorreta: pelo art. 3º, I, 'b', nos aeroportos alfandegados a zona primária abrange apenas a área terrestre. Alternativa B incorreta: pelo art. 3º, I, 'a', nos portos alfandegados a zona primária abrange a área terrestre ou aquática, contínua ou descontínua."
+  },
+  {
+    "id": "adu-02",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Alfandegamento e Recintos Aduaneiros",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Três empresas de logística desejam instalar instalações em zona secundária para apoiar operações de comércio exterior: a Empresa Alfa pretende operar um Porto Seco de uso público; a Empresa Beta deseja implantar um Centro Logístico e Industrial Aduaneiro (CLIA) em imóvel próprio; e a Empresa Gama pretende habilitar um Recinto Especial para Despacho Aduaneiro de Exportação (REDEX). Considerando a legislação aduaneira vigente, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "Os três recintos — Porto Seco, CLIA e REDEX — dependem de prévio procedimento licitatório sob o regime de concessão de serviço público para serem alfandegados.",
+      "B": "O Porto Seco e o REDEX são recintos alfandegados de zona secundária, enquanto o CLIA é recinto não alfandegado que depende de licença vinculada da RFB.",
+      "C": "Tanto o Porto Seco quanto o CLIA operam mediante mera licença precária dispensada de licitação, diferenciando-se apenas pela permissão de industrialização no Porto Seco.",
+      "D": "O REDEX permite tanto o despacho aduaneiro de importação quanto o de exportação, desde que os produtos sejam originários de países membros do Mercosul.",
+      "E": "A exploração de Porto Seco exige concessão ou permissão precedida de licitação; o CLIA é explorado mediante licença (sem licitação), sendo ambos alfandegados; já o REDEX é recinto não alfandegado destinado exclusivamente à exportação."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: Porto Seco (antiga EADI) é serviço público em zona secundária explorado por concessão ou permissão mediante licitação (art. 1º, VI, Lei nº 9.074/1995 e RA); CLIA é recinto alfandegado em zona secundária explorado por licença vinculada da RFB, dispensando licitação; REDEX é recinto NÃO alfandegado de zona secundária (embora sob controle aduaneiro) destinado exclusivamente ao despacho de exportação. Alternativa A incorreta: CLIA dispensa licitação e REDEX não é alfandegado nem licitado. Alternativa B incorreta: inverte REDEX e CLIA quanto ao alfandegamento. Alternativa D incorreta: REDEX restringe-se à exportação. Alternativa C incorreta: Porto Seco exige concessão/permissão licitada."
+  },
+  {
+    "id": "adu-03",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Controle de Veículos, Manifesto de Carga, Falta e Granéis",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um navio graneleiro atracou no Porto de Paranaguá trazendo 10.000 toneladas de fertilizante a granel, conforme registrado no manifesto de carga. Na conferência final de manifesto realizada após a descarga completa no terminal alfandegado, apurou-se um peso descarregado de 9.600 toneladas (falta de 400 toneladas, equivalente a 4%). Inexistindo indícios de dolo ou fraude, de acordo com o Regulamento Aduaneiro (Decreto nº 6.759/2009), é correto afirmar que:",
+    "alternativas": {
+      "A": "O transportador responderá pelo pagamento do Imposto de Importação e da multa de 50% do imposto sobre as 400 toneladas faltantes, pois a responsabilidade aduaneira é objetiva e não admite tolerância de peso.",
+      "B": "O importador deverá retificar o valor aduaneiro para baixo, mas o transportador sofrerá pena de perdimento da embarcação por divergência entre carga manifestada e descarregada.",
+      "C": "A responsabilidade pelas 400 toneladas faltantes recai exclusivamente sobre o depositário do terminal portuário, mesmo tendo a falta sido apurada durante a descarga do navio.",
+      "D": "O limite legal de tolerância para diferenças em mercadorias a granel é de 2%, de modo que incidirão tributos e penalidade sobre o excedente de 200 toneladas.",
+      "E": "Por se tratar de mercadoria a granel com diferença para menos dentro do limite legal de 5%, não será exigido o Imposto de Importação correspondente à falta nem aplicada penalidade pela diferença apurada."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: conforme o art. 661, parágrafo único e § 2º, do Decreto nº 6.759/2009 (RA), na apuração de falta em mercadoria a granel, há tolerância legal de até 5% para menos, hipótese em que não é exigido o imposto correspondente à diferença nem aplicada penalidade. Como 400 t de 10.000 t correspondem a 4% (≤ 5%), nada é exigido. Alternativa A incorreta: desconsidera a tolerância legal expressa de 5% para granéis. Alternativa C incorreta: faltas verificadas na descarga antes da entrega regular ao depositário seriam de responsabilidade do transportador, não do depositário. Alternativa D incorreta: o limite legal no RA é de 5%, não de 2%. Alternativa B incorreta: descabido cogitar perdimento de embarcação sem dolo/fraude e dentro da margem de quebra técnica."
+  },
+  {
+    "id": "adu-04",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Imposto de Importação — Fato Gerador e Retorno de Mercadoria Nacional",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A indústria brasileira Beta S.A. exportou definitivamente um lote de bombas hidráulicas de fabricação nacional para a Europa. Seis meses depois, o lote retornou ao Brasil. Considerando o disposto no art. 70 do Regulamento Aduaneiro sobre o fato gerador do Imposto de Importação (II), NÃO será considerada estrangeira — ficando afastada a incidência do II no retorno — a mercadoria nacional que retornar ao País em razão de:",
+    "alternativas": {
+      "A": "Decisão comercial espontânea da exportadora de recomprar o lote para aproveitar alta temporária de preços no mercado interno brasileiro.",
+      "B": "Inadimplência contratual simples do comprador estrangeiro após regular aceitação e nacionalização definitiva da mercadoria no destino, sem alteração nas normas locais.",
+      "C": "Reimportação exclusiva por meio de empresas certificadas no Programa OEA, independentemente do motivo do retorno.",
+      "D": "Qualquer hipótese de retorno em prazo inferior a um ano da exportação definitiva, independentemente do motivo, por força do princípio da territorialidade tributária.",
+      "E": "Envio em consignação e não venda no prazo autorizado, devolução por defeito técnico para reparo ou substituição, modificações na sistemática de importação do país importador, guerra ou calamidade pública."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: reproduz com fidelidade o art. 70, parágrafo único, incisos I a IV, do Decreto nº 6.759/2009 (além do inciso V: outros fatores alheios à vontade do exportador). A regra geral do caput equipara a estrangeira a mercadoria nacional exportada que retorna, mas essas exceções afastam a incidência do II. Alternativas A e B incorretas: interesse comercial próprio ou mero inadimplemento após aceitação não configuram as hipóteses excludentes automáticas (salvo se enquadrados em fatores alheios comprovados nos termos normativos, o que não é a decisão comercial espontânea). Alternativa D incorreta: não existe regra genérica de isenção por prazo inferior a 1 ano sem causa legal. Alternativa C incorreta: a certificação OEA não altera a hipótese de incidência do art. 70."
+  },
+  {
+    "id": "adu-05",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Aspecto Temporal dos Tributos no Comércio Exterior e Reforma Tributária",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em fevereiro de 2027, a importadora Ômega Ltda. registrou uma DUIMP para despacho de consumo de equipamentos eletrônicos no dia 10/02, cujo navio iniciou a operação de descarregamento no Porto de Santos em 08/02, ocorrendo o efetivo desembaraço aduaneiro em 15/02. Considerando a legislação aduaneira vigente e a entrada em vigor plena da CBS-Importação instituída pela Lei Complementar nº 214/2025, os momentos do fato gerador do Imposto de Importação (II), do IPI-Importação, do AFRMM e da CBS-Importação ocorreram, respectivamente, nos dias:",
+    "alternativas": {
+      "A": "08/02 (II), 10/02 (IPI), 15/02 (AFRMM) e 10/02 (CBS).",
+      "B": "08/02 (II), 15/02 (IPI), 10/02 (AFRMM) e 08/02 (CBS).",
+      "C": "15/02 (II), 15/02 (IPI), 08/02 (AFRMM) e 10/02 (CBS).",
+      "D": "10/02 (II), 10/02 (IPI), 15/02 (AFRMM) e 15/02 (CBS).",
+      "E": "10/02 (II), 15/02 (IPI), 08/02 (AFRMM) e 15/02 (CBS)."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: (1) II: data do registro da declaração de importação (DI/DUIMP) = 10/02 (art. 73, I, RA); (2) IPI-Importação: desembaraço aduaneiro = 15/02 (art. 238, I, RA e art. 46, I, CTN); (3) AFRMM: início efetivo da operação de descarregamento da embarcação em porto brasileiro = 08/02 (art. 4º da Lei nº 10.893/2004); (4) CBS-Importação (LC nº 214/2025, vigente plenamente a partir de 01/01/2027 em substituição a PIS/COFINS-Importação): liberação/desembaraço aduaneiro de bens materiais = 15/02. Alternativas A, B, C e D incorretas: trocam o aspecto temporal de um ou mais tributos, pegadinha clássica da FGV."
+  },
+  {
+    "id": "adu-06",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Remessas Internacionais (Lei nº 14.902/2024 — Programa Remessa Conforme)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Joana, pessoa física residente no Brasil, realizou duas compras distintas para uso próprio em uma plataforma estrangeira certificada no Programa Remessa Conforme (PRC) da Receita Federal: a primeira remessa teve valor aduaneiro de US$ 40,00 e a segunda remessa teve valor aduaneiro de US$ 100,00. Considerando as alterações promovidas pela Lei nº 14.902/2024 no Decreto-Lei nº 1.804/1980 (Regime de Tributação Simplificada), os valores devidos de Imposto de Importação (II) na primeira e na segunda remessa são, respectivamente:",
+    "alternativas": {
+      "A": "US$ 0,00 (isenção integral) e US$ 60,00.",
+      "B": "US$ 24,00 e US$ 40,00.",
+      "C": "US$ 8,00 e US$ 60,00.",
+      "D": "US$ 8,00 e US$ 40,00.",
+      "E": "US$ 0,00 e US$ 30,00."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: com a Lei nº 14.902/2024 (que alterou o DL nº 1.804/1980), as remessas internacionais de plataformas certificadas no Programa Remessa Conforme passaram a pagar: (i) até US$ 50,00 -> alíquota de 20% de II: 20% × US$ 40,00 = US$ 8,00; (ii) de US$ 50,01 até US$ 3.000,00 -> alíquota de 60% de II com parcela a deduzir de US$ 20,00: (60% × US$ 100,00) − US$ 20,00 = US$ 60,00 − US$ 20,00 = US$ 40,00. Alternativa A incorreta: retrata a regra anterior a 2024 (isenção até US$ 50) e esquece a dedução de US$ 20. Alternativa C incorreta: omite a parcela a deduzir de US$ 20 na faixa acima de US$ 50. Alternativa B incorreta: aplica 60% sobre a primeira compra (que só vale para empresas fora do PRC). Alternativa E incorreta: usa isenção revogada e parcela dedutível errada (US$ 30)."
+  },
+  {
+    "id": "adu-07",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "AFRMM e Taxa de Utilização do Siscomex",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma importadora contratou transporte marítimo de longo curso da China até o Porto de Itajaí, pagando frete marítimo equivalente a R$ 200.000,00, e registrou uma DUIMP contendo exatamente 2 adições de mercadorias. Com base na Lei nº 10.893/2004 (com a redação da Lei nº 14.301/2022) e na tabela vigente da Taxa de Utilização do Siscomex (Portaria ME nº 4.131/2021), os valores devidos a título de AFRMM e de Taxa Siscomex serão, respectivamente:",
+    "alternativas": {
+      "A": "R$ 50.000,00 de AFRMM (alíquota de 25%) e R$ 154,23 de Taxa Siscomex.",
+      "B": "R$ 20.000,00 de AFRMM (alíquota de 10%) e R$ 192,79 de Taxa Siscomex.",
+      "C": "R$ 16.000,00 de AFRMM (alíquota de 8%) e R$ 154,23 de Taxa Siscomex.",
+      "D": "R$ 16.000,00 de AFRMM (alíquota de 8%) e R$ 192,79 de Taxa Siscomex.",
+      "E": "R$ 80.000,00 de AFRMM (alíquota de 40%) e R$ 115,67 de Taxa Siscomex."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: (1) AFRMM na navegação de longo curso foi reduzido de 25% para 8% pela Lei nº 14.301/2022 (BR do Mar): 8% × R$ 200.000,00 = R$ 16.000,00; (2) Taxa Siscomex vigente: R$ 115,67 por declaração (DI/DUIMP) + R$ 38,56 para cada adição até a 2ª adição. Com 2 adições: R$ 115,67 + (2 × R$ 38,56) = R$ 115,67 + R$ 77,12 = R$ 192,79! Alternativa A incorreta: usa alíquota revogada de 25% do AFRMM e calcula apenas 1 adição (R$ 154,23). Alternativa C incorreta: calcula apenas 1 adição na Taxa Siscomex. Alternativa B incorreta: 10% era a antiga alíquota de cabotagem. Alternativa E incorreta: 40% aplica-se apenas à navegação fluvial e lacustre de granéis líquidos nas regiões Norte e Nordeste, e esquece as adições da Taxa Siscomex."
+  },
+  {
+    "id": "adu-08",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Imposto de Exportação e Extrafiscalidade",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Diante de uma crise aguda de abastecimento interno de determinado insumo estratégico, o Poder Executivo Federal, por meio de resolução do Comitê-Executivo de Gestão da CAMEX (GECEX), elevou a alíquota do Imposto de Exportação (IE) de 0% para 60%, com vigência a partir da data de sua publicação no Diário Oficial da União. À luz da Constituição Federal e do Regulamento Aduaneiro, tal medida é:",
+    "alternativas": {
+      "A": "Inconstitucional, pois a elevação de alíquota do Imposto de Exportação depende de lei ordinária e observa a anterioridade nonagesimal.",
+      "B": "Constitucional quanto à alteração por ato do Executivo, mas deve observar obrigatoriamente a anterioridade nonagesimal (90 dias), equiparando-se ao IPI.",
+      "C": "Ilegal, pois a alíquota máxima que o Poder Executivo pode fixar para o Imposto de Exportação é de 30%, vedada qualquer majoração acima desse patamar sem lei complementar.",
+      "D": "Constitucional e legal, pois o IE é tributo extrafiscal excepcionado da legalidade estrita quanto às alíquotas e de ambas as anterioridades (anual e nonagesimal), podendo o Executivo fixar alíquota até o teto legal de 150%.",
+      "E": "Inconstitucional, pois a EC nº 132/2023 tornou imunes todas as exportações inclusive quanto ao Imposto de Exportação."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: pelo art. 153, § 1º, e art. 150, § 1º, da CF/88, o IE é exceção à legalidade estrita para alteração de alíquotas pelo Poder Executivo (dentro dos limites legais) e exceção tanto à anterioridade de exercício quanto à noventena; nos termos do DL nº 1.578/1977 e art. 216 do RA, a alíquota legal é de 30%, podendo o Executivo reduzi-la (até 0%) ou elevá-la em até cinco vezes (teto de 150%). Logo, 60% com vigência imediata é plenamente válido. Alternativa A incorreta: IE não exige lei para alteração de alíquota nem noventena. Alternativa C incorreta: 30% é a alíquota base legal, mas o Executivo pode elevá-la até 150%. Alternativa B incorreta: ao contrário do IPI, o IE não se sujeita à noventena. Alternativa E incorreta: a imunidade das exportações abrange IPI, ICMS, ISS, IBS, CBS e IS, jamais o próprio Imposto de Exportação (art. 153, II, CF/88)."
+  },
+  {
+    "id": "adu-09",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Valoração Aduaneira — 1º Método e Ajustes do Art. 8º (Cálculo FGV)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "A sociedade empresária Delta S.A. importou máquinas industriais da Itália em condição FOB Gênova pelo preço faturado de US$ 200.000,00. Adicionalmente, suportou e comprovou por documentos distintos os seguintes gastos não incluídos na fatura comercial: (i) frete marítimo internacional até o Porto de Santos: US$ 15.000,00; (ii) seguro internacional de transporte: US$ 3.000,00; (iii) comissão de compra paga ao seu agente na Itália: US$ 6.000,00; (iv) comissão de venda paga ao representante do exportador: US$ 4.000,00; (v) moldes industriais fornecidos gratuitamente pela Delta ao fabricante italiano: US$ 10.000,00; (vi) projeto de engenharia elaborado no Brasil pela equipe da Delta e enviado ao fabricante: US$ 7.000,00; (vii) despesas de capatazia (descarga/manuseio) incorridas no Porto de Santos: US$ 2.500,00. Aplicando o 1º Método do AVA-GATT e o Regulamento Aduaneiro atualizado, o Valor Aduaneiro dessa importação é de:",
+    "alternativas": {
+      "A": "US$ 232.000,00.",
+      "B": "US$ 234.500,00.",
+      "C": "US$ 238.000,00.",
+      "D": "US$ 239.000,00.",
+      "E": "US$ 247.500,00."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: cálculo rigoroso pelo Art. 1º c/c Art. 8º do AVA-GATT e art. 77 do RA (alterado pelo Decreto nº 11.090/2022): Preço FOB = US$ 200.000 + Frete internacional = US$ 15.000 + Seguro internacional = US$ 3.000 + Comissão de venda = US$ 4.000 (art. 8º, § 1º, 'a', i) + Moldes fornecidos gratuitamente (*assists*) = US$ 10.000 (art. 8º, § 1º, 'b', ii) = US$ 232.000,00! São EXCLUÍDOS: (iii) comissão de compra de US$ 6.000 (expressamente excluída pelo art. 8º, § 1º, 'a', i); (vi) engenharia executada NO país de importação (Brasil) de US$ 7.000 (art. 8º, § 1º, 'b', iv só inclui engenharia executada fora do país de importação); e (vii) capatazia no Porto de Santos de US$ 2.500 (expressamente excluída pelo Decreto nº 11.090/2022). Alternativa B incorreta: incluiu indevidamente a capatazia de US$ 2.500. Alternativa C incorreta: incluiu indevidamente a comissão de compra de US$ 6.000. Alternativa D incorreta: incluiu indevidamente a engenharia executada no Brasil de US$ 7.000. Alternativa E incorreta: somou todos os gastos sem aplicar as exclusões do AVA."
+  },
+  {
+    "id": "adu-10",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Valoração Aduaneira — Vinculação e Ordem dos Métodos (AVA-GATT)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma subsidiária brasileira importou insumos de sua controladora sediada na Alemanha. No curso da conferência aduaneira, o Auditor-Fiscal constatou a vinculação societária entre comprador e vendedor. Sobre a aplicação do Acordo de Valoração Aduaneira (AVA-GATT) nessa situação e sobre a ordem dos métodos de valoração, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A simples constatação de vinculação societária entre comprador e vendedor impõe o imediato descarte do 1º Método (Valor de Transação), passando-se obrigatoriamente ao 2º Método.",
+      "B": "A autoridade aduaneira pode, de ofício e independentemente de solicitação do importador, inverter a ordem de aplicação entre o 4º Método (dedutivo) e o 5º Método (computado), bem como entre o 2º e o 3º métodos.",
+      "C": "Caso seja necessário utilizar o 2º Método (mercadorias idênticas) e existam dois valores de transação aceitos pela Aduana em momentos aproximados, deverá ser adotado o valor mais alto para proteção do Erário.",
+      "D": "A vinculação não afasta automaticamente o 1º Método, que permanece aceitável se demonstrado que a vinculação não influenciou o preço, seja pelo exame das circunstâncias da venda, seja pela aproximação a um valor-critério; e, caso descartados os métodos 1 a 3, a ordem entre o 4º e o 5º métodos poderá ser invertida a pedido do importador.",
+      "E": "No 6º Método (critérios razoáveis), é facultado à Aduana utilizar o preço da mercadoria no mercado interno do país de exportação como parâmetro objetivo de valoração."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: pelo art. 1º, § 2º, do AVA, a vinculação por si só não é motivo suficiente para considerar inaceitável o valor de transação (verifica-se se houve influência no preço pelas circunstâncias da venda ou por valores-critério); ademais, pelo art. 4º do AVA, a única inversão permitida na ordem obrigatória de 1 a 6 é entre o 4º (dedutivo) e o 5º (computado), mediante solicitação do IMPORTADOR. Alternativa A incorreta: vinculação não afasta automaticamente o 1º Método. Alternativa C incorreta: nos métodos 2 e 3, havendo mais de um valor de transação, aplica-se obrigatoriamente o MAIS BAIXO (arts. 2º, § 3º, e 3º, § 3º). Alternativa B incorreta: a inversão 4º/5º depende de pedido do importador e jamais se inverte 2º/3º. Alternativa E incorreta: o art. 7º, § 2º, 'c', do AVA proíbe expressamente o uso do preço no mercado interno do país de exportação no 6º Método."
+  },
+  {
+    "id": "adu-11",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Valoração Aduaneira — Ausência de Venda e Proibições do 6º Método",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma empresa brasileira recebeu do exterior equipamentos industriais remetidos em regime de locação operacional (sem transferência de propriedade ou contrato de compra e venda). Não tendo sido possível aplicar os métodos 2, 3, 4 e 5 do AVA-GATT, a valoração aduaneira chegou ao 6º Método (Critérios Razoáveis). Sobre esse cenário, assinale a opção correta.",
+    "alternativas": {
+      "A": "O 1º Método deveria ter sido aplicado inicialmente, pois o valor anual do aluguel equivale juridicamente ao preço efetivamente pago ou a pagar em venda para exportação.",
+      "B": "Inexistindo venda para exportação, afasta-se de plano o 1º Método; chegando ao 6º Método, é vedado à Aduana adotar valores aduaneiros mínimos, preços para exportação a terceiro país ou o maior entre dois valores alternativos.",
+      "C": "No 6º Método, a Aduana brasileira está autorizada a adotar o preço de venda no mercado brasileiro de equipamento similar fabricado por indústria nacional.",
+      "D": "O 6º Método autoriza o arbitramento livre baseado em valores mínimos de referência publicados semestralmente em pauta da Receita Federal.",
+      "E": "Como não houve venda, a importação torna-se imune ao Imposto de Importação por impossibilidade absoluta de determinação da base de cálculo."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: o 1º Método pressupõe uma 'venda para exportação' (art. 1º do AVA); em operações sem venda (locação/leasing, doação, consignação simples), descarta-se o 1º Método e passa-se sucessivamente aos demais. No 6º Método (art. 7º, § 2º), são expressamente proibidos valores mínimos, preço de exportação para terceiro país e escolha do maior entre dois valores (dentre as 7 proibições). Alternativa A incorreta: aluguel não é venda para exportação. Alternativa C incorreta: proibição expressa do art. 7º, § 2º, 'a' (preço de venda interna de mercadoria produzida no país de importação). Alternativa D incorreta: pautas de valores mínimos são expressamente vedadas pelo art. 7º, § 2º, 'f'. Alternativa E incorreta: ausência de venda não gera imunidade, apenas impõe o uso dos métodos substitutivos do AVA."
+  },
+  {
+    "id": "adu-12",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Despacho Aduaneiro — Portal Único (DUIMP, DU-E, LPCO) e Canais de Conferência",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "No âmbito do Portal Único de Comércio Exterior (Siscomex), uma empresa realizou simultaneamente uma operação de importação por meio da DUIMP e uma operação de exportação por meio da DU-E. Acerca dos canais de conferência aduaneira e do fluxo do despacho moderno, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "Na DUIMP, os órgãos anuentes (como ANVISA e MAPA) continuam atuando de forma estritamente sequencial após a conclusão do desembaraço aduaneiro pela Receita Federal.",
+      "B": "Na exportação via DU-E, o canal correspondente exclusivamente ao exame documental denomina-se Canal Amarelo, e o canal de combate à fraude denomina-se Canal Cinza.",
+      "C": "Uma declaração de importação inicialmente parametrizada para o Canal Verde não pode ser redirecionada para conferência física ou para o Canal Cinza antes da entrega da mercadoria, por força da preclusão administrativa.",
+      "D": "Na DUIMP, permite-se o registro antecipado e a integração paralela com os órgãos anuentes via módulo LPCO; enquanto na importação o canal exclusivamente documental é o Amarelo (existindo ainda o Canal Cinza para procedimento de combate à fraude), na exportação via DU-E o canal exclusivamente documental é o Canal Laranja.",
+      "E": "A DU-E exige o preenchimento manual de Registro de Exportação (RE) e Declaração de Exportação (DE) previamente à emissão da Nota Fiscal Eletrônica (NF-e)."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: o Novo Processo de Importação (DUIMP) integra o Catálogo de Produtos e o LPCO com atuação paralela dos anuentes e possibilidade de registro antecipado; nos canais de conferência, a importação utiliza Verde, Amarelo (exame documental), Vermelho (documental + físico) e Cinza (documental + físico + procedimento de combate à fraude — IN RFB nº 1.986/2020), ao passo que a exportação (DU-E) utiliza Verde, LARANJA (exame documental) e Vermelho (documental + físico). Alternativa A incorreta: a grande vantagem da DUIMP/LPCO é justamente a atuação paralela (e não sequencial) antes ou durante o despacho. Alternativa B incorreta: na exportação o canal documental é Laranja (não amarelo) e não existe canal cinza. Alternativa C incorreta: o Canal Verde pode ser redirecionado a qualquer momento antes da entrega caso surjam indícios de irregularidade. Alternativa E incorreta: a DU-E substituiu RE/DE/DSE e é gerada diretamente a partir da NF-e."
+  },
+  {
+    "id": "adu-13",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Revisão Aduaneira — Natureza e Prazo Decadencial",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A empresa Gama Comércio Exterior Ltda. registrou uma Declaração de Importação em 15/03/2021, tendo a mercadoria sido parametrizada para o Canal Verde, desembaraçada em 18/03/2021 e entregue em 20/03/2021. Sem que houvesse dolo, fraude ou simulação, a Receita Federal identificou erro na classificação fiscal NCM com recolhimento a menor do Imposto de Importação e iniciou Revisão Aduaneira. À luz do art. 54 do Decreto-Lei nº 37/1966 e do art. 638 do Regulamento Aduaneiro, o prazo decadencial para conclusão da revisão aduaneira conta-se:",
+    "alternativas": {
+      "A": "Por 5 (cinco) anos a partir de 15/03/2021, data do registro da declaração de importação correspondente.",
+      "B": "Por 5 (cinco) anos a partir de 01/01/2022, primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado.",
+      "C": "Por 5 (cinco) anos a partir de 18/03/2021, data do desembaraço aduaneiro.",
+      "D": "Por 5 (cinco) anos a partir de 20/03/2021, data da efetiva entrega da mercadoria pelo depositário.",
+      "E": "Não cabe revisão aduaneira para declarações desembaraçadas em Canal Verde, pois o desembaraço automático gera homologação definitiva imediata do lançamento."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: nos termos expressos do art. 54 do Decreto-Lei nº 37/1966 e do art. 638, § 1º, do Regulamento Aduaneiro (Decreto nº 6.759/2009), a revisão aduaneira deverá estar concluída no prazo de 5 (cinco) anos, contado da data do REGISTRO da declaração de importação correspondente (15/03/2021). Alternativas B, C e D incorretas: o marco legal específico do art. 638, § 1º, do RA não é o primeiro dia do exercício seguinte (regra geral do art. 173, I, CTN), nem o desembaraço, nem a entrega. Alternativa E incorreta: o desembaraço em Canal Verde dispensa conferência prévia, mas jamais impede a revisão aduaneira posterior dentro do quinquênio."
+  },
+  {
+    "id": "adu-14",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Programa OEA — Operador Econômico Autorizado (IN RFB nº 2.318/2026)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Sobre o Programa Brasileiro de Operador Econômico Autorizado (Programa OEA), à luz do Marco Normativo SAFE da OMA e da atualização promovida pela Instrução Normativa RFB nº 2.318/2026 (em sintonia com a LC nº 225/2026), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A IN RFB nº 2.318/2026 estruturou o Programa em OEA-Segurança (focado na segurança da cadeia logística) e OEA-Conformidade (focado em compliance tributário e aduaneiro), subdividindo o OEA-Conformidade em três níveis progressivos de maturidade: Essencial, Qualificado e Referência.",
+      "B": "A certificação OEA-Segurança (OEA-S) é exclusiva para importadores e exportadores, sendo vedada a agentes de carga, depositários e agências marítimas.",
+      "C": "A adesão ao Programa OEA é obrigatória para todos os importadores com volume anual superior a US$ 10 milhões, sob pena de suspensão do Radar.",
+      "D": "O operador certificado como OEA está legalmente imune à seleção para os canais Amarelo, Vermelho ou Cinza, recebendo desembaraço automático irrestrito em 100% de suas declarações.",
+      "E": "Os benefícios do Programa OEA brasileiro nunca podem ser estendidos a aduanas estrangeiras, sendo juridicamente vedada a celebração de Acordos de Reconhecimento Mútuo (ARM)."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: a IN RFB nº 2.318/2026 (publicada em março de 2026, revogando a IN RFB nº 2.154/2023 e alinhada à LC nº 225/2026) organizou o Programa OEA em duas modalidades principais (cumuláveis): OEA-Segurança (OEA-S) e OEA-Conformidade (OEA-C), dividindo esta última em três níveis progressivos de maturidade — Essencial (inclusive contemplando trading companies), Qualificado e Referência. Alternativa C incorreta: a adesão ao OEA é sempre VOLUNTÁRIA. Alternativa B incorreta: OEA-S abrange toda a cadeia logística (importadores, exportadores, transportadores, agentes de carga, depositários, operadores portuários/aeroportuários e agências marítimas). Alternativa D incorreta: o OEA tem percentual reduzido de seleção e prioridade na conferência, mas não tem imunidade absoluta contra fiscalização. Alternativa E incorreta: Acordos de Reconhecimento Mútuo (ARM) são justamente um pilar do Marco SAFE da OMA para estender benefícios OEA no exterior."
+  },
+  {
+    "id": "adu-15",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Regimes Aduaneiros Especiais — Admissão Temporária para Utilização Econômica",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "A construtora Horizonte S.A. (não certificada como OEA) importou, mediante contrato de arrendamento operacional por 10 meses e 12 dias, uma tuneladora estrangeira para utilização em obra de metrô no Brasil. Sabendo que o montante integral dos tributos federais tradicionais (II e IPI) que incidiriam no despacho para consumo seria de R$ 2.000.000,00, assinale a afirmativa correta quanto ao enquadramento no regime de Admissão Temporária.",
+    "alternativas": {
+      "A": "Aplica-se a Admissão Temporária com suspensão total de tributos, pois o equipamento retornará ao exterior ao final da obra sem transferência de propriedade.",
+      "B": "Aplica-se a Admissão Temporária para Utilização Econômica, com pagamento proporcional de R$ 220.000,00 (11% correspondentes a 10 meses e fração contada como mês inteiro) para II/IPI, ficando suspenso o restante (R$ 1.780.000,00) mediante Termo de Responsabilidade e garantia.",
+      "C": "Aplica-se a Admissão Temporária para Utilização Econômica, com pagamento proporcional de R$ 200.000,00 (10%), desprezando-se a fração de 12 dias por ser inferior a meio mês.",
+      "D": "Aplica-se a Admissão Temporária para Aperfeiçoamento Ativo, com suspensão total de tributos e dispensa obrigatória de garantia.",
+      "E": "Sob a Lei Complementar nº 214/2025, a Admissão Temporária para Utilização Econômica concede isenção total e definitiva de CBS e IBS, sem pagamento proporcional."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: tratando-se de bem destinado à prestação de serviços ou produção de bens (uso econômico em obra), aplica-se a Admissão Temporária para Utilização Econômica (arts. 373 a 378 do RA). O pagamento proporcional dos tributos federais (II e IPI) equivale a 1% por cada mês OU FRAÇÃO de permanência no País: 10 meses e 12 dias = 11 meses = 11% × R$ 2.000.000,00 = R$ 220.000,00, ficando os 89% restantes (R$ 1.780.000,00) suspensos mediante Termo de Responsabilidade e exigência de garantia (empresa não é OEA e valor suspenso supera o limite de dispensa). Alternativa A incorreta: bens com uso econômico não gozam de suspensão total (salvo exceções legais específicas, como Repetro). Alternativa C incorreta: a fração de mês conta como mês inteiro (1% por mês ou fração). Alternativa D incorreta: aperfeiçoamento ativo é para conserto/reparo/beneficiamento do próprio bem importado. Alternativa E incorreta: nos arts. 88+ da LC nº 214/2025, a admissão temporária para utilização econômica exige pagamento proporcional de CBS/IBS (em base diária, ~0,033%/dia), e não isenção total."
+  },
+  {
+    "id": "adu-16",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Regimes Aduaneiros Especiais — Drawback e Reforma Tributária (LC nº 214/2025)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "A indústria exportadora BrasilTech S.A. avalia a utilização do regime aduaneiro especial de Drawback em 2027, já sob a vigência plena da CBS instituída pela Lei Complementar nº 214/2025. Sobre as modalidades de Drawback, sua competência concessória e a disciplina dada pela LC nº 214/2025, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "Todas as três modalidades de Drawback (Suspensão, Isenção e Restituição) são concedidas exclusivamente pela Receita Federal do Brasil e aplicam-se integralmente ao IBS e à CBS.",
+      "B": "O Drawback Suspensão e o Drawback Isenção são concedidos pela SECEX, enquanto o Drawback Restituição é concedido pela RFB; ademais, segundo os arts. 90 e 91 da LC nº 214/2025, aplica-se ao IBS e à CBS apenas a modalidade Suspensão, sendo vedadas as modalidades Isenção e Restituição para esses novos tributos.",
+      "C": "O Drawback Isenção abrange a dispensa integral do AFRMM na importação de insumos para reposição de estoque de produtos já exportados, além de estender-se ao IBS e à CBS.",
+      "D": "O Drawback Suspensão permite que a empresa destine livremente até 50% da produção industrializada ao mercado interno brasileiro sem necessidade de recolhimento dos tributos suspensos.",
+      "E": "A LC nº 214/2025 extinguiu completamente o regime de Drawback no ordenamento brasileiro, substituindo-o integralmente pelo RECOF-SPED."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: no Drawback tradicional, as modalidades Suspensão e Isenção são concedidas pela SECEX (MDIC) e a modalidade Restituição pela RFB (art. 383 e seguintes do RA). Com a Reforma Tributária (arts. 90 e 91 da LC nº 214/2025), o IBS e a CBS admitem expressamente o Drawback na modalidade SUSPENSÃO (inclusive aquisições no mercado interno), mas o art. 91 veda expressamente a aplicação das modalidades ISENÇÃO e RESTITUIÇÃO ao IBS e à CBS! Alternativa A incorreta: erra competência e ignora a vedação do art. 91 da LC 214/2025. Alternativa C incorreta: o Drawback Isenção não abrange AFRMM (diferentemente do Drawback Suspensão) nem se aplica a IBS/CBS. Alternativa D incorreta: o Drawback exige vinculação à exportação (o regime que permite destinação híbrida exportação/mercado interno é o RECOF). Alternativa E incorreta: a LC 214/2025 preservou o Drawback Suspensão."
+  },
+  {
+    "id": "adu-17",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Regimes Aduaneiros Especiais — RECOF/RECOF-SPED, Entreposto Aduaneiro e Exportação Temporária",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Sobre os regimes aduaneiros especiais de Entreposto Industrial (RECOF / RECOF-SPED), Entreposto Aduaneiro e Exportação Temporária para Aperfeiçoamento Passivo, assinale a opção correta.",
+    "alternativas": {
+      "A": "No RECOF-SPED, assim como no Drawback Suspensão, é juridicamente proibido destinar ao mercado interno brasileiro qualquer parcela das mercadorias industrializadas com insumos importados sob o regime.",
+      "B": "No Entreposto Aduaneiro na Exportação na modalidade extraordinária — exclusiva de empresas comerciais exportadoras (trading companies) constituídas sob o DL nº 1.248/1972 — os benefícios fiscais de exportação podem ser usufruídos desde o depósito da mercadoria no recinto, com prazo de permanência de 180 dias.",
+      "C": "Na Exportação Temporária para Aperfeiçoamento Passivo, ao retornar o bem consertado ou beneficiado no exterior, os tributos incidentes na importação recaem integralmente sobre o valor total do produto acabado (valor original nacional + valor agregado).",
+      "D": "O Entreposto Aduaneiro na Importação somente admite mercadorias importadas com cobertura cambial previamente liquidada, pelo prazo improrrogável de 90 dias.",
+      "E": "O RECOF-SPED exige que a empresa beneficiária desenvolva sistema informatizado próprio e exclusivo homologado pela RFB, dispensando a entrega da Escrituração Fiscal Digital (EFD/Bloco K)."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: no Entreposto Aduaneiro na Exportação (arts. 410 a 415 do RA), a modalidade extraordinária é exclusiva das trading companies do DL nº 1.248/1972, permitindo o gozo imediato dos incentivos fiscais de exportação com o depósito em recinto alfandegado, pelo prazo de 180 dias. Alternativa A incorreta: o grande diferencial do RECOF/RECOF-SPED em relação ao Drawback é justamente permitir a destinação dos produtos industrializados tanto à exportação quanto ao mercado interno (recolhendo-se os tributos suspensos sobre os insumos). Alternativa C incorreta: no aperfeiçoamento passivo, tributa-se na reimportação APENAS o valor agregado no exterior (materiais, mão de obra, frete/seguro de retorno). Alternativa D incorreta: o Entreposto Aduaneiro na Importação admite mercadorias SEM cobertura cambial (consignação) pelo prazo de 1 ano, prorrogável até 2 anos (excepcionalmente 3 anos). Alternativa E incorreta: o RECOF-SPED foi criado justamente para dispensar o sistema próprio dedicado, usando a EFD/Bloco K do SPED."
+  },
+  {
+    "id": "adu-18",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Regimes de Depósito (DE, DAF, DAC, DF) e Áreas Especiais (ZFM e ZPE)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Associe corretamente os regimes aduaneiros especiais de depósito e as áreas especiais às suas características legais previstas no Regulamento Aduaneiro, na Lei nº 14.184/2021 e na Lei Complementar nº 214/2025, assinalando a única afirmativa integralmente correta.",
+    "alternativas": {
+      "A": "O Depósito Alfandegado Certificado (DAC) é o regime que permite a estocagem, por até 5 anos, de peças importadas sem cobertura cambial destinadas à manutenção de aeronaves e embarcações em transporte internacional.",
+      "B": "O Depósito Afiançado (DAF) considera exportada, por ficção jurídica, a mercadoria nacional depositada em recinto alfandegado e vendida a estrangeiro mediante contrato de entrega no território nacional.",
+      "C": "No Depósito Alfandegado Certificado (DAC), a mercadoria nacional vendida a pessoa sediada no exterior e depositada em recinto alfandegado à ordem do adquirente considera-se exportada para efeitos fiscais, creditícios e cambiais (razão pela qual a LC nº 214/2025 o excluiu da regra geral de suspensão dos depósitos, dando-lhe tratamento de exportação); e nas ZPEs, após a Lei nº 14.184/2021, não mais vigora a exigência mínima de 80% da receita bruta oriunda de exportações.",
+      "D": "O Depósito Franco (DF) destina-se à estocagem de partes e peças de reposição de máquinas industriais estrangeiras nacionalizadas no Brasil, pelo prazo de até 5 anos.",
+      "E": "A Zona Franca de Manaus (ZFM) teve seus incentivos fiscais extintos pela Emenda Constitucional nº 132/2023, encerrando-se em 2033 com a entrada plena do IBS."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: sintetiza com precisão dois pontos favoritos da FGV: (1) o DAC (arts. 493–498 do RA) cria a ficção jurídica de exportação para mercadoria nacional depositada em recinto alfandegado sob contrato de entrega no Brasil à ordem de comprador estrangeiro (por isso, na LC nº 214/2025, não entra na suspensão dos regimes de depósito, mas recebe tratamento de exportação!); (2) o Marco Legal das ZPEs (Lei nº 14.184/2021, alterando a Lei nº 11.508/2007) revogou a exigência de 80% de receita de exportação e incluiu empresas prestadoras de serviços. Alternativa A incorreta: descreve o DAF, não o DAC. Alternativa B incorreta: descreve o DAC, não o DAF. Alternativa D incorreta: descreve o Depósito Especial (DE), enquanto o Depósito Franco (DF) atende ao fluxo comercial de países limítrofes com terceiros países (mediante acordo internacional + lei). Alternativa E incorreta: a ZFM foi prorrogada até 2073 (EC nº 83/2014) e expressamente preservada com diferencial competitivo pela EC nº 132/2023 e pela LC nº 214/2025."
+  },
+  {
+    "id": "adu-19",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Responsabilidade por Infrações e Denúncia Espontânea Aduaneira",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um agente marítimo atrasou em 48 horas a prestação eletrônica de informações obrigatórias sobre a carga embarcada no Siscomex Carga, infringindo o art. 107, IV, 'e', do Decreto-Lei nº 37/1966 (multa de R$ 5.000,00). Antes de qualquer intimação ou procedimento fiscal da Receita Federal, o agente transmitiu os dados faltantes e invocou o instituto da denúncia espontânea aduaneira (art. 102, § 2º, do DL nº 37/1966) para afastar a multa. À luz da legislação aduaneira e da jurisprudência consolidada (Súmula CARF nº 126), é correto afirmar que:",
+    "alternativas": {
+      "A": "A denúncia espontânea afasta integralmente a multa de R$ 5.000,00, pois o art. 102, § 2º, do DL nº 37/1966 abrange todas as penalidades administrativas sem exceção.",
+      "B": "A denúncia espontânea não alcança as penalidades decorrentes do descumprimento de prazos (obrigações acessórias autônomas de prestar informações no prazo legal), sendo devida a multa de R$ 5.000,00.",
+      "C": "A multa somente poderá ser aplicada se a Receita Federal comprovar dolo específico do agente marítimo em ocultar a carga da fiscalização.",
+      "D": "A transmissão intempestiva das informações configura automaticamente dano ao Erário sujeito à pena de perdimento da embarcação e da carga.",
+      "E": "A denúncia espontânea em matéria aduaneira somente exclui penalidades tributárias, jamais alcançando qualquer penalidade de natureza administrativa."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: embora o art. 102, § 2º, do DL nº 37/1966 (redação da Lei nº 12.350/2010) estabeleça que a denúncia espontânea exclui penalidades de natureza tributária ou administrativa, a jurisprudência consolidada (STJ e Súmula CARF nº 126) firma que a denúncia espontânea NÃO alcança penalidades infligidas pelo descumprimento de obrigações acessórias autônomas relativas a PRAZOS (pois o atraso já se consumou irreversivelmente). Alternativa A incorreta: ignora a exceção consolidada das multas por descumprimento de prazo e do perdimento. Alternativa C incorreta: a responsabilidade por infrações aduaneiras é objetiva (art. 94, § 2º, DL 37/66), independendo de dolo ou intenção. Alternativa D incorreta: mero atraso na prestação de informação eletrônica gera multa de R$ 5.000,00, não perdimento. Alternativa E incorreta: o texto expresso do art. 102, § 2º, do DL 37/66 inclui expressamente 'penalidade de natureza tributária ou administrativa' (diferentemente da regra geral do art. 138 do CTN)."
+  },
+  {
+    "id": "adu-20",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Interposição Fraudulenta de Terceiros (Comprovada vs. Presumida)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "A empresa Importadora Fênix Ltda., recém-constituída com capital social de R$ 20.000,00 e sem estrutura operacional compatível, registrou DUIMP para importar contêineres de eletrônicos avaliados em US$ 800.000,00. Parametrizada para o Canal Cinza (IN RFB nº 1.986/2020), a importadora foi intimada a comprovar a origem, a disponibilidade e a transferência dos recursos financeiros empregados na operação, mas não logrou fazê-lo, constatando-se ainda que cedeu seu nome para acobertar o real adquirente oculto. As mercadorias de uma importação anterior idêntica já haviam sido revendidas no varejo. Diante desse cenário, é correto afirmar que:",
+    "alternativas": {
+      "A": "A não comprovação da origem, disponibilidade e transferência dos recursos configura interposição fraudulenta presumida (art. 23, § 2º, do DL nº 1.455/1976), punível com perdimento das mercadorias retidas; quanto às mercadorias anteriores já revendidas, o perdimento converte-se em multa equivalente ao seu valor aduaneiro, sujeitando-se a cedente do nome ainda à multa de 10% do valor da operação (mínimo R$ 5.000,00) e à declaração de inaptidão do CNPJ.",
+      "B": "A presunção de interposição fraudulenta prevista no art. 23, § 2º, do DL nº 1.455/1976 é absoluta (juris et de jure), não admitindo prova em contrário pelo importador no curso do Canal Cinza.",
+      "C": "Quanto às mercadorias já revendidas e não localizadas, extingue-se a punibilidade aduaneira por perda do objeto da pena de perdimento, podendo a RFB cobrar apenas o Imposto de Importação.",
+      "D": "Na importação regular por conta e ordem de terceiros, mesmo quando previamente declarada no Siscomex, aplica-se a multa de 10% por cessão de nome à empresa importadora.",
+      "E": "A retenção das mercadorias em Canal Cinza tem prazo máximo improrrogável de 15 dias, após o qual as mercadorias devem ser obrigatoriamente liberadas sem garantia."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: articula perfeitamente todo o regime repressivo à interposição fraudulenta: (1) não comprovação da origem, disponibilidade e transferência dos recursos = interposição fraudulenta presumida (art. 23, § 2º, DL 1.455/76), além da comprovada (art. 23, V) pela ocultação do real adquirente; (2) pena de perdimento sobre as mercadorias apreendidas; (3) conversão do perdimento em multa equivalente a 100% do valor aduaneiro para as mercadorias não localizadas/revendidas (art. 23, § 3º, DL 1.455/76); (4) multa de 10% sobre o valor da operação (mínimo R$ 5.000,00) por cessão de nome (art. 33 da Lei nº 11.488/2007) e inaptidão do CNPJ (art. 81 da Lei nº 9.430/96). Alternativa B incorreta: trata-se de presunção RELATIVA (juris tantum), elidível por prova idônea do importador. Alternativa C incorreta: converte-se na multa substitutiva de 100% do valor aduaneiro (além dos tributos, nos termos do art. 1º, § 4º, III, parte final, do DL 37/66). Alternativa D incorreta: a importação por conta e ordem declarada no Siscomex (IN RFB 1.861/2018) é perfeitamente lícita. Alternativa E incorreta: o prazo do procedimento da IN RFB nº 1.986/2020 é de 60 dias, prorrogável por mais 60 dias."
+  },
+  {
+    "id": "adu-21",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Subfaturamento vs. Subvaloração Aduaneira",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em duas fiscalizações distintas, Auditores-Fiscais da Receita Federal constataram: no Caso 1, a importadora Alfa apresentou fatura comercial autêntica, porém deixou de acrescer ao valor aduaneiro royalties pagos ao exportador como condição de venda, gerando base de cálculo inferior à devida; no Caso 2, a importadora Beta apresentou fatura comercial ideológica e materialmente falsificada, declarando preço de US$ 30.000,00 quando comprovou-se remessa paralela total de US$ 100.000,00 ao fornecedor. A qualificação jurídica e a consequência adequadas são:",
+    "alternativas": {
+      "A": "Ambos os casos configuram subfaturamento aduaneiro e ensejam imediatamente a pena de perdimento das mercadorias.",
+      "B": "Ambos os casos configuram mera subvaloração técnica, resolvendo-se exclusivamente pela aplicação sucessiva dos métodos do AVA-GATT sem imposição de perdimento.",
+      "C": "O Caso 1 configura subvaloração (erro técnico na composição do valor aduaneiro sob o AVA-GATT, sujeito a ajuste do valor, cobrança da diferença de tributos e multa de ofício de 75%, sem perdimento); o Caso 2 configura subfaturamento fraudulento (falsidade documental, tipificado como dano ao Erário sujeito à pena de perdimento do art. 689, VI, do RA — ou multa substitutiva de 100% do VA — sem prejuízo da discussão quanto à multa de 100% sobre a diferença de preço do art. 88 da MP nº 2.158-35/2001 e RFFP).",
+      "D": "No Caso 1 aplica-se apenas multa regulamentar de 1% por classificação incorreta; no Caso 2 aplica-se exclusivamente multa de 30% por falta de licença de importação.",
+      "E": "No Caso 2, como houve falsidade apenas sobre o preço e não sobre a quantidade da mercadoria, é juridicamente vedada a aplicação da pena de perdimento ou do arbitramento de preços."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: distingue com rigor cirúrgico subvaloração (Caso 1: omissão de parcela do art. 8º do AVA sem fraude documental -> revisão de valor pelo AVA + diferença de tributos + multa de ofício de 75% do art. 44, I, Lei 9.430/96, jamais perdimento!) e subfaturamento (Caso 2: fatura falsa/adulterada com preço fictício e pagamento por fora -> fraude documental punível com perdimento no art. 105, VI, DL 37/66 e art. 689, VI, RA — ou multa substitutiva de 100% do VA — além do regramento específico do art. 88 da MP 2.158-35/2001 de 100% sobre a diferença de preço e representação fiscal para fins penais). Alternativas A e B incorretas: misturam os dois institutos. Alternativa D incorreta: cita multas de infrações totalmente diversas (NCM e falta de LI). Alternativa E incorreta: falsidade na fatura quanto ao preço é justamente o núcleo do subfaturamento."
+  },
+  {
+    "id": "adu-22",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Multas Aduaneiras — Classificação NCM e Licenciamento (LI/LPCO)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "No curso de conferência aduaneira em Canal Vermelho, o Auditor-Fiscal constatou duas irregularidades distintas em importação com valor aduaneiro de R$ 500.000,00 (sem indício de fraude ou falsidade): (I) a mercadoria foi classificada em código NCM incorreto, embora a descrição detalhada constasse nos documentos; e (II) a mercadoria exigia licenciamento não automático (LPCO/LI) prévio ao embarque, mas foi embarcada e importada totalmente ao desamparo da licença exigida. As multas aduaneiras específicas previstas no Regulamento Aduaneiro para as infrações (I) e (II) são, respectivamente:",
+    "alternativas": {
+      "A": "1% sobre o valor aduaneiro (R$ 5.000,00) pela classificação incorreta na NCM e 30% sobre o valor aduaneiro (R$ 150.000,00) pela importação sem licença exigida.",
+      "B": "5% sobre o valor aduaneiro pela classificação incorreta e 10% sobre o valor aduaneiro pela falta de licença.",
+      "C": "10% sobre o valor aduaneiro pela classificação incorreta e 100% sobre o valor aduaneiro pela falta de licença.",
+      "D": "Multa fixa de R$ 500,00 pela classificação incorreta e pena de perdimento automática pela falta de licença, mesmo para mercadoria lícita.",
+      "E": "Isenção de multa pela classificação incorreta (por estar descrita nos documentos) e multa de 1% pela falta de licença."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: (I) art. 84, I, da MP nº 2.158-35/2001 (art. 711, I, do RA): multa de 1% sobre o valor aduaneiro (mínimo de R$ 500,00) pela classificação incorreta na NCM → 1% × R$ 500.000,00 = R$ 5.000,00; (II) art. 169, I, 'b', do DL nº 37/1966 (art. 706, I, 'a', do RA): multa de 30% sobre o valor aduaneiro pela importação sem guia/licença (LI/LPCO) quando exigida → 30% × R$ 500.000,00 = R$ 150.000,00. Alternativas B, C, D e E incorretas: alteram os percentuais legais (1% e 30%); observe-se ainda que o erro na NCM gera a multa de 1% mesmo quando a mercadoria está descrita, sendo dispensada apenas quando a descrição correta não afeta a identificação e há súmula/ato específico apenas para dispensa do 1% sobre descrição (não sobre NCM incorreta — Súmula CARF nº 161!)."
+  },
+  {
+    "id": "adu-23",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Processo Administrativo Fiscal Aduaneiro — Rito do Perdimento no CEJUL (Lei nº 14.651/2023)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "A empresa Importadora Sul Ltda. teve um lote de mercadorias apreendido por meio de auto de infração e termo de apreensão visando à aplicação da pena de perdimento com fundamento no art. 23 do Decreto-Lei nº 1.455/1976. Considerando a profunda alteração promovida pela Lei nº 14.651/2023 no contencioso administrativo do perdimento, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "O processo de perdimento permanece tramitando em instância única administrativa, sendo julgado definitivamente pelo Delegado da Receita Federal da unidade onde ocorreu a apreensão, sem cabimento de recurso voluntário.",
+      "B": "A impugnação contra o auto de infração de perdimento segue o rito comum do Decreto nº 70.235/1972, com prazo de 30 dias para impugnação perante a DRJ e recurso voluntário ao CARF.",
+      "C": "A Lei nº 14.651/2023 instituiu o duplo grau de jurisdição administrativa no perdimento, atribuindo competência ao Centro de Julgamento de Penalidades Aduaneiras (CEJUL), com prazo de 20 dias para impugnação em 1ª instância (monocrática) e recurso voluntário às Câmaras Recursais do CEJUL (colegiada) em 2ª instância.",
+      "D": "A interposição de recurso voluntário às Câmaras Recursais do CEJUL impede absolutamente, em qualquer hipótese, a destinação antecipada das mercadorias pela Receita Federal até decisão judicial transitada em julgado.",
+      "E": "O prazo de impugnação no rito do perdimento foi reduzido pela Lei nº 14.651/2023 para 5 dias úteis, com recurso dirigido diretamente ao Ministro da Fazenda."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: a Lei nº 14.651/2023 (regulamentada pela Portaria MF nº 1.005/2023) alterou o art. 27 do DL nº 1.455/1976, encerrando a histórica instância única e criando o duplo grau de jurisdição administrativa no âmbito do CEJUL (Centro de Julgamento de Penalidades Aduaneiras): prazo de 20 dias para impugnação em 1ª instância (julgamento monocrático por Auditor-Fiscal da ENAJ/CEJUL) e recurso voluntário (20 dias) para 2ª instância colegiada (Câmaras Recursais do CEJUL), cuja decisão encerra a via administrativa. Alternativa A incorreta: retrata a regra antiga anterior à Lei nº 14.651/2023 (armadilha certa na FGV!). Alternativa B incorreta: o rito de perdimento NÃO vai para DRJ/CARF nem tem prazo de 30 dias (esse é o PAF tributário do Decreto nº 70.235/1972). Alternativa D incorreta: após decisão desfavorável em 1ª instância do CEJUL, a legislação autoriza a destinação antecipada das mercadorias (leilão, doação, incorporação ou destruição) para evitar custos e deterioração. Alternativa E incorreta: prazo é de 20 dias e recurso vai às Câmaras Recursais do CEJUL."
+  },
+  {
+    "id": "adu-24",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Perdimento de Moeda em Espécie — Marco Legal do Câmbio (Lei nº 14.286/2021 e Lei nº 14.651/2023)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um viajante brasileiro desembarcou no Aeroporto Internacional de Guarulhos proveniente de Miami portando, em sua bagagem de mão, US$ 28.000,00 em cédulas de dólar norte-americano, sem preencher a Declaração Eletrônica de Bens de Viajantes (e-DBV) e escolhendo a fila de 'Bens a Não Declarar'. Interceptado pela fiscalização aduaneira da Receita Federal, nos termos do art. 14 da Lei nº 14.286/2021 (com as alterações da Lei nº 14.651/2023), a penalidade administrativa aplicável pelo Auditor-Fiscal é:",
+    "alternativas": {
+      "A": "Perdimento da totalidade dos US$ 28.000,00 em favor do Tesouro Nacional.",
+      "B": "Perdimento apenas do valor excedente a R$ 10.000,00, conforme o limite tradicional fixado em moeda nacional.",
+      "C": "Perdimento do valor excedente ao limite legal de US$ 10.000,00 — ou seja, perdimento de US$ 18.000,00 em favor do Tesouro Nacional — formalizado mediante auto de infração e termo de apreensão.",
+      "D": "Apenas multa de 50% sobre o valor excedente a US$ 1.000,00, aplicando-se a mesma cota de isenção da bagagem acompanhada.",
+      "E": "Nenhuma penalidade administrativa, pois o porte físico de moeda estrangeira deixou de exigir declaração à Receita Federal com o Marco Legal do Câmbio."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: pelo art. 14 da Lei nº 14.286/2021 (Marco Legal do Câmbio, com alterações da Lei nº 14.651/2023), o limite para ingresso ou saída do País portando dinheiro em espécie sem declaração passou de R$ 10.000,00 para US$ 10.000,00 (ou equivalente). Acima desse patamar, é obrigatória a e-DBV; a omissão gera o perdimento do VALOR EXCEDENTE aos US$ 10.000,00 (US$ 28.000 − US$ 10.000 = US$ 18.000,00!), aplicado por Auditor-Fiscal da RFB. Alternativa A incorreta: não se aplica perdimento sobre os US$ 10.000,00 iniciais, apenas sobre o excedente! Alternativa B incorreta: usa o limite revogado de R$ 10.000,00. Alternativa D incorreta: confunde porte de moeda (US$ 10.000) com cota de bagagem de bens (US$ 1.000 via aérea). Alternativa E incorreta: a obrigação de declarar acima de US$ 10.000 na e-DBV foi mantida e reforçada."
+  },
+  {
+    "id": "adu-25",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Legislação Aduaneira",
+    "peso": 2,
+    "topico": "Pena de Perdimento — Incidência do II na Conversão em Multa e Perdimento de Veículo",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Sobre a aplicação da pena de perdimento de mercadorias e veículos e sua relação com a incidência do Imposto de Importação (II), à luz do Decreto-Lei nº 37/1966 e do Regulamento Aduaneiro, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "Aplica-se a pena de perdimento ao veículo transportador sempre que nele for encontrada qualquer mercadoria sujeita a perdimento, ainda que o veículo pertença a transportadora regular de boa-fé que não concorreu para o ilícito.",
+      "B": "O Imposto de Importação incide cumulativamente tanto sobre a mercadoria estrangeira efetivamente apreendida e perdida em favor da União quanto sobre a mercadoria perdida não localizada.",
+      "C": "O Imposto de Importação não incide sobre mercadoria estrangeira que tenha sido objeto da pena de perdimento, EXCETO na hipótese em que a mercadoria não seja localizada, tenha sido consumida ou revendida (caso em que o perdimento se converte em multa equivalente ao valor aduaneiro e também são exigíveis os tributos).",
+      "D": "A mercadoria estrangeira descarregada em recinto alfandegado considera-se abandonada — sujeitando-se à pena de perdimento — somente após 180 dias contados da descarga sem início do despacho.",
+      "E": "Em nenhuma hipótese aplica-se pena de perdimento a veículo que contenha fundo falso destinado à ocultação de mercadorias, devendo-se aplicar apenas multa fixa de R$ 5.000,00."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: reproduz o importantíssimo art. 1º, § 4º, III, do Decreto-Lei nº 37/1966 (e art. 71, III, do RA): o II NÃO incide sobre mercadoria estrangeira objeto da pena de perdimento (pois o bem é retirado de circulação em favor da União), EXCETUADA a hipótese em que a mercadoria não seja localizada, tenha sido consumida ou revendida (situação em que ela ingressou efetivamente na economia nacional, exigindo-se a multa substitutiva de 100% do VA e os tributos!). Alternativa A incorreta: pelo art. 688, V, do RA, o perdimento do veículo pressupõe que este pertença ao responsável por infração punível com perdimento (protegendo-se o terceiro transportador de boa-fé). Alternativa B incorreta: se a mercadoria foi apreendida e perdida, não incide II. Alternativa D incorreta: o prazo geral de abandono sem início de despacho em recinto alfandegado é de 90 dias (e 60 dias se interrompido o despacho — art. 642 do RA). Alternativa E incorreta: fundo falso ou compartimento secreto é causa expressa de perdimento do veículo (art. 688, III, do RA)."
+  },
+  {
+    "id": "comex-01",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Teorias Clássicas — Vantagens Absolutas vs. Vantagens Comparativas (Cálculo)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Considere dois países (Alfa e Beta) e dois bens (Café e Aço) em um modelo ricardiano simples. Para produzir 1 tonelada de Café, Alfa gasta 4 horas de trabalho e Beta gasta 12 horas. Para produzir 1 tonelada de Aço, Alfa gasta 8 horas de trabalho e Beta gasta 16 horas. Com base na teoria das vantagens comparativas de David Ricardo, é correto afirmar que:",
+    "alternativas": {
+      "A": "Como Alfa possui vantagem absoluta na produção de ambos os bens, não há possibilidade de ganhos mútuos com o comércio internacional entre Alfa e Beta.",
+      "B": "Os termos de troca só beneficiarão ambos os países se 1 tonelada de Café for trocada por exatamente 1 tonelada de Aço.",
+      "C": "Alfa tem vantagem comparativa na produção de Aço e Beta tem vantagem comparativa na produção de Café, pois a diferença absoluta de horas é menor no Aço.",
+      "D": "Beta possui vantagem absoluta em Aço, devendo exportar Aço para Alfa em qualquer relação de troca superior a 2 toneladas de Café por tonelada de Aço.",
+      "E": "Alfa tem vantagem comparativa na produção de Café (custo de oportunidade de 0,5 t de Aço, menor que 0,75 t de Aço em Beta) e Beta tem vantagem comparativa na produção de Aço (custo de oportunidade de 1,33 t de Café, menor que 2 t de Café em Alfa), havendo ganhos mútuos se a taxa de troca situar-se entre 0,5 e 0,75 t de Aço por 1 t de Café."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: calculando os custos de oportunidade: em Alfa, 1 Café custa 4/8 = 0,50 Aço e 1 Aço custa 8/4 = 2,00 Café; em Beta, 1 Café custa 12/16 = 0,75 Aço e 1 Aço custa 16/12 = 1,33 Café. Logo, Alfa tem menor custo de oportunidade em Café (0,50 < 0,75) e Beta tem menor custo de oportunidade em Aço (1,33 < 2,00). O comércio beneficia ambos se o preço de 1 Café situar-se estritamente entre 0,50 e 0,75 t de Aço! Alternativa A incorreta: confunde Smith (vantagem absoluta) com Ricardo (vantagem comparativa). Alternativa C incorreta: inverte as vantagens comparativas. Alternativa D incorreta: Alfa (não Beta) tem vantagem absoluta em ambos os bens (4 < 12 e 8 < 16). Alternativa B incorreta: 1 Café = 1 Aço está fora da faixa (0,50 a 0,75), prejudicando Beta."
+  },
+  {
+    "id": "comex-02",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Teorias Modernas — Heckscher-Ohlin, Stolper-Samuelson e Paul Krugman",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Duas economias industrializadas altamente semelhantes em tecnologia e dotação de capital e trabalho (como Alemanha e França) mantêm intenso comércio bilateral de automóveis, exportando e importando simultaneamente modelos distintos dessa mesma indústria. O modelo teórico que melhor explica esse fenômeno e o teorema que analisa o efeito distributivo interno do comércio sobre fatores abundantes e escassos em economias com dotações distintas são, respectivamente:",
+    "alternativas": {
+      "A": "Modelo de Heckscher-Ohlin (vantagens fatoriais) e Paradoxo de Leontief.",
+      "B": "Mercantilismo neoclássico e Teorema da Tarifa Ótima para países pequenos.",
+      "C": "Teoria das Vantagens Absolutas de Adam Smith e Teorema de Rybczynski.",
+      "D": "Tese Prebisch-Singer (deterioração dos termos de troca) e Modelo de Ciclo de Vida do Produto de Vernon.",
+      "E": "Nova Teoria do Comércio de Paul Krugman (comércio intraindústria movido por economias de escala, diferenciação de produtos e concorrência monopolística) e Teorema de Stolper-Samuelson (o fator abundante ganha e o fator escasso perde com a abertura comercial)."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: o comércio intraindústria (exportação e importação simultâneas de bens diferenciados da mesma indústria entre países com dotações semelhantes) é explicado pela Nova Teoria do Comércio de Paul Krugman (economias de escala + concorrência monopolística + variedade). Já o impacto distributivo interno do comércio no modelo Heckscher-Ohlin é explicado pelo Teorema de Stolper-Samuelson: a abertura beneficia em termos reais o fator relativamente abundante e prejudica o fator relativamente escasso. Alternativa A incorreta: H-O explica comércio interindústria por diferenças de dotação, não intraindústria entre países semelhantes. Alternativas B, C e D incorretas: associam conceitos incompatíveis com os fenômenos descritos."
+  },
+  {
+    "id": "comex-03",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "OMC — Princípios do GATT (NMF e Exceções) e Tratamento Nacional",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "O País X, membro da OMC, adotou duas medidas: (1) reduziu a zero o Imposto de Importação para produtos oriundos dos parceiros de uma União Aduaneira da qual faz parte, mantendo tarifa de 15% para terceiros países; e (2) após o desembaraço aduaneiro de bebidas importadas (tendo cobrado o imposto de importação na fronteira), aplicou um tributo interno de consumo de 30% sobre bebidas importadas enquanto cobrava 10% sobre bebidas nacionais similares. À luz dos princípios do GATT/OMC, é correto afirmar que:",
+    "alternativas": {
+      "A": "Ambas as medidas violam o GATT, pois a cláusula da Nação Mais Favorecida (NMF) não admite exceções para uniões aduaneiras.",
+      "B": "Ambas as medidas são plenamente compatíveis com o GATT, pois a soberania tributária interna não é regulada pela OMC.",
+      "C": "A medida (1) é compatível com a OMC se atendidos os requisitos da exceção do Art. XXIV do GATT (ou da Cláusula de Habilitação para países em desenvolvimento); já a medida (2) viola frontalmente o Princípio do Tratamento Nacional (Art. III do GATT).",
+      "D": "A medida (1) viola o Tratamento Nacional e a medida (2) viola a cláusula da Nação Mais Favorecida.",
+      "E": "A medida (2) somente violaria o GATT se a alíquota interna de 30% superasse a tarifa consolidada do País X na OMC."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: (1) Uniões Aduaneiras e Zonas de Livre Comércio constituem exceção expressa à Cláusula da Nação Mais Favorecida (Art. I do GATT), amparada no Art. XXIV do GATT (e na Cláusula de Habilitação de 1979 para acordos entre países em desenvolvimento); (2) cobrar tributo INTERNO mais gravoso (30% vs. 10%) sobre produto importado após sua entrada no território aduaneiro viola diretamente o Princípio do Tratamento Nacional (Art. III do GATT). Alternativa A incorreta: Art. XXIV prevê expressamente a exceção. Alternativa B incorreta: Art. III regula justamente tributação e normas internas. Alternativa D incorreta: inverte os dois princípios. Alternativa E incorreta: tarifa consolidada refere-se ao imposto de fronteira (Art. II), não autorizando discriminação em tributo interno."
+  },
+  {
+    "id": "comex-04",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "OMC — Estrutura, OSC (Consenso Negativo), Órgão de Apelação e MPIA",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Acerca da estrutura institucional da Organização Mundial do Comércio (OMC) e do funcionamento de seu Órgão de Solução de Controvérsias (OSC), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "No OSC, a adoção de relatórios de painéis exige consenso positivo de todos os membros, permitindo que o país condenado bloqueie isoladamente sua própria condenação.",
+      "B": "O Órgão de Apelação da OMC reexamina amplamente tanto as questões de fato quanto as questões de direito decididas pelo painel, sendo composto por 15 juízes eleitos pela Conferência Ministerial.",
+      "C": "No OSC vigora a regra do consenso negativo (reverso) para criação de painéis, adoção de relatórios e autorização de retaliação; o Órgão de Apelação (7 membros) limita-se a questões de direito e, diante de sua paralisação por falta de quórum, membros como o Brasil passaram a utilizar o mecanismo arbitral interino de apelação (MPIA).",
+      "D": "A Conferência Ministerial da OMC reúne-se obrigatoriamente a cada 5 anos, e o princípio do single undertaking torna obrigatórios a todos os membros inclusive os Acordos Plurilaterais do Anexo 4.",
+      "E": "É vedada na OMC a denominada retaliação cruzada (cross-retaliation), de modo que uma violação no comércio de bens só pode ser retaliada no próprio setor de bens."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: sintetiza pontos-chave da OMC muito cobrados pela FGV: consenso negativo no OSC (impede bloqueio unilateral pelo vencido), Órgão de Apelação de 7 membros restrito a questões de direito, e criação do MPIA (art. 25 do ESC), com adesão do Brasil, para contornar a paralisação do Órgão de Apelação. Alternativa A incorreta: consenso positivo era o defeito do antigo GATT 1947; na OMC vigora o consenso negativo no OSC! Alternativa B incorreta: Órgão de Apelação tem 7 membros e analisa exclusivamente questões de direito (não reexamina fatos). Alternativa D incorreta: Conferência Ministerial reúne-se pelo menos a cada 2 anos, e os Acordos Plurilaterais (Anexo 4, como Compras Governamentais) são justamente a EXCEÇÃO ao single undertaking. Alternativa E incorreta: o ESC autoriza expressamente a retaliação cruzada (ex.: TRIPS contra bens, como no caso do Algodão Brasil × EUA)."
+  },
+  {
+    "id": "comex-05",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "OMC — GATS (4 Modos de Prestação de Serviços), TRIPS e AFC",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um cidadão brasileiro viaja à Suíça para realizar tratamento médico hospitalar; simultaneamente, um banco europeu abre uma subsidiária no Brasil para operar no mercado financeiro local; e um engenheiro alemão desloca-se temporariamente ao Brasil para instalar uma turbina em usina hidrelétrica. Segundo a classificação dos 4 modos de prestação de serviços do GATS (OMC), essas três operações correspondem, respectivamente, aos:",
+    "alternativas": {
+      "A": "Modo 1 (transfronteiriço), Modo 2 (consumo no exterior) e Modo 3 (presença comercial).",
+      "B": "Modo 3 (presença comercial), Modo 2 (consumo no exterior) e Modo 4 (presença de pessoas naturais).",
+      "C": "Modo 2 (consumo no exterior), Modo 4 (presença de pessoas naturais) e Modo 1 (transfronteiriço).",
+      "D": "Modo 1 (transfronteiriço), Modo 3 (presença comercial) e Modo 4 (presença de pessoas naturais).",
+      "E": "Modo 2 (consumo no exterior), Modo 3 (presença comercial) e Modo 4 (presença de pessoas naturais)."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: os 4 modos do GATS são: Modo 1 — Prestação transfronteiriça (só o serviço cruza a fronteira, ex.: software/consultoria remota); Modo 2 — Consumo no exterior (o consumidor viaja até o prestador, ex.: turismo ou tratamento médico na Suíça); Modo 3 — Presença comercial (empresa abre filial/subsidiária no país do consumidor, ex.: banco europeu no Brasil); Modo 4 — Presença de pessoas naturais (profissional pessoa física desloca-se temporariamente para prestar o serviço, ex.: engenheiro alemão no Brasil). Alternativas A, B, C e D incorretas: trocam a numeração oficial dos modos do GATS."
+  },
+  {
+    "id": "comex-06",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Integração Econômica Regional — Estágios de Balassa e Criação vs. Desvio (Viner)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "O País A importava autopeças do País C (o produtor mais eficiente do mundo, a US$ 100 por unidade), incidindo tarifa externa de 20% (preço interno: US$ 120). Após firmar uma União Aduaneira com o País B (produtor menos eficiente, cujo preço de oferta é US$ 110), o País A zerou a tarifa para B e manteve 20% para C, passando a importar todas as autopeças de B por US$ 110. Segundo a teoria da integração econômica de Jacob Viner e os estágios de Béla Balassa, esse efeito e a característica definidora de uma União Aduaneira são, respectivamente:",
+    "alternativas": {
+      "A": "Criação de comércio (ganho líquido de bem-estar); e livre circulação de bens, serviços, capital e trabalho entre os membros.",
+      "B": "Triangulação comercial; e ausência de Tarifa Externa Comum com dispensa de regras de origem.",
+      "C": "Criação de comércio; e eliminação de tarifas internas mantendo cada país sua própria tarifa externa individual.",
+      "D": "Desvio de comércio; e adoção obrigatória de moeda única e banco central supranacional.",
+      "E": "Desvio de comércio (perda de eficiência alocativa, pois substituiu-se um fornecedor extra-bloco mais eficiente por um parceiro intra-bloco menos eficiente); e livre comércio interno somado à adoção de uma Tarifa Externa Comum (TEC) perante terceiros países."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: segundo Jacob Viner (1950), ocorre DESVIO DE COMÉRCIO quando a preferência tarifária faz um membro deixar de importar de um terceiro país mais eficiente (US$ 100) para importar de um parceiro do bloco menos eficiente (US$ 110), gerando perda de eficiência alocativa. E segundo Béla Balassa, a União Aduaneira é o 2º estágio de integração: zona de livre comércio interna + Tarifa Externa Comum (TEC) frente a terceiros. Alternativa A incorreta: descreve criação de comércio (que ocorreria se substituísse produção doméstica cara por parceiro mais barato) e características de Mercado Comum. Alternativa C incorreta: descreve Zona de Livre Comércio. Alternativa D incorreta: moeda única pertence à União Econômica e Monetária (4º estágio). Alternativa B incorreta: sem TEC, regras de origem são indispensáveis, não dispensadas."
+  },
+  {
+    "id": "comex-07",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "MERCOSUL — Estrutura Institucional, Natureza Jurídica e Órgãos Decisórios",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Sobre a estrutura jurídica e institucional do MERCOSUL, estabelecida pelo Tratado de Assunção (1991) e pelo Protocolo de Ouro Preto (1994), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "O MERCOSUL possui natureza supranacional equivalente à União Europeia, de modo que suas normas têm aplicação direta e imediata nos Estados Partes independentemente de internalização.",
+      "B": "Pelo Protocolo de Olivos, um Estado Parte que perca uma disputa no Tribunal Permanente de Revisão do Mercosul pode levar o mesmo litígio em grau recursal à OMC.",
+      "C": "O Parlamento do Mercosul (Parlasul) e o Foro Consultivo Econômico-Social (FCES) detêm competência decisória vinculante para aprovar a Tarifa Externa Comum por maioria simples.",
+      "D": "O MERCOSUL não possui personalidade jurídica de direito internacional, não podendo celebrar acordos comerciais com outros blocos econômicos em nome próprio.",
+      "E": "Os órgãos com capacidade decisória do MERCOSUL são o Conselho do Mercado Comum (CMC), que emite Decisões; o Grupo Mercado Comum (GMC), que emite Resoluções; e a Comissão de Comércio do Mercosul (CCM), que emite Diretrizes — todos atuando em caráter intergovernamental e por consenso."
+    },
+    "gabarito": "E",
+    "comentario": "Alternativa E correta: pelo Protocolo de Ouro Preto (1994), o Mercosul tem caráter INTERGOVERNAMENTAL (não supranacional), decide por CONSENSO com presença de todos os Estados Partes, e possui exatamente 3 órgãos com capacidade decisória: CMC (Decisões), GMC (Resoluções) e CCM (Diretrizes) — mnemônico CoDe·GruRe·ComDi! Alternativa A incorreta: o Mercosul não é supranacional e suas normas exigem internalização nos ordenamentos internos. Alternativa C incorreta: Parlasul, FCES e Secretaria do Mercosul não têm capacidade decisória vinculante. Alternativa D incorreta: o Protocolo de Ouro Preto (art. 34) conferiu expressamente personalidade jurídica de direito internacional ao Mercosul. Alternativa B incorreta: o Protocolo de Olivos impõe cláusula de eleição de foro excludente (escolhido Mercosul ou OMC, não se pode recorrer ao outro foro sobre a mesma controvérsia)."
+  },
+  {
+    "id": "comex-08",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "MERCOSUL Atualizado (2024–2026) — Adesão da Bolívia, TEC e Acordo Mercosul–UE",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Considerando o cenário atualizado do MERCOSUL até 2026 — incluindo sua composição de Estados Partes, sua condição de união aduaneira imperfeita e o avanço do Acordo Mercosul–União Europeia —, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A Bolívia permanece apenas na condição de Estado Associado, ainda aguardando a ratificação de seu protocolo de adesão pelo Congresso brasileiro.",
+      "B": "O Acordo Mercosul–UE entrou em vigor definitivamente em sua integralidade (incluindo o pilar político) em 2025, dispensando apreciação do Parlamento Europeu e dos parlamentos nacionais europeus.",
+      "C": "Por ser uma união aduaneira perfeita, o MERCOSUL aboliu integralmente a Lista de Exceções à TEC (LETEC) e o Regime de Origem do Mercosul (ROM).",
+      "D": "A Bolívia tornou-se Estado Parte (membro pleno) do MERCOSUL em julho de 2024, dispondo de prazo de até 4 anos para internalizar integralmente a TEC, a NCM e o ROM; e o Acordo Mercosul–UE, assinado em janeiro de 2026, foi estruturado em iTA (Acordo Provisório de Comércio, em vigência provisória desde maio de 2026, promulgado no Brasil pelo Decreto nº 12.953/2026) e EMPA (acordo amplo de parceria).",
+      "E": "A Venezuela foi reintegrada como Estado Parte ativo do MERCOSUL em 2024, enquanto o Chile tornou-se membro pleno com adoção integral da TEC."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: atualizadíssima até 2026: (1) a Bolívia depositou seu instrumento de ratificação em julho de 2024, tornando-se Estado Parte pleno do Mercosul com prazo de até 4 anos para adotar plenamente o acervo normativo (TEC, NCM, ROM); (2) o Acordo Mercosul–UE foi formalmente assinado em 17/01/2026 e desdobrado em iTA (pilar comercial, de competência exclusiva da UE, em vigência provisória desde 1º/05/2026 — Decreto nº 12.953/2026 no Brasil) e EMPA (acordo amplo sujeito à ratificação completa). Alternativa A incorreta: Bolívia já é membro pleno desde julho/2024. Alternativa C incorreta: o Mercosul continua sendo União Aduaneira IMPERFEITA, mantendo LETEC, exceções BK/BIT e o ROM (atualizado pela Decisão CMC 05/2023). Alternativa B incorreta: apenas o iTA entrou em vigência provisória em maio/2026; o EMPA segue pendente de parecer do TJUE e ratificação nacional. Alternativa E incorreta: Venezuela segue suspensa e Chile é Estado Associado."
+  },
+  {
+    "id": "comex-09",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Defesa Comercial — Antidumping (Decreto nº 8.058/2013)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A Associação Brasileira da Indústria Química protocolou petição de investigação antidumping contra exportações de determinado polímero oriundo do País K. Com base no Acordo Antidumping da OMC e no Decreto nº 8.058/2013, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A simples comprovação de que o preço de exportação é inferior ao valor normal no país exportador já é suficiente para aplicar o direito antidumping, dispensando prova de dano à indústria doméstica.",
+      "B": "Ao aplicar um direito antidumping definitivo, o Brasil está obrigado pela OMC a oferecer compensação tarifária equivalente ao país exportador sancionado.",
+      "C": "O direito antidumping possui natureza tributária de imposto extrafiscal, devendo observar a anterioridade anual e ser aplicado indistintamente a todas as origens (princípio NMF).",
+      "D": "A investigação técnica é conduzida pelo DECOM (SECEX/MDIC) e a decisão de aplicar o direito antidumping compete ao GECEX (CAMEX); exige-se prova cumulativa de dumping, dano material (ou ameaça/atraso sensível) e nexo causal, vigendo o direito definitivo por até 5 anos (prorrogável via sunset review) e encerrando-se a investigação se a margem de dumping for de minimis (inferior a 2% do preço de exportação).",
+      "E": "É vedada na legislação brasileira a celebração de compromisso de preços com o exportador para suspensão da investigação antidumping."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: retrata com precisão o Decreto nº 8.058/2013: DECOM investiga, GECEX/CAMEX decide (inclusive podendo avaliar interesse público); exige a tríade (dumping + dano + nexo causal); vigência de até 5 anos prorrogável mediante revisão de final de período (sunset review); margem de minimis < 2% do preço de exportação (ou volume insignificante < 3% individual / ≤ 7% conjunto) encerra o processo. Alternativa A incorreta: dumping sem dano e nexo causal não autoriza medida. Alternativa C incorreta: antidumping tem natureza NÃO tributária (independe de anterioridade) e aplicação SELETIVA (por país/exportador). Alternativa B incorreta: compensação comercial é exigida nas Salvaguardas, jamais no Antidumping (que combate prática desleal). Alternativa E incorreta: o compromisso de preços é expressamente previsto no Acordo Antidumping e no Decreto nº 8.058/2013."
+  },
+  {
+    "id": "comex-10",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Defesa Comercial — Subsídios e Medidas Compensatórias (Decreto nº 10.839/2021 e Caixas OMC)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um governo estrangeiro concedeu subvenção financeira condicionada exclusivamente ao desempenho exportador de suas siderúrgicas, provocando queda abrupta nas vendas e prejuízo à indústria siderúrgica brasileira. Em paralelo, outro país manteve gastos públicos em pesquisa agronômica e segurança alimentar sem distorção de preços agrícolas. À luz do Acordo SCM, do Acordo sobre Agricultura da OMC e do Decreto nº 10.839/2021, assinale a opção correta.",
+    "alternativas": {
+      "A": "A subvenção vinculada ao desempenho exportador configura subsídio proibido (presumido específico), passível de combate por medidas compensatórias seletivas no Brasil (após apuração de dano e nexo causal); já os gastos em pesquisa agronômica e segurança alimentar enquadram-se na Caixa Verde da Agricultura, sendo permitidos sem limite.",
+      "B": "A subvenção vinculada ao desempenho exportador deve ser combatida exclusivamente por medidas de salvaguarda aplicadas em base NMF contra todos os países do mundo.",
+      "C": "No Acordo SCM, apenas empresas privadas podem conceder subsídios acionáveis, ao passo que a atuação governamental configura prática de dumping.",
+      "D": "As medidas compensatórias têm vigência máxima improrrogável de 4 anos e não admitem revisão de final de período.",
+      "E": "No Acordo sobre Agricultura, os pagamentos vinculados à limitação de produção integram a Caixa Vermelha, enquanto os subsídios distorcivos de preço mínimo integram a Caixa Verde."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: pelo Acordo SCM e Decreto nº 10.839/2021, subsídios vinculados a desempenho exportador ou a conteúdo local (uso preferencial de produto nacional sobre importado) são SUBSÍDIOS PROIBIDOS e presumem-se automaticamente específicos, sujeitos a medidas compensatórias seletivas (vigência até 5 anos + sunset review). Já no Acordo sobre Agricultura (AoA), pesquisa, assistência técnica, infraestrutura e segurança alimentar compõem a CAIXA VERDE (não distorcivos, permitidos sem limite). Alternativa B incorreta: prática governamental desleal combate-se por medidas compensatórias (ou OSC), não por salvaguarda (que visa importações lícitas em surto). Alternativa C incorreta: inverte tudo — dumping é prática privada e subsídio é contribuição governamental/pública. Alternativa D incorreta: vigência de 5 anos prorrogável por sunset review (4 anos é o prazo inicial das salvaguardas!). Alternativa E incorreta: limitação de produção = Caixa Azul; apoio distorcivo de preço mínimo = Caixa Âmbar (Amarela)."
+  },
+  {
+    "id": "comex-11",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Defesa Comercial — Medidas de Salvaguarda",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em decorrência de uma reestruturação logística global, o Brasil registrou um aumento súbito, imprevisto e expressivo nas importações lícitas de determinado aço especial (sem qualquer indício de dumping ou subsídio governamental), ameaçando causar prejuízo grave à indústria siderúrgica nacional. Sobre o instrumento de Defesa Comercial adequado a essa hipótese (Medidas de Salvaguarda), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A medida de salvaguarda exige apenas a comprovação de dano material simples e deve ser aplicada de forma estritamente seletiva contra o país com maior volume exportado.",
+      "B": "As medidas de salvaguarda definitivas podem ser prorrogadas indefinidamente a cada 5 anos, mediante revisões sucessivas de final de período, sem necessidade de liberalização progressiva.",
+      "C": "A salvaguarda provisória pode ser aplicada por até 1 ano sob a forma de proibição absoluta de importações ou cotas quantitativas.",
+      "D": "A medida de salvaguarda exige comprovação de surto de importações e prejuízo grave (ou ameaça), aplica-se em regra de forma não seletiva (princípio NMF), pode assumir a forma de aumento tarifário ou restrição quantitativa (cotas), exige compensação aos membros afetados e vigora inicialmente por até 4 anos (prorrogável até 8 anos, ou até 10 anos para países em desenvolvimento).",
+      "E": "Países em desenvolvimento jamais podem ser excluídos da aplicação de uma medida de salvaguarda global, independentemente de sua participação nas importações totais."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: reúne todas as regras essenciais das Salvaguardas (Art. XIX GATT, Acordo de Salvaguardas OMC e Decreto nº 1.488/1995): (1) combate importações LÍCITAS em surto; (2) exige PREJUÍZO GRAVE (mais severo que dano material); (3) aplicação NÃO SELETIVA (NMF); (4) forma de tarifa OU cotas; (5) exige compensação comercial; (6) prazo inicial até 4 anos, máximo total 8 anos (ou 10 anos para países em desenvolvimento, como o Brasil), com liberalização progressiva se > 1 ano. Alternativa A incorreta: exige prejuízo grave (não mero dano material) e regra NMF (não seletiva). Alternativa C incorreta: salvaguarda provisória vigora por no máximo 200 dias e APENAS sob forma de aumento tarifário (nunca cota!). Alternativa B incorreta: confunde com antidumping/compensatórias — salvaguarda tem teto máximo intransponível (8/10 anos) e exige liberalização progressiva. Alternativa E incorreta: países em desenvolvimento com participação ≤ 3% individual (desde que o conjunto ≤ 9%) são excluídos da salvaguarda."
+  },
+  {
+    "id": "comex-12",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Balanço de Pagamentos (BPM6 — FMI/BACEN)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma empresa brasileira exportou café (valor FOB de US$ 10 milhões), pagou juros de um empréstimo externo (US$ 2 milhões), recebeu aporte de capital estrangeiro equivalente a 25% das ações ordinárias de sua controlada no Brasil (US$ 15 milhões) e o Banco Central aumentou as reservas internacionais em US$ 5 milhões. De acordo com a metodologia vigente do Balanço de Pagamentos (Manual BPM6 do FMI/BACEN), a alocação correta dessas quatro transações é:",
+    "alternativas": {
+      "A": "Balança Comercial (Conta Corrente); Serviços (Conta Corrente); Investimento em Carteira (Conta Financeira); e Conta de Reservas fora da Conta Financeira.",
+      "B": "Serviços (Conta Corrente); Renda Primária (Conta Capital); Investimento em Carteira (Conta Financeira); e Ativos de Reserva (Conta Corrente).",
+      "C": "Balança Comercial (Conta Capital); Renda Secundária (Conta Corrente); Investimento Direto (Conta Capital); e Erros e Omissões.",
+      "D": "Balança Comercial (Conta Corrente); Renda Primária (Conta Corrente); Investimento Direto no País — IDP (Conta Financeira); e Ativos de Reserva (integrantes da própria Conta Financeira no BPM6).",
+      "E": "Balança Comercial em base CIF (Conta Corrente); Renda Primária (Conta Corrente); Investimento Direto (Conta Financeira); e Transferências Unilaterais (Conta Capital)."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: segundo o Manual BPM6 (adotado pelo BACEN): (1) exportação de bens (sempre registrada em base FOB!) = Balança Comercial (Conta Corrente); (2) juros, lucros/dividendos e salários = Renda Primária (Conta Corrente); (3) participação acionária ≥ 10% do poder de voto (aqui 25%) = Investimento Direto no País (IDP, na Conta Financeira); (4) Ativos de Reserva = no BPM6, integram expressamente a própria CONTA FINANCEIRA! Alternativa A incorreta: juros são Renda Primária (não Serviços), 25% é Investimento Direto (não Carteira, que é < 10%) e reservas ficam DENTRO da Conta Financeira no BPM6. Alternativas B, C e E incorretas: misturam contas e usam base CIF (Balança Comercial no BPM6 é sempre FOB)."
+  },
+  {
+    "id": "comex-13",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Política Cambial e Novo Marco Legal do Câmbio (Lei nº 14.286/2021)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Sobre os regimes cambiais e as inovações introduzidas no mercado brasileiro pelo Novo Marco Legal do Câmbio (Lei nº 14.286/2021), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "O Brasil adota o regime de currency board, mantendo paridade legal fixa entre o Real e o Dólar norte-americano lastreada em 100% nas reservas internacionais.",
+      "B": "A Lei nº 14.286/2021 proibiu integralmente qualquer compensação privada de créditos entre residentes e não residentes e vedou negociações eventuais de moeda estrangeira entre pessoas físicas.",
+      "C": "A Lei nº 14.286/2021 modernizou o mercado de câmbio brasileiro ao elevar para US$ 10.000 o limite de porte em espécie sem declaração em viagens internacionais, permitir a negociação eventual e não profissional entre pessoas físicas até US$ 500, autorizar a compensação privada de créditos nos casos previstos pelo BACEN e ampliar hipóteses de pagamento em moeda estrangeira no País.",
+      "D": "De acordo com a condição de Marshall-Lerner, uma desvalorização cambial sempre melhora instantaneamente a balança comercial no curtíssimo prazo, inexistindo o efeito da Curva J.",
+      "E": "No regime de câmbio fixo com livre mobilidade de capitais, o Banco Central preserva plena autonomia para conduzir sua política monetária doméstica (taxa básica de juros)."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: sintetiza os 4 grandes pilares da Lei nº 14.286/2021 (Marco Legal do Câmbio): limite de porte em espécie de US$ 10.000 sem e-DBV (art. 14), negociação eventual entre PFs até US$ 500 (art. 2º, § 2º), autorização à compensação privada de créditos sob regulamentação do BACEN (art. 12) e ampliação de pagamentos em moeda estrangeira no Brasil (art. 13). Alternativa A incorreta: o Brasil adota câmbio flutuante sujo (flutuação administrada / dirty float). Alternativa B incorreta: fez exatamente o oposto — autorizou ambas as práticas nos limites legais! Alternativa D incorreta: pela Curva J, no curtíssimo prazo a desvalorização pode piorar inicialmente o saldo comercial antes de melhorá-lo (se atendida Marshall-Lerner). Alternativa E incorreta: pelo Trilema de Mundell-Fleming (Trindade Impossível), câmbio fixo + livre mobilidade de capitais elimina a autonomia da política monetária."
+  },
+  {
+    "id": "comex-14",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Modalidades de Pagamento Internacional — Carta de Crédito (UCP 600) vs. Cobrança Documentária",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma exportadora brasileira vendeu máquinas para um novo cliente na Ásia sob a modalidade Carta de Crédito irrevogável e confirmada (regida pela UCP 600 da CCI). Posteriormente, após o embarque e a entrega dos documentos rigorosamente conformes ao banco confirmador, o importador descobriu um desacordo comercial sobre a qualidade técnica do equipamento e exigiu que o banco suspendesse o pagamento. Sobre essa operação e sobre a diferença entre Carta de Crédito e Cobrança Documentária, é correto afirmar que:",
+    "alternativas": {
+      "A": "O banco confirmador deve bloquear imediatamente o pagamento, pois a Carta de Crédito vincula-se diretamente ao cumprimento material do contrato de compra e venda das mercadorias.",
+      "B": "A Cobrança Documentária (D/P ou D/A) oferece maior garantia bancária ao exportador do que a Carta de Crédito confirmada.",
+      "C": "Na UCP 600, toda Carta de Crédito é presumida revogável, podendo o banco emissor cancelá-la unilateralmente a pedido do importador antes do vencimento.",
+      "D": "Pelo princípio da autonomia e da estrita conformidade documental da UCP 600, os bancos negociam exclusivamente com documentos (e não com mercadorias), razão pela qual o pagamento é devido contra documentos conformes; diferentemente, na Cobrança Documentária (URC 522), os bancos atuam como meros mandatários sem oferecer garantia própria de pagamento.",
+      "E": "Na Remessa Sem Saque (Open Account), o banco do importador assume responsabilidade solidária automática pelo pagamento da fatura comercial."
+    },
+    "gabarito": "D",
+    "comentario": "Alternativa D correta: dois dogmas absolutos da UCP 600 (CCI): (1) Princípio da Autonomia — a Carta de Crédito é independente do contrato comercial subjacente; bancos lidam com DOCUMENTOS, não com mercadorias (salvo fraude comprovada judicialmente); (2) Estrita Conformidade — apresentados documentos rigorosamente conformes, o banco emissor (e o confirmador) DEVE pagar! Por outro lado, na Cobrança Documentária (URC 522), os bancos apenas tramitam documentos contra pagamento (D/P) ou aceite (D/A), SEM dar garantia bancária. Alternativa A incorreta: viola o princípio da autonomia. Alternativa C incorreta: na UCP 600, TODA L/C é irrevogável por padrão! Alternativa B incorreta: a Carta de Crédito confirmada é muito mais segura que a Cobrança Documentária. Alternativa E incorreta: Open Account é a modalidade de menor segurança para o exportador, sem qualquer garantia bancária."
+  },
+  {
+    "id": "comex-15",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Financiamento às Exportações — ACC, ACE, PROEX e BNDES-Exim",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma indústria brasileira de médio porte busca capital de giro em reais ANTES do embarque para produzir máquinas que serão exportadas em 180 dias; após o embarque, pretende antecipar o recebimento de uma venda feita a prazo de 120 dias ao importador europeu, além de equalizar a taxa de juros do financiamento externo concedido por banco privado. Os três instrumentos adequados a cada uma dessas necessidades são, respectivamente:",
+    "alternativas": {
+      "A": "ACC (Adiantamento sobre Contrato de Câmbio — pré-embarque), ACE (Adiantamento sobre Cambiais Entregues — pós-embarque) e PROEX Equalização.",
+      "B": "ACE (pré-embarque), ACC (pós-embarque) e PROEX Financiamento.",
+      "C": "PROEX Equalização, Drawback Restituição e ACC.",
+      "D": "BNDES-Exim Pós-embarque, ACC e Carta de Crédito Stand-by.",
+      "E": "ACE, Cobrança Documentária D/A e Admissão Temporária."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: (1) ACC = Adiantamento sobre Contrato de Câmbio, na fase PRÉ-EMBARQUE (financia a produção do bem a exportar); (2) ACE = Adiantamento sobre Cambiais Entregues, na fase PÓS-EMBARQUE (antecipa recursos após embarque e entrega dos documentos de exportação a prazo); (3) PROEX Equalização = Tesouro Nacional cobre o diferencial de juros do financiamento concedido por instituição financeira privada/pública para torná-lo competitivo no mercado internacional. Alternativa B incorreta: inverte ACC e ACE e cita PROEX Financiamento (crédito direto público) em vez de Equalização. Alternativas C, D e E incorretas: misturam instrumentos de fases ou finalidades totalmente distintas."
+  },
+  {
+    "id": "comex-16",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "INCOTERMS 2020 — Separação entre Risco e Custo no Grupo C (CIF vs. CIP)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um exportador brasileiro vendeu café a granel para um importador alemão sob o termo CIF Hamburgo (INCOTERMS 2020) e, em outro contrato, vendeu equipamentos de precisão em contêiner via transporte multimodal sob o termo CIP Frankfurt (INCOTERMS 2020). Durante a travessia marítima do primeiro embarque, o navio sofreu sinistro no Oceano Atlântico com perda parcial da carga. À luz dos INCOTERMS 2020 (CCI nº 723), assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "No contrato CIF Hamburgo, como o vendedor pagou o frete e o seguro até o Porto de Hamburgo, o risco da perda no Oceano Atlântico pertence ao vendedor brasileiro.",
+      "B": "Nos INCOTERMS 2020, tanto o CIF quanto o CIP exigem obrigatoriamente a contratação de seguro mínimo na Cláusula C, diferenciando-se apenas porque o CIF é multimodal e o CIP é marítimo.",
+      "C": "Em ambos os termos (CIF e CIP), o risco transfere-se ao comprador NA ORIGEM (a bordo do navio no porto de embarque no CIF; na entrega ao primeiro transportador no CIP), cabendo ao comprador suportar o risco no trajeto e acionar o seguro; ademais, nos INCOTERMS 2020, o seguro mínimo obrigatório no CIP é a Cláusula A (ampla / all risks), enquanto no CIF manteve-se a Cláusula C (restrita).",
+      "D": "O contrato CIP Frankfurt somente poderia ser utilizado se toda a operação ocorresse exclusivamente por via marítima ou aquaviária interior.",
+      "E": "Nos INCOTERMS 2020, a contratação do termo CIF transfere automaticamente a propriedade jurídica da mercadoria ao comprador assim que o navio atraca no porto de destino."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: acerta as duas maiores pegadinhas de INCOTERMS 2020 na FGV! (1) No Grupo C (CFR, CIF, CPT, CIP), há cisão entre ponto de custo (destino) e ponto de RISCO (origem: a bordo do navio no CIF; entrega ao 1º transportador no CIP) — logo, o sinistro no Atlântico corre por conta do COMPRADOR (que aciona o seguro contratado pelo vendedor em benefício dele); (2) A grande mudança de 2010→2020 elevou a cobertura mínima obrigatória do seguro no CIP para Cláusula A (all risks), mantendo Cláusula C no CIF! Alternativa A incorreta: erro clássico de confundir pagamento de frete com assunção de risco no Grupo C. Alternativa B incorreta: inverte modais (CIF é marítimo, CIP é multimodal) e erra a cláusula do CIP. Alternativa D incorreta: CIP é multimodal (qualquer modal). Alternativa E incorreta: INCOTERMS NÃO regulam transferência de propriedade!"
+  },
+  {
+    "id": "comex-17",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "INCOTERMS 2020 — Mudanças 2010→2020 (DPU, FCA On-Board, EXW e DDP)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Sobre as regras e inovações dos INCOTERMS 2020 em comparação com a versão 2010, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "O termo DAT foi substituído pelo termo DPU (Delivered at Place Unloaded), único Incoterm em que o vendedor tem a obrigação de descarregar a mercadoria no local de destino acordado (que não precisa ser um terminal); e o termo FCA passou a admitir que as partes acordem a emissão de conhecimento de embarque (B/L) com anotação 'on-board' ao vendedor.",
+      "B": "O termo EXW obriga o vendedor a realizar o desembaraço aduaneiro de exportação e carregar a mercadoria no veículo coletor enviado pelo comprador.",
+      "C": "O termo DAP obriga o vendedor a descarregar a mercadoria no local de destino e pagar todos os impostos de importação do país comprador.",
+      "D": "Os quatro termos exclusivamente marítimos ou aquaviários nos INCOTERMS 2020 são EXW, FAS, FOB e CIF.",
+      "E": "O termo DDP impõe ao comprador a obrigação de realizar o desembaraço aduaneiro de importação e arcar com o Imposto de Importação no destino."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: reúne duas das mudanças mais cobradas de INCOTERMS 2010→2020: (1) DAT → DPU (Delivered at Place Unloaded), ampliando de terminal para qualquer local e sendo o ÚNICO Incoterm com obrigação de descarga no destino pelo vendedor; (2) FCA 2020 passou a prever a opção de o comprador instruir o transportador a emitir B/L 'on-board' ao vendedor, destravando o uso do FCA com Cartas de Crédito! Alternativa B incorreta: no EXW, o comprador faz o desembaraço de exportação e o carregamento no veículo coletor! Alternativa C incorreta: no DAP, o vendedor entrega pronto para descarga (descarga e desembaraço de importação são do comprador). Alternativa D incorreta: EXW é multimodal; os 4 aquaviários são FAS, FOB, CFR e CIF! Alternativa E incorreta: no DDP (máxima obrigação do vendedor), o VENDEDOR faz o desembaraço de importação e paga os tributos no destino."
+  },
+  {
+    "id": "comex-18",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Classificação Fiscal — Sistema Harmonizado, NCM e RGI 1 e RGI 2",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma montadora brasileira importou da China, em um único embarque, bicicletas elétricas completamente desmontadas (em regime CKD — todas as peças e componentes reunidos para montagem no Brasil), além de um lote de quadros de automóvel equipados com motor, transmissão e direção, porém faltando apenas os bancos e os pneus. Considerando o Sistema Harmonizado (SH), a NCM e as Regras Gerais para Interpretação (RGI), assinale a opção correta.",
+    "alternativas": {
+      "A": "Os títulos das Seções e dos Capítulos do SH possuem força legal vinculante absoluta e prevalecem sobre as Notas de Capítulo e os textos das posições.",
+      "B": "A NCM possui 6 dígitos comuns ao Sistema Harmonizado da OMA, sem acréscimo de dígitos próprios pelo Mercosul.",
+      "C": "Pela RGI 2a, tanto as bicicletas apresentadas desmontadas (por montar) quanto os automóveis incompletos que já apresentem no estado em que se encontram as características essenciais do artigo completo classificam-se nas posições correspondentes aos artigos completos/acabados.",
+      "D": "As bicicletas desmontadas devem ser classificadas obrigatoriamente peça por peça em suas respectivas posições de partes e acessórios, por força da RGI 1.",
+      "E": "A classificação de artigos desmontados ou inacabados é regida pela RGI 4 (analogia com artigos semelhantes)."
+    },
+    "gabarito": "C",
+    "comentario": "Alternativa C correta: a RGI 2a estabelece que qualquer referência a um artigo em determinada posição abrange esse artigo mesmo INCOMPLETO ou INACABADO (desde que apresente, no estado em que se encontra, as características essenciais do artigo completo ou acabado), bem como o artigo completo/acabado (ou equiparado) apresentado DESMONTADO ou POR MONTAR! Alternativa A incorreta: pela RGI 1, os títulos das Seções, Capítulos e Subcapítulos têm valor APENAS INDICATIVO (sem força legal!). Alternativa B incorreta: SH tem 6 dígitos; NCM tem 8 dígitos (6 do SH + 7º item + 8º subitem do Mercosul). Alternativa D incorreta: contraria diretamente a RGI 2a. Alternativa E incorreta: RGI 4 é analogia (uso residual extremo); incompletos/desmontados pertencem à RGI 2a."
+  },
+  {
+    "id": "comex-19",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Classificação Fiscal — RGI 3 (3a, 3b e 3c — Sortidos e Obras Compostas)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Na conferência fiscal de duas importações distintas, o Auditor-Fiscal analisou: (Caso I) uma embalagem pronta para venda direta no varejo contendo massa de espaguete crua (posição 19.02), sachê de molho de tomate (posição 21.03) e pacote de queijo ralado (posição 04.06), reunidos para o preparo de uma refeição de espaguete; e (Caso II) um artigo combinado não têxtil reunindo uma lanterna elétrica (posição 85.13) e uma caneta esferográfica (posição 96.08) de igual relevância funcional e comercial, inexistindo Nota de Seção ou Capítulo específica aplicável e sem que qualquer componente confira característica essencial predominante. Aplicando as Regras Gerais para Interpretação do SH, os Casos I e II classificam-se, respectivamente, segundo as:",
+    "alternativas": {
+      "A": "RGI 3a (posição mais específica para o queijo) e RGI 3b (característica essencial da lanterna elétrica).",
+      "B": "RGI 3b (sortido acondicionado para venda a retalho — característica essencial conferida pelo espaguete, posição 19.02) e RGI 3c (última posição na ordem numérica entre as aplicáveis — posição 96.08).",
+      "C": "RGI 3c (última posição na ordem numérica — posição 21.03) e RGI 4 (analogia).",
+      "D": "Classificação separada obrigatória de cada item no Caso I (pois não forma sortido) e RGI 3a no Caso II.",
+      "E": "RGI 5a (embalagem de uso prolongado) no Caso I e RGI 2a (artigo inacabado) no Caso II."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: (Caso I) preenche cumulativamente os 3 requisitos de um SORTIDO acondicionado para venda a retalho (artigos de posições diferentes + reunidos para atividade determinada [refeição de espaguete] + acondicionados para venda direta ao consumidor) — como cada posição refere-se apenas a parte dos itens, consideram-se igualmente específicas pela RGI 3a, remetendo à RGI 3b (característica essencial: a massa de espaguete, 19.02 — exemplo clássico das próprias NESH!); (Caso II) na obra composta sem Nota de Seção/Capítulo aplicável em que nem 3a nem 3b resolvem (igual relevância entre lanterna elétrica 85.13 e caneta esferográfica 96.08), aplica-se a RGI 3c: ÚLTIMA posição na ordem numérica (96.08 > 85.13)! Alternativas A, C, D e E incorretas: aplicam equivocadamente a hierarquia estrita 3a → 3b → 3c."
+  },
+  {
+    "id": "comex-20",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Classificação Fiscal — RGI 5a, RGI 5b, RGI 6 e RGC-2 (NCM)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma empresa importou três situações especiais: (1) violinos acompanhados de seus respectivos estojos rígidos moldados para uso prolongado e normalmente vendidos com o instrumento; (2) gás argônio comprimido acondicionado em cilindros metálicos de alta pressão claramente suscetíveis de utilização repetida, sendo os cilindros submetidos ao regime de Admissão Temporária; e (3) comparação de subposições dentro de uma mesma posição no 5º e 6º dígitos. À luz das RGI 5a, 5b, 6 e das Regras Gerais Complementares (RGC-1 e RGC-2) da NCM, é correto afirmar que:",
+    "alternativas": {
+      "A": "Os estojos de violino classificam-se com os violinos (RGI 5a); os cilindros metálicos reutilizáveis em Admissão Temporária seguem seu próprio regime de classificação separado do gás (RGI 5b c/c RGC-2); e na RGI 6 somente podem ser comparadas subposições do mesmo nível (mesmo número de travessões).",
+      "B": "Os estojos de violino classificam-se sempre separadamente dos instrumentos, independentemente de seu valor, e na RGI 6 pode-se comparar diretamente uma subposição de dois travessões com outra de um travessão.",
+      "C": "Pela RGC-2, os cilindros reutilizáveis seguem seu próprio regime de classificação apenas na importação definitiva para consumo, devendo acompanhar a classificação do gás quando submetidos à Admissão Temporária.",
+      "D": "Mesmo quando um estojo de ouro maciço trabalhado contiver um produto comum e conferir a característica essencial ao conjunto, a RGI 5a obriga que o estojo se classifique com o produto interno.",
+      "E": "A RGC-1 dispensa a aplicação das RGI 1 a 6 na determinação do 7º e 8º dígitos da NCM, permitindo livre escolha por critério tributário."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: domina perfeitamente a reta final das Regras de Classificação: (1) RGI 5a: estojos especialmente concebidos, de uso prolongado e apresentados com o artigo classificam-se com este (exceto se o estojo conferir a característica essencial ao conjunto!); (2) RGI 5b + RGC-2 da NCM: embalagens claramente suscetíveis de utilização repetida (cilindros de gás) seguem seu PRÓPRIO regime de classificação sempre que submetidas à Admissão Temporária ou Exportação Temporária (caso contrário, no consumo definitivo, seguem a mercadoria!); (3) RGI 6: para subposições de uma mesma posição, só se comparam subposições do MESMO NÍVEL! Alternativa B incorreta: contraria RGI 5a e RGI 6. Alternativa C incorreta: inverte exatamente a RGC-2! Alternativa D incorreta: contraria a ressalva final da RGI 5a. Alternativa E incorreta: a RGC-1 determina justamente a aplicação mutatis mutandis das RGI para itens e subitens (7º e 8º dígitos)."
+  },
+  {
+    "id": "comex-21",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Transporte Internacional — Conhecimentos de Embarque (B/L vs. AWB vs. CRT)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Durante uma operação de importação, uma empresa utiliza transporte marítimo para insumos industriais e transporte aéreo expresso para peças urgentes de reposição. Comparando o Conhecimento de Embarque Marítimo (Bill of Lading — B/L) e o Conhecimento Aéreo (Air Waybill — AWB), assinale a opção correta.",
+    "alternativas": {
+      "A": "Tanto o B/L quanto o AWB constituem títulos de crédito negociáveis e transferíveis mediante endosso durante o trajeto internacional.",
+      "B": "O B/L exerce função tríplice (recibo de carga, contrato de transporte e título de crédito representativo da mercadoria, podendo ser negociado por endosso), enquanto o AWB NÃO é título de crédito negociável.",
+      "C": "O House B/L (HBL) é emitido diretamente pelo armador proprietário do navio, ao passo que o Master B/L (MBL) é emitido pelo agente consolidador de cargas (NVOCC).",
+      "D": "O conhecimento de embarque com a anotação 'Clean on Board' indica que o comandante registrou ressalvas expressas de avaria na embalagem no momento do embarque.",
+      "E": "No transporte rodoviário internacional no âmbito do Mercosul, o documento de transporte equivalente ao B/L denomina-se AWB Rodoviário."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: o B/L (marítimo) tem tríplice natureza jurídica — recibo de entrega da carga, contrato de transporte e título de crédito representativo da propriedade da mercadoria (negociável por endosso, ex.: 'To Order'); já o AWB (aéreo) é recibo e contrato de transporte, mas NÃO é título negociável (pois a rapidez do modal aéreo impede sua circulação bancária prévia à chegada). Alternativa A incorreta: AWB não é negociável. Alternativa C incorreta: inverte MBL (emitido pelo armador ao consolidador) e HBL (emitido pelo consolidador/NVOCC ao importador). Alternativa D incorreta: 'Clean on Board' significa conhecimento LIMPO (sem ressalvas de avaria!); com ressalvas chama-se 'Claused' ou 'Dirty'. Alternativa E incorreta: no rodoviário Mercosul utiliza-se o CRT (Conhecimento Rodoviário Internacional) acompanhado do MIC/DTA."
+  },
+  {
+    "id": "comex-22",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Seguro Internacional — Avaria Grossa vs. Avaria Particular e Cláusulas ICC",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Em meio a uma tempestade severa no Atlântico Sul, o comandante de um porta-contêineres determinou intencionalmente o alijamento (lançamento ao mar) de 12 contêineres do convés como medida razoável e extrema para estabilizar a embarcação e evitar o naufrágio total do navio e dos outros 400 contêineres a bordo. Em outra viagem, a infiltração acidental de água de chuva em um único contêiner mal vedado danificou a carga de um único importador. No direito marítimo e no seguro internacional de cargas, os dois eventos caracterizam, respectivamente:",
+    "alternativas": {
+      "A": "Avaria Particular (prejuízo suportado apenas pelos donos dos 12 contêineres lançados ao mar) e Avaria Grossa (rateada entre todos os embarcadores).",
+      "B": "Avaria Grossa (General Average — prejuízo rateado proporcionalmente entre o armador e os proprietários de todas as cargas salvas e sacrificadas, coberta inclusive pela Cláusula C das Institute Cargo Clauses) e Avaria Particular (prejuízo suportado apenas pelo proprietário da carga danificada ou sua seguradora).",
+      "C": "Avaria Grossa em ambos os casos, sujeita sempre à cobertura exclusiva da Cláusula A das Institute Cargo Clauses.",
+      "D": "Avaria Particular em ambos os casos, excluída de qualquer cobertura securitária das Institute Cargo Clauses.",
+      "E": "Perda total construtiva de responsabilidade ilimitada do importador no primeiro caso e avaria grossa no segundo caso."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: Avaria Grossa (General Average) é o sacrifício extraordinário intencional e razoável feito pelo comandante para a salvação comum do navio e da carga em perigo real (ex.: alijamento ao mar); seu custo é rateado proporcionalmente entre armador e todos os proprietários das cargas envolvidas (e está coberto mesmo na cobertura restrita Cláusula C das ICC!). Já a infiltração acidental num único contêiner é Avaria Particular (dano acidental não intencional), suportada somente pelo dono daquela carga (ou sua seguradora, conforme cláusula contratada). Alternativas A, C, D e E incorretas: invertem os conceitos de avaria grossa e particular ou erram a cobertura da Cláusula C."
+  },
+  {
+    "id": "comex-23",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Estrutura Institucional Brasileira de Comércio Exterior (CAMEX, GECEX, SECEX, RFB, BACEN)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "No arranjo institucional brasileiro de comércio exterior, quatro atos administrativos distintos precisam ser praticados: (1) alterar alíquotas do Imposto de Importação e conceder Ex-Tarifários para bens de capital sem produção nacional; (2) conceder ato concessório de Drawback Suspensão e conduzir investigação técnica antidumping; (3) exercer o controle aduaneiro na fronteira, decidir sobre valoração aduaneira e arrecadar tributos de importação; e (4) regulamentar operações de compensação privada de créditos cambiais e gerir as reservas internacionais. Os órgãos competentes para os itens (1), (2), (3) e (4) são, respectivamente:",
+    "alternativas": {
+      "A": "RFB; CAMEX/GECEX; SECEX/MDIC; e MRE (Itamaraty).",
+      "B": "CAMEX (via GECEX); SECEX/MDIC (incluindo o DECOM); RFB (Ministério da Fazenda); e BACEN.",
+      "C": "SECEX/MDIC; RFB; CAMEX/GECEX; e CMN/ANVISA.",
+      "D": "MRE (Itamaraty); BACEN; SECEX/MDIC; e RFB.",
+      "E": "CAMEX (via GECEX); RFB; SECEX/MDIC; e BNDES."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: divisão clássica de competências no Comex brasileiro: (1) GECEX/CAMEX = alíquotas de II/IE, TEC, LETEC, Ex-Tarifários e decisão final em defesa comercial; (2) SECEX/MDIC = gestão operacional administrativa do comércio exterior, licenciamento, Drawback Suspensão/Isenção e investigações técnicas de defesa comercial (via DECOM); (3) RFB = controle aduaneiro constitucional (art. 237 CF/88), despacho, valoração, classificação NCM, arrecadação e Drawback Restituição; (4) BACEN = execução da política cambial, regulação operacional do mercado de câmbio (Lei nº 14.286/2021) e gestão das reservas internacionais. Alternativas A, C, D e E incorretas: trocam as atribuições dos órgãos."
+  },
+  {
+    "id": "comex-24",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "Termos de Troca, Tese Prebisch-Singer e Tarifa Ótima (País Pequeno vs. País Grande)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um país emergente exportador primário observa queda nos preços internacionais de suas commodities exportadas simultaneamente à elevação dos preços dos bens de capital importados. Em paralelo, uma grande economia global avalia impor uma tarifa de importação capaz de reduzir a demanda mundial e derrubar o preço internacional pago aos exportadores estrangeiros. À luz da economia internacional, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "No primeiro caso houve melhora nos termos de troca do país emergente, contrariando a tese de Prebisch-Singer.",
+      "B": "No primeiro caso houve deterioração dos termos de troca (queda da razão Px/Pm, fenômeno associado à tese Prebisch-Singer); no segundo caso, por se tratar de um país grande capaz de influenciar preços mundiais, a imposição de uma tarifa pode gerar ganho de termos de troca que, até certo ponto, supera a perda de peso morto (teoria da tarifa ótima), sob o risco de retaliação comercial.",
+      "C": "Tanto para um país pequeno quanto para um país grande, uma tarifa de importação sempre melhora os termos de troca e amplia o bem-estar líquido nacional.",
+      "D": "A imposição de tarifa de importação por um país pequeno transfere o ônus tributário integralmente aos exportadores estrangeiros, sem elevar o preço doméstico para o consumidor local.",
+      "E": "Os termos de troca são definidos como a razão entre o volume físico importado e o volume físico exportado (Qm/Qx), não guardando relação com índices de preços."
+    },
+    "gabarito": "B",
+    "comentario": "Alternativa B correta: os Termos de Troca são dados por TT = (Px / Pm) × 100. Quando Px cai e Pm sobe, TT cai = deterioração dos termos de troca (base da tese estruturalista Prebisch-Singer sobre países exportadores de commodities). Quanto aos efeitos de tarifas: para um país pequeno (price-taker), uma tarifa sempre reduz o bem-estar líquido; já para um país grande (com poder de monopsônio no mercado global), uma tarifa moderada pode derrubar o preço internacional e gerar ganho de termos de troca superior à distorção interna (tarifa ótima), embora sujeita à retaliação dos parceiros! Alternativa A incorreta: queda de Px com alta de Pm é deterioração, não melhora. Alternativas C e D incorretas: país pequeno não afeta o preço mundial e absorve 100% da tarifa no preço doméstico. Alternativa E incorreta: termos de troca medem a razão entre índices de PREÇOS de exportação e importação (Px/Pm)."
+  },
+  {
+    "id": "comex-25",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Comércio Internacional",
+    "peso": 2,
+    "topico": "ALADI, USMCA, União Europeia e Acordo de Facilitação de Comércio (AFC/OMC)",
+    "origem": "Inédita — Estilo FGV (AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Comparando os blocos regionais (ALADI, USMCA e União Europeia) e o Acordo de Facilitação de Comércio (AFC) da OMC, assinale a afirmativa correta.",
+    "alternativas": {
+      "A": "A ALADI, instituída pelo Tratado de Montevidéu de 1980 (substituindo a ALALC), opera como área de preferências tarifárias flexível por meio de Acordos de Alcance Regional (AAR) e Acordos de Alcance Parcial (AAP — como o ACE-18 que formaliza o Mercosul na ALADI); o USMCA (que substituiu o NAFTA) é uma Zona de Livre Comércio; a União Europeia (Zona do Euro) atingiu o estágio de União Econômica e Monetária com órgãos supranacionais; e o AFC/OMC incentiva o Guichê Único (Portal Único Siscomex) e o Programa OEA.",
+      "B": "A ALADI constitui uma União Econômica e Monetária plena na América Latina, adotando tarifa externa comum única e moeda única regional.",
+      "C": "O USMCA aboliu as regras de origem entre Estados Unidos, Canadá e México por ter adotado uma Tarifa Externa Comum aplicável a terceiros países.",
+      "D": "O Acordo de Facilitação de Comércio (AFC), negociado na Conferência Ministerial de Bali (2013), tem como objetivo principal elevar as tarifas consolidadas dos países em desenvolvimento.",
+      "E": "Na União Europeia, todos os atos normativos comerciais dependem de ratificação individual de cada parlamento nacional antes de produzirem efeito, inexistindo supranacionalidade."
+    },
+    "gabarito": "A",
+    "comentario": "Alternativa A correta: articula com precisão os quatro marcos do comércio internacional contemporâneo: (1) ALADI (Tratado de Montevidéu 1980, amparada na Cláusula de Habilitação da OMC, opera por AAR e AAP — ex.: ACE-18 Mercosul); (2) USMCA (em vigor desde 2020, sucedendo o NAFTA) é Zona de Livre Comércio com regras de origem rígidas (ex.: setor automotivo); (3) União Europeia / Zona do Euro é UEM com instituições supranacionais (Comissão, Parlamento, BCE, TJUE); (4) AFC (Bali 2013 / vigor 2017 / Decreto nº 9.326/2018 no Brasil) impulsionou Portal Único, OEA, gestão de risco e consultas prévias. Alternativa B incorreta: ALADI é área de preferências tarifárias flexível, não UEM. Alternativa C incorreta: USMCA não tem TEC e justamente por ser ZLC endureceu as regras de origem. Alternativa D incorreta: o AFC busca desburocratizar, agilizar e baratear procedimentos aduaneiros, não elevar tarifas. Alternativa E incorreta: a União Europeia é justamente o paradigma clássico de supranacionalidade (regulamentos com aplicabilidade direta e competência comercial exclusiva da União)."
+  }
+]

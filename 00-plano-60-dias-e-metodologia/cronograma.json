@@ -1,0 +1,2524 @@
+[
+  {
+    "dia": 1,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Arranque do Núcleo Fiscal: STN, Partidas Dobradas e Governança de Dados",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria ativa + Fecha-Tela: Sistema Tributário Nacional (CF/88 pós-EC 132/2023), Teoria Pentapartite STF e Competência Tributária",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + exercícios: Estrutura Conceitual (CPC 00), Equação Patrimonial, Contas e Método das Partidas Dobradas",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria ativa: Fundamentos de Dados, Qualidade, Governança (DAMA-DMBOK) e Modelagem Relacional (chaves e normalização)",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria inicial de questões FGV (STN e espécies) + Onboarding do baralho SM-2 no Portal/Anki",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Primeira rodada SM-2: flashcards de CPC 00, Espécies Tributárias e Governança de Dados",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 35,
+    "metaFlashcards": 30,
+    "tecnicaDoDia": "Pré-teste de 3 minutos antes de cada bloco + Pomodoro 50/10"
+  },
+  {
+    "dia": 2,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Estreia Aduaneira, Reforma Tributária (CBS/IS) e Engenharia de Português FGV",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria ativa: Jurisdição Aduaneira, Território, Zonas Primária e Secundária, Portos Secos e Recintos Alfandegados",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria ativa: Reforma Tributária do Consumo (EC 132/2023 + LC 214/2025) — Arquitetura da CBS e Imposto Seletivo, Destino e Base por Fora",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Engenharia reversa FGV: Semântica, Inferência e Interpretação de Textos + 15 questões comentadas",
+        "duracaoMin": 70,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão R1 (24h): Quadro de Competências e Espécies Tributárias + 10 questões rápidas",
+        "duracaoMin": 50,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão SM-2 diária: cartões pendentes + novos de Jurisdição Aduaneira e CBS/IS",
+        "duracaoMin": 40,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Revisão R1 (24h) + Protocolo Fecha-Tela a cada 25 minutos"
+  },
+  {
+    "dia": 3,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Limitações ao Poder de Tributar, OMC/GATT e Estoques/CMV",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria + Dual Coding: Princípios Constitucionais Tributários (Legalidade, Anterioridades Anual/Nonagesimal e Matriz de Exceções, Irretroatividade, Isonomia)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Teoria ativa: OMC, GATT, Princípios da Nação Mais Favorecida e Tratamento Nacional, Rodadas e Solução de Controvérsias",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + cálculos: Fatos Contábeis, Escrituração, CPC 16 (Estoques), PEPS/Média Ponderada e Apuração de CMV",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão R1 (24h) de CBS/IS + 15 questões FGV de Princípios Tributários e Estoques",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2: exceções às anterioridades, OMC e critérios de mensuração de estoques",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Dual Coding: construir matriz visual das exceções à Legalidade e Anterioridades"
+  },
+  {
+    "dia": 4,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Tributos Aduaneiros (II/IE), SQL Intermediário e Split Payment da CBS",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria ativa: Imposto de Importação (II) e Imposto de Exportação (IE) — Fato Gerador, Base de Cálculo, Contribuintes e Regimes de Alíquotas",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria prática: SQL Essencial e Intermediário (SELECT, INNER/LEFT/RIGHT/FULL JOIN, GROUP BY, HAVING, Subconsultas e NULL)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria ativa: LC 214/2025 — Não Cumulatividade Plena da CBS, Crédito Financeiro, Split Payment e Cashback",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Questões FGV de Estoques/CMV e Fatos Contábeis + Registro no Caderno de Erros (E1–E5)",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2: fila pendente + cartões de SQL (WHERE vs. HAVING), II/IE e Split Payment",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Método Feynman: explicar em 8 linhas como funciona o Split Payment na CBS"
+  },
+  {
+    "dia": 5,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Imunidades Tributárias (STF), Depreciação/PECLD e Coesão FGV",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria + Jurisprudência STF: Imunidades Tributárias (Recíproca, Religiosa, Partidos/Sindicatos/Educação, Livros/E-books e Fonogramas)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + cálculos: Operações com Mercadorias, Tributos Recuperáveis/Não Recuperáveis, PECLD e Depreciação Linear/Soma dos Dígitos (CPC 27)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Estudo dirigido + 20 questões FGV: Coesão Textual, Referenciação e Valor Semântico de Conectivos",
+        "duracaoMin": 75,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão R1 (24h) + 15 questões FGV de II/IE e SQL Intermediário",
+        "duracaoMin": 55,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 diária: Súmulas de Imunidades, CPC 27 e Conectivos FGV",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Interleaving: alternar raciocínio jurídico (Imunidades) com cálculo contábil e semântica FGV"
+  },
+  {
+    "dia": 6,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Despacho Aduaneiro, INCOTERMS 2020 e SQL Analítico (Window Functions)",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria + fluxograma: Despacho Aduaneiro de Importação e Exportação (DI/DUIMP, Parametrização Verde/Amarelo/Vermelho/Cinza, Conferência e Desembaraço)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Teoria + tabela comparativa: INCOTERMS 2020 (Grupos E, F, C e D — ponto exato de risco, frete, seguro e modais)",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria prática + questões: SQL Avançado — Funções de Janela (OVER, PARTITION BY, ROW_NUMBER, RANK, LAG/LEAD), CTEs e Views",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Bateria mista de consolidação (25 questões FGV): Despacho Aduaneiro, INCOTERMS 2020 e SQL Avançado",
+        "duracaoMin": 60,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão SM-2: canais de parametrização, INCOTERMS 2020 e funções de janela SQL",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Dual Coding: desenhar o fluxo dos 4 canais de parametrização + linha de risco INCOTERMS"
+  },
+  {
+    "dia": 7,
+    "semana": 1,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Oficina Discursiva #1 (Tributário) + Revisão R2 da Semana 1",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Estudo do Método Esqueleto Espelhado FGV + Redação cronometrada (40 min, 20–30 linhas) do Estudo de Caso 1 (Direito Tributário) + Autoavaliação pelo Espelho de 30 pts",
+        "duracaoMin": 110,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão R2 (7 dias): Bateria mista de 30 questões FGV cobrindo todos os tópicos da Semana 1 + Lei Seca CF/88 arts. 145–156",
+        "duracaoMin": 100,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Auditoria do Caderno de Erros da Semana 1 (refazer todas as questões classificadas em E1–E5)",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão geral SM-2 semanal (zerar toda a fila acumulada + novos cartões de conectivos discursivos)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Prática Deliberada: auditoria completa do Caderno de Erros + autoavaliação objetiva do Espelho 30 pts"
+  },
+  {
+    "dia": 8,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "CTN Interpretação/Vigência, CPCs de Ativos (01/04/27) e Reescrita FGV",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria ativa: CTN arts. 96–112 — Legislação Tributária, Vigência, Aplicação, Interpretação Literal (art. 111), Benigna (art. 112) e Integração (art. 108)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + cálculos: Ativo Imobilizado (CPC 27), Ativo Intangível (CPC 04) e Teste de Recuperabilidade / Impairment (CPC 01)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Treino intensivo FGV: Reescrita de Frases, Paralelismo Sintático-Semântico e Equivalência de Sentido (20 questões)",
+        "duracaoMin": 75,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria de 20 questões FGV de CTN arts. 96–112 e CPC 01/04/27",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão SM-2 diária: fila pendente + cartões de CTN 108/111/112 e Impairment",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Active Recall: listar de cabeça os 4 casos do art. 108 e os 3 incisos do art. 111 do CTN"
+  },
+  {
+    "dia": 9,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Regimes Aduaneiros Especiais I, Transição LC 214/2025 e Python/Pandas",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria ativa: Regimes Aduaneiros Especiais I — Trânsito Aduaneiro, Admissão Temporária (suspensão total, utilização econômica, aperfeiçoamento ativo) e Exportação Temporária",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria ativa: LC 214/2025 — Cesta Básica Nacional, Regimes Diferenciados/Específicos (Combustíveis, Financeiro, Imóveis, Saúde/Educação), Imposto Seletivo e Transição 2026–2033",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria prática: Python para Dados — Listas/Dicionários, NumPy e Pandas (DataFrames, loc/iloc, groupby, merge, pivot_table, tratamento de NaN)",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Questões comentadas estilo FGV: Reforma Tributária (LC 214/2025) + Snippets Python/Pandas",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2 diária: Admissão Temporária, Transição 2026–2033 e Pandas loc vs. iloc",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Método Feynman: explicar a linha do tempo exata da transição CBS/IS/IBS de 2026 a 2033"
+  },
+  {
+    "dia": 10,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Obrigação Tributária, AVA-GATT (6 Métodos) e CPCs 25/06/46",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria ativa: CTN arts. 113–127 — Obrigação Principal/Acessória, Fato Gerador, Norma Antielisiva (art. 116 par. único), Sujeição Passiva, Solidariedade e Domicílio",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Teoria + casos: Valoração Aduaneira (AVA-GATT) — os 6 Métodos Sucessivos, Ajustes do Art. 8º, Partes Vinculadas e Dúvida Razoável",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + lançamentos: Provisões e Contingências (CPC 25), Arrendamentos (CPC 06 R2) e Mensuração do Valor Justo (CPC 46)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Bateria FGV (25 questões): AVA-GATT, Solidariedade Tributária e CPC 25/06",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Revisão SM-2: ordem rígida dos 6 métodos AVA-GATT, inversão 4º/5º e regras do CPC 25",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Dual Coding: tabela provável/possível/remota do CPC 25 + escada dos 6 métodos AVA-GATT"
+  },
+  {
+    "dia": 11,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Drawback & Regimes II, IRPJ/CSLL (LALUR) e Linguagem R",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria ativa: Regimes Aduaneiros Especiais II — Drawback (Suspensão, Isenção, Restituição e Integrado), Entreposto Aduaneiro, RECOF e Repetro-Sped",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria + cálculos: IRPJ e CSLL — Lucro Real, Presumido e Arbitrado, Adições/Exclusões, LALUR e Trava de Compensação de Prejuízos (30%)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria prática: Linguagem R para Ciência de Dados (vetores, fatores, data frames, dplyr/tidyverse, manipulação de dados faltantes e visualização)",
+        "duracaoMin": 75,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Questões FGV de Drawback/Regimes Especiais e IRPJ/CSLL (25 questões)",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2 diária: modalidades de Drawback, alíquotas IRPJ/CSLL e comandos R",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Comparação Estruturada: quadro Drawback Suspensão vs. Isenção vs. Restituição"
+  },
+  {
+    "dia": 12,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Responsabilidade Tributária (CTN 128–138), Demonstrações Contábeis/DVA e Tipologia FGV",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria + Súmulas STJ: Responsabilidade Tributária (arts. 128–138 CTN) — Sucessores, Imóvel/Fundo de Comércio, Terceiros, Sócios (Súmulas 430/435) e Denúncia Espontânea (Súmula 360)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + prática: Demonstrações Obrigatórias (Lei 6.404/76) — BP, DRE, DRA, DMPL e Demonstração do Valor Adicionado (DVA — CPC 09)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Questões comentadas FGV: Tipologias e Gêneros Textuais (Descrição, Narração, Exposição e Argumentação — 20 questões)",
+        "duracaoMin": 70,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria FGV (20 questões): Casos concretos de Responsabilidade Tributária e DVA/DRE",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2: Súmulas 360, 430, 435, 554 STJ e estrutura da DVA",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Método Feynman: diferenciar responsabilidade solidária vs. subsidiária nos arts. 133, 134 e 135 CTN"
+  },
+  {
+    "dia": 13,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Perdimento & Interposição Fraudulenta, Defesa Comercial e Estreia de Auditoria",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria + casos FGV: Revisão Aduaneira (prazo 5 anos), Controle de Carga, Infrações/Multas, Interposição Fraudulenta e Pena de Perdimento (art. 689 RA)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Teoria ativa: Defesa Comercial — Dumping e Direitos Antidumping, Subsídios e Medidas Compensatórias, Medidas de Salvaguarda",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Teoria ativa: Fundamentos de Auditoria, Objetivos Gerais (NBC TA 200), Termos do Trabalho (210), Controle de Qualidade (220), Documentação (230) e Independência",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão R2 (Semana 2): 25 questões mistas de Perdimento, Defesa Comercial e NBC TA 200–230",
+        "duracaoMin": 60,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão SM-2 diária: perdimento, defesa comercial (3 requisitos) e NBC TA 200/230",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Dual Coding: quadro comparativo Dumping vs. Subsídios vs. Salvaguardas"
+  },
+  {
+    "dia": 14,
+    "semana": 2,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Oficina Discursiva #2 (Aduaneiro) + Revisão R2 da Semana 2",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Redação cronometrada (40 min, 20–30 linhas): Estudo de Caso 2 — Legislação Aduaneira (Interposição Fraudulenta & Pena de Perdimento) + Autoavaliação pelo Espelho de 30 pts",
+        "duracaoMin": 100,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão R2 (7 dias): Bateria mista de 35 questões FGV dos temas da Semana 2 (CTN, CPCs, AVA-GATT, Reforma, Regimes Especiais e Perdimento)",
+        "duracaoMin": 110,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Auditoria do Caderno de Erros da Semana 2 + Revisão de Súmulas STJ/STF de Direito Tributário",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão SM-2 semanal completa (zerar atrasados + cartões de teses aduaneiras para discursiva)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Revisão Espaçada R2 + Calibração de contagem de linhas (24–28 linhas) na discursiva"
+  },
+  {
+    "dia": 15,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Lançamento, Decadência/Prescrição, DFC (CPC 03) e Riscos de Auditoria",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria + linha do tempo: Crédito Tributário, Modalidades de Lançamento, Decadência e Prescrição (arts. 150 §4º, 173 I, 174 + Súmulas 436 e 555 STJ + Prescrição Intercorrente)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + exercícios: Demonstração dos Fluxos de Caixa — DFC Métodos Direto e Indireto (CPC 03), Atividades Operacionais, Investimento e Financiamento",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Teoria ativa: Planejamento (NBC TA 300), Materialidade (320), Identificação e Resposta a Riscos (NBC TA 315/330 — Risco Inerente, Controle e Detecção)",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Bateria FGV (20 questões): Cálculos de DFC Indireta + Casos de Decadência/Prescrição",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2: arts. 150 §4º vs. 173 I, sinais da DFC Indireta e fórmula do Risco de Auditoria",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Dual Coding: linha do tempo do Crédito Tributário + matriz de sinais do capital de giro na DFC"
+  },
+  {
+    "dia": 16,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "IRPF/IPI, Estreia de Previdenciário e Big Data/DW/Microsoft Fabric",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria ativa: IRPF (Incidência, Isenções, Deduções, Ganho de Capital) e IPI (Estabelecimento Industrial/Equiparados, Modalidades de Industrialização e Não Cumulatividade)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Teoria ativa: Seguridade Social (CF/88 arts. 194–204), Princípios Constitucionais, Segurados Obrigatórios (5 categorias), Facultativo, Dependentes e Período de Graça",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria ativa: Big Data, Arquiteturas Data Warehouse, Data Lake e Lakehouse, Modelagem Dimensional (Star/Snowflake), ETL/ELT, BI e Microsoft Fabric",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão R1 (24h) de Riscos NBC TA 315/330 + 20 questões FGV de Previdenciário e IPI",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão SM-2: enquadramento de segurados, modalidades de IPI e conceitos de DW/Fabric",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Active Recall: listar as 5 modalidades de industrialização do IPI e as 5 categorias de segurados obrigatórios"
+  },
+  {
+    "dia": 17,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "MORECOPAR/Extinção/Exclusão, MEP (CPC 18) e Salário-de-Contribuição (Art. 28 §9º)",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria ativa: Suspensão (MORECOPAR), Extinção (arts. 156–174), Exclusão (Isenção e Anistia) e Garantias/Privilégios do Crédito Tributário (pós-Lei 14.112/2020)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + cálculos: Avaliação de Investimentos, Método de Equivalência Patrimonial (MEP — CPC 18), Lucros Não Realizados, Mais-Valia e Goodwill",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Teoria + tabela de ouro: Custeio (Lei 8.212/91) — Salário-de-Contribuição: Parcelas Integrantes vs. Não Integrantes (art. 28 §9º — tema campeão FGV)",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria FGV (25 questões): Suspensão/Extinção/Exclusão, MEP e Art. 28 §9º da Lei 8.212/91",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão SM-2: mnemônico MORECOPAR, cálculo de MEP com LNR e lista de exclusões art. 28 §9º",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Método Feynman: resolver e narrar em voz alta 1 exercício completo de MEP com lucro não realizado"
+  },
+  {
+    "dia": 18,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "ZFM/OEA, PIS/COFINS (Insumos STJ) e Mercosul/Câmbio",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Teoria ativa: Regimes Aduaneiros Aplicados em Áreas Especiais (ZFM, ALC, ZPE), Bagagem, Remessas Internacionais e Programa OEA (Operador Econômico Autorizado)",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria + jurisprudência: PIS/PASEP e COFINS (Cumulativo vs. Não Cumulativo, Conceito de Insumo STJ — Essencialidade/Relevância), IOF e ITR",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Teoria ativa: Graus de Integração Econômica, Mercosul, TEC, Regras de Origem, ALADI, Balanço de Pagamentos e Mercado de Câmbio",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão R1 (24h) de Art. 28 §9º + 20 questões FGV de PIS/COFINS, OEA e Mercosul",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2: critérios de insumo STJ, modalidades OEA e etapas de integração econômica",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Elaboração: conectar OEA aduaneiro com os Programas de Conformidade da RFB"
+  },
+  {
+    "dia": 19,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "LC 225/2026 (Código de Defesa do Contribuinte), Consolidação/CPC 47 e Machine Learning",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Teoria ativa (NOVIDADE 2026): LC nº 225/2026 — Código de Defesa do Contribuinte (Boa-Fé, Confia, Sintonia, OEA/SCTA, Devedor Contumaz >= R$ 15 mi e > 100% patrimônio) + Administração Tributária, Sigilo (LC 105/2001) e Certidões",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Teoria + cálculos: Consolidação das Demonstrações (CPC 36), Combinação de Negócios (CPC 15), Receita de Contrato com Cliente (CPC 47) e Índices Financeiros",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria + cálculos: Machine Learning (Supervisionado/Não Supervisionado, Overfitting/Underfitting, Validação Cruzada, Matriz de Confusão, Precisão, Recall, F1-Score e AUC-ROC)",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria FGV (20 questões): LC 225/2026, Certidões CTN e Métricas de Matriz de Confusão",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2: requisitos do Devedor Contumaz, 5 etapas do CPC 47 e fórmulas Precisão/Recall/F1",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Método Feynman: explicar a diferença entre Precisão e Recall no contexto de malha fiscal da RFB"
+  },
+  {
+    "dia": 20,
+    "semana": 3,
+    "fase": "Fase 1 — Base de Alto Peso e Núcleo Fiscal",
+    "titulo": "Fechamento da Fase 1: Discursiva #3 (Tributário) + Revisão R3 do Núcleo Peso 2",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Redação cronometrada (35 min, 20–30 linhas): Estudo de Caso 3 — Direito Tributário (LC 225/2026 ou Decadência/Responsabilidade) + Espelho 30 pts",
+        "duracaoMin": 95,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão R3 (15 dias) — Bateria Integrada da Fase 1: 50 questões cronometradas FGV do Núcleo Peso 2 (DT, LT, Contabilidade, Aduaneiro, Comex)",
+        "duracaoMin": 140,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Auditoria Geral do Caderno de Erros da Fase 1 (mapear as 3 maiores lacunas para a Fase 2)",
+        "duracaoMin": 75,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 consolidada da Fase 1 (prioridade Crítica)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 55,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Revisão Espaçada R3 (15 dias) + Diagnóstico de retenção ao final da Fase 1"
+  },
+  {
+    "dia": 21,
+    "semana": 3,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Início Fase 2: Evidência/Fraude em Auditoria, Custeio Previdenciário e Constitucional",
+    "blocos": [
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Teoria ativa: Evidência de Auditoria (NBC TA 500), Confirmações Externas (505), Procedimentos Analíticos (520) e Responsabilidade sobre Fraude (NBC TA 240)",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Teoria ativa: Contribuições da Empresa (20% folha, RAT/GILRAT + FAP, Adicional Financeiro, CPRB/Reoneração), Produtor Rural, Clubes e Retenção de 11% (art. 31)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Teoria dirigida: Teoria da Constituição, Aplicabilidade das Normas, Direitos e Garantias Fundamentais (art. 5º) e Remédios Constitucionais",
+        "duracaoMin": 80,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Questões FGV (25 questões): NBC TA 240/500/505/520 e Retenção de 11% na cessão de mão de obra",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão SM-2: alíquotas RAT/FAP, triângulo da fraude (NBC TA 240) e remédios constitucionais",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Active Recall: diferenciar responsabilidade solidária vs. retenção de 11% na construção civil e cessão"
+  },
+  {
+    "dia": 22,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Fechamento de Auditoria (NBC TA 530/570/700–706), Administrativo e RLM FGV",
+    "blocos": [
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Teoria + tabela de ouro: Amostragem (NBC TA 530), Continuidade Operacional (570), Relatórios e Opinião Modificada (NBC TA 700, 705 e 706) e Auditoria Digital/SPED",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Teoria dirigida: Regime Jurídico-Administrativo, Princípios, Poderes Administrativos e Atos Administrativos (requisitos, atributos, convalidação, revogação e anulação)",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Teoria prática + questões: Lógica Proposicional, Tabelas-Verdade, Equivalências, Negações (De Morgan), Diagramas Lógicos e Argumentação FGV",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Bateria FGV (25 questões): NBC TA 530/570/705/706 e Atos Administrativos",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão SM-2: matriz 2x2 da NBC TA 705 (Ressalva, Adversa, Abstenção) e negações lógicas",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Dual Coding: matriz 2x2 da NBC TA 705 (Distorção vs. Limitação × Generalizada vs. Não Generalizada)"
+  },
+  {
+    "dia": 23,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Fechamento de Leg. Tributária (PAF/Transfer Pricing), Previdenciário e Constitucional II",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Teoria ativa: Preços de Transferência (Lei 14.596/2023), Juros sobre Capital Próprio, Simples Nacional (LC 123/2006) e PAF Federal (Dec. 70.235/72, CARF e Voto de Qualidade)",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Teoria + jurisprudência: Arrecadação e Recolhimento, Decadência/Prescrição (Súmula Vinculante 8 STF), Crimes Previdenciários (arts. 168-A e 337-A CP) e Jurisprudência STF/STJ",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Teoria dirigida: Organização do Estado, Repartição de Competências, Administração Pública (arts. 37–41) e Estrutura dos Três Poderes",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Questões FGV (25 questões): PAF/CARF, Preços de Transferência e Crimes Previdenciários",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2: prazos do Decreto 70.235/72, SV 8 STF e arts. 37–41 CF/88",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Active Recall: listar todas as diferenças entre apropriação indébita (168-A) e sonegação (337-A)"
+  },
+  {
+    "dia": 24,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "IA Generativa & Portaria RFB 647/2026, PAD/Responsabilidade Civil e Probabilidade/Bayes",
+    "blocos": [
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Teoria ativa (NOVIDADE 2026): IA Generativa, LLMs, Embeddings, RAG, Engenharia de Prompts, Alucinação/Viés, Computação em Nuvem, Segurança da Informação e Portaria RFB nº 647/2026",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Teoria dirigida: Organização Administrativa, Agentes Públicos (Lei 8.112/90 — Regime Disciplinar e PAD) e Responsabilidade Civil do Estado",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Teoria + exercícios: Análise Combinatória (Permutação, Arranjo, Combinação), Probabilidade Condicional e Teorema de Bayes no padrão FGV",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Questões comentadas FGV (25 questões): IA Generativa, Portaria RFB 647/2026 e Probabilidade/Bayes",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2: princípios da Portaria RFB 647/2026, prazos de PAD e fórmula de Bayes",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Método Feynman: explicar como RAG reduz alucinação em LLMs e quais limites impõe a Portaria RFB 647/2026"
+  },
+  {
+    "dia": 25,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Microeconomia & Falhas de Mercado, Gestão Estratégica e Controle de Constitucionalidade",
+    "blocos": [
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Teoria Pareto 80/20: Microeconomia Essencial — Oferta/Demanda, Elasticidades, Estruturas de Mercado, Falhas de Mercado (Externalidades, Assimetria) e Bens Públicos",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Administração Geral e Pública",
+        "moduloPath": "04-direito-publico-e-gestao/04-administracao-geral-e-publica.md",
+        "atividade": "Teoria Pareto 80/20: Planejamento Estratégico (BSC, SWOT, 5 Forças), Gestão por Processos, Qualidade (PDCA/5W2H), Motivação e Cultura Organizacional",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Teoria ativa: Controle de Constitucionalidade (Difuso e Concentrado — ADI/ADC/ADPF), Ordem Financeira, Orçamentária e Tributária na CF/88",
+        "duracaoMin": 95,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Bateria FGV (25 questões): Controle de Constitucionalidade, Falhas de Mercado e BSC/Processos",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Revisão SM-2: legitimados ADI/ADC/ADPF, classificação de bens públicos e perspectivas do BSC",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Pareto 80/20: foco exclusivo nos temas de alta incidência em Economia e Administração sem perfeccionismo"
+  },
+  {
+    "dia": 26,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Macroeconomia/LRF, Lei 14.133/2021 + Improbidade 14.230 e Inglês Técnico FGV",
+    "blocos": [
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Teoria Pareto: Macroeconomia, Política Fiscal e Monetária, Déficit/Dívida Pública, Incidência Tributária e Lei de Responsabilidade Fiscal (LC 101/2000)",
+        "duracaoMin": 90,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Teoria ativa: Nova Lei de Licitações e Contratos (Lei 14.133/2021 — modalidades, dispensa/inexigibilidade) + Improbidade Administrativa (Lei 14.230/2021 — exigência de dolo) + Lei 9.784/99",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Língua Inglesa",
+        "moduloPath": "05-basicas-exatas-e-dados/03-lingua-inglesa.md",
+        "atividade": "Leitura estratégica FGV: Skimming/Scanning, Falsos Cognatos, Vocabulário Fiscal/Aduaneiro/Econômico + 15 questões comentadas",
+        "duracaoMin": 80,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Bateria FGV (20 questões): Lei 14.133/2021, Improbidade (Lei 14.230/2021) e LRF",
+        "duracaoMin": 55,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Revisão SM-2: limites da LRF, modalidades da Lei 14.133 e prescrição na Improbidade (8 anos)",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Prática de Evocação: listar todas as mudanças da Lei 14.230/2021 na Improbidade sem consultar o texto"
+  },
+  {
+    "dia": 27,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Governança/Orçamento, Estatística Inferencial e Discursiva #4 (Aduaneiro)",
+    "blocos": [
+      {
+        "disciplina": "Administração Geral e Pública",
+        "moduloPath": "04-direito-publico-e-gestao/04-administracao-geral-e-publica.md",
+        "atividade": "Teoria ativa: Evolução da Adm. Pública, Governança, Compliance, Accountability, Governo Digital e Ciclo Orçamentário (PPA, LDO, LOA e Princípios Orçamentários)",
+        "duracaoMin": 85,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Teoria + fórmulas: Estatística Descritiva (média/mediana/variância/desvio-padrão), Distribuições (Binomial, Poisson, Normal/Z-Score), Testes de Hipóteses e Regressão Linear",
+        "duracaoMin": 100,
+        "tipo": "teoria"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Redação cronometrada (35 min, 20–30 linhas): Estudo de Caso 4 — Legislação Aduaneira (Valoração Aduaneira AVA-GATT) + Espelho 30 pts",
+        "duracaoMin": 90,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Bateria FGV (20 questões): Estatística Descritiva/Inferencial e PPA/LDO/LOA",
+        "duracaoMin": 50,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Revisão SM-2: propriedades da Normal, erro Tipo I vs. Tipo II e princípios orçamentários",
+        "duracaoMin": 35,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 35,
+    "tecnicaDoDia": "Dual Coding: tabela de Erros Tipo I (alfa) e Tipo II (beta) + prazos de envio PPA/LDO/LOA"
+  },
+  {
+    "dia": 28,
+    "semana": 4,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "100% do Edital Coberto! Blindagem Anti-Zero do Módulo I + Português Sintaxe",
+    "blocos": [
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Teoria cirúrgica + questões: Concordância, Regência, Crase e Pontuação com Valor Semântico na FGV (25 questões)",
+        "duracaoMin": 90,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão R2 Integrada do Módulo I: Bateria cronometrada de 45 questões cobrindo TODAS as 8 disciplinas básicas (teste anti-zero!)",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Auditoria do Caderno de Erros da Semana 4 (Classificação E1–E5 e criação de cartões corretivos)",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Revisão geral SM-2 semanal (zerar toda a fila das 15 disciplinas)",
+        "duracaoMin": 60,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 70,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Marco de Blindagem Anti-Zero: auditar taxa de acerto mínima >= 50% em cada uma das 15 matérias"
+  },
+  {
+    "dia": 29,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Aquecimento Pré-Simulado 01: Revisão Geral do Módulo II e Esqueleto Discursivo",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão rápida de Lei Seca e Súmulas + 15 questões de calibração (CTN + LC 225/2026)",
+        "duracaoMin": 80,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão rápida de Regimes Especiais, Despacho e Perdimento + 15 questões mistas com Comex",
+        "duracaoMin": 80,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão de fórmulas e CPCs + 15 questões mistas com Auditoria e Previdenciário",
+        "duracaoMin": 85,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Leitura tática dos conectivos, estrutura de 20–30 linhas e protocolo de tempo do Simulado 01",
+        "duracaoMin": 45,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2 leve de véspera de simulado (prioridade Crítica e Alta)",
+        "duracaoMin": 40,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Preparação de Simulado: calibrar estratégia das 3 Passadas e dormir 8 horas antes do Dia 30"
+  },
+  {
+    "dia": 30,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "SIMULADO 01 COMPLETO FGV — Diagnóstico e Calibração (70 Questões + 2 Discursivas)",
+    "blocos": [
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "TURNO MANHÃ CRONOMETRADO (2h15): 30 Questões Módulo I (Peso 1) + 2 Questões Discursivas (Direito Tributário e Legislação Aduaneira, 20–30 linhas cada) — sem consulta!",
+        "duracaoMin": 135,
+        "tipo": "simulado"
+      },
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "TURNO TARDE CRONOMETRADO (2h15): 40 Questões Módulo II (Peso 2) cobrindo todas as 7 Específicas — aplicando protocolo das 3 Passadas e preenchimento de cartão!",
+        "duracaoMin": 135,
+        "tipo": "simulado"
+      },
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "Conferência preliminar de gabarito oficial e cálculo do Boletim FGV (Peso 1, Peso 2, trava dos 50% e checagem de zeros)",
+        "duracaoMin": 60,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 curta (apenas cartões vencidos hoje, sem cartões novos)",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 70,
+    "metaFlashcards": 25,
+    "tecnicaDoDia": "Inoculação de Estresse: reproduzir condições reais de prova (caneta preta, folha pautada, Suspiro Fisiológico)"
+  },
+  {
+    "dia": 31,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Autópsia Cirúrgica do Simulado 01 e Recalibração dos 30 Dias Finais",
+    "blocos": [
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "Correção detalhada de todas as 30 questões do Módulo I + classificação de cada erro (E1 a E5) no Caderno de Erros",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "Correção detalhada de todas as 40 questões do Módulo II (Peso 2) + registro cirúrgico de lacunas contábeis, tributárias e aduaneiras",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "Autoavaliação rigorosa das 2 Discursivas do Simulado 01 item a item contra os Espelhos de 30,00 pts + reescrita dos parágrafos deficientes",
+        "duracaoMin": 90,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Simulado 01 — Calibração",
+        "moduloPath": "06-discursiva-e-simulados/02-simulado-01-fgv-completo.md",
+        "atividade": "Transformação dos erros E1/E2 do Simulado 01 em Flashcards SM-2 + revisão diária da fila",
+        "duracaoMin": 60,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 20,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Prática Deliberada: o Simulado só gera pontos na hora em que você disseca 100% dos erros no dia seguinte"
+  },
+  {
+    "dia": 32,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Aprofundamento Peso 2 (Bloco A): Contabilidade Avançada, CTN e SQL/Pandas",
+    "blocos": [
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Bateria FGV sob cronômetro (25 questões): DFC Indireta, MEP com Lucros Não Realizados, Consolidação e CPC 06/25/27/47",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria FGV (25 questões): Casos complexos de Responsabilidade Tributária, Decadência/Prescrição e Crédito Tributário",
+        "duracaoMin": 100,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Treino prático de código FGV (20 questões): SQL Window Functions/CTEs + Snippets Python/Pandas e R",
+        "duracaoMin": 100,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão SM-2 diária (incluindo cartões criados dos erros do Simulado 01)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 70,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Treino Sob Pressão: cronometrar máximo de 2m45s por questão de Contabilidade"
+  },
+  {
+    "dia": 33,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Aprofundamento Peso 2 (Bloco B): Aduaneiro, Comex e Maratona Português FGV",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Bateria FGV (25 questões): Despacho Aduaneiro, Canais de Conferência, Regimes Especiais, Interposição Fraudulenta e Perdimento",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Bateria FGV (25 questões): INCOTERMS 2020, 6 Métodos do AVA-GATT, Defesa Comercial e OMC/Mercosul",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Maratona cronometrada (30 questões FGV 2023–2026): Interpretação, Reescrita, Coesão e Tipologia Textual",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão SM-2 diária: Aduaneiro, Comex e padrões recorrentes de Português FGV",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 80,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Calibração FGV: registrar no Caderno de Erros cada divergência de raciocínio em Português (Erro E5)"
+  },
+  {
+    "dia": 34,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Aprofundamento Reforma Tributária, Auditoria NBC TA e Discursiva #5 (Tributário)",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Aprofundamento + 25 questões FGV: LC 214/2025 (CBS, Imposto Seletivo, Split Payment, Regimes Específicos, Transição) + IRPJ/PIS-COFINS",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Bateria FGV (25 questões): NBC TA 240, 315, 330, 500, 530, 570, 700, 705 e 706 + Auditoria Digital/SPED",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Redação cronometrada (35 min, 20–30 linhas): Estudo de Caso 5 — Direito Tributário (Reforma Tributária CBS/IS ou LC 225/2026) + Espelho 30 pts",
+        "duracaoMin": 100,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2 diária: Reforma Tributária, NBC TA e teses discursivas",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 50,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Método Feynman na Discursiva: revisar se cada subitem do comando recebeu resposta direta na 1ª frase"
+  },
+  {
+    "dia": 35,
+    "semana": 5,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Aprofundamento Previdenciário + Manutenção Anti-Zero Módulo I + Caderno de Erros",
+    "blocos": [
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Bateria FGV (30 questões): Salário-de-Contribuição (art. 28 §9º), Retenção 11%, CPRB, Segurados e Jurisprudência STF/STJ",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Revisão mista anti-zero do Módulo I (30 questões): Economia/LRF, Administração, Constitucional, Administrativo, RLM e Inglês",
+        "duracaoMin": 100,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Auditoria do Caderno de Erros da Semana 5 + revisão das notas Feynman da semana",
+        "duracaoMin": 95,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão SM-2 semanal consolidada (zerar fila completa)",
+        "duracaoMin": 55,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 60,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Revisão Espaçada R2 semanal + consolidação de memória de longo prazo"
+  },
+  {
+    "dia": 36,
+    "semana": 6,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Imersão Fluência em Dados 2026, Análise de Balanços/CPCs e Administrativo FGV",
+    "blocos": [
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Imersão FGV (35 questões): Big Data, Microsoft Fabric, Lakehouse, ML (métricas e validação), IA Generativa/RAG e Portaria RFB nº 647/2026",
+        "duracaoMin": 115,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Aprofundamento + 25 questões FGV: Análise de Demonstrações Financeiras (Liquidez, Rentabilidade, Endividamento, Ciclos) + CPC 01/04/16/46/48",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Bateria FGV (25 questões): Lei 14.133/2021 (Licitações/Contratos), Improbidade (Lei 14.230/2021) e Processo Administrativo Disciplinar",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2 diária: Portaria RFB 647/2026, fórmulas de análise de balanços e Lei 14.133",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 85,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Interleaving de Alta Intensidade: Tecnologia/Dados + Contabilidade + Direito Administrativo"
+  },
+  {
+    "dia": 37,
+    "semana": 6,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Lei Seca Aduaneira (Dec. 6.759/09), Constitucional FGV e Simulado de Inglês Técnico",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Lei Seca Dirigida (Regulamento Aduaneiro: II/IE, Regimes Especiais, Infrações/Penalidades e OEA) + 25 questões FGV",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Bateria FGV (25 questões): Direitos Fundamentais, Administração Pública, Controle de Constitucionalidade e Sistema Tributário",
+        "duracaoMin": 100,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Língua Inglesa",
+        "moduloPath": "05-basicas-exatas-e-dados/03-lingua-inglesa.md",
+        "atividade": "Simulado temático (20 questões FGV): Textos técnicos sobre tributação internacional (OCDE/Pillar Two), comércio exterior e IA",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão SM-2 diária: prazos aduaneiros, controle constitucional e falsos cognatos",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 70,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Leitura Ativa de Lei Seca: grifar exclusivamente prazos, competências e exceções no RA"
+  },
+  {
+    "dia": 38,
+    "semana": 6,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Lei Seca CTN + LC 225/2026, Bateria RLM/Estatística e Economia/LRF",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Lei Seca Dirigida (CTN arts. 96–208 + LC 225/2026 integral) + 30 questões FGV de alto nível",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Bateria FGV cronometrada (25 questões): Lógica, Combinatória, Probabilidade/Bayes, Normal/Z-Score e Regressão Linear",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Bateria FGV (20 questões): Falhas de Mercado, Elasticidade, Política Fiscal/Monetária e LRF (LC 101/2000)",
+        "duracaoMin": 90,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 diária: CTN, LC 225/2026, fórmulas de Estatística e LRF",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 75,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Prática Deliberada: refazer na hora qualquer cálculo errado de Probabilidade/Estatística (Erro E4)"
+  },
+  {
+    "dia": 39,
+    "semana": 6,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Tributos Federais + Reforma, Comex Integral e Administração/Orçamento",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Bateria FGV (30 questões): IRPF, IRPJ/CSLL, IPI, PIS/COFINS insumos, PAF/CARF, Preços de Transferência e LC 214/2025",
+        "duracaoMin": 115,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Bateria FGV (30 questões): OMC, Mercosul/TEC, Regras de Origem, AVA-GATT, INCOTERMS 2020 e Câmbio/Balanço de Pagamentos",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Administração Geral e Pública",
+        "moduloPath": "04-direito-publico-e-gestao/04-administracao-geral-e-publica.md",
+        "atividade": "Bateria FGV (20 questões): Gestão Estratégica, Processos, Governança Pública, Accountability e PPA/LDO/LOA",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Revisão SM-2 diária: Legislação Tributária, Comex e Orçamento Público",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 80,
+    "metaFlashcards": 40,
+    "tecnicaDoDia": "Velocidade Controlada: mirar taxa de acerto >= 85% em Comércio Internacional (cofre de pontos)"
+  },
+  {
+    "dia": 40,
+    "semana": 6,
+    "fase": "Fase 2 — Completude de Edital, Discursiva Semanal e Dados/Aduaneiro",
+    "titulo": "Fechamento da Fase 2: Discursiva #6 (Aduaneiro) + Revisão R3 de 30 Dias",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Redação cronometrada (35 min, 20–30 linhas): Estudo de Caso 6 — Legislação Aduaneira (Regimes Especiais: Drawback / Admissão Temporária) + Espelho 30 pts",
+        "duracaoMin": 95,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão R3 (30 dias): Bateria Mista de 50 Questões FGV abrangendo TODAS as 7 disciplinas do Módulo II (Peso 2)",
+        "duracaoMin": 140,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Auditoria do Caderno de Erros da Fase 2 (atualizar ranking de prioridades para a Fase 3)",
+        "duracaoMin": 75,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão SM-2 consolidada da Fase 2 (zerar atrasados + cartões críticos)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 50,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Revisão R3 (30 dias) + Benchmarking de evolução desde o Simulado 01"
+  },
+  {
+    "dia": 41,
+    "semana": 6,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Início Fase 3: Jurisprudência Tributária STF/STJ, Contabilidade Difícil e Português Difícil",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Maratona Lei Seca & Jurisprudência I: Súmulas Vinculantes, Súmulas STJ/STF, Temas de Repercussão Geral e LC 225/2026 + 25 questões difíceis",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Bateria Nível Difícil FGV (25 questões): Casos integrados de múltiplos eventos afetando simultaneamente BP, DRE e DFC",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Bateria Nível Difícil FGV (25 questões): Semântica fina, pressuposição, ambiguidade e reescrita avançada",
+        "duracaoMin": 90,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 diária: jurisprudência quente STF/STJ e pegadinhas contábeis",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 75,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Análise de Súmulas: associar cada Súmula STJ/STF a um mini-caso concreto de 1 linha"
+  },
+  {
+    "dia": 42,
+    "semana": 6,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Jurisprudência Aduaneira, Literalidade NBC TA e Bateria Difícil de Dados",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Maratona Lei Seca & Jurisprudência II: STJ/TRF sobre Perdimento, Interposição Fraudulenta, Revisão Aduaneira e Decadência + 25 questões difíceis",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão Literal NBC TA 200–706 + 30 questões difíceis de Opinião Modificada, Ênfase/Outros Assuntos e Amostragem Estatística",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Bateria Nível Difícil FGV (25 questões): Queries SQL analíticas complexas, Pandas/R e governança de IA Generativa",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão SM-2 semanal consolidada (zerar atrasados + cartões de NBC TA e SQL)",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 80,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Teste de Mesa: executar manualmente todas as queries SQL e códigos Pandas na margem"
+  },
+  {
+    "dia": 43,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Revisão Integral LC 214/2025, Jurisprudência Previdenciária e Caderno de Erros Lote 1",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão Integral de Lei Seca: LC 214/2025 (CBS, Imposto Seletivo, Split Payment, Cashback, Transição 2026–2033) + Lei 14.596/2023 + 25 questões",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Jurisprudência STF/STJ: Terço Constitucional de Férias, Salário-Maternidade, Aviso Prévio Indenizado, Retenção 11% e Crimes + 25 questões",
+        "duracaoMin": 100,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Refação do Caderno de Erros — Lote 1 (Módulo II: refazer 30 questões erradas nas Semanas 1–5 sem olhar o comentário)",
+        "duracaoMin": 100,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2 diária: LC 214/2025 e teses previdenciárias STF/STJ",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 80,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Zeramento de Erros: toda questão acertada na refação sai do estado crítico; toda reincidência vira flashcard vermelho"
+  },
+  {
+    "dia": 44,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Comex Sob Relógio, Cálculos Contábeis Rápidos e Lei Seca Direito Público",
+    "blocos": [
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Revisão cirúrgica + 40 questões FGV cronometradas: AVA-GATT, INCOTERMS 2020, Defesa Comercial, OMC e Mercosul",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão de fórmulas e lançamentos + 25 questões cronometradas: DFC Indireta, MEP, DVA e CPC 06/25/47",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Lei Seca Quente: CF/88 arts. 37–41 e 145–169 + Lei 14.133/2021 + Lei 14.230/2021 (Improbidade) + 20 questões mistas",
+        "duracaoMin": 95,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Revisão SM-2 diária: Comex, lançamentos contábeis e Lei Seca Constitucional/Administrativa",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 85,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Treino de Ritmo de Tarde: manter média <= 2m30s por questão no bloco Comex + Contabilidade"
+  },
+  {
+    "dia": 45,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Simulação de Stress do Turno da Manhã: 30 Básicas + Discursiva #7 (Tributário)",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "MINI-SIMULADO MATINAL CORRIDO (120 min sem pausa): 30 Questões Módulo I (todas as 8 básicas) + Redação Completa (20–30 linhas) do Estudo de Caso 7 (Direito Tributário) — aplicando o Sanduíche Estratégico!",
+        "duracaoMin": 120,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Correção cirúrgica imediata das 30 básicas + Autoavaliação rigorosa do Estudo de Caso 7 pelo Espelho Oficial de 30,00 pts",
+        "duracaoMin": 95,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Bateria complementar (25 questões FGV) nas 2 disciplinas básicas com menor desempenho no mini-simulado",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão SM-2 diária: cartões críticos de Direito Tributário e Discursiva",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 55,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Sanduíche Matinal: validar na prática a transição rápida entre questões básicas e redação técnica"
+  },
+  {
+    "dia": 46,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Super-Sexta dos 39%: Tributário Difícil, Aduaneiro Difícil e Revisão Dados 2026",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Bateria Nível Difícil FGV (35 questões): Casos interdisciplinares integrando CF/88, CTN, Súmulas STJ/STF e LC 225/2026",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Bateria Nível Difícil FGV (35 questões): Casos complexos de Regimes Especiais, Despacho, Valoração, Perdimento e OEA",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão Integral Direcionada: Portaria RFB 647/2026, Microsoft Fabric, SQL, Python/R, ML e IA Generativa + 20 questões",
+        "duracaoMin": 95,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 diária: Super-Núcleo Tributário/Aduaneiro + Fluência em Dados",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 90,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Foco no Duopólio (38,57% da Nota): consolidar acertos >= 80% em Tributário e Aduaneiro"
+  },
+  {
+    "dia": 47,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Maratona Legislação Tributária, Auditoria Difícil e Fórmulas de RLM/Estatística",
+    "blocos": [
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Bateria Nível Difícil FGV (35 questões): IRPJ/CSLL Lucro Real, IPI, PIS/COFINS, PAF/CARF e LC 214/2025 (CBS/IS)",
+        "duracaoMin": 115,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Bateria Nível Difícil FGV (30 questões): Risco de Distorção Relevante, Fraude, Continuidade, Relatórios Modificados e SPED",
+        "duracaoMin": 105,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Revisão da Folha de Fórmulas + 25 questões cronometradas (Lógica, Combinatória, Bayes, Normal/Z-Score e Regressão)",
+        "duracaoMin": 95,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão SM-2 diária: Legislação Tributária, NBC TA e fórmulas de Estatística",
+        "duracaoMin": 45,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 90,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Prática Deliberada: checar velocidade e acurácia em cálculos de Estatística sob relógio"
+  },
+  {
+    "dia": 48,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Previdenciário Difícil, Caderno de Erros Lote 2 (Módulo I) e Flash Economia/Adm",
+    "blocos": [
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Bateria Nível Difícil FGV (35 questões): Custeio integral, Art. 28 §9º, Retenção 11%, CPRB, Súmulas e Crimes Previdenciários",
+        "duracaoMin": 110,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Refação do Caderno de Erros — Lote 2 (Módulo I: refazer 35 questões erradas de Português, Dados, Direito Público, RLM e Inglês)",
+        "duracaoMin": 110,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Administração Geral e Pública",
+        "moduloPath": "04-direito-publico-e-gestao/04-administracao-geral-e-publica.md",
+        "atividade": "Revisão Flash Pareto (20 tópicos campeões FGV): Economia/LRF + Administração/Governança/Orçamento + 20 questões rápidas",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão SM-2 semanal consolidada (zerar toda a fila)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 90,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Consolidação de Piso: blindar 100% das disciplinas de 6 questões contra o risco de eliminação"
+  },
+  {
+    "dia": 49,
+    "semana": 7,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Aquecimento Pré-Simulado 02: Prazos, Exceções, Pegadinhas FGV e Espelhos 30/30",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão consolidada de Prazos Críticos e Exceções Constitucionais (Tributário, Reforma LC 214/2025 e LC 225/2026)",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão consolidada de Prazos Aduaneiros, Regimes Especiais, INCOTERMS 2020 e Métodos AVA-GATT",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Leitura analítica de 2 Espelhos Discursivos nota 30/30 (1 Tributário + 1 Aduaneiro) para fixar padrão de fundamentação",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão leve de 20 questões rápidas de calibração (Contabilidade + Auditoria + Dados)",
+        "duracaoMin": 60,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão SM-2 de prioridade Crítica + descanso noturno antecipado para o Simulado 02",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 30,
+    "metaFlashcards": 45,
+    "tecnicaDoDia": "Higiene do Sono Pré-Simulado: desligar telas 1h antes de dormir e simular logística do domingo"
+  },
+  {
+    "dia": 50,
+    "semana": 8,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "SIMULADO 02 COMPLETO — RETA FINAL FGV (Nível Difícil: 70 Questões + 2 Discursivas)",
+    "blocos": [
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "TURNO MANHÃ CRONOMETRADO (2h15): 30 Questões Módulo I Nível Difícil + 2 Discursivas Inéditas (Direito Tributário e Legislação Aduaneira, 20–30 linhas) — modo prova real!",
+        "duracaoMin": 135,
+        "tipo": "simulado"
+      },
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "TURNO TARDE CRONOMETRADO (2h15): 40 Questões Módulo II Nível Difícil (Peso 2) — executando estratégia completa das 3 Passadas e gestão minuto a minuto!",
+        "duracaoMin": 135,
+        "tipo": "simulado"
+      },
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Apuração do Boletim Oficial FGV (comparação de evolução Simulado 01 → Simulado 02 nas 15 disciplinas e nas 4 travas eliminatórias)",
+        "duracaoMin": 60,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão SM-2 curta (apenas cartões vencidos do dia)",
+        "duracaoMin": 30,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 70,
+    "metaFlashcards": 25,
+    "tecnicaDoDia": "Ensaio Geral Completo: testar alimentação de intervalo, caneta preta e protocolo de chute calibrado"
+  },
+  {
+    "dia": 51,
+    "semana": 8,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Autópsia Cirúrgica do Simulado 02 e Mapa Final dos 9 Dias Restantes",
+    "blocos": [
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Correção aprofundada das 30 questões do Módulo I + classificação dos erros (E1–E5) no Caderno de Erros",
+        "duracaoMin": 90,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Correção aprofundada das 40 questões do Módulo II (Peso 2) + lista cirúrgica de ajustes para a Revisão Turbo",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Autoavaliação linha a linha das 2 Discursivas do Simulado 02 contra os Espelhos de 30,00 pts",
+        "duracaoMin": 90,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Criação de flashcards de emergência para cada erro do Simulado 02 + revisão SM-2 diária",
+        "duracaoMin": 60,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 20,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Cirurgia Pós-Simulado: todo erro do Simulado 02 tem prioridade máxima na semana da Revisão Turbo"
+  },
+  {
+    "dia": 52,
+    "semana": 8,
+    "fase": "Fase 3 — Reta de Aprofundamento, Simulados e Lei Seca/Jurisprudência",
+    "titulo": "Fechamento da Fase 3: Discursiva #8 (Aduaneiro) + Refação Erros Simulado 02",
+    "blocos": [
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Última Redação Completa Cronometrada (35 min, 20–30 linhas): Estudo de Caso 8 — Legislação Aduaneira (Revisão Aduaneira & Canal Cinza) + Espelho 30 pts",
+        "duracaoMin": 100,
+        "tipo": "discursiva"
+      },
+      {
+        "disciplina": "Simulado 02 — Reta Final",
+        "moduloPath": "06-discursiva-e-simulados/03-simulado-02-reta-final-fgv.md",
+        "atividade": "Refação do Caderno de Erros — Lote 3: refazer todas as questões erradas do Simulado 02 + 20 questões de reforço das 2 matérias de menor pontuação",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão de todos os 4 casos discursivos de Direito Tributário produzidos ao longo do curso (checklist de teses)",
+        "duracaoMin": 80,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão SM-2 diária: baralho completo de Discursiva + cartões críticos",
+        "duracaoMin": 60,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 45,
+    "metaFlashcards": 50,
+    "tecnicaDoDia": "Fechamento de Ciclo Discursivo: 8 casos completos (4 DT + 4 LA) dominados com padrão 30/30"
+  },
+  {
+    "dia": 53,
+    "semana": 8,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 1 — Super-Núcleo Tributário e Reforma (ZERO Teoria Nova)",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão Turbo de Quadros e Lei Seca: Exceções às Anterioridades, Imunidades, CTN (Responsabilidade, Decadência/Prescrição, MORECOPAR) e LC 225/2026",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão Turbo: LC 214/2025 (CBS, Imposto Seletivo, Split Payment, Cashback, Transição 2026–2033) + IRPJ/CSLL, IPI, PIS/COFINS e PAF/CARF",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Refação Turbo do Caderno de Erros de Direito Tributário e Legislação Tributária (30 questões selecionadas)",
+        "duracaoMin": 80,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Revisão SM-2 Crítica: todos os flashcards de prioridade Crítica do Núcleo Tributário",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 35,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Regra da Fase 4: ZERO conteúdo novo — velocidade máxima em quadros de exceções e erros antigos"
+  },
+  {
+    "dia": 54,
+    "semana": 8,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 2 — Super-Núcleo Aduaneiro e Comércio Internacional",
+    "blocos": [
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão Turbo de Prazos e Regras: Jurisdição, II/IE, Canais de Conferência, Revisão Aduaneira (5 anos), Regimes Especiais, Perdimento (art. 689) e OEA",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Revisão Turbo de Tabelas: INCOTERMS 2020 completos, 6 Métodos do AVA-GATT + Art. 8º, Defesa Comercial, OMC e Mercosul/TEC",
+        "duracaoMin": 110,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Refação Turbo do Caderno de Erros de Legislação Aduaneira e Comércio Internacional (30 questões)",
+        "duracaoMin": 85,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Comércio Internacional",
+        "moduloPath": "03-aduaneiro-e-comex/02-comercio-internacional.md",
+        "atividade": "Revisão SM-2 Crítica: baralho de Legislação Aduaneira e Comércio Internacional",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 35,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Active Recall de Decoreba: recitar de memória os 11 INCOTERMS 2020 e os 6 métodos do AVA-GATT"
+  },
+  {
+    "dia": 55,
+    "semana": 8,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 3 — Contabilidade (CPCs/Fórmulas) e Auditoria (NBC TA)",
+    "blocos": [
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Revisão Turbo: Resumo dos CPCs Campeões (00, 01, 03, 04, 06, 09, 16, 18, 25, 27, 36, 46, 47) + Folha de Fórmulas de DFC, MEP, Depreciação e Índices",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão Turbo: Matriz Completa das NBC TA (200, 240, 315, 320, 330, 500, 520, 530, 570, 700, 705, 706) + Auditoria Digital/SPED",
+        "duracaoMin": 105,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Contabilidade Geral e Avançada",
+        "moduloPath": "02-contabilidade-e-auditoria/01-contabilidade-geral-e-avancada.md",
+        "atividade": "Refação Turbo do Caderno de Erros de Contabilidade e Auditoria (30 questões)",
+        "duracaoMin": 85,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Auditoria",
+        "moduloPath": "02-contabilidade-e-auditoria/02-auditoria.md",
+        "atividade": "Revisão SM-2 Crítica: CPCs e NBC TA 705/706",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 35,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Verificação de Sinais: revisar a tabela de sinais da DFC Indireta e a matriz de opiniões modificadas"
+  },
+  {
+    "dia": 56,
+    "semana": 8,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 4 — Direito Previdenciário e Fluência em Dados 2026",
+    "blocos": [
+      {
+        "disciplina": "Direito Previdenciário",
+        "moduloPath": "01-nucleo-tributario/03-direito-previdenciario.md",
+        "atividade": "Revisão Turbo: Tabela Art. 28 §9º (Integra vs. Não Integra), Alíquotas, RAT/FAP, Retenção 11%, Segurados, SV 8 STF e Jurisprudência Quente",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão Turbo (Cheat-Sheet): SQL Analítico, Pandas/R, DW/Lakehouse/Microsoft Fabric, Métricas ML (Matriz de Confusão), IA Generativa/RAG e Portaria RFB 647/2026",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Refação Turbo do Caderno de Erros de Previdenciário e Fluência em Dados (30 questões)",
+        "duracaoMin": 80,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Fluência em Dados",
+        "moduloPath": "05-basicas-exatas-e-dados/01-fluencia-em-dados.md",
+        "atividade": "Revisão SM-2 Crítica: Previdenciário e Fluência em Dados",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 35,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Dual Coding Final: revisar cheat-sheets de 1 página de SQL/Pandas e Art. 28 §9º"
+  },
+  {
+    "dia": 57,
+    "semana": 9,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 5 — Blindagem do Módulo I (Português, Direito Público e RLM/Estatística)",
+    "blocos": [
+      {
+        "disciplina": "Língua Portuguesa",
+        "moduloPath": "05-basicas-exatas-e-dados/02-lingua-portuguesa-fgv.md",
+        "atividade": "Calibração de Ritmo FGV: 25 questões rápidas de semântica, coesão e reescrita + revisão das 10 pegadinhas FGV",
+        "duracaoMin": 90,
+        "tipo": "questoes"
+      },
+      {
+        "disciplina": "Direito Constitucional",
+        "moduloPath": "04-direito-publico-e-gestao/01-direito-constitucional.md",
+        "atividade": "Revisão Turbo de Quadros: Direitos Fundamentais, Controle de Constitucionalidade, Arts. 37–41 e Repartição de Competências",
+        "duracaoMin": 75,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Revisão Turbo: Atos/Poderes, Responsabilidade Civil, Lei 14.133/2021 (modalidades e dispensa), Improbidade (Lei 14.230/2021) e PAD",
+        "duracaoMin": 75,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+        "moduloPath": "05-basicas-exatas-e-dados/04-rlm-e-estatistica.md",
+        "atividade": "Revisão da Folha de Fórmulas: Equivalências/Negações, Combinatória, Bayes, Normal/Z-Score e Regressão + 15 questões rápidas",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Direito Administrativo",
+        "moduloPath": "04-direito-publico-e-gestao/02-direito-administrativo.md",
+        "atividade": "Revisão SM-2 Crítica do Módulo I",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Revisão em Alta Velocidade: focar exclusivamente em quóruns, prazos e fórmulas"
+  },
+  {
+    "dia": 58,
+    "semana": 9,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Revisão Turbo 6 — Proteção Anti-Zero (Economia/Adm/Inglês) + Todos os 8 Espelhos Discursivos",
+    "blocos": [
+      {
+        "disciplina": "Economia e Finanças Públicas",
+        "moduloPath": "04-direito-publico-e-gestao/03-economia-e-financas-publicas.md",
+        "atividade": "Revisão Turbo Anti-Zero: Falhas de Mercado, Bens Públicos, Política Fiscal/Monetária e Limites da LRF (LC 101/2000)",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Administração Geral e Pública",
+        "moduloPath": "04-direito-publico-e-gestao/04-administracao-geral-e-publica.md",
+        "atividade": "Revisão Turbo Anti-Zero: BSC/SWOT, PDCA/Processos, Governança Pública, PPA/LDO/LOA e Princípios Orçamentários",
+        "duracaoMin": 70,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Língua Inglesa",
+        "moduloPath": "05-basicas-exatas-e-dados/03-lingua-inglesa.md",
+        "atividade": "Revisão de Vocabulário Técnico-Fiscal/Aduaneiro + Falsos Cognatos + 12 questões rápidas de aquecimento",
+        "duracaoMin": 55,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Leitura Estratégica de TODOS os 8 Espelhos Discursivos (4 Direito Tributário + 4 Legislação Aduaneira): memorizar artigos, súmulas e estrutura de tópicos",
+        "duracaoMin": 115,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Legislação Aduaneira",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão SM-2 Crítica: baralho de Discursiva + Economia/Adm/Inglês",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 25,
+    "metaFlashcards": 60,
+    "tecnicaDoDia": "Impregnação de Espelhos: revisar os 8 modelos nota 30/30 para automatizar a escrita na manhã da prova"
+  },
+  {
+    "dia": 59,
+    "semana": 9,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Dia do Zeramento Definitivo do Caderno de Erros e Decoreba de Ouro",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Zeramento Definitivo do Caderno de Erros: refazer as últimas 40 questões reincidentes (Módulo I + Módulo II) com foco em neutralizar erros E2 (pegadinhas FGV)",
+        "duracaoMin": 120,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Decoreba de Ouro (Prazos, Alíquotas e Números-Chave): 5 anos CTN/RA, R$ 15 mi Devedor Contumaz (LC 225/2026), 11% retenção, 2026–2033 Reforma (LC 214/2025), limites LRF e prazos PAD/Improbidade",
+        "duracaoMin": 110,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Tributária",
+        "moduloPath": "01-nucleo-tributario/02-legislacao-tributaria-e-reforma.md",
+        "atividade": "Última rodada completa de Flashcards SM-2 de Prioridade Crítica (todas as 15 disciplinas)",
+        "duracaoMin": 70,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 40,
+    "metaFlashcards": 70,
+    "tecnicaDoDia": "Fechamento de Alta Confiança: encerrar os estudos pesados às 18h para maximizar o sono das 2 noites finais"
+  },
+  {
+    "dia": 60,
+    "semana": 9,
+    "fase": "Fase 4 — Revisão Turbo, Caderno de Erros, Decoreba e Véspera",
+    "titulo": "Véspera Controlada — Revisão Ultra-Leve (Manhã), Logística da Prova e Descanso Total",
+    "blocos": [
+      {
+        "disciplina": "Direito Tributário",
+        "moduloPath": "01-nucleo-tributario/01-direito-tributario.md",
+        "atividade": "Revisão ultra-leve de 1 página (sem resolver questões novas!): Exceções Constitucionais, Súmulas-Chave e LC 225/2026",
+        "duracaoMin": 50,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Legislação Aduaneira",
+        "moduloPath": "03-aduaneiro-e-comex/01-legislacao-aduaneira.md",
+        "atividade": "Revisão ultra-leve de 1 página: Canais de Parametrização, Regimes Especiais, Art. 689 Perdimento, INCOTERMS 2020 e AVA-GATT",
+        "duracaoMin": 50,
+        "tipo": "revisao"
+      },
+      {
+        "disciplina": "Discursiva — Direito Tributário",
+        "moduloPath": "06-discursiva-e-simulados/01-oficina-discursiva-fgv.md",
+        "atividade": "Revisão leve da estrutura de 20–30 linhas + 30 flashcards SM-2 críticos; TARDE E NOITE 100% OFF (kit de prova, local de prova, almoço planejado e sono às 22h!)",
+        "duracaoMin": 50,
+        "tipo": "flashcards"
+      }
+    ],
+    "metaQuestoes": 0,
+    "metaFlashcards": 30,
+    "tecnicaDoDia": "Protocolo de Desaceleração: Suspiro Fisiológico, caminhada leve, zero fóruns de concurso e 8h de sono restaurador"
+  }
+]

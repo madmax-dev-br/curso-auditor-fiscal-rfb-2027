@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "dc-01",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Aplicabilidade e Eficácia das Normas Constitucionais",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Determinada Emenda Constitucional acrescentou à Constituição da República um dispositivo estabelecendo que 'é livre o exercício da atividade de despacho aduaneiro por particulares, atendidas as exigências de qualificação técnica e idoneidade que a lei estabelecer'. Antes da edição da referida lei federal regulamentadora, João, bacharel em Comércio Exterior sem registro anterior, requereu habilitação para exercer imediatamente a atividade. À luz da classificação de José Afonso da Silva e da jurisprudência do STF, a norma constitucional fictícia possui eficácia:",
+    "alternativas": {
+      "A": "limitada de princípio institutivo, razão pela qual João não poderá exercer a atividade enquanto não sobrevier a lei federal integrativa.",
+      "B": "limitada de princípio programático, gerando apenas efeito negativo revogador das normas anteriores com ela incompatíveis.",
+      "C": "plena, de aplicabilidade direta, imediata e integral, sendo vedado ao legislador ordinário impor qualquer requisito ulterior de qualificação técnica.",
+      "D": "contida, produzindo efeitos imediatos e permitindo o exercício da atividade por João desde já, podendo lei futura restringir-lhe o alcance.",
+      "E": "absoluta, insuscetível de restrição legal ou alteração por nova emenda constitucional por tratar de liberdade profissional."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: normas de eficácia limitada de princípio institutivo dependem de lei integrativa para viabilizar o exercício do direito. (B) Incorreta: normas programáticas traçam metas/programas estatais. (C) Incorreta: norma plena não remete à lei a possibilidade de restringir seu alcance. (D) Correta: segue o modelo clássico do art. 5º, XIII, CF/88 — norma de eficácia contida (restringível), com aplicabilidade direta e imediata desde logo, mas sujeita a restrição por lei futura. (E) Incorreta: eficácia absoluta (Maria Helena Diniz) refere-se às cláusulas pétreas contra abolição por EC, não vedando restrição infraconstitucional autorizada no texto."
+  },
+  {
+    "id": "dc-02",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Sigilo Bancário, Fiscal e Compartilhamento com o MP (STF)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Durante procedimento regular de fiscalização federal instaurado contra a sociedade empresária Alfa Ltda., um Auditor-Fiscal da Receita Federal requisitou diretamente à instituição financeira, com base no art. 6º da LC nº 105/2001, os extratos bancários da contribuinte sem prévia ordem judicial. Constatada robusta omissão de receitas com indícios de sonegação fiscal, a Receita Federal concluiu o lançamento definitivo e encaminhou a íntegra do procedimento fiscalizatório ao Ministério Público Federal, também sem autorização judicial prévia, acompanhada de Relatório de Inteligência Financeira (RIF) produzido pela UIF/COAF. Segundo a jurisprudência consolidada do STF (ADIs 2.390/2.859 e Tema 990):",
+    "alternativas": {
+      "A": "ambos os atos são constitucionais, pois a requisição pela RFB opera mera transferência de sigilo e o compartilhamento do RIF e da íntegra do procedimento fiscalizatório com órgãos de persecução penal prescinde de autorização judicial prévia, resguardado o sigilo sob controle jurisdicional posterior.",
+      "B": "a requisição direta de dados bancários pela Receita Federal é constitucional, mas o compartilhamento da íntegra do procedimento fiscal com o MPF exige prévia autorização judicial.",
+      "C": "tanto a obtenção direta de dados bancários pela Receita Federal quanto o encaminhamento da íntegra do procedimento fiscal ao MPF são inconstitucionais por violarem a cláusula de reserva de jurisdição.",
+      "D": "apenas o compartilhamento do RIF pelo COAF independe de ordem judicial, devendo a RFB obter mandado judicial para acessar extratos bancários de pessoas jurídicas de direito privado.",
+      "E": "o acesso direto da RFB aos dados bancários é constitucional exclusivamente quando houver suspeita de crime contra a ordem tributária, sendo vedado em fiscalizações de natureza meramente administrativa."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: síntese fiel da jurisprudência vinculante do STF (transferência de sigilo da órbita bancária para a fiscal na LC 105/2001, desde que haja procedimento fiscal em curso, e compartilhamento direto com órgãos de persecução penal no Tema 990, resguardado o sigilo sob controle judicial posterior). (B) Incorreta: no Tema 990 (RE 1.055.941), o STF validou o compartilhamento sem ordem judicial tanto do RIF da UIF/COAF quanto da íntegra do procedimento fiscalizatório da RFB com o MP. (C) Incorreta: contraria as ADIs 2.390/2.859 e o Tema 990 do STF. (D) Incorreta: a RFB acessa diretamente dados bancários pelo art. 6º da LC 105/2001. (E) Incorreta: não exige suspeita criminal prévia, bastando processo administrativo instaurado ou procedimento fiscal em curso."
+  },
+  {
+    "id": "dc-03",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Inviolabilidade Domiciliar e Fiscalização Tributária",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Equipes de fiscalização tributária deslocaram-se até a sede da empresa Beta Comércio Ltda. às 14h de uma terça-feira. Após inspecionarem o salão de vendas aberto ao público, os agentes exigiram ingressar imediatamente na sala privativa da diretoria e no escritório contábil anexo — ambos de acesso restrito — para apreender discos rígidos e livros fiscais, apesar da recusa expressa do representante legal da sociedade e sem portarem mandado judicial, não havendo situação de flagrante delito, desastre ou socorro. À luz do art. 5º, XI, da CF/88 e da jurisprudência do STF, a conduta de ingresso forçado nos compartimentos privativos é:",
+    "alternativas": {
+      "A": "lícita, pois o conceito constitucional de 'casa' restringe-se exclusivamente ao domicílio residencial de pessoas naturais.",
+      "B": "lícita, em razão do atributo da autoexecutoriedade do poder de polícia fiscal exercido durante o período diurno.",
+      "C": "ilícita apenas se praticada no período noturno, visto que durante o dia o Fisco dispensa ordem judicial para buscas em pessoas jurídicas.",
+      "D": "lícita apenas quanto ao escritório contábil, por conter documentos de interesse fiscal obrigatório, sendo ilícita quanto à sala da diretoria.",
+      "E": "ilícita, pois a garantia da inviolabilidade domiciliar abrange compartimentos privados onde se exerce profissão ou atividade econômica não abertos ao público, exigindo consentimento ou determinação judicial (salvo flagrante, desastre ou socorro)."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: o STF adota conceito amplo de 'casa' (art. 5º, XI), abrangendo escritórios profissionais e compartimentos privados de empresas não abertos ao público. (B) Incorreta: a autoexecutoriedade do poder de polícia não afasta a cláusula constitucional de reserva de jurisdição. (C) Incorreta: mesmo durante o dia, sem consentimento, exige-se determinação judicial. (D) Incorreta: o escritório contábil de acesso restrito goza da mesma inviolabilidade. (E) Correta: sem consentimento do titular e fora das exceções de flagrante, desastre ou socorro, o ingresso em áreas privadas exige mandado judicial cumprido durante o dia, sob pena de ilicitude da prova (art. 5º, LVI)."
+  },
+  {
+    "id": "dc-04",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Nacionalidade e Perda Pós-EC nº 131/2023",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Mariana, brasileira nata e aprovada no concurso para Auditor-Fiscal da Receita Federal do Brasil, mudou-se anos antes para a Itália por motivos pessoais e adquiriu voluntariamente a nacionalidade italiana por naturalização, sem que houvesse imposição da lei italiana como condição para permanência ou exercício de direitos civis. Em 2026, Mariana retorna ao Brasil para tomar posse no cargo público, sem jamais ter formulado pedido de renúncia à nacionalidade brasileira. Considerando a redação atual da CF/88 (com a EC nº 131/2023):",
+    "alternativas": {
+      "A": "Mariana perdeu automaticamente a nacionalidade brasileira ao adquirir voluntariamente a cidadania italiana, ficando impedida de assumir cargo público efetivo federal.",
+      "B": "Mariana manteve a nacionalidade brasileira, pois, após a EC nº 131/2023, a aquisição voluntária de outra nacionalidade não acarreta mais a perda da nacionalidade brasileira, que exige pedido expresso perante autoridade competente (ressalvada apatridia).",
+      "C": "Mariana perdeu a condição de brasileira nata, convertendo-se em brasileira naturalizada, o que a impede de exercer o cargo de Auditor-Fiscal da RFB por ser privativo de brasileiro nato.",
+      "D": "Mariana somente manterá a nacionalidade brasileira se comprovar que a naturalização italiana decorreu de reconhecimento de nacionalidade originária pela lei estrangeira.",
+      "E": "Mariana não pode tomar posse como Auditora-Fiscal porque a Constituição veda a dupla nacionalidade para servidores de carreiras típicas de Estado."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: reflete a redação revogada antes da EC nº 131/2023. (B) Correta: com a EC nº 131/2023 (art. 12, §4º, II, CF/88), a perda da nacionalidade por iniciativa do brasileiro ocorre somente mediante pedido expresso perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia (e ainda podendo readquiri-la na forma da lei — §5º). (C) Incorreta: não existe conversão de nato em naturalizado, e o cargo de AFRFB não consta no rol taxativo do art. 12, §3º (MP3.COM). (D) Incorreta: exceção pertencente ao regime revogado anterior à EC 131/2023. (E) Incorreta: não existe vedação constitucional à dupla nacionalidade para servidores públicos."
+  },
+  {
+    "id": "dc-05",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Remédios Constitucionais",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Uma associação nacional de importadores, regularmente constituída há 8 meses, pretende impetrar Mandado de Segurança Coletivo em defesa de seus associados contra instrução normativa de efeitos concretos expedida pela Receita Federal que majorou indevidamente o valor aduaneiro de determinadas mercadorias. Paralelamente, um dos sócios da empresa associada deseja obter, mediante Habeas Data, acesso a relatórios de auditoria interna sobre a fiscalização de uma empresa concorrente. À luz da CF/88 e da jurisprudência dos Tribunais Superiores:",
+    "alternativas": {
+      "A": "tanto o Mandado de Segurança Coletivo quanto o Habeas Data são cabíveis e preenchem integralmente os requisitos constitucionais.",
+      "B": "a associação possui legitimidade para o Mandado de Segurança Coletivo, pois o requisito temporal de 1 ano aplica-se apenas a partidos políticos; o Habeas Data, porém, é incabível.",
+      "C": "o Mandado de Segurança Coletivo é incabível porque a associação não possui pelo menos 1 ano de funcionamento regular; e o Habeas Data é incabível porque visa a informações relativas a terceiros, e não a dados pessoais do impetrante.",
+      "D": "o Mandado de Segurança Coletivo é cabível independentemente do prazo de constituição quando se tratar de matéria tributária; o Habeas Data é cabível desde que haja prévia recusa administrativa.",
+      "E": "ambos os remédios são incabíveis exclusivamente porque a Constituição veda sua utilização em questões tributárias e aduaneiras."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: ambos os remédios falham em requisitos constitucionais expressos. (B) Incorreta: inverte o art. 5º, LXX, 'b' — o requisito de funcionamento há pelo menos 1 ano aplica-se justamente às associações (e não a partidos políticos, sindicatos ou entidades de classe). (C) Correta: associação com 8 meses não cumpre o requisito mínimo de 1 ano para o MS coletivo (art. 5º, LXX, 'b'); e o Habeas Data (art. 5º, LXXII) tem caráter personalíssimo, servindo apenas para dados relativos à pessoa do próprio impetrante, nunca de empresas concorrentes. (D) Incorreta: não há exceção tributária ao prazo de 1 ano das associações, nem HD para dados de terceiros. (E) Incorreta: o MS é amplamente cabível em matéria tributária e aduaneira."
+  },
+  {
+    "id": "dc-06",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Repartição de Competências (Art. 24 CF/88)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Na ausência de lei federal estabelecendo normas gerais sobre determinada matéria de Direito Financeiro e Orçamentário (art. 24, I e II, da CF/88), o Estado X editou a Lei Estadual nº 500/2023 regulamentando integralmente o tema em seu território. Em 2026, o Congresso Nacional promulgou a Lei Federal nº 15.000/2026 instituindo normas gerais nacionais sobre a mesma matéria, contendo dispositivos diretamente conflitantes com os artigos 4º a 8º da referida lei estadual. Segundo o art. 24 da CF/88:",
+    "alternativas": {
+      "A": "a Lei Estadual nº 500/2023 era inconstitucional desde a origem, pois Estados-membros não podem legislar antes da edição de normas gerais pela União.",
+      "B": "a superveniência da Lei Federal nº 15.000/2026 revoga definitivamente os artigos 4º a 8º da Lei Estadual nº 500/2023, extinguindo-os do ordenamento jurídico.",
+      "C": "a União não detinha competência para editar a Lei Federal nº 15.000/2026, pois, exercida a competência plena pelo Estado, opera-se preclusão legislativa federal.",
+      "D": "a Lei Estadual nº 500/2023 prevalece integralmente no território do Estado X pelo critério da especialidade federativa, afastando a incidência da lei federal.",
+      "E": "a superveniência da Lei Federal nº 15.000/2026 suspende a eficácia dos artigos 4º a 8º da Lei Estadual nº 500/2023 no que lhe for contrário, mantendo válida a parte compatível."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: art. 24, §3º garante competência legislativa plena aos Estados na inexistência de lei federal de normas gerais. (B) Incorreta: clássica pegadinha FGV — a lei federal superveniente NÃO revoga a lei estadual, apenas suspende sua eficácia (art. 24, §4º). (C) Incorreta: não existe preclusão legislativa da União no art. 24. (D) Incorreta: normas gerais federais prevalecem suspendendo a parte conflitante. (E) Correta: literalidade exata do art. 24, §4º, CF/88 ('suspende a eficácia da lei estadual, no que lhe for contrário')."
+  },
+  {
+    "id": "dc-07",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Poder Legislativo e CPIs (Art. 58 §3º CF/88)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma Comissão Parlamentar de Inquérito (CPI) regularmente instaurada na Câmara dos Deputados para apurar fraudes em regimes aduaneiros especiais deliberou, por maioria de seus membros e mediante decisão fundamentada, adotar as seguintes medidas contra empresários investigados: (I) quebra do sigilo fiscal e bancário; (II) interceptação de comunicações telefônicas em curso; (III) decretação de indisponibilidade de bens móveis e imóveis; e (IV) requisição de registros de dados telefônicos (extratos de ligações já realizadas). De acordo com a jurisprudência do STF sobre o art. 58, §3º, da CF/88, a CPI agiu dentro de seus poderes constitucionais apenas quanto às medidas:",
+    "alternativas": {
+      "A": "I e IV.",
+      "B": "I e II.",
+      "C": "I, III e IV.",
+      "D": "II e III.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: segundo o STF, a CPI federal (e estadual) pode quebrar sigilo fiscal, bancário e de dados telefônicos pretéritos/registros (medidas I e IV) por decisão fundamentada, mas NÃO pode decretar interceptação telefônica (II) nem indisponibilidade/bloqueio de bens (III), que estão sob reserva de jurisdição. (B) Incorreta: a medida II (interceptação telefônica em tempo real) exige ordem judicial (reserva de jurisdição, art. 5º, XII). (C) Incorreta: CPI não pode decretar indisponibilidade de bens (III). (D) Incorreta: tanto II quanto III violam a reserva de jurisdição. (E) Incorreta: II e III extrapolam os poderes da CPI."
+  },
+  {
+    "id": "dc-08",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Medida Provisória em Matéria Tributária e Reserva de LC",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 10 de novembro de 2026, o Presidente da República editou a Medida Provisória nº 1.200/2026 com três disposições distintas: (i) majoração de alíquotas do Imposto sobre a Renda (IR); (ii) instituição de normas gerais sobre decadência tributária; e (iii) majoração de alíquotas do Imposto sobre Produtos Industrializados (IPI). A referida MP foi convertida em lei somente em 15 de fevereiro de 2027. À luz dos arts. 62 e 146 da CF/88:",
+    "alternativas": {
+      "A": "todas as três disposições são válidas, produzindo efeitos imediatos a partir da edição da MP em novembro de 2026, respeitada apenas a anterioridade nonagesimal para o IPI.",
+      "B": "a MP é integralmente inconstitucional, pois a Constituição veda a utilização de medida provisória para disciplinar qualquer espécie tributária.",
+      "C": "a majoração do IR produz efeitos desde 1º de janeiro de 2027 por ter sido editada em 2026; a decadência tributária é válida porque não há hierarquia entre LC e LO; e o IPI depende de conversão até 31/12/2026.",
+      "D": "a majoração do IR só produzirá efeitos no exercício financeiro de 2028; as normas gerais sobre decadência tributária são formalmente inconstitucionais por violarem reserva de lei complementar; e a majoração do IPI não se sujeita à regra de conversão até o último dia do exercício de edição, observando a anterioridade nonagesimal.",
+      "E": "a majoração do IR produz efeitos a partir de 15 de fevereiro de 2027 (data da conversão), enquanto o IPI produz efeitos imediatos na data da publicação da MP por ser exceção absoluta a todas as anterioridades."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: viola art. 62, §1º, III e §2º da CF/88. (B) Incorreta: MP pode instituir/majorar tributos fora de reserva de LC. (C) Incorreta: erra os três pontos. (D) Correta: (1) art. 62, §2º: MP que majora imposto comum (IR) só produz efeitos no exercício seguinte se convertida em lei até o último dia do ano em que foi editada — convertida em fev/2027, só produz efeitos em 2028; (2) decadência tributária (normas gerais) é reservada a Lei Complementar (art. 146, III, 'b'), vedada a MP (art. 62, §1º, III); (3) IPI está excetuado do art. 62, §2º (junto com II, IE, IOF e IEG), submetendo-se apenas à anterioridade nonagesimal (art. 150, §1º). (E) Incorreta: IPI respeita anterioridade nonagesimal e IR respeita exercício seguinte à conversão."
+  },
+  {
+    "id": "dc-09",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Poder Executivo: Decreto Autônomo e Delegação",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Desejando reestruturar unidades administrativas da Receita Federal do Brasil, o Presidente da República delegou ao Ministro de Estado da Fazenda, por meio de ato normativo, a competência para: (I) dispor sobre a organização e o funcionamento de órgãos fazendários sem implicar aumento de despesa nem criação ou extinção de órgãos públicos; (II) extinguir 50 cargos públicos vagos de nível auxiliar; e (III) extinguir 20 cargos públicos atualmente ocupados por servidores estáveis, colocando-os em disponibilidade. Nos termos do art. 84, VI e parágrafo único, da CF/88:",
+    "alternativas": {
+      "A": "nenhuma das atribuições pode ser exercida por decreto nem delegada a Ministro de Estado, por violação ao princípio da reserva legal absoluta.",
+      "B": "as medidas I e II são constitucionais e delegáveis ao Ministro de Estado; a medida III é inconstitucional, pois a extinção de cargos ocupados exige lei em sentido formal.",
+      "C": "apenas a medida I pode ser delegada ao Ministro da Fazenda, sendo a extinção de cargos vagos atribuição indelegável do Presidente da República.",
+      "D": "todas as três medidas podem ser realizadas por decreto autônomo e delegadas ao Ministro de Estado da Fazenda.",
+      "E": "as medidas I e II são constitucionais, mas somente podem ser exercidas pelo Presidente da República, sendo vedada a delegação a Ministros de Estado."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: a EC 32/2001 autorizou o decreto autônomo no art. 84, VI e permitiu sua delegação no parágrafo único. (B) Correta: art. 84, VI, 'a' (organização/funcionamento sem aumento de despesa nem criação/extinção de órgãos) e 'b' (extinção de cargos/funções quando vagos) são delegáveis (par. único); já cargos ocupados exigem lei. (C) Incorreta: ambas as alíneas ('a' e 'b') do art. 84, VI são delegáveis aos Ministros de Estado, PGR ou AGU. (D) Incorreta: cargos ocupados não podem ser extintos por decreto autônomo (exigem lei formal, art. 48, X). (E) Incorreta: o parágrafo único do art. 84 expressamente autoriza a delegação."
+  },
+  {
+    "id": "dc-10",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Controle Difuso e Cláusula de Reserva de Plenário (SV 10)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Ao julgar apelação cível interposta por contribuinte em ação anulatória de débito fiscal, a 3ª Turma de determinado Tribunal Regional Federal (órgão fracionário) decidiu, por unanimidade, afastar a aplicação do art. 12 de uma lei federal tributária editada em 2022 sob o fundamento de que o dispositivo contrariava o princípio constitucional da isonomia, embora tenha consignado expressamente no acórdão que 'não estava declarando a inconstitucionalidade da norma, mas apenas deixando de aplicá-la ao caso concreto'. Inexistia pronunciamento anterior do Plenário daquele TRF ou do STF sobre a questão. Nesse cenário, à luz da CF/88 e da jurisprudência do STF:",
+    "alternativas": {
+      "A": "a decisão da Turma é plenamente válida, pois no controle difuso qualquer órgão fracionário pode afastar a aplicação de lei sem declará-la formalmente inconstitucional.",
+      "B": "a decisão é válida porque foi tomada por unanimidade dos desembargadores integrantes da 3ª Turma.",
+      "C": "a decisão viola a cláusula de reserva de plenário (art. 97 da CF/88) e a Súmula Vinculante nº 10, sendo impugnável por meio de Reclamação ao STF.",
+      "D": "a decisão viola o art. 97 da CF/88 apenas porque se trata de lei tributária federal, cuja análise depende de provocação do PGR em ADI.",
+      "E": "o afastamento da lei federal pelo órgão fracionário somente violaria a Súmula Vinculante nº 10 se a norma fosse anterior à Constituição de 1988."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: afastar incidência de lei por fundamento constitucional equivale materialmente à declaração de inconstitucionalidade. (B) Incorreta: unanimidade da Turma não substitui maioria absoluta do Plenário/Órgão Especial. (C) Correta: literalidade da Súmula Vinculante nº 10 do STF (violação ao art. 97 da CF/88 quando órgão fracionário afasta incidência de lei pós-constitucional sem decisão anterior do Plenário/Órgão Especial ou do STF), ensejando Reclamação ao STF (art. 103-A, §3º). (D) Incorreta: o art. 97 vale para qualquer lei no controle difuso. (E) Incorreta: para leis pré-constitucionais (juízo de recepção), o STF justamente dispensa a reserva de plenário."
+  },
+  {
+    "id": "dc-11",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Controle Concentrado: ADI, ADPF e Legitimados",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Determinado Município editou lei em 2025 instituindo taxa de fiscalização considerada contrária a preceito fundamental da CF/88. Paralelamente, uma federação estadual de indústrias pretende questionar perante o STF lei federal de 1980 (anterior à CF/88) que supostamente ofende a livre iniciativa. Diante do sistema brasileiro de controle concentrado de constitucionalidade:",
+    "alternativas": {
+      "A": "ambas as normas (lei municipal posterior à CF/88 e lei federal pré-constitucional) só podem ser objeto de controle concentrado no STF por meio de ADPF, observada a subsidiariedade; ademais, federação estadual não detém legitimidade ativa (art. 103, IX, exige confederação sindical ou entidade de classe de âmbito nacional).",
+      "B": "contra a lei municipal de 2025 cabe ADI diretamente no STF; e a federação estadual possui legitimidade universal para ajuizar ADPF contra a lei federal de 1980.",
+      "C": "a lei federal de 1980 pode ser impugnada via ADI no STF porque tem status federal; já a lei municipal só admite controle difuso, jamais ADPF.",
+      "D": "contra a lei municipal cabe ADC perante o STF, enquanto a federação estadual pode propor ADPF desde que demonstre pertinência temática.",
+      "E": "nenhuma das duas normas admite controle concentrado no STF, devendo ambas ser impugnadas exclusivamente perante o Tribunal de Justiça estadual."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: lei municipal face à CF/88 e direito pré-constitucional (1980) não cabem em ADI, mas admitem ADPF no STF (art. 1º, par. único, I, Lei 9.882/99), observada a subsidiariedade; além disso, o art. 103, IX legitima apenas confederação sindical ou entidade de classe de âmbito nacional (ambas com pertinência temática), excluindo federações. (B) Incorreta: não cabe ADI no STF contra lei municipal (art. 102, I, 'a'), e federação estadual não é legitimada no art. 103. (C) Incorreta: lei pré-constitucional não admite ADI, e lei municipal admite ADPF. (D) Incorreta: ADC cabe apenas para lei federal, e federação não tem legitimidade. (E) Incorreta: ambas admitem ADPF no STF."
+  },
+  {
+    "id": "dc-12",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Modulação de Efeitos e Coisa Julgada Tributária (STF Temas 881 e 885)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 2005, a indústria Gama S/A obteve sentença judicial transitada em julgado declarando inexistente a relação jurídico-tributária que a obrigava ao recolhimento da CSLL. Anos depois, em sede de controle concentrado e em recurso extraordinário com repercussão geral reconhecida, o Plenário do STF declarou a constitucionalidade do referido tributo. Com base nas teses firmadas pelo STF nos Temas 881 e 885 da Repercussão Geral e na disciplina da modulação de efeitos:",
+    "alternativas": {
+      "A": "a coisa julgada individual obtida por Gama S/A em 2005 é perpétua e imutável, não podendo ser afetada por decisões posteriores do STF, sob pena de violação à cláusula pétrea do art. 5º, XXXVI.",
+      "B": "a União somente poderá voltar a cobrar a CSLL de Gama S/A se ajuizar previamente ação rescisória no prazo decadencial de 2 anos contados do acórdão do STF.",
+      "C": "o efeito vinculante das decisões do STF em ADI obriga o Congresso Nacional a jamais editar nova lei com teor semelhante ao declarado inconstitucional.",
+      "D": "a modulação de efeitos de decisões tributárias no STF exige quórum de maioria simples dos Ministros presentes à sessão.",
+      "E": "a decisão do STF em controle concentrado ou repercussão geral interrompe automaticamente os efeitos futuros da coisa julgada individual em relações tributárias de trato continuado, sem necessidade de ação rescisória, observadas a irretroatividade e as anterioridades anual e nonagesimal."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: relações tributárias de trato continuado submetem-se à cláusula rebus sic stantibus. (B) Incorreta: o STF afastou a necessidade de ação rescisória para cessar os efeitos futuros. (C) Incorreta: o efeito vinculante (art. 102, §2º) não atinge o Poder Legislativo na função de legislar. (D) Incorreta: modulação de efeitos exige 2/3 dos membros do STF (8 Ministros — art. 27, Lei 9.868/99). (E) Correta: tese vinculante do STF nos Temas 881 e 885 (2023) — decisão posterior do STF em controle concentrado ou Repercussão Geral faz cessar automaticamente os efeitos futuros da coisa julgada tributária de trato continuado, respeitadas irretroatividade e anterioridades (no caso da CSLL, nonagesimal)."
+  },
+  {
+    "id": "dc-13",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Repartição de Receitas Tributárias Pós-EC nº 132/2023",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Considerando o regime constitucional de repartição de receitas tributárias (arts. 157 a 162 da CF/88), com as alterações promovidas pelas Emendas Constitucionais nº 112/2021 e nº 132/2023 (Reforma Tributária), assinale a alternativa correta:",
+    "alternativas": {
+      "A": "pertencem integralmente à União o produto da arrecadação do Imposto de Renda retido na fonte sobre rendimentos pagos pelos Municípios e suas autarquias.",
+      "B": "o Município que optar por fiscalizar e cobrar o ITR na forma da lei fará jus a 75% do produto de sua arrecadação.",
+      "C": "na distribuição aos Municípios da parcela de 25% do futuro Imposto sobre Bens e Serviços (IBS) pertencente aos Estados, o critério majoritário (65%) permanecerá vinculado ao valor adicionado fiscal (VAF).",
+      "D": "com a EC nº 132/2023, o Imposto Seletivo (IS) passou a compor, junto com o IR e o IPI, a base de repartição da União para o FPE, o FPM e os fundos regionais (art. 159, I), bem como a cota de 10% destinada aos Estados exportadores (art. 159, II).",
+      "E": "é vedado à União, em qualquer hipótese, condicionar a entrega das parcelas dos fundos de participação ao cumprimento do mínimo constitucional em saúde pelos Estados."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: pertence 100% aos Municípios o IRRF sobre rendimentos pagos por eles, suas autarquias e fundações (art. 158, I). (B) Incorreta: se o Município optar por fiscalizar e cobrar o ITR, fica com 100% (art. 158, II). (C) Incorreta: pelo art. 158, §2º (EC 132/2023), os 25% do IBS estadual serão distribuídos aos Municípios segundo: 80% população, 10% educação, 5% meio ambiente e 5% em montantes iguais. (D) Correta: a EC nº 132/2023 incluiu o Imposto Seletivo (art. 153, VIII) ao lado do IR e IPI no art. 159, I (50% no total para FPE 21,5%, FPM 22,5% + 3% adicionais = 25,5% e FNO/FNE/FCO 3%) e ao lado do IPI no art. 159, II (10% aos Estados exportadores). (E) Incorreta: art. 160, par. único, II autoriza expressamente condicionar a entrega ao cumprimento do mínimo em saúde."
+  },
+  {
+    "id": "dc-14",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Finanças Públicas na CF/88 (Art. 167)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "O Poder Executivo federal propôs lei ordinária destinando 5% da arrecadação do Imposto de Renda para financiar um fundo especial de infraestrutura ferroviária e, simultaneamente, outra norma prevendo vinculação de parcela da receita de impostos para a realização de atividades da administração tributária federal. Além disso, o projeto da LOA previu operações de crédito em montante superior às despesas de capital, sem autorização por créditos suplementares ou especiais com finalidade precisa aprovados por maioria absoluta. À luz do art. 167 da CF/88:",
+    "alternativas": {
+      "A": "a vinculação do IR ao fundo ferroviário é válida se criada por lei complementar, e a Regra de Ouro pode ser excepcionada por simples decreto presidencial.",
+      "B": "ambas as vinculações de impostos são inconstitucionais, pois o art. 167, IV proíbe qualquer vinculação de receita de impostos, exceto saúde e educação.",
+      "C": "a vinculação do IR ao fundo ferroviário é inconstitucional; a vinculação para atividades da administração tributária é constitucional (exceção expressa do art. 167, IV); e a previsão de operações de crédito viola a 'Regra de Ouro' (art. 167, III).",
+      "D": "a vedação do art. 167, IV atinge igualmente impostos, taxas e contribuições especiais, tornando inconstitucional qualquer destinação específica de receitas tributárias.",
+      "E": "a realização de operações de crédito acima das despesas de capital é permitida desde que aprovada por maioria simples na LOA."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: nem LC pode criar exceção ao art. 167, IV, e exceção à Regra de Ouro exige maioria absoluta do Legislativo. (B) Incorreta: atividades da administração tributária constam expressamente nas exceções do art. 167, IV. (C) Correta: (1) vinculação de IR a fundo ferroviário viola o art. 167, IV; (2) vinculação de impostos para atividades da administração tributária (art. 37, XXII) é exceção expressa no art. 167, IV; (3) operações de crédito superiores às despesas de capital violam a Regra de Ouro (art. 167, III), salvo créditos suplementares/especiais com finalidade precisa aprovados por maioria absoluta. (D) Incorreta: art. 167, IV restringe-se à receita de impostos. (E) Incorreta: exige maioria absoluta em créditos suplementares ou especiais."
+  },
+  {
+    "id": "dc-15",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Constitucional",
+    "peso": 1,
+    "topico": "Ordem Econômica, Estatais e Competência da Justiça Federal",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A União pretende criar, mediante autorização em lei específica, uma Sociedade de Economia Mista (SEM) para atuar no setor de logística portuária em regime concorrencial com empresas privadas, concedendo-lhe, na mesma lei, isenção exclusiva de tributos federais não estendida às concorrentes privadas. Paralelamente, um usuário propôs ação de indenização contra essa SEM federal, sem intervenção da União. Segundo os arts. 109 e 173 da CF/88 e a jurisprudência do STF:",
+    "alternativas": {
+      "A": "a exploração direta da atividade econômica pelo Estado independe de imperativo de segurança nacional ou relevante interesse coletivo, bastando autorização por decreto presidencial.",
+      "B": "a concessão de privilégio fiscal exclusivo à SEM exploradora de atividade econômica é inconstitucional (art. 173, §2º), e a ação de indenização contra ela (sem intervenção da União) tramitará na Justiça Estadual.",
+      "C": "a SEM goza de imunidade tributária recíproca por integrar a Administração Indireta federal, e toda causa contra ela compete obrigatoriamente à Justiça Federal (art. 109, I).",
+      "D": "o planejamento econômico do Estado é determinante tanto para o setor público quanto para o setor privado, legitimando o privilégio fiscal à estatal.",
+      "E": "a criação de sociedade de economia mista exige lei complementar e só pode ocorrer nos setores de monopólio do art. 177 da CF/88."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: art. 173 caput exige imperativos da segurança nacional ou relevante interesse coletivo definidos em lei. (B) Correta: (1) art. 173, §2º proíbe que EP e SEM exploradoras de atividade econômica gozem de privilégios fiscais não extensivos às do setor privado; (2) art. 109, I e Súmula 556 STF / Súmula 42 STJ fixam que litígios envolvendo SEM federal (sem intervenção da União) tramitam na Justiça Estadual (apenas União, autarquias e empresas públicas federais têm foro federal). (C) Incorreta: SEM concorrencial não tem imunidade tributária recíproca nem foro federal. (D) Incorreta: planejamento estatal é indicativo para o setor privado (art. 174). (E) Incorreta: exige lei ordinária autorizativa (art. 37, XIX), não LC."
+  },
+  {
+    "id": "da-01",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Princípios, Súmula Vinculante 13 e LINDB (Arts. 20–30)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um Auditor-Fiscal responsável pela análise de pedido administrativo de compensação tributária interpretou dispositivo legal recentemente editado e controverso, adotando posicionamento técnico razoável respaldado em doutrina majoritária, embora posteriormente reformado por instância superior. Em paralelo, o diretor de um órgão federal nomeou seu cunhado, sem qualificação técnica, para cargo em comissão de assessoramento administrativo. À luz da LINDB (arts. 20–30) e da Súmula Vinculante nº 13 do STF:",
+    "alternativas": {
+      "A": "o Auditor-Fiscal deverá responder pessoalmente pelos danos ao erário por culpa leve, enquanto a nomeação do cunhado é lícita por se tratar de parente por afinidade de 3º grau.",
+      "B": "ambos os atos são regulares, pois cargos em comissão são de livre nomeação e exoneração e agentes públicos têm imunidade absoluta por opiniões técnicas.",
+      "C": "o Auditor-Fiscal não responderá pessoalmente por sua opinião técnica, pois o art. 28 da LINDB exige dolo ou erro grosseiro; já a nomeação do cunhado viola a Súmula Vinculante nº 13 (parente por afinidade de 2º grau em cargo administrativo em comissão).",
+      "D": "o Auditor-Fiscal só não responderá pessoalmente se demonstrar que consultou previamente o TCU; e a nomeação do cunhado só violaria a SV 13 se fosse para cargo político de Ministro de Estado.",
+      "E": "o Auditor-Fiscal responderá objetivamente pelo prejuízo fiscal, e a nomeação do cunhado configura nepotismo apenas se existir lei formal específica vedando a prática no órgão."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: art. 28 da LINDB exclui responsabilização por culpa leve, e a SV 13 veda nomeação de parentes até o 3º grau (cunhado é afim de 2º grau). (B) Incorreta: livre nomeação não autoriza nepotismo e não há imunidade absoluta em caso de dolo/erro grosseiro. (C) Correta: pelo art. 28 da LINDB, o agente público só responde pessoalmente por decisões ou opiniões técnicas em caso de dolo ou erro grosseiro; já a nomeação de cunhado para cargo administrativo em comissão ofende frontalmente a Súmula Vinculante nº 13. (D) Incorreta: não se exige consulta prévia ao TCU, e cargos políticos (ex.: Ministro) são justamente exceção jurisprudencial à SV 13 (salvo fraude/inaptidão). (E) Incorreta: vedação ao nepotismo decorre diretamente do art. 37 CF/88 (ADC 12), dispensando lei específica."
+  },
+  {
+    "id": "da-02",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Organização Administrativa e Lei das Estatais (Lei 13.303/2016)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Com o objetivo de descentralizar atividades administrativas, a União pretende instituir duas entidades: (I) uma pessoa jurídica de direito público para exercer atividade típica de regulação setorial; e (II) uma sociedade de economia mista para explorar atividade econômica estratégica. Considerando o regime jurídico da Administração Indireta brasileira:",
+    "alternativas": {
+      "A": "ambas as entidades são criadas diretamente por lei específica e submetem-se integralmente ao regime de licitações da Lei nº 14.133/2021.",
+      "B": "a entidade I é uma autarquia, criada diretamente por lei específica e subordinada hierarquicamente ao Ministério supervisor; a entidade II pode adotar a forma de sociedade limitada.",
+      "C": "a criação de ambas as entidades caracteriza fenômeno de desconcentração administrativa por outorga.",
+      "D": "a entidade II sujeita-se ao regime falimentar comum da Lei nº 11.101/2005 e seus litígios com particulares tramitam obrigatoriamente na Justiça Federal.",
+      "E": "a entidade I é criada diretamente por lei específica (autarquia), sujeita a controle finalístico (vinculação) sem subordinação hierárquica; a entidade II exige lei autorizativa + registro, deve obrigatoriamente revestir-se da forma de sociedade anônima (S/A) e sujeita-se à Lei nº 13.303/2016."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: SEM exige lei autorizativa + registro (art. 37, XIX) e segue a Lei 13.303/2016. (B) Incorreta: não há hierarquia entre Adm Direta e Indireta (apenas vinculação/tutela), e SEM só pode ser S/A. (C) Incorreta: criação de novas PJs é descentralização, não desconcentração. (D) Incorreta: estatais não falem (art. 2º, I, Lei 11.101/2005) e SEM federal litiga na Justiça Estadual (Súmula 556 STF). (E) Correta: sintetiza corretamente o art. 37, XIX, a autonomia autárquica (vinculação/controle finalístico), a obrigatoriedade de S/A para SEM e a incidência da Lei 13.303/2016."
+  },
+  {
+    "id": "da-03",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Poder de Polícia e Delegação do Ciclo de Polícia (STF Tema 532)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "O Município Beta criou uma sociedade de economia mista com capital social 90% público para prestar, em regime exclusivamente não concorrencial, o serviço público de gerenciamento e fiscalização do trânsito urbano, outorgando-lhe por lei competência para emitir autos de infração e aplicar multas de trânsito (fase de sanção do poder de polícia). Inconformado com uma multa aplicada, determinado motorista impugnou judicialmente a sanção alegando indelegabilidade absoluta do poder de polícia a pessoas jurídicas de direito privado. À luz da tese vinculante do STF (Tema 532 — RE 633.782):",
+    "alternativas": {
+      "A": "não assiste razão ao motorista, pois é constitucional a delegação do poder de polícia, inclusive nas fases de consentimento, fiscalização e sanção, a pessoas jurídicas de direito privado integrantes da Administração Indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.",
+      "B": "assiste razão ao motorista, pois todas as fases do ciclo de polícia são indelegáveis a pessoas jurídicas de direito privado, ainda que integrantes da Administração Indireta.",
+      "C": "a delegação das fases de fiscalização e sanção é lícita a qualquer empresa privada contratada por licitação, independentemente de integrar a Administração Indireta.",
+      "D": "a sociedade de economia mista pode exercer integralmente todas as quatro fases do ciclo de polícia, incluindo a ordem de polícia (legislação restritiva de direitos).",
+      "E": "a cobrança forçada da multa de trânsito aplicada pela estatal poderá ser executada diretamente por seus agentes, sem intervenção do Poder Judiciário, por força do atributo da autoexecutoriedade."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: tese exata do STF no Tema 532 (RE 633.782) — é constitucional delegar consentimento, fiscalização e sanção de polícia a PJ de direito privado da Adm Indireta com capital majoritariamente público, prestação exclusiva de serviço público típico estatal e em regime não concorrencial. (B) Incorreta: superada pelo STF no Tema 532. (C) Incorreta: jamais se delega sanção de polícia a empresas privadas fora da Adm Indireta. (D) Incorreta: a fase de ordem/legislação de polícia permanece indelegável. (E) Incorreta: a cobrança forçada de multa não possui autoexecutoriedade direta (exige via judicial/execução fiscal)."
+  },
+  {
+    "id": "da-04",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Atos Administrativos: Teoria dos Motivos Determinantes e Extinção",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um chefe de repartição federal decidiu exonerar ad nutum o ocupante de cargo em comissão de livre nomeação e exoneração. Embora a lei dispensasse motivação para o ato, a autoridade fez constar expressamente na portaria de exoneração o seguinte motivo: 'por estar comprovada a ausência injustificada do servidor ao expediente nos dias 10 a 15 de maio'. Posteriormente, o servidor exonerado provou documentalmente que naquelas datas encontrava-se em curso de capacitação oficial autorizado pelo próprio órgão. Nessa hipótese, à luz da teoria dos atos administrativos:",
+    "alternativas": {
+      "A": "o ato é plenamente válido e inatacável, visto que a exoneração de cargo em comissão é discricionária e dispensa motivação, tornando irrelevante a veracidade do motivo exposto.",
+      "B": "o vício ocorrido recai sobre o elemento forma, sendo perfeitamente sanável mediante convalidação pela autoridade superior.",
+      "C": "o ato é válido, mas inconveniente, cabendo exclusivamente à própria Administração revogá-lo com efeitos ex nunc.",
+      "D": "o ato é ilegal e deve ser anulado com efeitos ex tunc, em aplicação da Teoria dos Motivos Determinantes, pois a Administração vinculou a validade do ato à veracidade do motivo fático expressamente enunciado.",
+      "E": "o ato caracteriza extinção por caducidade, produzindo efeitos apenas após homologação pelo Tribunal de Contas da União."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: embora dispensável, uma vez declarado o motivo, o ato vincula-se à sua veracidade. (B) Incorreta: vício de motivo é insanável (convalidação abrange apenas competência não exclusiva e forma não essencial — FO-CO). (C) Incorreta: motivo falso é ilegalidade (anulação), não mérito (revogação). (D) Correta: aplicação direta da Teoria dos Motivos Determinantes — provada a falsidade do motivo fático enunciado, configura-se vício de motivo (ilegalidade), impondo-se a anulação (ex tunc) pela Administração ou pelo Judiciário. (E) Incorreta: caducidade decorre de nova lei incompatível."
+  },
+  {
+    "id": "da-05",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Ato Complexo e Prazo Decadencial do TCU (STF Tema 445)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um servidor público federal aposentou-se em março de 2019, tendo o processo administrativo de concessão inicial de aposentadoria chegado ao Tribunal de Contas da União (TCU) em junho de 2019. Somente em agosto de 2025 — mais de 6 anos após o ingresso dos autos no TCU — a Corte de Contas apreciou o processo e julgou ilegal a concessão, determinando a imediata suspensão dos proventos. À luz da classificação dos atos administrativos e do Tema 445 do STF:",
+    "alternativas": {
+      "A": "a aposentadoria é ato composto, razão pela qual o TCU dispõe de prazo ilimitado para revisar a legalidade da concessão inicial sem sujeição à decadência.",
+      "B": "a aposentadoria é ato complexo, mas o STF (Tema 445) fixou que o TCU está sujeito ao prazo decadencial de 5 anos, contados da chegada do processo à Corte de Contas, para apreciar a legalidade da concessão inicial; transcorrido esse prazo inerte, o ato considera-se tacitamente registrado.",
+      "C": "a decisão do TCU é válida, pois o prazo decadencial de 5 anos somente se inicia após o registro definitivo pelo Tribunal de Contas.",
+      "D": "o TCU não tem competência constitucional para apreciar a legalidade de aposentadorias de servidores do Poder Executivo, limitando-se a emitir parecer opinativo.",
+      "E": "a concessão de aposentadoria é ato simples, perfeito e acabado com a publicação pelo órgão de origem, não se sujeitando a registro pelo TCU."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: para o STF, aposentadoria é ato complexo e sujeita-se à decadência de 5 anos no TCU. (B) Correta: tese vinculante do STF Tema 445 (RE 636.553) — o TCU tem prazo decadencial de 5 anos, contados da chegada do processo ao Tribunal, para apreciar a legalidade da concessão inicial de aposentadoria, reforma ou pensão, operando-se o registro tácito após esse lapso. (C) Incorreta: o prazo conta-se da chegada do processo à Corte de Contas (junho/2019 → decaiu em junho/2024). (D) Incorreta: art. 71, III, CF/88 prevê expressamente a competência do TCU. (E) Incorreta: trata-se de ato complexo, dependente de registro pelo TCU."
+  },
+  {
+    "id": "da-06",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Agentes Públicos (Lei 8.112/90): Provimento Derivado",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Carlos, servidor público federal estável no cargo de Analista-Tributário, foi demitido após PAD. Na vaga deixada por Carlos, ingressou Bruna, servidora federal estável oriunda de outro cargo efetivo. Dois anos depois, o Poder Judiciário invalidou a demissão de Carlos, determinando seu retorno ao cargo anterior com ressarcimento de todas as vantagens. Considerando que o cargo originário de Bruna encontra-se vago, as formas de provimento aplicáveis a Carlos e a Bruna são, respectivamente:",
+    "alternativas": {
+      "A": "reintegração e recondução (sem direito a indenização para Bruna).",
+      "B": "reversão e readaptação.",
+      "C": "aproveitamento e reintegração (com direito a indenização para Bruna).",
+      "D": "recondução e reversão.",
+      "E": "reintegração e aproveitamento (com ressarcimento integral de danos morais a Bruna)."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: arts. 28 e 29 da Lei 8.112/90 e art. 41, §2º CF/88 — invalidada a demissão de servidor estável, ele é reintegrado (Carlos); o eventual ocupante da vaga, se estável (Bruna), será reconduzido ao cargo de origem (estando este vago), sem direito a indenização. (B) Incorreta: reversão é retorno de aposentado e readaptação decorre de limitação física/mental. (C) Incorreta: aproveitamento é retorno da disponibilidade e recondução não gera indenização. (D) Incorreta: inverte os institutos. (E) Incorreta: havendo vaga no cargo de origem, aplica-se recondução, sem indenização."
+  },
+  {
+    "id": "da-07",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Lei 8.112/90: Regime Disciplinar, PAD e Prescrição",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 10 de janeiro de 2021, um servidor federal praticou infração disciplinar punível exclusivamente com pena de suspensão (não capitulada como crime). A autoridade competente somente tomou ciência formal do fato em 10 de março de 2022, instaurando imediatamente Processo Administrativo Disciplinar (PAD) em 20 de março de 2022. Paralelamente, o servidor alegou nulidade do PAD por não ter sido assistido por advogado durante a fase instrutória. À luz da Lei nº 8.112/90 e das Súmulas do STF e STJ:",
+    "alternativas": {
+      "A": "a pretensão punitiva prescreveu em 10 de janeiro de 2023 (2 anos da data do fato), e a ausência de advogado gera nulidade absoluta do PAD.",
+      "B": "para infração punível com suspensão de até 90 dias basta sindicância sumária, sendo dispensável o PAD e obrigatória a presença de advogado.",
+      "C": "o prazo prescricional para suspensão é de 5 anos, contado da data do fato, e a instauração do PAD suspende definitivamente a contagem até a decisão final.",
+      "D": "o prazo prescricional para suspensão é de 2 anos, contado da data em que o fato se tornou conhecido pela autoridade (10/03/2022), interrompido pela instauração do PAD por no máximo 140 dias (Súmula 635 STJ); ademais, a falta de defesa técnica por advogado no PAD não ofende a Constituição (Súmula Vinculante 5).",
+      "E": "o prazo prescricional para suspensão é de 180 dias a partir da ciência do fato, interrompido indefinidamente pela sindicância investigativa."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: o termo inicial é a ciência do fato pela autoridade (art. 142, §1º), não a data da infração; e falta de advogado não anula PAD (SV 5). (B) Incorreta: sindicância só aplica suspensão até 30 dias (acima exige PAD). (C) Incorreta: 5 anos é para demissão/cassação/destituição, e a interrupção limita-se a 140 dias. (D) Correta: reúne art. 142, II e §1º (2 anos para suspensão a contar da ciência), Súmula 635 STJ (interrupção pela instauração do PAD limitada ao prazo máximo de conclusão de 140 dias, após o qual o prazo volta a correr por inteiro) e Súmula Vinculante 5 (dispensa advogado no PAD). (E) Incorreta: 180 dias é para advertência, e sindicância meramente investigativa não interrompe a prescrição."
+  },
+  {
+    "id": "da-08",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Improbidade Administrativa (Lei 14.230/21 + STF Tema 1.199 e ADIs 7.042/7.043)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 2019, a União ajuizou ação de improbidade administrativa contra ex-gestor público federal imputando-lhe ato culposo que causou prejuízo ao erário (antiga redação do art. 10 da Lei nº 8.429/92). Em 2026, o processo ainda tramita em grau recursal no TRF (sem trânsito em julgado). Em ação distinta sobre fatos dolosos ocorridos em 2023, a Advocacia-Geral da União (AGU) celebrou Acordo de Não Persecução Civil (ANPC) com um agente público. Considerando a Lei nº 14.230/2021 e a jurisprudência vinculante do STF (Tema 1.199 e ADIs 7.042/7.043):",
+    "alternativas": {
+      "A": "o ex-gestor ainda poderá ser condenado por improbidade culposa porque o fato ocorreu em 2019, e o ANPC celebrado pela AGU é nulo por ser atribuição privativa do Ministério Público.",
+      "B": "o art. 10 da Lei nº 8.429/92 continua admitindo a modalidade culposa quando houver erro grosseiro comprovado em contratos acima de R$ 1 milhão.",
+      "C": "a revogação da improbidade culposa retroage inclusive para rescindir sentenças condenatórias já transitadas em julgado, assim como os novos prazos prescricionais de 8 anos e 4 anos retroagem integralmente.",
+      "D": "a União não possui legitimidade para propor ação de improbidade após 2021, mas detém legitimidade exclusiva para celebrar ANPC.",
+      "E": "a revogação da modalidade culposa pela Lei nº 14.230/2021 retroage para alcançar o processo de 2019 (ainda sem trânsito em julgado), impedindo condenação por improbidade culposa; e o ANPC celebrado pela AGU é válido, pois o STF reconheceu legitimidade ativa concorrente e disjuntiva entre o MP e a pessoa jurídica interessada."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: contraria diretamente o Tema 1.199 e as ADIs 7.042/7.043 do STF. (B) Incorreta: a modalidade culposa foi integralmente extinta. (C) Incorreta: não atinge coisa julgada e a prescrição nova é irretroativa. (D) Incorreta: legitimidade é concorrente entre MP e ente lesado. (E) Correta: no Tema 1.199 (ARE 843.989), o STF fixou que a extinção da improbidade culposa retroage para processos em curso sem trânsito em julgado (sem rescindir coisa julgada, e com novos prazos prescricionais irretroativos); nas ADIs 7.042 e 7.043, o STF declarou inconstitucional a exclusividade do MP, assegurando legitimidade concorrente e disjuntiva à pessoa jurídica interessada (União/AGU) tanto para ajuizar a ação quanto para celebrar ANPC."
+  },
+  {
+    "id": "da-09",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Improbidade Administrativa: Art. 11 Taxativo, Sanções e Prescrição",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Um servidor público federal praticou, em 15 de maio de 2023, ato doloso tipificado exclusivamente no art. 11 da Lei nº 8.429/92 (atentado contra os princípios da Administração Pública — revelação dolosa de fato sigiloso de que teve ciência em razão do cargo, propiciando benefício indevido a terceiro, sem enriquecimento ilícito próprio nem prejuízo mensurável ao erário). De acordo com a redação vigente da Lei nº 8.429/92 (alterada pela Lei nº 14.230/2021):",
+    "alternativas": {
+      "A": "o rol do art. 11 continua meramente exemplificativo, podendo o servidor sofrer perda da função pública e suspensão dos direitos políticos por até 8 anos.",
+      "B": "o prazo prescricional para ajuizamento da ação é de 5 anos contados do término do exercício do cargo efetivo, inexistindo prescrição intercorrente.",
+      "C": "o rol do art. 11 é taxativo, exige lesividade relevante ao bem jurídico, sujeita o agente a multa civil de até 24 vezes o valor da remuneração e proibição de contratar/receber benefícios por até 4 anos (sem perda da função pública nem suspensão dos direitos políticos), sendo o prazo prescricional de 8 anos contados da ocorrência do fato (com prescrição intercorrente de 4 anos).",
+      "D": "o servidor sofrerá suspensão dos direitos políticos por até 12 anos e multa civil de até 100 vezes o valor da remuneração.",
+      "E": "o prazo prescricional é de 8 anos contados da ciência do fato pela autoridade superior, com prescrição intercorrente de 2 anos."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: com a Lei 14.230/2021, o rol do art. 11 tornou-se taxativo e não há mais perda da função pública nem suspensão de direitos políticos para o art. 11. (B) Incorreta: reproduz a regra prescricional revogada. (C) Correta: rigorosa aplicação dos arts. 11, §4º, 12, III e 23 da LIA reformada — rol taxativo, lesividade relevante, sanções limitadas a multa até 24x remuneração e proibição de contratar/receber benefícios até 4 anos, prescrição de 8 anos a contar da ocorrência do fato e intercorrente de 4 anos (metade do prazo). (D) Incorreta: suspensão de até 12 anos é do art. 10, e multa de 100x foi revogada. (E) Incorreta: os 8 anos contam-se da ocorrência do fato (não da ciência) e a intercorrente é de 4 anos."
+  },
+  {
+    "id": "da-10",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Licitações (Lei 14.133/2021): Modalidades",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A Receita Federal do Brasil necessita realizar três procedimentos distintos sob a égide da Lei nº 14.133/2021: (I) alienação de veículos e eletrônicos apreendidos em operações aduaneiras com pena de perdimento; (II) aquisição de estações de trabalho (computadores padronizados) cujos padrões de desempenho e qualidade podem ser objetivamente definidos no edital; e (III) contratação de solução inovadora de inteligência artificial para detecção de fraudes aduaneiras, cujas especificações técnicas não podem ser definidas com precisão suficiente sem prévia interação técnica com o mercado. As modalidades licitatórias adequadas para I, II e III são, respectivamente:",
+    "alternativas": {
+      "A": "concorrência, tomada de preços e convite.",
+      "B": "leilão, pregão (obrigatório) e diálogo competitivo.",
+      "C": "pregão, concorrência e concurso.",
+      "D": "leilão, concorrência (obrigatória) e tomada de preços.",
+      "E": "concurso, pregão e credenciamento."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: tomada de preços e convite foram extintas pela Lei 14.133/2021. (B) Correta: arts. 28, 29 e 32 da Lei 14.133/2021 — (I) alienação de bens legalmente apreendidos → Leilão; (II) bens comuns objetivamente definíveis → Pregão (obrigatório); (III) inovação tecnológica em que a Adm não consegue definir especificações com precisão sem diálogo prévio → Diálogo Competitivo. (C) Incorreta: modalidades incompatíveis com os objetos. (D) Incorreta: tomada de preços não existe mais e para bens comuns o pregão é obrigatório. (E) Incorreta: credenciamento é procedimento auxiliar / inexigibilidade, não modalidade licitatória."
+  },
+  {
+    "id": "da-11",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Licitações (Lei 14.133/2021): Contratação Direta e Fases",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Acerca das hipóteses de contratação direta previstas na Lei nº 14.133/2021 (arts. 74 e 75), assinale a alternativa correta:",
+    "alternativas": {
+      "A": "o rol de hipóteses de inexigibilidade do art. 74 é taxativo, enquanto o rol de dispensa do art. 75 é meramente exemplificativo.",
+      "B": "admite-se inexigibilidade de licitação para contratação de serviços de publicidade e divulgação prestados por agências de notória especialização.",
+      "C": "na Lei nº 14.133/2021, a fase de habilitação precede obrigatoriamente a fase de apresentação de propostas e julgamento, vedada a inversão.",
+      "D": "o credenciamento constitui hipótese de licitação dispensável quando houver viabilidade de competição entre os interessados.",
+      "E": "na dispensa por emergência ou calamidade pública (art. 75, VIII), o prazo máximo do contrato é de 1 ano contado da ocorrência da emergência ou calamidade, vedadas a prorrogação do respectivo contrato e a recontratação de empresa já contratada com base nessa mesma hipótese."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: inverte os róis — inexigibilidade (art. 74) é exemplificativo; dispensa (art. 75) é taxativo. (B) Incorreta: art. 74, III veda expressamente inexigibilidade para serviços de publicidade e divulgação. (C) Incorreta: no art. 17, a regra geral é julgamento antes da habilitação. (D) Incorreta: credenciamento é hipótese de inexigibilidade (art. 74, IV) e procedimento auxiliar (art. 78, I). (E) Correta: literalidade do art. 75, VIII da Lei 14.133/2021 (prazo máximo de 1 ano da ocorrência da emergência/calamidade, vedadas prorrogação e recontratação da mesma empresa)."
+  },
+  {
+    "id": "da-12",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Contratos Administrativos (Lei 14.133/2021): Alteração, Extinção e Sanções",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "No curso de contrato administrativo de reforma de um edifício da Delegacia da Receita Federal regido pela Lei nº 14.133/2021, surgiram três situações: (1) a Administração necessitou realizar acréscimo quantitativo unilateral correspondente a 40% do valor inicial atualizado; (2) posteriormente, a Administração atrasou o pagamento de faturas regulares por 70 dias consecutivos; e (3) em outra licitação, empresa concorrente apresentou declaração falsa, sofrendo declaração de inidoneidade. À luz da Lei nº 14.133/2021:",
+    "alternativas": {
+      "A": "o acréscimo unilateral de 40% é lícito (para reforma de edifício o limite de acréscimo é até 50%); o atraso de 70 dias supera o prazo legal de 2 meses, conferindo ao contratado direito à extinção ou suspensão contratual; e a declaração de inidoneidade varia de 3 a 6 anos e impede licitar/contratar em todos os entes federativos.",
+      "B": "o acréscimo unilateral de 40% é ilegal porque o limite máximo para qualquer contrato administrativo é de 25%; o atraso de 70 dias não autoriza extinção (que exige 90 dias); e a declaração de inidoneidade dura até 3 anos.",
+      "C": "o acréscimo de 40% é lícito apenas se houver concordância da contratada; e a declaração de inidoneidade produz efeitos exclusivamente no âmbito da União.",
+      "D": "a declaração de inidoneidade tem prazo mínimo de 1 ano e máximo de 5 anos e pode ser aplicada diretamente pelo fiscal do contrato.",
+      "E": "o atraso de pagamento pela Administração autoriza o contratado a interromper a execução após 30 dias, independentemente do motivo."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: aplica com precisão os arts. 125 (50% acréscimo em reforma de edifício/equipamento), 137, §2º, IV (atraso > 2 meses gera direito à extinção/suspensão) e 156, §5º (inidoneidade de 3 a 6 anos em todos os entes federativos). (B) Incorreta: ignora o limite de 50% para reforma (art. 125), usa o prazo revogado de 90 dias (agora são 2 meses, art. 137, §2º, IV) e confunde o prazo do impedimento (até 3 anos) com o da inidoneidade (3 a 6 anos). (C) Incorreta: dentro de 50% é unilateral/obrigatório, e inidoneidade tem alcance nacional. (D) Incorreta: prazo é 3 a 6 anos e no Executivo federal exige Ministro de Estado. (E) Incorreta: prazo legal é superior a 2 meses."
+  },
+  {
+    "id": "da-13",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Responsabilidade Civil do Estado (STF Temas 940 e 592)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Durante operação aduaneira em rodovia federal, viatura oficial conduzida por agente público federal colidiu com veículo de um particular por imprudência do motorista oficial, causando graves danos materiais. Inconformada, a vítima ajuizou ação indenizatória diretamente em face do agente público causador do acidente, excluindo a União do polo passivo. Em episódio distinto, um detento morreu sob custódia dentro de presídio estadual sem que o Estado comprovasse causa excludente de responsabilidade. Segundo a jurisprudência vinculante do STF (Tema 940 e Tema 592):",
+    "alternativas": {
+      "A": "a ação direta contra o agente público é admissível (opção da vítima), e a morte de detento em presídio gera responsabilidade subjetiva do Estado.",
+      "B": "a vítima deve acionar obrigatoriamente em litisconsórcio necessário a União e o agente público, sendo a ação regressiva imprescritível em qualquer ilícito civil.",
+      "C": "aplica-se a teoria do risco integral a ambos os casos, não se admitindo qualquer excludente de nexo causal, nem mesmo culpa exclusiva da vítima.",
+      "D": "a ação indenizatória deve ser proposta exclusivamente contra a União (ilegitimidade passiva do agente público — Teoria da Dupla Garantia, Tema 940), assegurado o direito de regresso em caso de dolo ou culpa; já a morte de detento sob custódia estatal gera responsabilidade objetiva do Estado por omissão específica (Tema 592).",
+      "E": "o Estado só responde pela colisão se a vítima comprovar dolo ou culpa grave do motorista oficial (responsabilidade subjetiva)."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: contraria ambos os temas de repercussão geral do STF. (B) Incorreta: não há litisconsórcio necessário e ilícitos civis são prescritíveis (RE 669.069). (C) Incorreta: adota-se o risco administrativo (admite excludentes), não o risco integral. (D) Correta: (1) STF Tema 940 (RE 1.027.633 — Dupla Garantia): a ação indenizatória deve ser ajuizada exclusivamente contra o Estado (ou PJ prestadora de serviço público), sendo o agente parte ilegítima e respondendo apenas em ação regressiva por dolo ou culpa; (2) STF Tema 592 (RE 841.526): o dever específico de custódia gera responsabilidade objetiva do Estado pela morte de detento. (E) Incorreta: conduta comissiva estatal gera responsabilidade objetiva (art. 37, §6º)."
+  },
+  {
+    "id": "da-14",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Processo Administrativo Federal (Lei nº 9.784/1999)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "No âmbito de processo administrativo federal regido pela Lei nº 9.784/1999, um servidor pretende delegar a decisão de um recurso administrativo a seu subordinado hierárquico. Paralelamente, determinado administrado apresentou recurso administrativo regular contra sanção pecuniária, mas a autoridade superior verificou nos autos elementos que justificavam o agravamento da penalidade imposta. Em outro processo sancionador já definitivamente encerrado, o interessado pediu revisão apresentando fatos novos. À luz da Lei nº 9.784/1999:",
+    "alternativas": {
+      "A": "a decisão de recurso administrativo pode ser delegada livremente; e tanto no recurso administrativo quanto na revisão é absolutamente proibida a reformatio in pejus.",
+      "B": "a delegação de recurso administrativo é válida se houver hierarquia; e a reformatio in pejus é proibida no recurso, mas admitida na revisão.",
+      "C": "a decisão de recurso administrativo não pode ser objeto de delegação (art. 13, II); no recurso administrativo é admitida a reformatio in pejus desde que o recorrente seja previamente cientificado para formular alegações (art. 64, par. único); já na revisão de sanção é expressamente vedado o agravamento da penalidade (art. 65, par. único).",
+      "D": "o prazo geral para interposição de recurso administrativo é de 15 dias úteis, com efeito suspensivo automático como regra geral.",
+      "E": "o direito da Administração de anular atos favoráveis ao administrado decai em 5 anos, inclusive quando comprovada má-fé do beneficiário."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: art. 13, II proíbe delegar decisão de recursos, e o art. 64 admite reformatio in pejus no recurso. (B) Incorreta: inverte as regras de recurso vs revisão. (C) Correta: aplica exatamente o art. 13, II (vedação de delegação — CENORA), o art. 64, par. único (admite gravame no recurso com prévia ciência ao recorrente) e o art. 65, par. único (vedado agravamento na revisão de sanção). (D) Incorreta: prazo recursal é de 10 dias (art. 59) e a regra é sem efeito suspensivo (art. 61). (E) Incorreta: art. 54 ressalva expressamente 'salvo comprovada má-fé'."
+  },
+  {
+    "id": "da-15",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Direito Administrativo",
+    "peso": 1,
+    "topico": "Serviços Públicos, Concessões e PPPs (Leis 8.987/95 e 11.079/04)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Desejando retomar antecipadamente um serviço público concedido antes do término do prazo contratual por razões supervenientes de interesse público (sem que haja qualquer inadimplemento por parte da concessionária), o Poder Concedente pretende extinguir a concessão. Paralelamente, a União planeja estruturar uma Parceria Público-Privada (PPP) na modalidade em que a própria Administração Pública será usuária direta do serviço, sem cobrança de tarifa dos cidadãos, com valor estimado de R$ 50 milhões e vigência de 20 anos. À luz das Leis nº 8.987/1995 e nº 11.079/2004:",
+    "alternativas": {
+      "A": "a retomada por interesse público denomina-se caducidade e exige apenas decreto do Chefe do Executivo; a PPP descrita é patrocinada.",
+      "B": "a retomada por interesse público denomina-se encampação, exigindo lei autorizativa específica e prévio pagamento da indenização; a PPP descrita é concessão administrativa (atendendo aos limites legais de valor mínimo de R$ 10 milhões e prazo entre 5 e 35 anos), devendo ser constituída SPE antes da celebração do contrato.",
+      "C": "a retomada por interesse público denomina-se rescisão unilateral e dispensa lei autorizativa; a PPP administrativa é proibida por exigir sempre cobrança de tarifa dos usuários.",
+      "D": "a encampação exige processo administrativo de inadimplemento e indenização posterior; e o prazo máximo de uma PPP é de 10 anos.",
+      "E": "o valor mínimo de uma PPP é de R$ 100 milhões, sendo dispensável a constituição de Sociedade de Propósito Específico (SPE) na modalidade administrativa."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: caducidade decorre de inadimplemento do concessionário; e PPP sem tarifa do cidadão é administrativa, não patrocinada. (B) Correta: (1) Encampação (art. 37, Lei 8.987/95) = retomada por interesse público mediante lei autorizativa específica + prévia indenização; (2) PPP Administrativa (art. 2º, §2º, Lei 11.079/04) = Administração é usuária direta ou indireta, respeitando valor mínimo de R$ 10 milhões, prazo de 5 a 35 anos e constituição obrigatória de SPE antes da celebração (art. 9º). (C) Incorreta: rescisão é ação judicial do concessionário; PPP administrativa não cobra tarifa do cidadão. (D) Incorreta: confunde encampação com caducidade e erra o prazo máximo (35 anos). (E) Incorreta: piso é R$ 10 milhões e a SPE é obrigatória."
+  },
+  {
+    "id": "eco-01",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Microeconomia: Elasticidades e Incidência Tributária",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Suponha que o governo institua um imposto específico de R$ 20,00 por unidade sobre um determinado bem em mercado competitivo, cuja elasticidade-preço da demanda (em módulo) seja |Ed| = 0,5 e cuja elasticidade-preço da oferta seja Es = 1,5. Paralelamente, o governo estuda dobrar a alíquota de outro imposto sobre bem de demanda elástica. Com base na teoria microeconômica da tributação:",
+    "alternativas": {
+      "A": "os produtores arcarão com 75% do ônus econômico do imposto (R$ 15,00), e os consumidores com 25% (R$ 5,00), independentemente de quem seja o contribuinte de direito.",
+      "B": "quem suportará 100% do imposto será o vendedor, caso a lei determine que ele é o sujeito passivo responsável pelo recolhimento ao Fisco.",
+      "C": "o ônus tributário será dividido igualmente (50% / 50%), pois o imposto incide sobre o preço de equilíbrio de mercado.",
+      "D": "os consumidores arcarão com 75% do ônus econômico do imposto (R$ 15,00), e os produtores com 25% (R$ 5,00); ademais, dobrar a alíquota de um imposto tende a quadruplicar a perda de peso morto.",
+      "E": "quanto mais inelásticas forem a demanda e a oferta, maior será a perda de peso morto causada pela tributação."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: inverte os lados — quem paga mais é o lado mais inelástico (aqui, a demanda: |Ed| = 0,5 < Es = 1,5). (B) Incorreta: incidência econômica independe do contribuinte de direito. (C) Incorreta: divisão 50%/50% só ocorre quando |Ed| = Es. (D) Correta: Parcela do Consumidor = Es / (|Ed| + Es) = 1,5 / (0,5 + 1,5) = 75% (R$ 15,00); Parcela do Produtor = 0,5 / 2,0 = 25% (R$ 5,00). Além disso, o peso morto cresce com o quadrado da alíquota (t²): dobrar t quadruplica a perda de peso morto. (E) Incorreta: quanto mais elásticas forem oferta e demanda, maior o peso morto."
+  },
+  {
+    "id": "eco-02",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Microeconomia: Elasticidade-Renda, Cruzada e Receita Total",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um estudo econométrico da Receita Federal estimou as seguintes elasticidades para três bens tributados: (1) o Bem X apresenta elasticidade-preço da demanda |Epd| = 0,4; (2) o Bem Y possui elasticidade-renda da demanda ER = -0,6; e (3) a elasticidade-preço cruzada entre os Bens W e Z é Ewz = +1,2. A partir desses resultados, conclui-se corretamente que:",
+    "alternativas": {
+      "A": "um aumento no preço do Bem X aumentará a receita total dos vendedores; o Bem Y é um bem inferior; e W e Z são bens substitutos.",
+      "B": "um aumento no preço do Bem X reduzirá a receita total dos vendedores; o Bem Y é um bem de luxo; e W e Z são bens complementares.",
+      "C": "o Bem X possui demanda elástica; o Bem Y é um bem normal necessário; e W e Z são bens independentes.",
+      "D": "um aumento na renda dos consumidores elevará o consumo do Bem Y em 60%; e um aumento no preço de Z reduzirá a demanda por W.",
+      "E": "o Bem X é um bem de Giffen, o Bem Y é complementar a X e W e Z são bens públicos puros."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: (1) |Epd| = 0,4 < 1 significa demanda inelástica, logo elevar o preço aumenta a Receita Total (P × Q); (2) ER = -0,6 < 0 identifica um bem inferior (consumo cai quando a renda sobe); (3) Ewz = +1,2 > 0 indica bens substitutos (aumento no preço de Z eleva a demanda por W). (B) Incorreta: erra todas as três interpretações. (C) Incorreta: inelástica, inferior e substitutos. (D) Incorreta: renda subindo reduz demanda de bem inferior, e preço de Z subindo eleva demanda do substituto W. (E) Incorreta: nenhum dado caracteriza bem de Giffen ou bem público."
+  },
+  {
+    "id": "eco-03",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Estruturas de Mercado: Monopólio, Índice de Lerner e Discriminação de Preços",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma empresa monopolista opera em um mercado cuja elasticidade-preço da demanda (em módulo) no ponto de equilíbrio é igual a |Epd| = 2, com custo marginal constante igual a CMg = R$ 40,00. Sabendo que o monopolista maximiza lucro no ponto em que RMg = CMg e considerando o Índice de Lerner L = (P - CMg) / P = 1 / |Epd|, o preço de equilíbrio cobrado pelo monopolista e uma característica correta da discriminação de preços perfeita (1º grau) são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 60,00; a discriminação perfeita aumenta a perda de peso morto em relação ao monopólio de preço único.",
+      "B": "R$ 40,00; o monopolista sempre iguala o preço ao custo marginal no longo prazo.",
+      "C": "R$ 80,00; a discriminação perfeita apropria-se de todo o excedente do consumidor, mas elimina a perda de peso morto (atingindo a quantidade eficiente de concorrência perfeita).",
+      "D": "R$ 100,00; o monopolista maximizador de lucro opera sempre no trecho inelástico da curva de demanda.",
+      "E": "R$ 80,00; a discriminação perfeita exige dividir o mercado apenas por faixa etária (estudantes e idosos), maximizando o excedente do consumidor."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: erra o cálculo e o efeito no peso morto. (B) Incorreta: P = CMg = 40 é equilíbrio de concorrência perfeita. (C) Correta: pelo Índice de Lerner, (P - 40) / P = 1/2 → 2P - 80 = P → P = R$ 80,00; e na discriminação perfeita (1º grau), o monopolista captura integralmente o excedente do consumidor, mas produz até P = CMg, eliminando totalmente a perda de peso morto. (D) Incorreta: o monopolista maximizador opera sempre no trecho elástico (|Epd| > 1). (E) Incorreta: segmentação por grupos (estudantes/idosos) é discriminação de 3º grau, e não maximiza excedente do consumidor."
+  },
+  {
+    "id": "eco-04",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Falhas de Mercado: Externalidades, Assimetria de Informação e Bens Públicos",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Associe corretamente os fenômenos microeconômicos de falhas de mercado às suas respectivas soluções ou classificações: (1) Uma fábrica despeja resíduos químicos em um rio sem arcar com os custos de despoluição suportados pelos pescadores a jusante; (2) Após contratar um seguro automotivo com cobertura total e franquia zero, o segurado passa a estacionar o veículo em locais de alto índice de furtos e a dirigir de forma imprudente; (3) Um bem caracterizado simultaneamente por não-excludência e rivalidade no consumo (como cardumes em águas internacionais). Os itens 1, 2 e 3 correspondem, respectivamente, a:",
+    "alternativas": {
+      "A": "externalidade positiva (solucionável por subsídio de Pigou); seleção adversa; bem público puro.",
+      "B": "externalidade pecuniária; problema do carona (free-rider); bem público puro.",
+      "C": "monopólio natural; seleção adversa (ex ante); bem de clube.",
+      "D": "externalidade negativa (solucionável apenas por estatização); risco moral; bem privado puro.",
+      "E": "externalidade negativa (internalizável via imposto pigouviano ou negociação sob o Teorema de Coase se custos de transação forem nulos); risco moral (moral hazard); recurso comum (sujeito à tragédia dos comuns)."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: poluição é externalidade negativa, mudança pós-contratual é risco moral e bem rival + não-excludente é recurso comum. (B) Incorreta: poluição é externalidade real/tecnológica. (C) Incorreta: seleção adversa é pré-contratual (ex ante), e bem de clube é não-rival e excludente. (D) Incorreta: não exige estatização e item 3 não é bem privado. (E) Correta: (1) poluição = externalidade negativa (soluções: imposto pigouviano ou Teorema de Coase com direitos de propriedade definidos e custos de transação nulos); (2) comportamento imprudente após contratar seguro (ex post) = risco moral (moral hazard); (3) rival + não-excludente = recurso comum (Tragédia dos Comuns)."
+  },
+  {
+    "id": "eco-05",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Macroeconomia: Contas Nacionais, PIB, PNB e Deflator",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em determinada economia aberta no ano de 2026, registraram-se os seguintes agregados macroeconômicos (em bilhões de reais): Consumo das Famílias (C) = 600; Formação Bruta de Capital Fixo = 180; Variação de Estoques = +20; Gastos do Governo em bens e serviços (G) = 200; Transferências Governamentais (aposentadorias e auxílios) = 150; Exportações (X) = 140; Importações (M) = 110; Renda Líquida Enviada ao Exterior (RLEE) = 30. Sabendo-se ainda que o PIB Real de 2026 (a preços do ano-base) foi de R$ 824 bilhões, os valores do PIB Nominal, do PNB Nominal e do Deflator Implícito do PIB são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 1.180 bi; R$ 1.150 bi; e 143,2.",
+      "B": "R$ 1.030 bi; R$ 1.000 bi; e 125,0.",
+      "C": "R$ 1.010 bi; R$ 1.040 bi; e 122,6.",
+      "D": "R$ 1.030 bi; R$ 1.060 bi; e 125,0.",
+      "E": "R$ 1.000 bi; R$ 970 bi; e 121,4."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: somou indevidamente Transferências Governamentais (150), que não entram no PIB. (B) Correta: I = FBKF (180) + Variação de Estoques (20) = 200; NX = X - M = 140 - 110 = 30; PIB Nominal = C + I + G + NX = 600 + 200 + 200 + 30 = R$ 1.030 bi; PNB = PIB - RLEE = 1.030 - 30 = R$ 1.000 bi; Deflator = (1.030 / 824) × 100 = 125,0. (C) Incorreta: omitiu variação de estoques e somou RLEE. (D) Incorreta: somou RLEE em vez de subtrair. (E) Incorreta: subtraiu NX em vez de somar."
+  },
+  {
+    "id": "eco-06",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Modelo Keynesiano, Multiplicador e Modelo IS-LM",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Considere uma economia fechada no modelo keynesiano simples em que a propensão marginal a consumir é c = 0,8 e a alíquota de tributação proporcional sobre a renda é t = 0,25. Um aumento autônomo nos gastos públicos de ΔG = R$ 100 milhões elevará a renda de equilíbrio (desconsiderando variações na taxa de juros) em ΔY. Em seguida, incorporando o mercado monetário no modelo IS-LM, caso a economia encontre-se na situação de armadilha da liquidez, o valor de ΔY e a eficácia relativa das políticas econômicas serão:",
+    "alternativas": {
+      "A": "ΔY = R$ 250 milhões; na armadilha da liquidez (curva LM horizontal), a política fiscal tem eficácia máxima (sem crowding-out) e a política monetária é totalmente ineficaz.",
+      "B": "ΔY = R$ 500 milhões; na armadilha da liquidez, a política monetária tem eficácia máxima e a fiscal sofre crowding-out total.",
+      "C": "ΔY = R$ 250 milhões; na armadilha da liquidez (curva LM vertical), a política fiscal sofre 100% de crowding-out.",
+      "D": "ΔY = R$ 100 milhões; o imposto proporcional aumenta o valor do multiplicador keynesiano.",
+      "E": "ΔY = R$ 400 milhões; na armadilha da liquidez, ambas as políticas (fiscal e monetária) são completamente ineficazes."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: multiplicador com tributação proporcional k = 1 / [1 - c(1 - t)] = 1 / [1 - 0,8 × 0,75] = 1 / (1 - 0,6) = 1 / 0,4 = 2,5 → ΔY = 2,5 × 100 = R$ 250 milhões; e na armadilha da liquidez (LM horizontal), a política monetária é ineficaz e a política fiscal alcança eficácia máxima sem efeito crowding-out. (B) Incorreta: ignorou o imposto proporcional t = 0,25 no multiplicador e trocou armadilha da liquidez pelo caso clássico. (C) Incorreta: LM vertical é o Caso Clássico. (D) Incorreta: o imposto proporcional atua como estabilizador automático e reduz o multiplicador. (E) Incorreta: erra o cálculo e o papel da política fiscal."
+  },
+  {
+    "id": "eco-07",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Política Monetária, Curva de Phillips e Mundell-Fleming",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Suponha uma pequena economia aberta com perfeita mobilidade de capitais e regime de câmbio flutuante, na qual o Banco Central realiza uma expressiva compra de títulos públicos no mercado aberto (open market). Considerando o modelo Mundell-Fleming e a Curva de Phillips de longo prazo (Friedman-Phelps):",
+    "alternativas": {
+      "A": "a compra de títulos públicos é contracionista, elevando os juros e apreciando o câmbio, o que reduz o produto.",
+      "B": "a compra de títulos públicos reduz a base monetária, aumentando a taxa de desemprego permanentemente abaixo da taxa natural.",
+      "C": "no regime de câmbio flutuante com perfeita mobilidade de capitais, a política monetária é totalmente ineficaz e a política fiscal tem eficácia máxima.",
+      "D": "a compra de títulos públicos expande a oferta de moeda, pressiona os juros internos para baixo, provoca saída de capitais e depreciação cambial, estimulando as exportações líquidas e tornando a política monetária altamente eficaz no curto prazo; no longo prazo, porém, a Curva de Phillips é vertical na taxa natural de desemprego (NAIRU).",
+      "E": "segundo Friedman-Phelps, existe um trade-off permanente e estável entre inflação e desemprego tanto no curto quanto no longo prazo."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: comprar títulos no open market injeta moeda (expansionista). (B) Incorreta: compra de títulos aumenta a base monetária. (C) Incorreta: isso ocorre no câmbio fixo, não no flutuante. (D) Correta: sob câmbio flutuante e perfeita mobilidade de capitais, expansão monetária derruba juros, gera saída de capitais e depreciação cambial, elevando exportações líquidas e produto (monetária altamente eficaz no curto prazo); no longo prazo, Friedman-Phelps mostram que a Curva de Phillips é vertical na taxa natural (NAIRU). (E) Incorreta: Friedman-Phelps justamente negam o trade-off estável no longo prazo."
+  },
+  {
+    "id": "eco-08",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Finanças Públicas: Musgrave, Regra de Ramsey e Curva de Laffer",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um relatório técnico do Ministério da Fazenda analisa propostas de reforma tributária considerando os fundamentos de Finanças Públicas clássicas (Musgrave, Ramsey e Laffer). Assinale a alternativa tecnicamente correta:",
+    "alternativas": {
+      "A": "a instituição de imposto de renda com alíquotas marginais crescentes visando reduzir desigualdades de renda exemplifica a função alocativa de Musgrave.",
+      "B": "os impostos indiretos gerais sobre o consumo (como ICMS e PIS/COFINS sem mecanismo de devolução) tendem a ser progressivos por incidirem com alíquota nominal idêntica sobre ricos e pobres.",
+      "C": "segundo a Regra de Ramsey, para minimizar o excesso de carga tributária (peso morto), bens com demanda mais inelástica devem sofrer alíquotas mais elevadas — o que frequentemente gera um conflito (trade-off) entre eficiência econômica e equidade vertical, pois bens essenciais costumam ser inelásticos.",
+      "D": "segundo a Curva de Laffer, qualquer aumento de alíquota tributária sempre resulta em aumento proporcional da arrecadação estatal.",
+      "E": "o princípio do benefício é o critério mais adequado para financiar bens públicos puros, como defesa nacional e segurança pública, pois permite identificar exatamente o quanto cada cidadão consome."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: reduzir desigualdades de renda é função distributiva (não alocativa). (B) Incorreta: tributos indiretos sobre consumo tendem a ser regressivos (pesam mais sobre a renda dos mais pobres). (C) Correta: a Regra de Ramsey prescreve alíquotas inversamente proporcionais à elasticidade-preço da demanda para minimizar o peso morto, gerando o clássico conflito eficiência vs equidade ao tributar mais bens essenciais inelásticos. (D) Incorreta: na zona proibitiva da Curva de Laffer, elevar alíquotas reduz a arrecadação. (E) Incorreta: pela não-excludência (free-rider), o princípio do benefício não serve para bens públicos puros."
+  },
+  {
+    "id": "eco-09",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Orçamento Público: PPA, LDO, LOA e Princípio da Exclusividade",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Ao analisar o Projeto de Lei Orçamentária Anual (PLOA) encaminhado pelo Poder Executivo federal ao Congresso Nacional, um Auditor-Fiscal verificou a presença de três dispositivos: (I) autorização para abertura de créditos suplementares até o limite de 10% da despesa fixada; (II) autorização para contratação de operações de crédito por antecipação de receita (ARO); e (III) norma alterando permanentemente as alíquotas do Imposto sobre Produtos Industrializados (IPI) e criando novos cargos efetivos na Receita Federal. À luz do art. 165 da CF/88 e dos princípios orçamentários:",
+    "alternativas": {
+      "A": "todos os três dispositivos violam o princípio da exclusividade orçamentária (art. 165, §8º).",
+      "B": "o dispositivo III é constitucional apenas quanto às alterações tributárias, mas a criação de cargos deve constar no PPA.",
+      "C": "apenas o dispositivo I é válido, sendo proibida qualquer referência a operações de crédito por ARO na LOA.",
+      "D": "os dispositivos I, II e III são constitucionais porque a LOA pode dispor sobre alterações na legislação tributária.",
+      "E": "os dispositivos I e II são constitucionais, pois constituem exatamente as exceções expressas ao princípio da exclusividade (art. 165, §8º); já o dispositivo III viola o princípio da exclusividade (prática vedada das 'caudas orçamentárias')."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: I e II são exceções expressas no art. 165, §8º. (B) Incorreta: nenhuma das duas matérias do item III cabe na LOA. (C) Incorreta: ARO é exceção expressa. (D) Incorreta: a LDO (não a LOA) dispõe sobre alterações na legislação tributária. (E) Correta: pelo Princípio da Exclusividade (art. 165, §8º CF/88), a LOA não conterá matéria estranha à previsão de receita e fixação de despesa, excetuadas expressamente a autorização para créditos suplementares (I) e a contratação de operações de crédito, ainda que por ARO (II). Alterar IPI e criar cargos na LOA viola a exclusividade ('cauda orçamentária')."
+  },
+  {
+    "id": "eco-10",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Créditos Adicionais, Classificação da Despesa e Restos a Pagar",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Em novembro de 2026, em razão de calamidade pública imprevisível causada por enchentes severas, a União necessitou abrir crédito adicional urgente para socorro imediato. Em paralelo, um órgão federal realizou a aquisição de um prédio comercial já construído e pronto para uso para instalar uma nova Delegacia da Receita Federal, tendo empenhado a despesa em dezembro de 2026, porém sem concluir sua liquidação nem seu pagamento até 31/12/2026. Segundo a Lei nº 4.320/1964 e a CF/88:",
+    "alternativas": {
+      "A": "o crédito de calamidade é do tipo especial, exige lei prévia, indicação obrigatória de recursos e perde vigência em 31/12/2026; a compra do prédio pronto classifica-se como Investimento; e o empenho pendente é Despesa de Exercício Anterior (DEA).",
+      "B": "o crédito de calamidade é extraordinário, aberto na União por Medida Provisória, dispensa prévia indicação de recursos e pode ser reaberto no exercício de 2027 nos limites de seu saldo (por ter sido aberto nos últimos 4 meses do ano); a compra do imóvel já pronto classifica-se como Inversão Financeira (Despesa de Capital — GND 5); e a despesa empenhada e não liquidada até 31/12 inscreve-se em Restos a Pagar Não Processados.",
+      "C": "o crédito extraordinário nunca pode ser reaberto no exercício seguinte; e a aquisição de imóvel já construído é classificada como Despesa Corrente (GND 3).",
+      "D": "a aquisição do imóvel pronto classifica-se como Investimento (GND 4), e o empenho não liquidado até 31/12 inscreve-se em Restos a Pagar Processados.",
+      "E": "o crédito extraordinário exige autorização prévia na LOA e indicação de superávit financeiro; e a despesa não liquidada até 31/12 é automaticamente cancelada sem possibilidade de inscrição em Restos a Pagar."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: confunde extraordinário com especial, Inversão Financeira com Investimento e Restos a Pagar com DEA. (B) Correta: (1) calamidade urgente → Crédito Extraordinário (MP na União, dispensa indicação prévia de recursos, e como foi aberto em novembro — últimos 4 meses — pode ser reaberto em 2027, art. 167, §2º e §3º); (2) compra de imóvel já pronto/em utilização → Inversão Financeira (GND 5, art. 12, §5º, I, Lei 4.320/64); (3) despesa empenhada e não liquidada até 31/12 → Restos a Pagar Não Processados. (C) Incorreta: pode ser reaberto nos últimos 4 meses e imóvel é Despesa de Capital. (D) Incorreta: imóvel pronto é GND 5 e não liquidado é Não Processado. (E) Incorreta: extraordinário dispensa LOA e indicação prévia de recursos."
+  },
+  {
+    "id": "eco-11",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "LRF (LC 101/2000): Renúncia de Receita e Limites de Pessoal",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "O Poder Executivo federal encaminhou projeto de lei concedendo isenção específica de Imposto de Renda a determinado setor industrial e, simultaneamente, editou decreto reduzindo as alíquotas do Imposto sobre Produtos Industrializados (IPI) sobre bens de capital. No mesmo exercício, o Relatório de Gestão Fiscal (RGF) de determinado Estado apurou que o Poder Executivo atingiu despesa total com pessoal equivalente a 47% da Receita Corrente Líquida (RCL) (sendo o limite legal do Executivo estadual de 49% da RCL). À luz da LRF (LC nº 101/2000):",
+    "alternativas": {
+      "A": "tanto a isenção de IR quanto a redução de alíquota do IPI exigem estimativa trienal de impacto e medidas de compensação previstas no art. 14 da LRF.",
+      "B": "a despesa total com pessoal do Poder Executivo estadual tem limite máximo de 50% da RCL, de modo que 47% não atinge sequer o limite prudencial.",
+      "C": "o limite prudencial do Poder Executivo estadual equivale a 90% do limite máximo (44,1% da RCL), o qual acarreta apenas emissão de alerta pelo TCE sem vedações automáticas.",
+      "D": "a isenção específica de IR submete-se às exigências do art. 14 da LRF (estimativa de impacto no exercício e nos 2 seguintes + consideração na LOA sem afetar metas OU medidas de compensação), mas a alteração de alíquota do IPI está expressamente excetuada (art. 14, §3º, I); ademais, 47% da RCL supera o limite prudencial (95% de 49% = 46,55% da RCL), acionando as vedações do art. 22, parágrafo único (como proibição de concessão de aumento e criação de cargos).",
+      "E": "o RGF é publicado bimestralmente e o RREO quadrimestralmente, sendo a renúncia de receita vedada durante toda a vigência do PPA."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: art. 14, §3º, I excetua alterações de alíquotas de II, IE, IPI e IOF. (B) Incorreta: 50% é o limite global da União; Executivo estadual tem limite de 49%. (C) Incorreta: 90% é o limite de alerta, não o prudencial (95%). (D) Correta: isenção de IR sujeita-se ao art. 14 da LRF, mas alteração de alíquota do IPI é exceção expressa; e o limite prudencial (95% do limite máximo do Executivo estadual de 49% RCL) equivale a 0,95 × 49% = 46,55% — tendo atingido 47%, incidem as vedações do art. 22, par. único. (E) Incorreta: RREO é bimestral e RGF é quadrimestral."
+  },
+  {
+    "id": "eco-12",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Economia e Finanças Públicas",
+    "peso": 1,
+    "topico": "Novo Arcabouço Fiscal (LC nº 200/2023)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Suponha que, sob a vigência do Regime Fiscal Sustentável instituído pela Lei Complementar nº 200/2023 (Novo Arcabouço Fiscal), a União cumpriu a meta de resultado primário no exercício anterior (dentro da banda de tolerância legal) e apurou um crescimento real de 5,0% na receita primária ajustada no período de apuração. Em um cenário alternativo hipotético, suponha que a União descumpriu a meta primária e a receita primária real apresentou retração de -2,0%. Nos dois cenários, o limite de crescimento real das despesas primárias federais para o exercício seguinte será, respectivamente:",
+    "alternativas": {
+      "A": "2,5% no primeiro cenário (limitado pelo teto real de 2,5%, pois 70% de 5,0% = 3,5% excede o teto) e 0,6% no segundo cenário (protegido pelo piso anticíclico real de 0,6%, pois 50% de -2,0% = -1,0% fica abaixo do piso).",
+      "B": "3,5% no primeiro cenário e -1,0% no segundo cenário.",
+      "C": "5,0% no primeiro cenário e 0,0% no segundo cenário, pois a LC nº 200/2023 apenas corrige despesas pela inflação (IPCA), exatamente como o antigo teto da EC nº 95/2016.",
+      "D": "2,5% no primeiro cenário e 0,0% no segundo cenário, pois o descumprimento da meta congela nominalmente as despesas primárias.",
+      "E": "3,5% no primeiro cenário (70% de 5,0%, sem teto) e 0,6% no segundo cenário, sendo a banda de tolerância da meta de resultado primário de ±1,0% do PIB."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: no Cenário 1 (meta cumprida → fator 70%), 70% × 5,0% = 3,5%, travado no teto máximo real de 2,5% a.a.; no Cenário 2 (meta descumprida → fator 50%), 50% × (-2,0%) = -1,0%, protegido pelo piso real mínimo de 0,6% a.a. (B) Incorreta: desconsidera o teto de 2,5% e o piso anticíclico de 0,6% do art. 5º da LC 200/2023. (C) Incorreta: a LC 200/2023 substituiu o teto da EC 95/2016 por bandas de crescimento real (0,6% a 2,5%). (D) Incorreta: há piso real de 0,6% mesmo com descumprimento da meta. (E) Incorreta: existe teto de 2,5%, e a banda da meta primária é de ±0,25% do PIB."
+  },
+  {
+    "id": "agp-01",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Planejamento Estratégico: SWOT, BSC e OKR",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "A Secretaria Especial da Receita Federal do Brasil elaborou seu mapa estratégico utilizando o Balanced Scorecard (BSC) e realizou uma análise SWOT institucional. Durante o diagnóstico, a equipe identificou dois fatores: (I) a aprovação da Emenda Constitucional da Reforma Tributária, criando novas oportunidades de simplificação e automação fiscal; e (II) a insuficiência de analistas de dados experientes nos quadros internos de determinadas unidades regionais. À luz da teoria do planejamento estratégico no setor público:",
+    "alternativas": {
+      "A": "no BSC adaptado ao setor público, a perspectiva financeira ocupa invariavelmente o topo do mapa estratégico, subordinando a perspectiva dos cidadãos.",
+      "B": "o fator I constitui uma Força interna e o fator II configura uma Ameaça externa, demandando estratégia de manutenção.",
+      "C": "na Matriz BCG, uma unidade estratégica de negócio com alta participação relativa de mercado e baixa taxa de crescimento é classificada como 'Abacaxi'.",
+      "D": "os OKRs (Objectives and Key Results) substituem o BSC por exigirem metas estritamente anuais, sigilosas e vinculadas automaticamente à punição salarial caso não atinjam 100%.",
+      "E": "o fator I constitui uma Oportunidade (ambiente externo) e o fator II configura uma Fraqueza (ambiente interno), recomendando-se estratégia de crescimento/reforço; além disso, no BSC público, a missão/valor ao cidadão ocupa o topo, atuando a perspectiva orçamentário-financeira como suporte ou restrição."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: no setor público, o topo do BSC é a missão/cidadão/sociedade, e não o lucro financeiro. (B) Incorreta: inverte ambiente interno com externo (EC do Congresso é externa/Oportunidade; déficit interno de equipe é interno/Fraqueza). (C) Incorreta: alta participação + baixo crescimento na Matriz BCG é Vaca Leiteira (Abacaxi tem baixa participação + baixo crescimento). (D) Incorreta: OKRs usam ciclos curtos (trimestrais), são transparentes e trabalham com metas ambiciosas (stretch goals). (E) Correta: Fraqueza + Oportunidade indica estratégia de crescimento/reorientação, e o BSC público coloca a missão/sociedade no topo com a perspectiva financeira como base/restrição."
+  },
+  {
+    "id": "agp-02",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Estruturas Organizacionais, Cultura e Clima",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Para implantar o novo sistema nacional da Contribuição sobre Bens e Serviços (CBS), determinado órgão fazendário adotou temporariamente uma estrutura organizacional em que Auditores-Fiscais de diversas coordenações técnicas (Arrecadação, Fiscalização, Tecnologia e Tributação) passaram a responder simultaneamente ao chefe de sua coordenação permanente e ao gerente do projeto da CBS. Paralelamente, consultores observaram que os servidores compartilhavam crenças profundas e inconscientes de aversão ao risco, embora a pesquisa anual indicasse melhora passageira na satisfação com o ambiente de trabalho após a adoção do teletrabalho. Esses três elementos descrevem, respectivamente:",
+    "alternativas": {
+      "A": "estrutura linear (preservando a unidade de comando); artefatos visíveis; cultura organizacional.",
+      "B": "estrutura divisional geográfica; valores esposados; cultura organizacional.",
+      "C": "estrutura matricial (quebrando o princípio da unidade de comando via dupla subordinação); pressupostos básicos subjacentes da cultura organizacional (Edgar Schein); clima organizacional.",
+      "D": "estrutura linha-staff; clima organizacional; artefatos visíveis.",
+      "E": "estrutura funcional pura; pressupostos básicos; eficiência alocativa."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: dupla subordinação quebra a unidade de comando (oposto à linear); crenças inconscientes não são artefatos; satisfação passageira é clima. (B) Incorreta: não há departamentalização geográfica nem valores meramente declarados. (C) Correta: (1) Estrutura Matricial (funcional + projetos → dupla subordinação); (2) Pressupostos básicos subjacentes (3º nível mais profundo da cultura de Schein); (3) Clima Organizacional (percepção momentânea e mais mutável do ambiente). (D) Incorreta: em linha-staff a assessoria não tem autoridade de comando direto. (E) Incorreta: funcional pura não tem dupla subordinação a gerente de projetos."
+  },
+  {
+    "id": "agp-03",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Gestão de Pessoas: Teorias da Motivação (Herzberg e Vroom)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma delegacia fazendária modernizou todas as instalações físicas, instalou cadeiras ergonômicas de alto padrão e concedeu reajuste salarial linear à equipe. Embora as reclamações dos servidores tenham desaparecido completamente, a chefia notou que o nível de engajamento proativo e motivação intrínseca para superar metas permaneceu estagnado. Em outra equipe, um servidor altamente capacitado desmotivou-se totalmente ao perceber que, mesmo alcançando desempenho excepcional, não havia qualquer chance real de receber a promoção prometida pela chefia. À luz das teorias de Frederick Herzberg e Victor Vroom, os dois cenários explicam-se, respectivamente, por:",
+    "alternativas": {
+      "A": "atuação exclusiva sobre fatores higiênicos/extrínsecos — que apenas eliminam a insatisfação sem gerar motivação real (Herzberg); e instrumentalidade igual a zero, zerando a força motivacional na fórmula multiplicativa M = V × E × I (Vroom).",
+      "B": "atuação exclusiva sobre fatores motivacionais (Herzberg); e valência igual a zero (Vroom).",
+      "C": "frustração-regressão de necessidades fisiológicas (Herzberg); e expectativa igual a zero (Vroom).",
+      "D": "ausência de enriquecimento salarial (Herzberg); e teoria da equidade de Adams.",
+      "E": "insuficiência de fatores higiênicos (Herzberg); e alta instrumentalidade com baixa necessidade de afiliação (Vroom)."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: em Herzberg, fatores higiênicos (extrínsecos) removem a insatisfação levando ao estado neutro, mas não motivam; em Vroom (M = V × E × I), instrumentalidade é a percepção de que bom desempenho gerará a recompensa — sendo zero, zera toda a motivação. (B) Incorreta: salário e instalações físicas são fatores higiênicos (não motivacionais), e a relação desempenho → recompensa é instrumentalidade (não valência). (C) Incorreta: frustração-regressão é de Alderfer, e expectativa em Vroom liga esforço → desempenho. (D) Incorreta: Herzberg propõe enriquecimento do cargo (intrínseco), não salarial. (E) Incorreta: os fatores higiênicos foram atendidos e a instrumentalidade era nula."
+  },
+  {
+    "id": "agp-04",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Liderança Situacional e Erros na Avaliação de Desempenho",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um chefe de equipe da Receita Federal lidera uma servidora recém-empossada que demonstra grande disposição e entusiasmo para aprender, mas ainda possui baixa competência técnica nas rotinas de auditoria fiscal (maturidade baixa-moderada). Ao mesmo tempo, ao realizar a avaliação de desempenho de outro servidor, o gestor concedeu-lhe nota máxima em todos os seis critérios do formulário exclusivamente porque o avaliado sempre chegava pontualmente e apresentava relatórios visualmente impecáveis, ignorando falhas graves na qualidade técnica de suas análises. Segundo a teoria da Liderança Situacional de Hersey e Blanchard e a teoria dos erros de avaliação de desempenho, o estilo de liderança recomendado para a recém-empossada e o viés cometido na avaliação do segundo servidor são, respectivamente:",
+    "alternativas": {
+      "A": "Delegar; e efeito de tendência central.",
+      "B": "Compartilhar (alta tarefa e baixo relacionamento); e efeito de recenticidade.",
+      "C": "Determinar (baixa tarefa e baixo relacionamento); e efeito horn.",
+      "D": "Persuadir (alta orientação para tarefa e alta orientação para relacionamento/apoio); e efeito halo.",
+      "E": "Laissez-faire; e efeito de rigor excessivo."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: delegar aplica-se à maturidade alta (M4); tendência central é dar notas medianas a todos. (B) Incorreta: compartilhar (M3) tem baixa tarefa e alto relacionamento. (C) Incorreta: determinar tem alta tarefa e baixo relacionamento; efeito horn é generalização negativa. (D) Correta: em Hersey & Blanchard, maturidade M2 (disposto/entusiasmado, porém ainda sem capacidade técnica) exige o estilo Persuadir (alta tarefa para orientar tecnicamente + alto relacionamento para manter o engajamento); e contaminar toda a avaliação positivamente por um ou dois atributos positivos (pontualidade/estética) é o clássico Efeito Halo. (E) Incorreta: laissez-faire é de Kurt Lewin e nota máxima não é rigor excessivo."
+  },
+  {
+    "id": "agp-05",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Gestão de Processos (BPMN) e Ferramentas da Qualidade",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Durante o mapeamento do processo de despacho aduaneiro de importação na notação BPMN, a equipe inseriu um losango (gateway) indicando que, após o registro da declaração, o sistema deve disparar simultaneamente a verificação documental no setor A e a inspeção física de contêineres no setor B, só avançando quando ambas forem concluídas. Em seguida, para investigar os atrasos no despacho, a equipe decidiu: (1) identificar os 20% de tipos de erros cadastrais responsáveis por 80% do tempo total de atraso; e (2) classificar sistematicamente as causas-raiz desses atrasos em categorias como Método, Máquina, Mão de obra e Medida. O gateway BPMN e as duas ferramentas da qualidade descritas são, respectivamente:",
+    "alternativas": {
+      "A": "Gateway Exclusivo (XOR); Histograma; e 5W2H.",
+      "B": "Gateway Paralelo (AND); Diagrama de Pareto; e Diagrama de Ishikawa (Espinha de Peixe / Causa e Efeito).",
+      "C": "Gateway Inclusivo (OR); Carta de Controle; e Matriz GUT.",
+      "D": "Gateway Paralelo (AND); Diagrama de Dispersão; e Ciclo PDCA.",
+      "E": "Gateway Exclusivo (XOR); Diagrama de Pareto; e Fluxograma."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: XOR seleciona apenas um caminho; histograma mostra distribuição de frequências; 5W2H é plano de ação. (B) Correta: disparo e sincronização simultânea de todos os fluxos em BPMN = Gateway Paralelo (AND); regra 80/20 para priorizar poucas causas vitais = Diagrama de Pareto; classificação de causas-raiz nos 6Ms = Diagrama de Ishikawa (Espinha de Peixe / Causa e Efeito). (C) Incorreta: OR ativa um ou mais caminhos conforme condições. (D) Incorreta: dispersão mede correlação entre duas variáveis. (E) Incorreta: XOR é exclusivo e fluxograma não classifica causas nos 6Ms."
+  },
+  {
+    "id": "agp-06",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Gestão de Projetos: PMBOK 7ª Ed., EAP, Caminho Crítico, Scrum e Kanban",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Difícil",
+    "enunciado": "Acerca das práticas modernas de Gestão de Projetos (PMBOK 6ª e 7ª edições, Scrum e Kanban), assinale a alternativa correta:",
+    "alternativas": {
+      "A": "a Estrutura Analítica do Projeto (EAP/WBS) decompõe hierarquicamente o projeto em atividades diárias da equipe, admitindo que entregas relevantes fiquem fora da EAP.",
+      "B": "o Caminho Crítico representa a sequência mais curta de atividades do projeto, sendo composto por tarefas com máxima folga de cronograma.",
+      "C": "o método Kanban exige obrigatoriamente a divisão do trabalho em Sprints fixas de 2 semanas e a designação formal de um Product Owner.",
+      "D": "no Scrum, a Daily Scrum é uma reunião semanal de 2 horas liderada pelo Scrum Master para apresentar o incremento pronto aos clientes externos.",
+      "E": "o PMBOK 7ª edição deslocou o foco de processos prescritivos para um sistema de entrega de valor estruturado em 12 princípios e 8 domínios de desempenho; no Scrum, o Product Owner maximiza o valor do produto gerenciando o Product Backlog; e no Kanban, o foco central é o fluxo contínuo e puxado com limitação do trabalho em progresso (WIP)."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito E. (A) Incorreta: a EAP/WBS é orientada a entregas (não atividades diárias) e segue a Regra dos 100%. (B) Incorreta: o Caminho Crítico é a sequência mais LONGA do projeto e possui folga ZERO. (C) Incorreta: Kanban não exige Sprints nem papéis fixos. (D) Incorreta: Daily Scrum é diária de 15 minutos dos Developers (apresentar incremento aos stakeholders ocorre na Sprint Review). (E) Correta: descreve rigorosamente a transição do PMBOK 7ª Ed. (12 princípios + 8 domínios focados em valor), o papel do Product Owner no Scrum e o pilar central do Kanban (fluxo contínuo e limite de WIP)."
+  },
+  {
+    "id": "agp-07",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Evolução da Administração Pública no Brasil e PDRAE (1995)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "No Plano Diretor da Reforma do Aparelho do Estado (PDRAE — 1995), elaborado sob coordenação de Luiz Carlos Bresser-Pereira, foram definidos quatro setores de atuação estatal com regimes de propriedade e formas de administração distintas. Considerando o modelo gerencial brasileiro e a evolução histórica da Administração Pública:",
+    "alternativas": {
+      "A": "a Reforma Gerencial de 1995 eliminou integralmente todos os princípios da administração burocrática weberiana, inclusive o concurso público e a impessoalidade.",
+      "B": "no PDRAE (1995), as atividades de fiscalização tributária e aduaneira exercidas pela Receita Federal integram o setor de Serviços Não Exclusivos, devendo ser transferidas a Organizações Sociais mediante publicização.",
+      "C": "o Decreto-Lei nº 200/1967 representou o primeiro grande ensaio de descentralização administrativa (precursor do gerencialismo), enquanto o PDRAE (1995) enquadrou a fiscalização tributária no setor de Atividades Exclusivas de Estado (propriedade estatal e administração gerencial), preservando princípios básicos da burocracia (como mérito e impessoalidade) e migrando do controle rígido a priori de processos para o controle a posteriori de resultados.",
+      "D": "a criação do DASP em 1938 marcou o apogeu do modelo patrimonialista no Brasil, institucionalizando a confusão entre a coisa pública e o patrimônio privado.",
+      "E": "o controle exercido diretamente pelos cidadãos, pela imprensa e por conselhos populares sobre os governantes denomina-se accountability horizontal."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: o gerencialismo preserva o núcleo meritocrático/impessoal da burocracia, combatendo apenas suas disfunções. (B) Incorreta: fiscalização tributária integra o setor de Atividades Exclusivas de Estado (propriedade estatal), não Serviços Não Exclusivos. (C) Correta: sintetiza o DL 200/1967 (precursor), o enquadramento da RFB em Atividades Exclusivas no PDRAE/1995 e a mudança do controle a priori de meios para o controle a posteriori de resultados. (D) Incorreta: o DASP inaugurou a reforma burocrática para combater o patrimonialismo. (E) Incorreta: controle pelos cidadãos/imprensa é accountability societal (horizontal é entre instituições do próprio Estado)."
+  },
+  {
+    "id": "agp-08",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Governança Pública (Decreto 9.203/2017 e Referencial TCU)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Com base na Política de Governança da Administração Pública Federal instituída pelo Decreto nº 9.203/2017 e no Referencial Básico de Governança do Tribunal de Contas da União (TCU), assinale a alternativa correta:",
+    "alternativas": {
+      "A": "os três mecanismos para o exercício da governança pública expressamente previstos no art. 5º do Decreto nº 9.203/2017 são liderança, estratégia e controle, enquanto a governança no referencial do TCU compreende as funções de avaliar, direcionar e monitorar.",
+      "B": "governança e gestão são conceitos sinônimos, cabendo aos mesmos agentes operacionais executar rotinas diárias e definir as diretrizes estratégicas superiores do órgão.",
+      "C": "os princípios da governança pública previstos no Decreto nº 9.203/2017 limitam-se à legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+      "D": "o Decreto nº 9.203/2017 aplica-se exclusivamente às empresas públicas e sociedades de economia mista federais, não abrangendo a administração direta nem autarquias.",
+      "E": "o mecanismo de 'controle' no Decreto nº 9.203/2017 restringe-se à auditoria punitiva externa exercida pelo Poder Judiciário."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito A. (A) Correta: literalidade exata do art. 5º do Decreto nº 9.203/2017 (mecanismos Liderança, Estratégia e Controle) combinada com as três funções de governança do TCU (EDM: Avaliar, Direcionar e Monitorar). (B) Incorreta: o Referencial do TCU distingue claramente governança (avaliar, direcionar e monitorar) de gestão (planejar, executar, controlar e agir). (C) Incorreta: os 6 princípios do art. 3º do Decreto 9.203/2017 são capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, e transparência. (D) Incorreta: aplica-se à Adm Direta, autárquica e fundacional (art. 1º). (E) Incorreta: controle abrange processos estruturados internos para mitigar riscos e assegurar eficiência/transparência."
+  },
+  {
+    "id": "agp-09",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Gestão de Riscos (ISO 31000:2018 e COSO ERM)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "No âmbito do Comitê de Gestão de Riscos de uma Superintendência da Receita Federal, ao aplicar a norma ABNT NBR ISO 31000:2018 e o modelo COSO ERM, o coordenador apresentou as seguintes diretrizes: (1) risco deve ser compreendido exclusivamente como eventos de impacto negativo sobre os objetivos; (2) o nível de risco que permanece após a implementação das medidas de controle denomina-se risco inerente; e (3) contratar seguro para cobrir eventuais danos em equipamentos de escaneamento portuário constitui opção de tratamento denominada compartilhar (ou transferir) o risco. Avaliando as três afirmativas:",
+    "alternativas": {
+      "A": "todas as três diretrizes estão corretas.",
+      "B": "apenas a diretriz 1 está correta.",
+      "C": "apenas as diretrizes 2 e 3 estão corretas.",
+      "D": "apenas a diretriz 3 está correta, pois na ISO 31000 risco é o 'efeito da incerteza nos objetivos' (podendo ser positivo ou negativo) e o risco remanescente após os controles denomina-se risco residual (sendo inerente o risco antes dos controles).",
+      "E": "nenhuma das diretrizes está correta, pois a ISO 31000 veda o compartilhamento ou transferência de riscos por órgãos públicos."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: diretrizes 1 e 2 contêm definições equivocadas. (B) Incorreta: na ISO 31000, o efeito da incerteza nos objetivos pode ser positivo (oportunidade), negativo (ameaça) ou ambos. (C) Incorreta: diretriz 2 inverte risco inerente e residual. (D) Correta: (1) falsa — risco abrange desvios positivos e negativos; (2) falsa — risco remanescente após controles é risco residual (inerente é antes dos controles); (3) verdadeira — contratação de seguro exemplifica o tratamento de compartilhar/transferir o risco. (E) Incorreta: diretriz 3 está correta."
+  },
+  {
+    "id": "agp-10",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Transparência e LAI (Lei nº 12.527/2011)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um jornalista protocolou pedido de acesso à informação perante órgão público federal solicitando planilhas estatísticas agregadas (sem dados sigilosos individuais) sobre arrecadação aduaneira. O atendente condicionou o protocolo à apresentação de justificativa escrita explicando o motivo jornalístico do pedido e informou que o órgão teria 30 dias prorrogáveis por mais 30 dias para responder. Em outro expediente, uma autoridade classificou documento como secreto com prazo de restrição de 25 anos e negou acesso a informações relativas a violações graves de direitos humanos sob alegação de sigilo institucional. À luz da Lei nº 12.527/2011:",
+    "alternativas": {
+      "A": "a exigência de motivação do pedido é legítima para prevenir abusos; e o prazo de resposta de 30+30 dias está correto.",
+      "B": "são vedadas quaisquer exigências relativas aos motivos determinantes da solicitação (art. 10, §3º); o prazo legal de resposta é de 20 dias, prorrogável por mais 10 dias mediante justificativa expressa (art. 11); o prazo máximo de classificação secreta é de 15 anos (25 anos é para ultrassecreta); e não pode ser negado acesso a informações sobre violações de direitos humanos (art. 21).",
+      "C": "o prazo de resposta é de 15 dias improrrogáveis; e a classificação secreta tem prazo máximo de 5 anos, prorrogável indefinidamente.",
+      "D": "informações pessoais relativas à intimidade, vida privada, honra e imagem têm prazo máximo de restrição de 25 anos, dependendo sempre de classificação formal pelo Ministro de Estado.",
+      "E": "o recurso contra negativa de acesso deve ser interposto no prazo de 30 dias diretamente ao Supremo Tribunal Federal."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito B. (A) Incorreta: vedado exigir motivo (art. 10, §3º) e prazo é 20+10 dias (não 30+30). (B) Correta: aplica literalmente os arts. 10 §3º, 11 §§1º–2º, 21 par. único e 24 §1º da LAI (Ultrassecreta 25 anos, Secreta 15 anos, Reservada 5 anos; vedação de sigilo sobre violação de direitos humanos). (C) Incorreta: 5 anos é reservada e prazo de resposta é 20+10. (D) Incorreta: informações pessoais (art. 31) têm restrição de até 100 anos independentemente de classificação. (E) Incorreta: recurso administrativo tem prazo de 10 dias à autoridade superior (e depois CGU/CMRI)."
+  },
+  {
+    "id": "agp-11",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Governo Digital (Lei nº 14.129/2021)",
+    "origem": "FGV (Inédita — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Acerca dos princípios, regras e instrumentos instituídos pela Lei do Governo Digital (Lei nº 14.129/2021), assinale a alternativa correta:",
+    "alternativas": {
+      "A": "a lei autoriza os órgãos federais a exigirem do cidadão a apresentação física repetida de certidões já constantes em bases de dados oficiais de outros órgãos federais, em homenagem ao princípio da segurança documental.",
+      "B": "a prestação digital de serviços públicos suprime integralmente o direito ao atendimento presencial para cidadãos com dificuldade de acesso tecnológico.",
+      "C": "a lei estabelece o número de inscrição no Cadastro de Pessoas Físicas (CPF) como número suficiente para identificação do cidadão nos bancos de dados de serviços públicos, fomenta a oferta de serviços em plataforma única digital, dados abertos e interoperabilidade, observando rigorosamente a proteção de dados pessoais (LGPD).",
+      "D": "a Lei nº 14.129/2021 aplica-se exclusivamente aos órgãos do Poder Executivo federal, sendo vedada sua aplicação aos Estados, ao DF e aos Municípios mesmo mediante atos normativos próprios.",
+      "E": "o princípio da transparência ativa na Lei nº 14.129/2021 autoriza a publicação irrestrita de dados pessoais sensíveis e fiscais dos contribuintes em formato aberto."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito C. (A) Incorreta: a lei busca justamente eliminar exigências redundantes mediante interoperabilidade e compartilhamento de bases oficiais (arts. 3º e 25). (B) Incorreta: mantém-se o atendimento presencial para garantir inclusão e acessibilidade. (C) Correta: reproduz com precisão o art. 28 (CPF como número suficiente de identificação), art. 18 (plataforma única digital), art. 29 (dados abertos) e art. 3º, XXIII (proteção de dados pessoais / LGPD). (D) Incorreta: art. 2º, III permite adoção por Estados, DF e Municípios via atos próprios. (E) Incorreta: dados abertos respeitam integralmente a LGPD e os sigilos legais (inclusive sigilo fiscal)."
+  },
+  {
+    "id": "agp-12",
+    "modulo": "Módulo I - Conhecimentos Básicos",
+    "disciplina": "Administração Geral e Pública",
+    "peso": 1,
+    "topico": "Ética no Serviço Público (Decreto 1.171/1994 e Conduta RFB)",
+    "origem": "FGV (Adaptada — Estilo AFRFB 2027)",
+    "dificuldade": "Média",
+    "enunciado": "Um servidor público federal do Poder Executivo apresentou-se reiteradamente embriagado em local público fora do horário de expediente, envolvendo-se em escândalo que comprometeu sua reputação social, e, no exercício de suas funções, procrastinou deliberadamente o atendimento a um contribuinte idoso na fila da repartição por pura animosidade pessoal. Submetido o caso à Comissão de Ética do órgão, esta deliberou pela aplicação imediata da penalidade de suspensão por 15 dias. Considerando o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994):",
+    "alternativas": {
+      "A": "condutas praticadas na vida privada fora do expediente são absolutamente irrelevantes para o Código de Ética, e a Comissão de Ética agiu corretamente ao aplicar suspensão de 15 dias.",
+      "B": "no Código de Ética (Decreto nº 1.171/1994), a moralidade administrativa limita-se estritamente ao cumprimento formal da legalidade, sendo dispensável avaliar a finalidade voltada ao bem comum.",
+      "C": "a Comissão de Ética pode aplicar advertência, censura e suspensão de até 30 dias, desde que o parecer seja assinado apenas pelo seu Presidente.",
+      "D": "a função pública integra-se à vida particular do servidor (fatos da conduta privada podem acrescer ou diminuir seu bom conceito na vida funcional) e deixar o cidadão em espera injustificada/procrastinação constitui grave desrespeito ético; todavia, a Comissão de Ética extrapolou sua competência, pois a única pena aplicável pela Comissão de Ética é a CENSURA, fundamentada em parecer assinado por todos os seus integrantes, com ciência do faltoso.",
+      "E": "o servidor público federal pode aceitar presentes de alto valor comercial oferecidos por contribuintes fiscalizados, desde que não haja pedido explícito de favorecimento."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito D. (A) Incorreta: contraria diretamente os incisos VI e XXII do Decreto 1.171/1994. (B) Incorreta: Seção I, inciso III destaca o equilíbrio entre legalidade e finalidade voltada ao bem comum. (C) Incorreta: Comissão de Ética jamais aplica advertência ou suspensão, e o parecer exige assinatura de todos os integrantes. (D) Correta: (1) Seção I, inciso VI: a função pública integra-se à vida particular do servidor; (2) Seção I, inciso X: deixar cidadãos em espera/filas por procrastinação causa grave dano moral; (3) Capítulo II, inciso XXII: a ÚNICA penalidade aplicável pela Comissão de Ética é a CENSURA, com fundamentação em parecer assinado por todos os integrantes e ciência do faltoso. (E) Incorreta: receber presentes de interessados é expressamente vedado pelo Decreto 1.171/94, Lei 12.813/2013 e Decreto 10.889/2021."
+  }
+]

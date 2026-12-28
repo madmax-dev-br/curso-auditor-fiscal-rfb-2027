@@ -1,0 +1,857 @@
+[
+  {
+    "id": "cg-01",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 00 (R2) — Estrutura Conceitual",
+    "origem": "Estilo FGV / RFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "À luz do Pronunciamento Técnico CPC 00 (R2) — Estrutura Conceitual para Relatório Financeiro, analise as afirmativas acerca dos usuários, características qualitativas e elementos das demonstrações contábeis e assinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "A materialidade constitui uma característica qualitativa de melhoria que depende de limites quantitativos uniformes estabelecidos pelo CPC para todas as entidades.",
+      "B": "Para que um recurso econômico seja enquadrado na definição de ativo, exige-se que a entidade detenha sua propriedade jurídica e que seja provável o fluxo de benefícios econômicos futuros.",
+      "C": "Para atender à característica qualitativa de melhoria denominada compreensibilidade, fenômenos econômicos excessivamente complexos devem ser excluídos dos relatórios financeiros.",
+      "D": "A Administração Tributária (Fisco) e a própria diretoria da entidade são classificadas expressamente pelo CPC 00 (R2) como usuários primários dos relatórios financeiros para fins gerais.",
+      "E": "A neutralidade, componente da representação fidedigna, é apoiada pelo exercício da prudência, que consiste em cautela ao fazer julgamentos sob incerteza, sem permitir subavaliação intencional de ativos ou superavaliação de passivos."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Conforme o CPC 00 (R2), itens 2.15–2.16, a representação fidedigna exige informação completa, neutra e isenta de erro, sendo a neutralidade apoiada pela prudência (cautela sob incerteza, de modo simétrico, sem criar reservas ocultas nem enviesar ativos/passivos). A) Incorreta: a materialidade é um aspecto específico da RELEVÂNCIA (característica fundamental) e não possui limite numérico uniforme. B) Incorreta: no CPC 00 (R2), ativo é o recurso econômico presente CONTROLADO pela entidade (não exige propriedade jurídica) com POTENCIAL de produzir benefícios econômicos (não exige probabilidade para existir a definição). D) Incorreta: os usuários primários são investidores existentes e potenciais, mutuantes e outros credores (Fisco e administração não são usuários primários). C) Incorreta: excluir fenômenos complexos tornaria o relatório incompleto e potencialmente enganoso (item 2.35)."
+  },
+  {
+    "id": "cg-02",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "Regime de Competência e Fatos Contábeis",
+    "origem": "Estilo FGV / SEFAZ",
+    "dificuldade": "Média",
+    "enunciado": "A Cia. Comercial Horizonte realizou exclusivamente os seguintes fatos durante o exercício social de X1: (1) em 01/04/X1, pagou à vista R$ 24.000 por apólice de seguro com vigência de 12 meses (01/04/X1 a 31/03/X2); (2) em 01/07/X1, recebeu R$ 40.000 de um cliente como adiantamento por mercadorias a serem entregues em fevereiro de X2; (3) em 15/11/X1, vendeu mercadorias a prazo (vencimento em janeiro de X2) por R$ 150.000, cujo custo das mercadorias vendidas (CMV) foi de R$ 90.000; (4) em 31/12/X1, apurou folha de salários de dezembro de X1 no valor de R$ 22.000, com pagamento previsto para 05/01/X2; (5) em 20/12/X1, declarou dividendos obrigatórios de R$ 15.000 para pagamento em X2. Desconsiderando tributos, o Resultado Líquido do Exercício (DRE) de X1 pelo Regime de Competência foi de:",
+    "alternativas": {
+      "A": "R$ 5.000.",
+      "B": "R$ 14.000.",
+      "C": "R$ 42.000.",
+      "D": "R$ 20.000.",
+      "E": "R$ 60.000."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Pelo Regime de Competência (Lei 6.404/76 e CPC 00): (1) Seguro de R$ 24.000 por 12 meses = R$ 2.000/mês; de abril a dezembro de X1 transcorreram 9 meses -> Despesa de Seguros = 9 × 2.000 = R$ 18.000 (os R$ 6.000 restantes ficam no Ativo Circulante como Seguros a Apropriar). (2) Adiantamento de cliente de R$ 40.000 é Passivo Circulante (fato permutativo), não gerando receita em X1. (3) Venda a prazo de R$ 150.000 e CMV de R$ 90.000 são reconhecidos integralmente em X1 -> Lucro Bruto = R$ 60.000. (4) Salários de dezembro de X1 de R$ 22.000 são despesa de X1 (em contrapartida a Salários a Pagar). (5) Declaração de dividendos de R$ 15.000 é fato modificativo diminutivo diretamente no PL (destinação de lucros), NÃO transitando pela DRE. Portanto: Resultado Líquido = 150.000 - 90.000 - 18.000 - 22.000 = R$ 20.000. A) Erra ao subtrair dividendos na DRE (20.000 - 15.000 = 5.000). B) Erra ao lançar todo o seguro como despesa (60.000 - 24.000 - 22.000 = 14.000). C) Erra ao ignorar salários a pagar pelo regime de caixa (60.000 - 18.000 = 42.000). E) Erra ao somar o adiantamento como receita (20.000 + 40.000 = 60.000)."
+  },
+  {
+    "id": "cg-03",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 16 — Custo de Aquisição de Estoques e Tributos",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Uma empresa comercial varejista (não equiparada a industrial e contribuinte de ICMS) adquiriu 200 unidades de mercadorias para revenda apresentando os seguintes dados na operação: preço das mercadorias líquido de desconto comercial incondicional = R$ 50.000; IPI destacado por fora (10%) = R$ 5.000; ICMS embutido na nota fiscal (18% sobre R$ 50.000, recuperável) = R$ 9.000; frete pago pela compradora para transporte até seu depósito (sem crédito tributário) = R$ 4.000; gastos de armazenagem após a chegada das mercadorias prontas para revenda = R$ 2.500; desconto financeiro obtido posteriormente por antecipação do pagamento ao fornecedor = R$ 1.500. Desconsiderando PIS/COFINS, o custo total e o custo unitário a serem reconhecidos na conta Estoques (CPC 16) são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 45.000 e R$ 225,00.",
+      "B": "R$ 48.500 e R$ 242,50.",
+      "C": "R$ 50.000 e R$ 250,00.",
+      "D": "R$ 52.500 e R$ 262,50.",
+      "E": "R$ 59.000 e R$ 295,00."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Pelo CPC 16 (Estoques): (1) Preço das mercadorias = R$ 50.000; (2) IPI de R$ 5.000: como a adquirente é empresa COMERCIAL (não contribuinte de IPI), o IPI é NÃO recuperável e INTEGRA o custo do estoque (+5.000); (3) ICMS de R$ 9.000: é recuperável, logo é EXCLUÍDO do custo (-9.000, lançado em ICMS a Recuperar); (4) Frete sobre compras = +4.000 (integra o custo); (5) Armazenagem de mercadoria pronta para revenda (R$ 2.500) vai direto para Despesa na DRE; (6) Desconto financeiro/condicional obtido (R$ 1.500) é Receita Financeira na DRE, não reduzindo o custo do estoque. Logo: Custo Total = 50.000 + 5.000 - 9.000 + 4.000 = R$ 50.000; Custo Unitário = 50.000 / 200 = R$ 250,00/un. A) Excluiu indevidamente o IPI não recuperável. B) Abateu indevidamente o desconto financeiro do custo. D) Somou indevidamente a armazenagem de mercadoria pronta. E) Esqueceu de excluir o ICMS recuperável."
+  },
+  {
+    "id": "cg-04",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 16 — Avaliação de Estoques (PEPS vs. MPM e VRL)",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma sociedade comercial iniciou o mês de dezembro com estoque zero e efetuou as seguintes movimentações de uma mercadoria: Dia 02 — compra de 100 unidades a R$ 40,00 cada; Dia 08 — compra de 100 unidades a R$ 60,00 cada; Dia 15 — venda de 120 unidades a R$ 90,00 cada; Dia 25 — compra de 60 unidades a R$ 70,00 cada. Em 31/12, verificou-se que o preço estimado de venda no curso normal dos negócios caiu para R$ 65,00 por unidade, havendo comissões de venda estimadas em R$ 5,00 por unidade. Adotando o critério PEPS (FIFO) e aplicando a mensuração subsequente do CPC 16, os valores do CMV (antes da perda de estoque), da perda por redução ao Valor Realizável Líquido (VRL) e do saldo líquido final de Estoques no Balanço Patrimonial em 31/12 serão, respectivamente:",
+    "alternativas": {
+      "A": "R$ 5.200; R$ 0; R$ 9.000.",
+      "B": "R$ 6.000; R$ 600; R$ 7.600.",
+      "C": "R$ 6.000; R$ 0; R$ 8.200.",
+      "D": "R$ 5.200; R$ 600; R$ 8.400.",
+      "E": "R$ 5.200; R$ 1.300; R$ 7.700."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Pelo critério PEPS (Primeiro que Entra, Primeiro que Sai): na venda de 120 un. no Dia 15, baixam-se primeiro as 100 un. do Dia 02 (R$ 40) e mais 20 un. do Dia 08 (R$ 60) -> CMV = (100 × 40) + (20 × 60) = 4.000 + 1.200 = R$ 5.200. Estoque Final (custo) em 31/12: 80 un. restantes do Dia 08 (80 × 60 = 4.800) + 60 un. do Dia 25 (60 × 70 = 4.200) = 140 un. ao custo total de R$ 9.000. Mensuração pelo VRL (CPC 16): VRL unitário = Preço estimado (65) - Despesas de venda (5) = R$ 60,00/un. VRL total = 140 × 60 = R$ 8.400. Como o menor valor entre Custo (9.000) e VRL (8.400) é o VRL, reconhece-se Perda por Redução ao VRL = 9.000 - 8.400 = R$ 600, resultando em Estoque Final líquido no BP de R$ 8.400! A) Ignorou o teste de VRL. C) Calculou pela Média Ponderada Móvel (MPM: CMV 6.000 e EF 8.200 < VRL 8.400). B) Misturou MPM com perda do PEPS. E) Descontou incorretamente o preço ou aplicou VRL errado."
+  },
+  {
+    "id": "cg-05",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "Reforma Tributária (CBS/IBS — LC 214/2025) e Reflexos Contábeis",
+    "origem": "Inédita FGV / RFB 2027",
+    "dificuldade": "Média",
+    "enunciado": "Considerando a sistemática da Contribuição sobre Bens e Serviços (CBS) instituída pela EC nº 132/2023 e regulamentada pela LC nº 214/2025 (não cumulatividade plena e cálculo 'por fora'), suponha que uma sociedade comercial adquira mercadorias para revenda por R$ 10.000 acrescidos de CBS de 9% por fora (R$ 900, totalmente recuperável) e revenda integralmente esse lote no mesmo mês por R$ 20.000 acrescidos de CBS de 9% por fora (R$ 1.800). À luz do CPC 16 e do CPC 47 (item 47), assinale a alternativa que apresenta corretamente o custo do estoque na entrada, a receita de vendas reconhecida na DRE, o lucro bruto e o saldo líquido de CBS a recolher ao Fisco:",
+    "alternativas": {
+      "A": "Estoque = R$ 10.900; Receita = R$ 21.800; Lucro Bruto = R$ 10.900; CBS a recolher = R$ 900.",
+      "B": "Estoque = R$ 10.000; Receita = R$ 21.800; Lucro Bruto = R$ 11.800; CBS a recolher = R$ 1.800.",
+      "C": "Estoque = R$ 10.000; Receita = R$ 20.000; Lucro Bruto = R$ 10.000; CBS a recolher = R$ 900.",
+      "D": "Estoque = R$ 10.900; Receita = R$ 20.000; Lucro Bruto = R$ 9.100; CBS a recolher = R$ 1.800.",
+      "E": "Estoque = R$ 9.100; Receita = R$ 18.200; Lucro Bruto = R$ 9.100; CBS a recolher = R$ 900."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Pela LC nº 214/2025, a CBS adota não cumulatividade plena e cálculo 'por fora'. Assim: (1) Na compra (CPC 16): a CBS recuperável de R$ 900 NÃO integra o custo do estoque, indo para Ativo Circulante (CBS a Recuperar); logo, Estoques = R$ 10.000 (D - Estoques 10.000; D - CBS a Recuperar 900; C - Fornecedores 10.900). (2) Na venda (CPC 47, item 47): valores cobrados em nome de terceiros (tributos por fora como IPI e CBS) são excluídos do preço da transação; logo, Receita de Vendas = R$ 20.000 e CBS a Recolher (Passivo) = R$ 1.800 (D - Clientes 21.800; C - Receita de Vendas 20.000; C - CBS a Recolher 1.800). (3) Lucro Bruto = 20.000 - 10.000 = R$ 10.000. (4) Na apuração mensal, compensa-se o crédito de R$ 900 com o débito de R$ 1.800 -> CBS líquida a recolher = R$ 900. A e D) Erram ao embutir CBS recuperável no estoque. B) Erra ao incluir tributo por fora na receita líquida e não compensar crédito. E) Calculou indevidamente a CBS 'por dentro'."
+  },
+  {
+    "id": "cg-06",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 27 — Mensuração Inicial do Ativo Imobilizado",
+    "origem": "Estilo FGV / SEFAZ-BA",
+    "dificuldade": "Média",
+    "enunciado": "Em 01/01/X1, uma indústria adquiriu um equipamento produtivo incorrendo nos seguintes gastos e eventos: preço de aquisição líquido de tributos recuperáveis = R$ 400.000; frete e instalação na fábrica = R$ 30.000; custos com testes de funcionamento do equipamento = R$ 20.000; venda de amostras produzidas durante a fase de testes = R$ 8.000; treinamento dos operadores da máquina = R$ 15.000; valor presente da obrigação contratual de desmontagem e restauração do local ao final da vida útil = R$ 50.000. De acordo com a redação atualizada do CPC 27 (alteração vigente desde 2022), o valor inicial a ser reconhecido no Ativo Imobilizado é:",
+    "alternativas": {
+      "A": "R$ 450.000.",
+      "B": "R$ 492.000.",
+      "C": "R$ 515.000.",
+      "D": "R$ 507.000.",
+      "E": "R$ 500.000."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Conforme o CPC 27, itens 16–20 (com a revisão de 2022 — Revisão de Pronunciamentos Técnicos nº 20): integram o custo do imobilizado o preço de aquisição (400.000), frete/instalação (30.000), custos de testes (20.000) e a estimativa inicial a valor presente dos custos de desmontagem e restauração (50.000, em contrapartida a Provisão no Passivo) -> Total = 400.000 + 30.000 + 20.000 + 50.000 = R$ 500.000. Pontos-chave FGV: (i) pela alteração de 2022 do CPC 27, receitas líquidas da venda de itens produzidos durante os testes (R$ 8.000) NÃO podem mais ser deduzidas do custo do imobilizado — devem ir para o resultado (DRE); (ii) gastos com treinamento de pessoal (R$ 15.000) são SEMPRE despesa na DRE. A) Esqueceu os custos de desmontagem (50k). B) Aplicou a regra antiga deduzindo a venda das amostras dos testes (500k - 8k = 492k). D) Somou treinamento e abateu amostras. C) Ativou indevidamente o treinamento (500k + 15k = 515k)."
+  },
+  {
+    "id": "cg-07",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 27 e CPC 01 — Depreciação (Soma dos Dígitos) e Impairment",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma máquina industrial foi adquirida por R$ 350.000, com valor residual estimado de R$ 50.000 e vida útil de 4 anos, sendo depreciada pelo método da soma dos dígitos dos anos (quotas decrescentes). A máquina estava instalada e disponível para uso em 01/01/X1, mas a fábrica somente iniciou sua operação efetiva em 01/07/X1. Em 31/12/X2, diante de indícios de obsolescência tecnológica, a entidade realizou o teste de recuperabilidade (CPC 01) e apurou: Valor Justo = R$ 125.000; despesas estimadas de alienação = R$ 10.000; Valor em Uso = R$ 122.000. O valor da perda por desvalorização (impairment) a ser reconhecida no resultado em 31/12/X2 é:",
+    "alternativas": {
+      "A": "R$ 0 (não há perda por impairment).",
+      "B": "R$ 15.000.",
+      "C": "R$ 18.000.",
+      "D": "R$ 25.000.",
+      "E": "R$ 78.000."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Passo 1 — Início da depreciação (CPC 27, item 55): começa quando o ativo está DISPONÍVEL para uso (01/01/X1), mesmo que só opere em 01/07/X1! Passo 2 — Soma dos Dígitos Decrescente (n = 4 -> S = 4 + 3 + 2 + 1 = 10): Valor Depreciável = Custo (350.000) - Valor Residual (50.000) = R$ 300.000. Depreciação X1 = (4/10) × 300.000 = R$ 120.000; Depreciação X2 = (3/10) × 300.000 = R$ 90.000. Depreciação Acumulada em 31/12/X2 = 120.000 + 90.000 = R$ 210.000. Valor Contábil em 31/12/X2 = 350.000 - 210.000 = R$ 140.000. Passo 3 — Teste de Impairment (CPC 01): Valor Justo líquido de alienação = 125.000 - 10.000 = R$ 115.000; Valor em Uso = R$ 122.000. Valor Recuperável = MAIOR entre os dois = max(115.000; 122.000) = R$ 122.000. Perda por Impairment = Valor Contábil (140.000) - Valor Recuperável (122.000) = R$ 18.000! B) Usou Valor Justo bruto (140k - 125k = 15k). D) Usou o menor valor em vez do maior (140k - 115k = 25k). E) Começou a depreciar apenas em 01/07/X1 (meio ano em X1)."
+  },
+  {
+    "id": "cg-08",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 04 (Intangível) e CPC 28 (Propriedade para Investimento)",
+    "origem": "Estilo FGV / SEFAZ-PE",
+    "dificuldade": "Média",
+    "enunciado": "Durante o exercício de X1, a Cia. Solaris incorreu nos seguintes eventos: (1) gastou R$ 80.000 na fase de pesquisa de um novo algoritmo proprietário; (2) gastou R$ 120.000 na fase de desenvolvimento do mesmo algoritmo, após comprovar integralmente os seis critérios técnicos e financeiros de reconhecimento previstos no CPC 04; (3) adquiriu, em 01/01/X1, um edifício comercial por R$ 800.000 (vida útil de 20 anos) destinado exclusivamente a auferir aluguéis de terceiros, adotando o método do Valor Justo para mensuração subsequente (CPC 28). Em 31/12/X1, o valor justo do edifício foi avaliado em R$ 890.000. Considerando exclusivamente esses três eventos (e ignorando receitas de aluguel e tributos), o impacto líquido na Demonstração do Resultado do Exercício (DRE) de X1 foi:",
+    "alternativas": {
+      "A": "Negativo de R$ 110.000.",
+      "B": "Negativo de R$ 80.000.",
+      "C": "Negativo de R$ 30.000.",
+      "D": "Positivo de R$ 10.000.",
+      "E": "Positivo de R$ 90.000."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Analisando os 3 eventos: (1) CPC 04: gastos na fase de PESQUISA são SEMPRE reconhecidos como despesa na DRE -> -R$ 80.000. (2) CPC 04: gastos na fase de DESENVOLVIMENTO que atendem aos 6 critérios são ativados no Ativo Intangível -> R$ 0 na DRE (como ainda em desenvolvimento/não disponível para uso no fim do ano, não amortiza; sofre teste de impairment). (3) CPC 28: imóvel mantido para aluguel é Propriedade para Investimento (ANC — Investimentos). Pelo Método do Valor Justo, a PPI NÃO sofre depreciação e a variação do valor justo (+R$ 90.000 = 890.000 - 800.000) vai DIRETAMENTE para o RESULTADO (DRE), nunca para AAP! Impacto líquido na DRE = +90.000 - 80.000 = +R$ 10.000. A) Lançou desenvolvimento na DRE (+90k - 200k). B) Jogou o ganho da PPI erroneamente em AAP. C) Depreciou indevidamente a PPI avaliada a valor justo (40k). E) Ativou indevidamente a fase de pesquisa."
+  },
+  {
+    "id": "cg-09",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "Patrimônio Líquido — Reserva Legal (Lei nº 6.404/76)",
+    "origem": "Estilo FGV / SEFAZ-AM",
+    "dificuldade": "Média",
+    "enunciado": "Antes da destinação do resultado de X1, o Patrimônio Líquido da Cia. Boreal S.A. apresentava os seguintes saldos: Capital Social Subscrito = R$ 600.000; (-) Capital Social a Integralizar = (R$ 100.000); Reserva de Capital (ágio na emissão de ações) = R$ 50.000; Reserva Legal = R$ 92.000; Lucro Líquido do Exercício (sem prejuízos acumulados anteriores) = R$ 300.000. De acordo com o art. 193 da Lei nº 6.404/76, o valor que a companhia está OBRIGADA a destinar à Reserva Legal no exercício de X1 é:",
+    "alternativas": {
+      "A": "R$ 0 (dispensada pelo limite facultativo de 30%).",
+      "B": "R$ 28.000.",
+      "C": "R$ 10.000.",
+      "D": "R$ 15.000.",
+      "E": "R$ 8.000."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Pelo art. 193 da Lei nº 6.404/76: (1) Base dos 5%: 5% × 300.000 = R$ 15.000. (2) Limite Obrigatório (20% do Capital Social REALIZADO): Capital Realizado = Subscrito (600.000) - A Integralizar (100.000) = R$ 500.000! Logo, 20% × 500.000 = R$ 100.000. Como o saldo atual da Reserva Legal já é R$ 92.000, faltam apenas R$ 8.000 (100.000 - 92.000) para atingir o limite obrigatório! (3) Verificação do Limite Facultativo (30% do Capital Social Realizado = 150.000): Reserva Legal (92.000) + Reservas de Capital (50.000) = R$ 142.000. Como 142.000 NÃO excede 150.000, a companhia NÃO está dispensada de constituir a reserva! Assim, a destinação obrigatória é exatamente R$ 8.000. A) Achou erroneamente que atingiu 30%. C) Calculou errado a diferença. D) Esqueceu de abater o Capital a Integralizar (usou 20% de 600k = 120k, alocando os 15k inteiros!). B) Calculou 120k - 92k = 28k."
+  },
+  {
+    "id": "cg-10",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DRE — Participações Estatutárias (Art. 189 e 190 da Lei 6.404/76)",
+    "origem": "Estilo FGV / RFB",
+    "dificuldade": "Difícil",
+    "enunciado": "A Cia. Atlântica S.A. apresentou, em X1, Lucro Antes do IR e CSLL (LAIR) de R$ 400.000 e Provisão para IR e CSLL de R$ 100.000. A companhia possuía saldo de Prejuízos Acumulados de exercícios anteriores no valor de R$ 50.000. Seu estatuto prevê participações sobre os lucros de 10% para debenturistas, 10% para empregados e 10% para administradores. Seguindo rigorosamente os arts. 189 e 190 da Lei nº 6.404/76, o valor da participação dos administradores e o Lucro Líquido do Exercício (LLE) evidenciado na DRE de X1 são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 20.250 e R$ 182.250.",
+      "B": "R$ 20.250 e R$ 232.250.",
+      "C": "R$ 24.300 e R$ 218.700.",
+      "D": "R$ 25.000 e R$ 225.000.",
+      "E": "R$ 30.000 e R$ 210.000."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conforme arts. 189 e 190 da Lei 6.404/76 (ordem DEAPA): Passo 1 — Base inicial de cálculo das participações (extracontábil): LAIR (400.000) - IR/CSLL (100.000) - Prejuízos Acumulados (50.000) = R$ 250.000. Passo 2 — Cálculo em cascata: 1º Debêntures = 10% × 250.000 = R$ 25.000 (saldo remanescente = 225.000); 2º Empregados = 10% × 225.000 = R$ 22.500 (saldo remanescente = 202.500); 3º Administradores = 10% × 202.500 = R$ 20.250! Total de Participações = 25.000 + 22.500 + 20.250 = R$ 67.750. Passo 3 — Lucro Líquido do Exercício na DRE (ATENÇÃO: Prejuízos Acumulados NÃO são linha da DRE; eles só são absorvidos depois na DLPA/DMPL!): LLE = (400.000 - 100.000) - 67.750 = R$ 232.250! A) Erro clássico de subtrair os R$ 50.000 de Prejuízos Acumulados dentro da própria DRE (232.250 - 50.000 = 182.250). C) Esqueceu de abater os Prejuízos Acumulados da base das participações (usou 300k). D e E) Não calcularam em cascata."
+  },
+  {
+    "id": "cg-11",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DRA e DMPL (CPC 26) — Resultado Abrangente e Total do PL",
+    "origem": "Estilo FGV / SEFAZ-MT",
+    "dificuldade": "Média",
+    "enunciado": "A Cia. Ônix S.A. iniciou o exercício de X1 com Patrimônio Líquido total de R$ 1.000.000. Ao longo de X1, registraram-se os seguintes eventos patrimoniais: Lucro Líquido do Exercício = R$ 200.000; ganho na avaliação a valor justo de ações designadas a VJORA (CPC 48) = R$ 40.000; ajuste negativo de conversão cambial de controlada no exterior (CPC 02) = (R$ 15.000); constituição de Reserva Legal = R$ 10.000; aumento de capital mediante capitalização de Reservas de Lucros = R$ 80.000; declaração de dividendos obrigatórios = R$ 50.000; aquisição de ações próprias para manutenção em tesouraria = R$ 30.000. O Resultado Abrangente Total na DRA e o saldo final do Patrimônio Líquido na DMPL em 31/12/X1 foram, respectivamente:",
+    "alternativas": {
+      "A": "R$ 225.000 e R$ 1.145.000.",
+      "B": "R$ 225.000 e R$ 1.235.000.",
+      "C": "R$ 240.000 e R$ 1.160.000.",
+      "D": "R$ 200.000 e R$ 1.120.000.",
+      "E": "R$ 225.000 e R$ 1.175.000."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. (1) Resultado Abrangente Total (DRA — CPC 26) = Lucro Líquido (200.000) + Outros Resultados Abrangentes (ganho VJORA +40.000 e perda cambial de conversão -15.000) = 200.000 + 25.000 = R$ 225.000. (2) Variação do PL Total na DMPL: constituição de Reserva Legal (10.000) e aumento de capital com Reservas de Lucros (80.000) são PERMUTAS INTERNAS dentro do PL, com impacto ZERO no PL total! Já dividendos declarados (-50.000) e aquisição de ações em tesouraria (-30.000) REDUZEM o PL total! Logo, PL Final = 1.000.000 + 225.000 - 50.000 - 30.000 = R$ 1.145.000. B) Somou indevidamente a reserva legal e o aumento de capital com reservas. C) Esqueceu a perda cambial de -15.000. D) Ignorou os itens de ORA. E) Esqueceu de abater as ações em tesouraria (-30.000)."
+  },
+  {
+    "id": "cg-12",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DFC (CPC 03) — Método Indireto (Fluxo Operacional)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "A Cia. Meridian S.A. adota a classificação encorajada pelo CPC 03 (R2) para elaboração de sua Demonstração dos Fluxos de Caixa (DFC). No exercício de X1, apresentou as seguintes informações (em R$ mil): Lucro Líquido do Exercício = 180; Despesa de Depreciação = 40; Receita de Equivalência Patrimonial (coligada) = 35; Dividendos efetivamente recebidos da coligada em dinheiro = 15; Perda na venda de imobilizado = 10; Aumento no saldo de Clientes = 50; Redução no saldo de Estoques = 20; Redução no saldo de Fornecedores = 15; Aumento no saldo de Salários a Pagar = 25. Com base exclusivamente nesses dados, o Caixa Líquido Gerado pelas Atividades Operacionais (FCO) de X1 foi de:",
+    "alternativas": {
+      "A": "R$ 175 mil.",
+      "B": "R$ 225 mil.",
+      "C": "R$ 210 mil.",
+      "D": "R$ 190 mil.",
+      "E": "R$ 230 mil."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Resolução pelo Método Indireto (padrão encorajado CPC 03, item 34A): Parte do Lucro Líquido = +180. Ajustes que não afetam caixa / pertencem a FCI: (+) Depreciação +40; (-) Receita de MEP -35; (+) Perda na venda de imobilizado +10 -> Lucro Ajustado = 180 + 40 - 35 + 10 = 195. Variações no Capital de Giro: Aumento de Clientes (+50 no Ativo -> sinal inverso) = -50; Redução de Estoques (-20 no Ativo -> sinal inverso) = +20; Redução de Fornecedores (-15 no Passivo -> mesmo sinal) = -15; Aumento de Salários a Pagar (+25 no Passivo -> mesmo sinal) = +25 -> Soma do giro = -50 + 20 - 15 + 25 = -20. Por fim, Dividendos efetivamente recebidos de coligada entram na DFC como entrada nas Atividades Operacionais (classificação encorajada pelo CPC 03, item 34A): +15! FCO Total = 195 - 20 + 15 = R$ 190 mil! A) Esqueceu de somar os dividendos recebidos (+15). C) Subtraiu a perda de venda de imobilizado em vez de somar ou inverteu sinal. B) Não excluiu a receita de MEP (-35). E) Inverteu o sinal da redução de estoques ou de fornecedores."
+  },
+  {
+    "id": "cg-13",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DFC (CPC 03) — Fluxos de Investimento e Financiamento",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Difícil",
+    "enunciado": "A Cia. Vértice S.A. segue a classificação encorajada pelo CPC 03 (R2) e realizou, em X1, as seguintes transações: (1) comprou equipamento por R$ 300.000, pagando R$ 120.000 à vista e financiando R$ 180.000 via arrendamento (sem amortizações em X1); (2) vendeu terreno (valor contábil R$ 100.000) por R$ 150.000, recebendo R$ 90.000 à vista em X1 e o restante em X2; (3) concedeu empréstimo em dinheiro de R$ 70.000 a uma controlada; (4) emitiu debêntures captando R$ 400.000 em caixa; (5) pagou R$ 110.000 relativos a empréstimo bancário, sendo R$ 80.000 de principal e R$ 30.000 de juros; (6) pagou dividendos aos acionistas de R$ 60.000; (7) recomprou ações próprias para tesouraria por R$ 40.000 à vista; (8) aplicou R$ 50.000 em CDB com liquidez diária e vencimento em 60 dias. Os fluxos líquidos das Atividades de Investimento (FCI) e de Financiamento (FCF) em X1 foram, respectivamente:",
+    "alternativas": {
+      "A": "Consumido de R$ 100.000 e Gerado de R$ 220.000.",
+      "B": "Consumido de R$ 150.000 e Gerado de R$ 190.000.",
+      "C": "Consumido de R$ 30.000 e Gerado de R$ 150.000.",
+      "D": "Consumido de R$ 220.000 e Gerado de R$ 220.000.",
+      "E": "Consumido de R$ 100.000 e Gerado de R$ 260.000."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Analisando cada item pelo CPC 03 (R2) — padrão encorajado: Atividades de Investimento (FCI): (1) pagamento efetivo pelo equipamento = -120.000 (a parcela de 180k financiada via arrendamento não envolve caixa e vai só para Notas Explicativas!); (2) recebimento efetivo pela venda do terreno = +90.000 (os 60k a receber em X2 não entraram no caixa em X1!); (3) concessão de empréstimo a terceiros/controlada = -70.000 (FCI!). Soma FCI = -120.000 + 90.000 - 70.000 = -R$ 100.000 (consumido). Atividades de Financiamento (FCF): (4) emissão de debêntures = +400.000; (5) amortização do PRINCIPAL de empréstimo = -80.000 (os R$ 30.000 de juros pagos vão em Atividades Operacionais pela regra encorajada CPC 03, item 34A!); (6) pagamento de dividendos = -60.000 (encorajado em FCF); (7) aquisição de ações em tesouraria = -40.000 (FCF!). Soma FCF = +400.000 - 80.000 - 60.000 - 40.000 = +R$ 220.000 (gerado). Item (8): CDB com vencimento em 60 dias e liquidez diária é Equivalente de Caixa -> movimentação interna de caixa, NÃO entra em nenhum fluxo! B) Incluiu CDB no FCI e juros pagos no FCF. C) Colocou empréstimo concedido (-70k) no FCF em vez de FCI. D) Lançou os 300k inteiros da máquina no FCI. E) Esqueceu ações em tesouraria no FCF."
+  },
+  {
+    "id": "cg-14",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DFC (CPC 03) — Método Direto (Clientes e Fornecedores)",
+    "origem": "Estilo FGV / SEFAZ-BA",
+    "dificuldade": "Difícil",
+    "enunciado": "Para elaborar a DFC pelo Método Direto, extraíram-se os seguintes dados do exercício de X1 da Cia. Alvorada (em reais): Receita de Vendas (todas a prazo) = 900.000; Clientes Inicial = 120.000; Clientes Final = 170.000; baixa definitiva de duplicatas incobráveis diretamente contra a conta Clientes durante X1 = 10.000; Custo das Mercadorias Vendidas (CMV) = 500.000; Estoques Inicial = 80.000; Estoques Final = 110.000; Fornecedores Inicial = 90.000; Fornecedores Final = 70.000. Desconsiderando tributos, os valores de Recebimentos de Clientes e de Pagamentos a Fornecedores na DFC de X1 foram, respectivamente:",
+    "alternativas": {
+      "A": "R$ 850.000 e R$ 550.000.",
+      "B": "R$ 840.000 e R$ 550.000.",
+      "C": "R$ 840.000 e R$ 490.000.",
+      "D": "R$ 860.000 e R$ 510.000.",
+      "E": "R$ 850.000 e R$ 510.000."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. (1) Razonete de Clientes: Saldo Inicial (120.000) + Vendas a Prazo (900.000) - Baixa de Incobráveis sem caixa (10.000) - Recebimentos = Saldo Final (170.000). Logo: 1.010.000 - Recebimentos = 170.000 => Recebimentos de Clientes = R$ 840.000! (Atenção: a baixa definitiva de R$ 10.000 reduziu a conta Clientes sem gerar entrada de caixa!). (2) Apuração das Compras pela equação do CMV: Compras = CMV (500.000) + Estoque Final (110.000) - Estoque Inicial (80.000) = R$ 530.000. (3) Razonete de Fornecedores: Saldo Inicial (90.000) + Compras (530.000) - Pagamentos = Saldo Final (70.000) => Pagamentos a Fornecedores = 620.000 - 70.000 = R$ 550.000! A) Esqueceu de considerar a baixa definitiva de incobráveis (10k). C) Inverteu a variação de estoques no cálculo das compras. D e E) Inverteram variações de Fornecedores ou incobráveis."
+  },
+  {
+    "id": "cg-15",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "DVA (CPC 09) — Geração e Distribuição de Riqueza",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "Uma companhia aberta apurou em X1 os seguintes valores para elaboração de sua Demonstração do Valor Adicionado (DVA — CPC 09): Receita Bruta de Vendas (incluindo ICMS de R$ 90.000) = R$ 500.000; CMV (incluindo ICMS recuperável da compra de R$ 36.000) = R$ 200.000; energia elétrica e serviços de terceiros = R$ 40.000; constituição de PECLD = R$ 10.000; depreciação = R$ 30.000; receitas financeiras = R$ 20.000; salários = R$ 60.000; FGTS = R$ 5.000; INSS patronal = R$ 15.000; aluguéis pagos a terceiros = R$ 25.000; juros sobre empréstimos = R$ 10.000; despesa de IR/CSLL = R$ 18.000; dividendos/JCP distribuídos = R$ 30.000; lucros retidos = R$ 23.000. Os valores do Valor Adicionado Total a Distribuir, da parcela distribuída a Pessoal e da parcela distribuída ao Governo (Impostos, Taxas e Contribuições) são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 240.000; R$ 80.000; R$ 72.000.",
+      "B": "R$ 240.000; R$ 65.000; R$ 87.000.",
+      "C": "R$ 215.000; R$ 65.000; R$ 87.000.",
+      "D": "R$ 220.000; R$ 60.000; R$ 92.000.",
+      "E": "R$ 240.000; R$ 60.000; R$ 92.000."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Bloco I (Geração): 1. Receitas = Vendas Brutas (500.000) - PECLD (10.000) = R$ 490.000; 2. Insumos de Terceiros = CMV c/ ICMS (200.000) + Energia/Serviços (40.000) = R$ 240.000 (ATENÇÃO: aluguéis pagos NÃO são insumos, são remuneração de capitais de terceiros!); 3. VA Bruto = 490.000 - 240.000 = R$ 250.000; 4. (-) Depreciação = -30.000 -> 5. VA Líquido = R$ 220.000; 6. (+) VA Recebido em Transferência (Receitas Financeiras) = +20.000 -> 7. VA Total a Distribuir = R$ 240.000! Bloco II (Distribuição): Pessoal = Salários (60.000) + FGTS (5.000) = R$ 65.000 (FGTS vai em Pessoal!). Governo = ICMS líquido (90.000 - 36.000 = 54.000) + INSS Patronal (15.000 — vai em Governo!) + IR/CSLL (18.000) = R$ 87.000! Conferência total: Pessoal (65.000) + Governo (87.000) + Capitais de Terceiros (Aluguéis 25.000 + Juros 10.000 = 35.000) + Capitais Próprios (Dividendos/JCP 30.000 + Lucros Retidos 23.000 = 53.000) = R$ 240.000! A) Erro clássico de jogar INSS patronal (15k) em Pessoal. C) Jogou aluguéis pagos (25k) erroneamente em Insumos. D e E) Jogaram FGTS (5k) erroneamente em Governo."
+  },
+  {
+    "id": "cg-16",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 18 — Equivalência Patrimonial (Mais-Valia, Goodwill e LNR)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 01/01/X1, a Cia. Alfa adquiriu 30% do capital votante da Cia. Beta (passando a exercer influência significativa) por R$ 500.000 à vista. Na data da aquisição, a Cia. Beta apresentava Patrimônio Líquido contábil de R$ 1.200.000 e uma máquina cujo valor justo superava seu valor contábil em R$ 200.000 (vida útil restante de 5 anos, sem valor residual). Durante o exercício de X1, a Cia. Beta apurou Lucro Líquido de R$ 300.000, declarou dividendos de R$ 100.000 e vendeu mercadorias para a Cia. Alfa obtendo lucro de R$ 50.000, das quais 40% permaneceram no estoque da Cia. Alfa em 31/12/X1. Desconsiderando efeitos tributários, o Resultado de Equivalência Patrimonial (DRE) de X1 e o saldo contábil do investimento no Balanço Patrimonial da Cia. Alfa em 31/12/X1 são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 72.000 e R$ 542.000.",
+      "B": "R$ 72.000 e R$ 572.000.",
+      "C": "R$ 84.000 e R$ 554.000.",
+      "D": "R$ 58.000 e R$ 528.000.",
+      "E": "R$ 78.000 e R$ 548.000."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Passo 1 — Desdobramento inicial (01/01/X1): PL Contábil (30% × 1.200.000) = R$ 360.000; Mais-Valia da máquina (30% × 200.000) = R$ 60.000; Valor Justo dos ativos líquidos (30%) = R$ 420.000; Goodwill = 500.000 - 420.000 = R$ 80.000 (NÃO é amortizado!). Passo 2 — Resultado de MEP em X1: Parcela do lucro de Beta = 30% × 300.000 = +90.000; (-) Eliminação de Lucro Não Realizado (LNR) em coligada (proporcional à participação!): estoque remanescente = 40% × 50.000 = 20.000 -> parcela de Alfa (30% × 20.000) = -6.000; (-) Realização/depreciação da Mais-Valia da máquina (60.000 / 5 anos) = -12.000. Logo, REP na DRE = 90.000 - 6.000 - 12.000 = R$ 72.000! Passo 3 — Saldo Final de Investimentos em 31/12/X1: Dividendos declarados (30% × 100.000 = R$ 30.000) reduzem a conta Investimentos (não são receita!). Saldo Final = 500.000 + 72.000 - 30.000 = R$ 542.000! B) Esqueceu de abater os dividendos de 30k da conta Investimentos. C) Esqueceu de realizar a Mais-Valia (-12k). D) Eliminou 100% do LNR (-20k) em vez de 30% (-6k). E) Esqueceu de eliminar o LNR (-6k)."
+  },
+  {
+    "id": "cg-17",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 15 — Combinação de Negócios (Compra Vantajosa e Custos de Transação)",
+    "origem": "Estilo FGV / SEFAZ-PE",
+    "dificuldade": "Média",
+    "enunciado": "A Cia. Nacional adquiriu 100% das ações da Cia. Alvo, obtendo seu controle, mediante pagamento à vista de R$ 850.000. Para viabilizar a operação, a Cia. Nacional pagou ainda R$ 30.000 de honorários advocatícios e de consultoria diretamente relacionados à combinação de negócios. Na data da aquisição, os ativos identificáveis da Cia. Alvo tinham valor justo de R$ 1.300.000 e seus passivos identificáveis tinham valor justo de R$ 380.000. De acordo com o CPC 15 (R1), na data da aquisição, o efeito líquido da combinação de negócios sobre o Resultado (DRE) da adquirente é:",
+    "alternativas": {
+      "A": "Nulo (R$ 0), pois ambos os valores ajustam o Patrimônio Líquido.",
+      "B": "Positivo de R$ 70.000.",
+      "C": "Negativo de R$ 30.000.",
+      "D": "Positivo de R$ 40.000.",
+      "E": "Positivo de R$ 100.000."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Conforme o CPC 15 (R1): (1) Valor Justo dos Ativos Líquidos Identificáveis adquiridos = Ativos (1.300.000) - Passivos (380.000) = R$ 920.000. (2) Como a contraprestação transferida (R$ 850.000) é INFERIOR ao valor justo dos ativos líquidos (R$ 920.000), ocorreu uma COMPRA VANTAJOSA (deságio) de 920.000 - 850.000 = R$ 70.000, reconhecida IMEDIATAMENTE como GANHO na DRE do adquirente! (3) Custos relacionados à aquisição (honorários advocatícios e de consultoria de R$ 30.000) NÃO compõem a contraprestação transferida: são reconhecidos imediatamente como DESPESA na DRE (CPC 15, item 53)! Portanto, o efeito líquido na DRE = +70.000 - 30.000 = +R$ 40.000! A) Errado: compra vantajosa vai para o resultado, não para o PL. B) Somou os custos de transação ao investimento ou esqueceu de lançá-los na DRE. C) Ignorou o ganho por compra vantajosa. E) Somou indevidamente os custos de transação ao ganho."
+  },
+  {
+    "id": "cg-18",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 36 — Consolidação de Demonstrações Contábeis",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "A Cia. Controladora detém 80% do capital da Cia. Controlada. Em 31/12/X1, antes da consolidação, os balanços individuais e as DREs apresentavam: Estoques (Controladora R$ 300.000; Controlada R$ 200.000); Receita de Vendas (Controladora R$ 1.000.000; Controlada R$ 600.000); CMV (Controladora R$ 600.000; Controlada R$ 350.000); PL da Controladora (já ajustado pelo MEP) = R$ 1.500.000; PL da Controlada = R$ 500.000. Sabe-se que, durante X1, a Controladora vendeu mercadorias para a Controlada por R$ 100.000 (custo original na Controladora = R$ 60.000), das quais 50% ainda permaneciam no estoque da Controlada em 31/12/X1. Desconsiderando tributos, os valores consolidados de Receita de Vendas, CMV, Estoques e Patrimônio Líquido Consolidado Total são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 1.500.000; R$ 870.000; R$ 480.000; R$ 1.600.000.",
+      "B": "R$ 1.500.000; R$ 850.000; R$ 500.000; R$ 1.600.000.",
+      "C": "R$ 1.500.000; R$ 870.000; R$ 480.000; R$ 1.500.000.",
+      "D": "R$ 1.500.000; R$ 830.000; R$ 460.000; R$ 1.600.000.",
+      "E": "R$ 1.600.000; R$ 870.000; R$ 480.000; R$ 2.000.000."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Consolidação (CPC 36): (1) Receita Consolidada = 1.000.000 + 600.000 - 100.000 (eliminação venda intercompanhia) = R$ 1.500.000. (2) Lucro Não Realizado (LNR) nos estoques da Controlada: lucro na venda intercompanhia = 100.000 - 60.000 = 40.000; como 50% permaneceram no estoque, LNR = 50% × 40.000 = R$ 20.000. No consolidado, elimina-se 100% do LNR dos estoques: Estoques Consolidados = 300.000 + 200.000 - 20.000 = R$ 480.000. (3) CMV Consolidado = 600.000 + 350.000 - 100.000 (receita intercompanhia) + 20.000 (eliminação LNR que reduziu estoque) = R$ 870.000! (Prova real: da venda intercompanhia de 100k com custo 60k, apenas metade foi vendida a terceiros, logo o CMV real consolidado dessa parte deve ser 30k; somados os CMVs individuais, havia 60k na Controladora + 50k na Controlada = 110k -> ajustando -100k + 20k = -80k, sobram exatamente 30k!). (4) PL Consolidado Total = PL Controladora (1.500.000) + Participação de Não Controladores no PL da Controlada (20% × 500.000 = 100.000) = R$ 1.600.000! B) Não eliminou o LNR de 20k. C) Esqueceu de incluir a PNC (100k) dentro do PL Consolidado Total. D) Eliminou 40k de LNR em vez de 20k. E) Não eliminou receita intercompanhia nem o investimento contra o PL da controlada."
+  },
+  {
+    "id": "cg-19",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 06 (R2) — Arrendamentos (Contabilidade do Arrendatário)",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Difícil",
+    "enunciado": "Em 01/01/X1, a Cia. Logística Sul (arrendatária) celebrou contrato de arrendamento de um caminhão por 4 anos, prevendo 4 parcelas anuais postecipadas de R$ 100.000 (pagas sempre em 31/12), sem opção de compra, sem custos diretos iniciais e à taxa incremental de 10% a.a. Considerando o valor presente informado de R$ 317.000 na data inicial, assinale a alternativa que apresenta corretamente a despesa total reconhecida na DRE no Ano 1 (depreciação linear + juros), o saldo do Passivo de Arrendamento em 31/12/X1 e o valor da amortização do principal classificado em Atividades de Financiamento na DFC de X1:",
+    "alternativas": {
+      "A": "Despesa DRE = R$ 100.000; Passivo = R$ 217.000; FCF = R$ 100.000.",
+      "B": "Despesa DRE = R$ 119.250; Passivo = R$ 248.700; FCF = R$ 68.300.",
+      "C": "Despesa DRE = R$ 110.950; Passivo = R$ 217.000; FCF = R$ 100.000.",
+      "D": "Despesa DRE = R$ 79.250; Passivo = R$ 248.700; FCF = R$ 31.700.",
+      "E": "Despesa DRE = R$ 110.950; Passivo = R$ 248.700; FCF = R$ 68.300."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Pelo CPC 06 (R2), modelo único do arrendatário: em 01/01/X1 reconhece-se Ativo de Direito de Uso = R$ 317.000 e Passivo de Arrendamento = R$ 317.000. No final do Ano 1 (31/12/X1): (1) Depreciação Linear do Ativo de Direito de Uso (prazo do contrato, 4 anos) = 317.000 / 4 = R$ 79.250. (2) Despesa Financeira (juros de 10% sobre o passivo inicial) = 10% × 317.000 = R$ 31.700. (3) Despesa Total na DRE no Ano 1 = 79.250 + 31.700 = R$ 110.950! (4) Pagamento da 1ª parcela de R$ 100.000: quita os juros de R$ 31.700 e amortiza o principal em 100.000 - 31.700 = R$ 68.300 (essa amortização do principal de R$ 68.300 vai para Atividades de Financiamento — FCF — na DFC!). (5) Saldo do Passivo em 31/12/X1 = 317.000 + 31.700 - 100.000 = R$ 248.700! A) Tratou como antigo arrendamento operacional linear. C) Esqueceu os juros no saldo do passivo e na DFC. D) Omitiu juros na DRE e trocou juros por principal no FCF. B) Errou a soma da depreciação com os juros."
+  },
+  {
+    "id": "cg-20",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 47 — Receita de Contrato com Cliente (Alocação de Preço)",
+    "origem": "Estilo FGV / SEFAZ-BA",
+    "dificuldade": "Média",
+    "enunciado": "Em 01/07/X1, a TechCorp S.A. firmou contrato com um cliente vendendo um pacote integrado por R$ 180.000 à vista, contemplando duas obrigações de desempenho distintas: (1) entrega imediata de licença perpétua de software (cujo preço de venda individual é R$ 150.000); e (2) prestação de serviço de suporte técnico contínuo durante 24 meses, de 01/07/X1 a 30/06/X3 (cujo preço de venda individual é R$ 50.000). Aplicando o modelo de cinco etapas do CPC 47, a Receita Total reconhecida na DRE em X1 e o saldo de Passivo de Contrato (Receita Diferida) no Balanço em 31/12/X1 são, respectivamente:",
+    "alternativas": {
+      "A": "R$ 180.000 e R$ 0.",
+      "B": "R$ 142.500 e R$ 37.500.",
+      "C": "R$ 150.000 e R$ 30.000.",
+      "D": "R$ 146.250 e R$ 33.750.",
+      "E": "R$ 135.000 e R$ 45.000."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Pelo CPC 47 (Etapa 4 — alocação proporcional aos preços de venda individuais/standalone): Soma dos preços individuais = 150.000 + 50.000 = R$ 200.000. Proporções: Software = 150.000 / 200.000 = 75%; Suporte = 50.000 / 200.000 = 25%. Alocação do preço da transação (R$ 180.000): Software = 75% × 180.000 = R$ 135.000 (obrigação satisfeita em um momento específico -> 100% reconhecida em 01/07/X1); Suporte = 25% × 180.000 = R$ 45.000 (obrigação satisfeita ao longo de 24 meses -> R$ 1.875/mês). Em X1 transcorreram 6 meses (julho a dezembro): Receita de Suporte em X1 = (6/24) × 45.000 = R$ 11.250. Logo, Receita Total em X1 = 135.000 + 11.250 = R$ 146.250! Passivo de Contrato em 31/12/X1 (18 meses restantes) = 45.000 - 11.250 = R$ 33.750! A) Reconheceu tudo à vista pelo regime de caixa. C) Alocou todo o desconto ao suporte sem rateio proporcional. B) Errou na proporção ou nos meses. E) Esqueceu de apropriar os 6 meses de suporte de X1."
+  },
+  {
+    "id": "cg-21",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 48 — Instrumentos Financeiros (VJR vs. VJORA e Custos de Transação)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Em 01/01/X1, a Cia. Capital adquiriu dois lotes de ações listadas em bolsa (sem influência significativa): (1) Lote A, mantido para negociação imediata (mensurado a Valor Justo por Meio do Resultado — VJR), adquirido por R$ 100.000 mais R$ 4.000 de corretagem; (2) Lote B, não mantido para negociação e designado irrevocavelmente a Valor Justo por Meio de Outros Resultados Abrangentes (VJORA), adquirido por R$ 200.000 mais R$ 6.000 de corretagem. Em 31/12/X1, os valores justos eram de R$ 118.000 para o Lote A e R$ 226.000 para o Lote B. De acordo com o CPC 48, o impacto líquido no Resultado (DRE) de X1 e o impacto em Outros Resultados Abrangentes (PL/AAP) de X1 foram, respectivamente:",
+    "alternativas": {
+      "A": "+R$ 14.000 na DRE e +R$ 20.000 em ORA.",
+      "B": "+R$ 18.000 na DRE e +R$ 26.000 em ORA.",
+      "C": "+R$ 14.000 na DRE e +R$ 26.000 em ORA.",
+      "D": "+R$ 8.000 na DRE e +R$ 26.000 em ORA.",
+      "E": "+R$ 34.000 na DRE e R$ 0 em ORA."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Regra de ouro do CPC 48 (item 5.1.1) sobre custos de transação: (1) Lote A (VJR): custos de transação (R$ 4.000) vão IMEDIATAMENTE para DESPESA na DRE (não integram o custo do ativo!). O ativo entra por R$ 100.000 e, em 31/12/X1, sobe para R$ 118.000 -> Ganho de valor justo na DRE = +R$ 18.000. Impacto líquido na DRE = +18.000 - 4.000 = +R$ 14.000! (2) Lote B (VJORA): custos de transação (R$ 6.000) INTEGRAM o valor inicial do ativo (200.000 + 6.000 = R$ 206.000). Em 31/12/X1, o valor justo é R$ 226.000 -> Ganho em ORA (PL — AAP) = 226.000 - 206.000 = +R$ 20.000 (e jamais será reciclado para a DRE por se tratar de instrumento patrimonial!). B) Ignorou os custos de transação. C) Lançou corretagem do Lote B errado ou ignorou no custo. D) Lançou os 6.000 de corretagem do Lote B como despesa na DRE. E) Lançou variação do Lote B na DRE."
+  },
+  {
+    "id": "cg-22",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 25 — Provisões, Passivos Contingentes e Mensuração",
+    "origem": "Estilo FGV / SEFAZ-MT",
+    "dificuldade": "Média",
+    "enunciado": "Em 31/12/X1, a Cia. Industrial Vega avaliou quatro situações contingentes com base no CPC 25: (1) um processo tributário individual (obrigação única) com perda julgada PROVÁVEL, estimando-se 60% de chance de desembolso de R$ 200.000 e 40% de chance de desembolso de R$ 350.000; (2) garantia legal de defeitos sobre um lote de 1.000 equipamentos vendidos (grande população), estimando-se que 80% não terão defeito, 15% terão defeito leve (custo de R$ 400/un.) e 5% terão defeito grave (custo de R$ 2.000/un.); (3) um processo cível de R$ 120.000 com perda julgada POSSÍVEL; (4) uma ação judicial movida pela própria Cia. Vega contra um fornecedor com ganho julgado PROVÁVEL de R$ 90.000. O valor total das Provisões a ser reconhecido no Passivo em 31/12/X1 é:",
+    "alternativas": {
+      "A": "R$ 360.000.",
+      "B": "R$ 420.000.",
+      "C": "R$ 480.000.",
+      "D": "R$ 270.000.",
+      "E": "R$ 540.000."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Aplicando rigorosamente o CPC 25: (1) Processo tributário (OBRIGAÇÃO ÚNICA, perda provável): pelo item 40 do CPC 25, na obrigação única usa-se o DESFECHO INDIVIDUAL MAIS PROVÁVEL (60% -> R$ 200.000), e não a média ponderada! (2) Garantia sobre 1.000 equipamentos (GRANDE POPULAÇÃO): pelo item 39 do CPC 25, usa-se o VALOR ESPERADO (média ponderada) = (1.000 × 80% × 0) + (1.000 × 15% × 400) + (1.000 × 5% × 2.000) = 0 + 60.000 + 100.000 = R$ 160.000! (3) Processo cível com perda POSSÍVEL = Passivo Contingente -> NÃO reconhece no BP (apenas divulga em Notas Explicativas). (4) Ação com ganho PROVÁVEL = Ativo Contingente -> NÃO reconhece no BP (só reconheceria se fosse praticamente certo; apenas divulga em Notas). Total de Provisões no Passivo = 200.000 + 160.000 = R$ 360.000! B) Erro clássico de calcular valor esperado para obrigação única (260k + 160k = 420k). C) Provisionou também o passivo contingente possível (360k + 120k = 480k). D) Compensou o ativo contingente de 90k (360k - 90k = 270k). E) Somou média ponderada + passivo possível."
+  },
+  {
+    "id": "cg-23",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 32 — Tributos sobre o Lucro (Ativo e Passivo Fiscal Diferido)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "A Cia. Ômega S.A. (Lucro Real, alíquota combinada de IRPJ/CSLL de 34%) apurou, em X1, Lucro Antes do IR e CSLL (LAIR) de R$ 800.000. Estão computados nesse LAIR: despesa com multa fiscal punitiva indedutível de R$ 50.000; receita de equivalência patrimonial não tributável de R$ 100.000; despesa com provisão trabalhista (dedutível apenas quando paga) de R$ 150.000; e ganho de valor justo em Propriedade para Investimento (tributável apenas na alienação) de R$ 60.000. Com base no CPC 32, assinale a alternativa que apresenta corretamente o Tributo Corrente a Pagar, o Ativo Fiscal Diferido (AFD), o Passivo Fiscal Diferido (PFD) e a Despesa Total de IR/CSLL na DRE de X1:",
+    "alternativas": {
+      "A": "Corrente = R$ 285.600; AFD = R$ 51.000; PFD = R$ 20.400; Despesa Total DRE = R$ 255.000.",
+      "B": "Corrente = R$ 285.600; AFD = R$ 68.000; PFD = R$ 54.400; Despesa Total DRE = R$ 272.000.",
+      "C": "Corrente = R$ 255.000; AFD = R$ 51.000; PFD = R$ 20.400; Despesa Total DRE = R$ 285.600.",
+      "D": "Corrente = R$ 285.600; AFD = R$ 51.000; PFD = R$ 20.400; Despesa Total DRE = R$ 316.200.",
+      "E": "Corrente = R$ 272.000; AFD = R$ 51.000; PFD = R$ 20.400; Despesa Total DRE = R$ 241.400."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Classificação das diferenças (CPC 32): (i) Multa punitiva (+50.000) e Receita de MEP (-100.000) são DIFERENÇAS PERMANENTES -> afetam o Lucro Real, mas NUNCA geram tributo diferido! (ii) Provisão trabalhista (+150.000 no LALUR hoje, dedutível no futuro) é diferença TEMPORÁRIA DEDUTÍVEL -> gera Ativo Fiscal Diferido (ANC) = 34% × 150.000 = R$ 51.000! (iii) Ganho VJ em PPI (-60.000 no LALUR hoje, tributável no futuro) é diferença TEMPORÁRIA TRIBUTÁVEL -> gera Passivo Fiscal Diferido (PNC) = 34% × 60.000 = R$ 20.400! Cálculo do Lucro Real = 800.000 + 50.000 - 100.000 + 150.000 - 60.000 = R$ 840.000 -> Tributo Corrente a Pagar = 34% × 840.000 = R$ 285.600. Despesa Total na DRE = Corrente (285.600) - Receita de AFD (51.000) + Despesa de PFD (20.400) = R$ 255.000! Prova real: 34% × (LAIR 800k + Permanente +50k - Permanente 100k) = 34% × 750.000 = R$ 255.000! B) Gerou diferido sobre diferenças permanentes. C) Inverteu Corrente com Despesa Total. D) Somou AFD e subtraiu PFD na DRE. E) Calculou Corrente sobre 800k sem ajustes do LALUR."
+  },
+  {
+    "id": "cg-24",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "CPC 02 — Efeitos das Mudanças nas Taxas de Câmbio",
+    "origem": "Estilo FGV / SEFAZ-AM",
+    "dificuldade": "Média",
+    "enunciado": "Em 01/10/X1, uma importadora brasileira (moeda funcional = Real) adquiriu mercadorias para revenda de um fornecedor estrangeiro por US$ 100.000, com vencimento em fevereiro de X2, quando a taxa de câmbio era de R$ 5,00/US$. Em 31/12/X1, as mercadorias permaneciam integralmente no estoque (com valor realizável líquido superior ao custo) e a taxa de câmbio de fechamento subiu para R$ 5,40/US$. À luz do CPC 02 (R2), em 31/12/X1, os saldos de Estoques, Fornecedores no Exterior e o efeito da variação cambial são, respectivamente:",
+    "alternativas": {
+      "A": "Estoques = R$ 540.000; Fornecedores = R$ 540.000; variação cambial na DRE = R$ 0.",
+      "B": "Estoques = R$ 540.000; Fornecedores = R$ 500.000; receita de variação cambial na DRE = R$ 40.000.",
+      "C": "Estoques = R$ 500.000; Fornecedores = R$ 540.000; variação cambial negativa em ORA (AAP) = R$ 40.000.",
+      "D": "Estoques = R$ 500.000; Fornecedores = R$ 500.000; variação cambial divulgada apenas em Notas Explicativas.",
+      "E": "Estoques = R$ 500.000; Fornecedores = R$ 540.000; despesa de variação cambial na DRE = R$ 40.000."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Conforme o CPC 02 (R2), itens 23 e 28: (1) Estoques mensurados ao custo histórico são ITENS NÃO MONETÁRIOS -> permanecem convertidos pela taxa histórica da data da transação (01/10/X1: US$ 100.000 × R$ 5,00 = R$ 500.000), NÃO sofrendo atualização cambial! (2) Fornecedores no Exterior é ITEM MONETÁRIO (obrigação a liquidar em número fixo de moeda estrangeira) -> deve ser atualizado pela taxa de fechamento (31/12/X1: US$ 100.000 × R$ 5,40 = R$ 540.000)! (3) A variação cambial de itens monetários (R$ 540.000 - R$ 500.000 = R$ 40.000) é reconhecida diretamente como DESPESA FINANCEIRA na DRE (nunca em ORA/AAP, que é restrito à conversão de demonstrações de investida no exterior, e nunca incorporada ao custo do estoque!). A) Atualizou indevidamente o estoque. C) Jogou variação de transação monetária em ORA (erro clássico FGV!). D) Não atualizou passivo monetário. B) Inverteu ativo e passivo."
+  },
+  {
+    "id": "cg-25",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Contabilidade Geral e Avançada",
+    "peso": 2,
+    "topico": "Análise de Balanços — Liquidez, DuPont (ROE/ROA) e Ciclo Financeiro",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "A Cia. Delta apresenta os seguintes dados patrimoniais e de resultado: Receita Líquida = R$ 2.000.000; Lucro Líquido = R$ 160.000; Ativo Total = R$ 1.000.000 (sendo Ativo Circulante = R$ 400.000, dos quais Estoques = R$ 140.000 e Despesas Antecipadas = R$ 20.000); Passivo Circulante = R$ 200.000; Passivo Não Circulante = R$ 300.000; Patrimônio Líquido = R$ 500.000. Sabe-se ainda que o Prazo Médio de Estocagem (PME) é de 50 dias, o Prazo Médio de Recebimento (PMR) é de 40 dias e o Prazo Médio de Pagamento (PMP) é de 60 dias. Os valores da Liquidez Seca, do Retorno sobre o Ativo (ROA), do Retorno sobre o PL (ROE pela identidade DuPont) e do Ciclo Financeiro são, respectivamente:",
+    "alternativas": {
+      "A": "1,30; 16%; 32%; 90 dias.",
+      "B": "1,20; 16%; 32%; 30 dias.",
+      "C": "1,20; 8%; 16%; 30 dias.",
+      "D": "1,30; 16%; 32%; 30 dias.",
+      "E": "2,00; 16%; 32%; 70 dias."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Cálculo passo a passo: (1) Liquidez Seca = (AC - Estoques - Despesas Antecipadas) / PC = (400.000 - 140.000 - 20.000) / 200.000 = 240.000 / 200.000 = 1,20! (Atenção: Despesas Antecipadas também são deduzidas na Liquidez Seca!). (2) ROA = Margem Líquida (160k / 2.000k = 8%) × Giro do Ativo (2.000k / 1.000k = 2,0x) = 16% (ou direto: 160k / 1.000k = 16%). (3) ROE (DuPont) = ROA (16%) × Alavancagem (AT / PL = 1.000k / 500k = 2,0x) = 32% (ou direto: 160k / 500k = 32%). (4) Ciclo Operacional = PME (50) + PMR (40) = 90 dias; Ciclo Financeiro = CO (90) - PMP (60) = 30 dias! A) Esqueceu de deduzir Despesas Antecipadas na LS e confundiu Ciclo Operacional (90d) com Financeiro (30d). C) Confundiu Margem Líquida (8%) com ROA. D) Esqueceu de deduzir Despesas Antecipadas na LS (260k/200k = 1,30). E) Calculou Liquidez Corrente (2,00) e errou o Ciclo Financeiro."
+  },
+  {
+    "id": "aud-01",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 200 — Objetivos, Ceticismo e Limitações Inerentes",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "De acordo com a NBC TA 200 (R1) — Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria, assinale a alternativa CORRETA.",
+    "alternativas": {
+      "A": "A auditoria independente tem como finalidade principal assegurar a viabilidade futura da entidade e atestar a eficiência com que a administração conduz os negócios.",
+      "B": "A dificuldade, o tempo ou o custo envolvidos constituem bases válidas para que o auditor omita um procedimento de auditoria para o qual não haja alternativa.",
+      "C": "O exercício do julgamento profissional dispensa a obtenção de evidência de auditoria apropriada e suficiente em contas cuja mensuração dependa de estimativas complexas.",
+      "D": "O ceticismo profissional exige que o auditor presuma que a administração é desonesta desde o planejamento, desconsiderando integralmente experiências anteriores de integridade.",
+      "E": "Devido às limitações inerentes de uma auditoria — como a natureza das informações contábeis, a natureza dos procedimentos e a necessidade de condução em prazo e custo razoáveis —, o auditor não pode reduzir o risco de auditoria a zero, obtendo asseguração razoável, e não absoluta."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Exata transcrição conceitual da NBC TA 200 (R1), itens 5 e A47–A54: a asseguração razoável é um nível alto, mas não absoluto, em virtude das limitações inerentes de uma auditoria. A) Incorreta: a opinião do auditor não assegura a viabilidade futura da entidade nem a eficiência/eficácia da administração (item A1). B) Incorreta: dificuldade, tempo ou custo NÃO constituem por si sós base válida para omitir procedimento sem alternativa (item A50). D) Incorreta: o ceticismo profissional não presume desonestidade (tampouco honestidade inquestionável), mas exige mente questionadora e avaliação crítica das evidências (item A20–A22). C) Incorreta: o julgamento profissional não substitui a evidência de auditoria e precisa ser documentado."
+  },
+  {
+    "id": "aud-02",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "Auditoria Interna vs. Independente (NBC TA 610)",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Média",
+    "enunciado": "Durante a auditoria das demonstrações contábeis de uma companhia aberta, o auditor independente concluiu que a equipe de Auditoria Interna da entidade possui alta competência técnica, objetividade e aplica abordagem sistemática e disciplinada, decidindo utilizar parte de seus trabalhos na área de estoques. À luz da NBC TA 610 (R1), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Ao utilizar o trabalho dos auditores internos, a responsabilidade pela opinião expressa no relatório passa a ser solidariamente compartilhada entre o auditor independente e o chefe da auditoria interna.",
+      "B": "O auditor independente deve mencionar expressamente o nome da auditoria interna no parágrafo de opinião para delimitar o alcance de sua responsabilidade.",
+      "C": "A responsabilidade pela opinião de auditoria expressa permanece exclusiva do auditor independente, não sendo reduzida pela utilização do trabalho da função de auditoria interna.",
+      "D": "O auditor independente pode delegar à auditoria interna a realização de todos os julgamentos significativos sobre materialidade e avaliação de riscos de distorção relevante.",
+      "E": "A auditoria interna possui independência absoluta e tem como usuários primários exclusivos os investidores externos e o mercado de capitais."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Conforme a NBC TA 610 (R1), item 11, o auditor independente tem responsabilidade EXCLUSIVA pela opinião expressa, e essa responsabilidade NÃO é reduzida pela utilização do trabalho da auditoria interna ou de sua assistência direta. A e B) Incorretas: não há compartilhamento de responsabilidade nem referência à auditoria interna para reduzi-la. D) Incorreta: o auditor independente deve realizar todos os julgamentos significativos da auditoria (não pode delegar materialidade ou avaliação global de riscos). E) Incorreta: a auditoria interna tem independência relativa (vínculo funcional com a entidade) e atende prioritariamente usuários internos (alta administração/Comitê de Auditoria)."
+  },
+  {
+    "id": "aud-03",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 210 (Termos do Trabalho) e NBC TA 220 (Qualidade)",
+    "origem": "Estilo FGV / SEFAZ-BA",
+    "dificuldade": "Média",
+    "enunciado": "Antes de assinar a carta de contratação para auditar as demonstrações contábeis da Cia. Atlas, a diretoria informou formalmente à firma de auditoria que não permitirá acesso aos livros fiscais nem aos contratos com partes relacionadas. O sócio do trabalho avaliou que essa restrição tornará impossível obter evidência apropriada e suficiente sobre saldos generalizados, conduzindo inevitavelmente a uma abstenção de opinião. Segundo a NBC TA 210 (R1) e a NBC TA 220 (R3), a conduta correta do auditor é:",
+    "alternativas": {
+      "A": "Aceitar o trabalho e emitir desde já um relatório com opinião adversa.",
+      "B": "Não aceitar esse trabalho limitado como trabalho de auditoria, salvo se obrigado por lei ou regulamento a fazê-lo.",
+      "C": "Aceitar o trabalho mediante redução proporcional dos honorários e inclusão de Parágrafo de Ênfase explicando a restrição.",
+      "D": "Aceitar o trabalho e transferir a responsabilidade pela qualidade do trabalho ao diretor financeiro da Cia. Atlas.",
+      "E": "Aceitar o trabalho e emitir opinião com ressalva, pois limitações impostas antes da contratação nunca geram abstenção."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Conforme a NBC TA 210 (R1), item 7, se a administração impuser limitação ao alcance do trabalho ANTES da aceitação tal que o auditor acredite que resultará em abstenção de opinião, o auditor NÃO deve aceitar esse trabalho limitado como auditoria, salvo se exigido por lei ou regulamento! Ademais, acesso irrestrito a informações e pessoas é condição prévia obrigatória (item 6b). A, C e E) Incorretas: contrariam frontalmente a proibição de aceitação da NBC TA 210 (além de confundirem limitação generalizada com adversa/ressalva/ênfase). D) Incorreta: pela NBC TA 220 (R3), o sócio do trabalho assume responsabilidade geral pelo gerenciamento e alcance da qualidade do trabalho."
+  },
+  {
+    "id": "aud-04",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 230 — Documentação de Auditoria (Papéis de Trabalho)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Em relação à documentação de auditoria (papéis de trabalho) disciplinada pela NBC TA 230 (R1), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Os papéis de trabalho são de propriedade da entidade auditada, devendo ser entregues integralmente à diretoria logo após a emissão do relatório.",
+      "B": "A montagem do arquivo final de auditoria permite a execução de novos procedimentos e a formulação de novas conclusões no prazo de até 90 dias após a data do relatório.",
+      "C": "Após concluir a montagem do arquivo final de auditoria, o auditor pode descartar papéis de trabalho considerados redundantes decorridos 2 anos da data do relatório.",
+      "D": "A documentação deve ser suficiente para permitir que um auditor experiente, sem nenhum envolvimento anterior com a auditoria, entenda a natureza, época e extensão dos procedimentos, os resultados obtidos e os julgamentos significativos; o arquivo final deve ser montado em até 60 dias e retido normalmente por prazo não inferior a 5 anos a contar da data do relatório.",
+      "E": "A documentação de auditoria deve incluir cópias integrais de todos os contratos, notas fiscais e livros contábeis originais da entidade auditada."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Reúne com precisão os quatro pilares da NBC TA 230 (R1): padrão do 'auditor experiente sem envolvimento anterior' (item 8), montagem administrativa do arquivo final em prazo não superior a 60 dias após a data do relatório (item A21) e prazo de retenção normalmente não inferior a 5 anos (item A23). A) Incorreta: os papéis de trabalho são de propriedade do AUDITOR (item A25). B) Incorreta: a montagem é processo meramente ADMINISTRATIVO (não envolve novos procedimentos nem novas conclusões) e o prazo é de até 60 dias (não 90). C) Incorreta: o auditor não deve excluir ou descartar documentação antes do fim do período de guarda (5 anos). E) Incorreta: o auditor não precisa reter cópias de todos os registros da entidade, apenas o suficiente para evidenciar seu trabalho e conclusões."
+  },
+  {
+    "id": "aud-05",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 300 (Planejamento) e NBC TA 320 (Materialidade)",
+    "origem": "Estilo FGV / SEFAZ-PE",
+    "dificuldade": "Média",
+    "enunciado": "Sobre o planejamento da auditoria (NBC TA 300) e a determinação da materialidade (NBC TA 320 e NBC TA 450), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A estratégia global de auditoria é mais detalhada que o plano de auditoria, pois especifica a natureza, época e extensão de cada teste substantivo.",
+      "B": "A materialidade para execução da auditoria (performance materiality) é fixada em valor superior à materialidade global para ampliar a margem de tolerância dos testes.",
+      "C": "O limite 'claramente trivial' definido na NBC TA 450 é sinônimo técnico de 'não relevante', dispensando o auditor de acumular quaisquer distorções inferiores à materialidade de execução.",
+      "D": "A materialidade para execução da auditoria é fixada em valor inferior à materialidade para as demonstrações contábeis como um todo (materialidade global), visando reduzir a um nível adequadamente baixo a probabilidade de que o conjunto de distorções não corrigidas e não detectadas exceda a materialidade global.",
+      "E": "Uma vez determinada no planejamento inicial, a materialidade global não pode ser revisada durante a execução da auditoria, sob pena de comprometer a comparabilidade."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Exata definição da NBC TA 320, item 9: a materialidade para execução da auditoria é SEMPRE inferior à materialidade global, justamente para criar uma margem de segurança contra o efeito agregado de distorções não corrigidas e não detectadas. A) Incorreta: inverteu os conceitos — o PLANO de auditoria é mais detalhado que a Estratégia Global (NBC TA 300). B) Incorreta: a materialidade de execução é INFERIOR (nunca superior) à global. C) Incorreta: 'claramente trivial' NÃO é sinônimo de 'não relevante' (NBC TA 450, item A2) — é um patamar ordens de grandeza muito menor. E) Incorreta: o planejamento é contínuo e a materialidade DEVE ser revisada se o auditor tomar conhecimento de informações que o teriam levado a definir valor diferente (NBC TA 320, item 12)."
+  },
+  {
+    "id": "aud-06",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 315 (R1) — Avaliação de Riscos e Controle Interno (COSO)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Difícil",
+    "enunciado": "Com base nas atualizações trazidas pela NBC TA 315 (R1) — Identificação e Avaliação dos Riscos de Distorção Relevante, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A norma exige que o auditor avalie o risco inerente e o risco de controle conjuntamente em uma única nota combinada, vedando sua avaliação separada.",
+      "B": "Os cinco fatores de risco inerente previstos na NBC TA 315 (R1) são: materialidade, liquidez, solvência, rentabilidade e alavancagem.",
+      "C": "Caso o auditor decida não testar a eficácia operacional dos controles internos, deverá avaliar o risco de controle no nível mínimo, reduzindo o risco de distorção relevante.",
+      "D": "Risco significativo é definido como o risco de distorção relevante identificado cuja avaliação do risco inerente esteja próxima ao limite superior do espectro de risco inerente, ou que seja tratado como risco significativo por outra NBC TA.",
+      "E": "No modelo de controle interno (alinhado ao COSO), a segregação de funções entre quem autoriza, custodia e contabiliza ativos integra o componente 'Ambiente de Controle', enquanto a ética da alta administração integra 'Atividades de Controle'."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Exacta definição trazida pela NBC TA 315 (R1), item 12(l): risco significativo é o risco de distorção relevante identificado cuja avaliação de risco inerente está próxima ao limite superior do espectro de risco inerente (considerando probabilidade e magnitude), ou risco tratado como significativo por outra norma (ex.: fraude em receitas — NBC TA 240). A) Incorreta: a NBC TA 315 (R1) passou a exigir a avaliação SEPARADA do risco inerente (RI) e do risco de controle (RC)! C) Incorreta: se o auditor não planejar testar a eficácia operacional dos controles, avalia o RC no MÁXIMO (fazendo RDR = avaliação do RI). B) Incorreta: os 5 fatores de risco inerente são complexidade, subjetividade, mudança, incerteza e suscetibilidade a distorção por viés da administração ou fraude. E) Incorreta: inverteu — integridade/ética pertence ao 'Ambiente de Controle' e segregação de funções pertence às 'Atividades de Controle'."
+  },
+  {
+    "id": "aud-07",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 315 (R1) — Afirmações da Administração e Direção dos Testes",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Média",
+    "enunciado": "Para verificar se uma empresa varejista omitiu receitas de vendas em dezembro de X1, o auditor selecionou uma amostra de documentos de expedição (canhotos de entrega assinados por clientes) emitidos na última semana de dezembro e rastreou-os até o Livro Diário e o Razão de Receitas de X1. Esse procedimento visa testar prioritariamente quais afirmações da administração (NBC TA 315 R1)?",
+    "alternativas": {
+      "A": "Ocorrência e Direitos e Obrigações.",
+      "B": "Existência e Classificação.",
+      "C": "Integridade e Corte (Cut-off).",
+      "D": "Exatidão e Apresentação.",
+      "E": "Ocorrência e Valorização."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Observe a DIREÇÃO DO TESTE (clássico absoluto da FGV!): partir do documento-fonte (canhotos de expedição/entrega) em direção aos registros contábeis (Diário/Razão) verifica se TODAS as vendas efetivamente ocorridas foram contabilizadas — isto é, testa subavaliação/omissão = afirmação de INTEGRIDADE! Além disso, focar especificamente na última semana de dezembro testa se as vendas foram registradas no período contábil correto (X1 e não X2) = afirmação de CORTE (Cut-off)! A, B e E) Incorretas: Ocorrência (para DRE) e Existência (para BP) testam superavaliação (partindo da contabilidade para o documento-fonte!). D) Incorreta: Exatidão testa cálculos/valores e Apresentação testa agregação/clareza nas DCs."
+  },
+  {
+    "id": "aud-08",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "Risco de Auditoria — Relação Inversa entre RDR e RD",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Em seu planejamento para a conta de Estoques, um auditor fixou o Risco de Auditoria (RA) aceitável em 4%. Inicialmente, avaliou o Risco Inerente (RI) em 80% e o Risco de Controle (RC) em 25%. Todavia, ao realizar os testes de controle, descobriu falhas graves de segregação de funções que elevaram sua avaliação do Risco de Controle para 50%, mantendo-se inalterados o RA desejado (4%) e o RI (80%). Com base no modelo clássico de risco de auditoria (RA = RI × RC × RD), o Risco de Detecção (RD) aceitável e a consequência prática para os procedimentos substantivos serão:",
+    "alternativas": {
+      "A": "O RD cai de 20% para 10%, exigindo que o auditor AUMENTE a extensão e o rigor dos procedimentos substantivos.",
+      "B": "O RD sobe de 10% para 20%, permitindo que o auditor REDUZA a extensão dos procedimentos substantivos.",
+      "C": "O RD cai de 20% para 10%, permitindo que o auditor REDUZA o tamanho da amostra dos testes substantivos.",
+      "D": "O RD permanece em 20%, pois o auditor deve aplicar mais testes de controle para reduzir o Risco Inerente da entidade.",
+      "E": "O RD cai para 0%, eliminando integralmente o risco de auditoria na conta de estoques."
+    },
+    "gabarito": "A",
+    "comentario": "Gabarito: A. Cálculo direto pela fórmula RA = RI × RC × RD: (1) Cenário inicial: 0,04 = 0,80 × 0,25 × RD1 => 0,04 = 0,20 × RD1 => RD1 = 0,04 / 0,20 = 0,20 (20%). (2) Novo cenário (RC subiu para 50%): 0,04 = 0,80 × 0,50 × RD2 => 0,04 = 0,40 × RD2 => RD2 = 0,04 / 0,40 = 0,10 (10%). Como o RDR (RI × RC) dobrou de 20% para 40%, pela RELAÇÃO INVERSA o Risco de Detecção aceitável cai pela metade (de 20% para 10%)! Aceitar um RD menor significa tolerar menos chance de deixar passar erros — o que obriga o auditor a AUMENTAR a extensão (amostras maiores), alterar a época (para a data-base) e aumentar o rigor dos procedimentos substantivos! B e C) Erram a relação inversa ou a consequência prática. D) O auditor NÃO altera RI nem RC (apenas os avalia). E) O RD e o RA nunca podem ser reduzidos a zero (limitações inerentes)."
+  },
+  {
+    "id": "aud-09",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 330 — Respostas aos Riscos, Testes de Controle e Substantivos",
+    "origem": "Estilo FGV / SEFAZ-MT",
+    "dificuldade": "Média",
+    "enunciado": "Ao auditar uma empresa industrial com ERP moderno, a equipe de auditoria testou os controles internos sobre a folha de pagamento e o faturamento (ambos saldos altamente materiais) e constatou que os controles operam com eficácia excepcional, sem nenhum desvio na amostra. Diante disso, à luz da NBC TA 330 (R1), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "Comprovada a eficácia absoluta dos controles internos, o auditor fica dispensado de executar procedimentos substantivos sobre a folha de pagamento e o faturamento.",
+      "B": "A indagação junto ao gerente de TI e ao contador é suficiente, por si só, para comprovar a eficácia operacional dos controles automatizados.",
+      "C": "Independentemente dos riscos avaliados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo contábil e divulgação materiais, podendo apenas reduzir sua extensão em face dos controles eficazes.",
+      "D": "O auditor só está obrigado a executar testes de controle quando não pretende confiar nos controles internos da entidade.",
+      "E": "Como resposta global aos riscos no nível das demonstrações contábeis, o auditor deve comunicar antecipadamente à administração todas as amostras e datas exatas de seus testes para garantir transparência."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Regra categórica da NBC TA 330 (R1), item 18: 'Independentemente dos riscos avaliados de distorção relevante, o auditor deve planejar e executar procedimentos substantivos para cada classe de transações, saldo contábil e divulgação materiais.' Controles excelentes permitem reduzir a extensão dos testes substantivos, mas JAMAIS eliminá-los! A) Viola frontalmente o item 18 da NBC TA 330. B) Incorreta: indagação isoladamente NÃO é suficiente para testar eficácia operacional de controles (item 10). D) Incorreta: é exatamente o oposto — testes de controle são exigidos quando o auditor pretende CONFIAR na eficácia operacional dos controles (ou quando testes substantivos isolados não bastam). E) Incorreta: uma das respostas globais da NBC TA 330 é incorporar IMPREVISIBILIDADE na seleção dos procedimentos (não avisar tudo antes!)."
+  },
+  {
+    "id": "aud-10",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 500 — Suficiência, Adequação e Confiabilidade das Evidências",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Sobre as características e a hierarquia de confiabilidade das evidências de auditoria previstas na NBC TA 500 (R1), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A suficiência representa a medida da qualidade da evidência (relevância e confiabilidade), enquanto a adequação representa a medida da quantidade.",
+      "B": "A obtenção de grande volume (quantidade) de evidências de baixa qualidade compensa integralmente sua falta de confiabilidade.",
+      "C": "A relevância da evidência independe da direção do teste executado pelo auditor (se da contabilidade para o documento ou do documento para a contabilidade).",
+      "D": "Fotocópias autenticadas pelo departamento financeiro da entidade auditada possuem confiabilidade superior à de documentos originais obtidos diretamente de terceiros.",
+      "E": "A evidência obtida em forma documental (em papel ou meio eletrônico) é mais confiável que a evidência obtida verbalmente, e a evidência obtida de fontes externas independentes é, em regra, mais confiável que a gerada internamente."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Reproduz fielmente as generalizações de confiabilidade da NBC TA 500 (R1), item A31: evidência externa independente > interna; documental (papel ou eletrônico) > verbal; direta > indireta; original > cópia/digitalização. A) Incorreta: inverteu — SUFICIÊNCIA = quantidade; ADEQUAÇÃO = qualidade (relevância + confiabilidade). B) Incorreta: obter mais evidência NÃO compensa sua baixa qualidade (item A4)! D) Incorreta: documentos originais (especialmente externos) são mais confiáveis que fotocópias internas. C) Incorreta: a relevância depende diretamente da direção do teste (item A28)."
+  },
+  {
+    "id": "aud-11",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 500 — Procedimentos de Auditoria",
+    "origem": "Estilo FGV / SEFAZ-AM",
+    "dificuldade": "Média",
+    "enunciado": "Considere três procedimentos executados por um auditor independente no encerramento do exercício: (I) contagem física de mercadorias no almoxarifado da entidade; (II) verificação da exatidão aritmética dos cálculos de depreciação do imobilizado; e (III) execução independente, pelo próprio auditor, da conciliação bancária originalmente preparada pelo departamento financeiro. À luz da NBC TA 500 (R1), os procedimentos (I), (II) e (III) correspondem, respectivamente, a:",
+    "alternativas": {
+      "A": "Observação, Reexecução e Recálculo — sendo que (I) comprova plenamente existência, propriedade e valorização dos estoques.",
+      "B": "Inspeção física, Recálculo e Reexecução — sendo que (I) fornece evidência confiável de existência, mas não necessariamente de direitos e obrigações (propriedade) ou valorização.",
+      "C": "Inspeção física, Reexecução e Recálculo — sendo que (I) comprova integridade e propriedade dos estoques.",
+      "D": "Observação, Recálculo e Confirmação Externa — sendo que (III) só pode ser usado como teste substantivo.",
+      "E": "Inspeção física, Recálculo e Procedimento Analítico — sendo que (II) substitui a necessidade de testar controles."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Classificação exata segundo a NBC TA 500 (R1), itens A14–A20: (I) exame físico de ativos tangíveis = INSPEÇÃO física, que fornece evidência confiável sobre EXISTÊNCIA, mas NÃO necessariamente sobre Direitos e Obrigações (as mercadorias podem pertencer a terceiros em consignação!) nem sobre Valorização (obsolescência/VRL); (II) verificação da exatidão matemática = RECÁLCULO; (III) execução independente pelo auditor de procedimentos ou controles originalmente executados pela entidade (ex.: refazer a conciliação bancária) = REEXECUÇÃO! A, C, D e E) Trocam os conceitos de inspeção vs. observação (observação é olhar OUTRA pessoa executar um processo) e recálculo vs. reexecução, além de atribuir à inspeção física prova plena de propriedade."
+  },
+  {
+    "id": "aud-12",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 505 (Confirmação Externa) e NBC TA 520 (Procedimentos Analíticos)",
+    "origem": "Estilo FGV / SEFAZ-BA",
+    "dificuldade": "Difícil",
+    "enunciado": "A respeito das confirmações externas (circularização — NBC TA 505) e dos procedimentos analíticos (NBC TA 520), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A solicitação de confirmação negativa fornece evidência mais persuasiva que a confirmação positiva, podendo ser utilizada livremente como único procedimento substantivo mesmo quando o risco de distorção relevante for alto.",
+      "B": "Os procedimentos analíticos são obrigatórios na etapa de execução (como procedimentos analíticos substantivos) e facultativos no planejamento e na conclusão da auditoria.",
+      "C": "A confirmação negativa fornece evidência menos persuasiva que a positiva e não deve ser utilizada como único procedimento substantivo para responder a risco avaliado no nível de afirmação, a menos que presentes todas as condições da NBC TA 505 (como RDR baixo com controles testados, grande número de saldos pequenos e homogêneos, taxa muito baixa de exceções esperada e ausência de indício de desatenção dos destinatários).",
+      "D": "Se a administração se recusar a permitir que o auditor envie solicitação de confirmação externa a clientes relevantes, o auditor deve acatar a recusa sem questionar os motivos nem comunicar aos responsáveis pela governança.",
+      "E": "Na confirmação externa positiva em branco (cega), o auditor envia o saldo contábil impresso na carta e solicita resposta apenas em caso de divergência."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Reproduz com exatidão o item 15 da NBC TA 505: a confirmação negativa (em que o terceiro só responde se discordar) é menos persuasiva e exige os 4 requisitos cumulativos para ser usada como único procedimento substantivo. A) Incorreta: é menos persuasiva e vedada isoladamente em RDR alto. B) Incorreta: exatamente o contrário! Procedimentos analíticos são OBRIGATÓRIOS no planejamento (NBC TA 315) e perto do final da auditoria/conclusão (NBC TA 520), sendo FACULTATIVOS na execução como testes substantivos. D) Incorreta: diante de recusa da administração (NBC TA 505, itens 8–9), o auditor indaga motivos, busca evidências da validade, avalia risco de fraude, executa procedimentos alternativos e, se a recusa for não razoável ou sem alternativa, comunica à governança e avalia modificação da opinião! E) Incorreta: na confirmação positiva EM BRANCO, o valor NÃO é informado (pede-se que o terceiro preencha o saldo!) e exige-se resposta em qualquer caso."
+  },
+  {
+    "id": "aud-13",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 530 — Risco de Amostragem (Alfa vs. Beta)",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Na condução de uma amostragem estatística em testes de detalhes da conta de Clientes (NBC TA 530), o auditor concluiu, com base na amostra selecionada, que o saldo contábil não continha distorção relevante, quando, na realidade, a população inteira apresentava distorção superior à materialidade. Esse evento caracteriza o risco de:",
+    "alternativas": {
+      "A": "Rejeição incorreta (Risco Alfa / Erro Tipo I), que compromete a eficiência da auditoria.",
+      "B": "Aceitação incorreta (Risco Beta / Erro Tipo II), que compromete a eficácia da auditoria e pode levar à emissão de opinião de auditoria inadequada.",
+      "C": "Subavaliação da confiabilidade (Risco Alfa), que compromete a eficácia da auditoria.",
+      "D": "Superavaliação da confiabilidade (Risco Beta), próprio exclusivamente dos testes de detalhes.",
+      "E": "Risco não resultante da amostragem, que somente pode ser eliminado mediante redução da distorção tolerável."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Na matriz da NBC TA 530, item 5(c): em TESTES DE DETALHES, concluir que NÃO existe distorção relevante quando ela de fato existe é o RISCO DE ACEITAÇÃO INCORRETA (Risco Beta / Erro Tipo II). Ele é o mais perigoso porque afeta a EFICÁCIA da auditoria — o auditor aprova um saldo errado e corre alto risco de emitir opinião inadequada! A) Incorreta: Rejeição incorreta (Alfa) ocorre quando o auditor acha que há distorção relevante quando não há (afeta EFICIÊNCIA, gerando trabalho extra). C e D) Incorretas: Subavaliação e Superavaliação da confiabilidade são as nomenclaturas para TESTES DE CONTROLE (e não testes de detalhes!). E) Incorreta: trata-se de risco DE AMOSTRAGEM (e não risco não amostral)."
+  },
+  {
+    "id": "aud-14",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 530 — Tamanho da Amostra, Estratificação e Anomalias",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Difícil",
+    "enunciado": "Acerca dos determinantes do tamanho da amostra, da seleção de itens e da projeção de distorções segundo a NBC TA 530, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "O aumento do tamanho da amostra reduz eficazmente tanto o risco de amostragem quanto o risco não resultante da amostragem.",
+      "B": "Para populações grandes, o aumento do número de itens da população gera aumento estritamente proporcional no tamanho necessário da amostra.",
+      "C": "A seleção ao acaso (haphazard) e a seleção em bloco são os dois métodos estatísticos preferenciais recomendados pela NBC TA 530.",
+      "D": "Quanto maior a distorção tolerável definida pelo auditor, maior deverá ser o tamanho da amostra exigida nos testes de detalhes.",
+      "E": "A estratificação da população tende a reduzir a variabilidade dos itens em cada estrato, permitindo reduzir o tamanho da amostra sem aumentar o risco de amostragem; ademais, uma distorção comprovadamente classificada como anomalia não deve ser projetada para a população, embora deva ser considerada em conjunto com as distorções projetadas."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Combina duas regras de ouro da NBC TA 530: (1) Estratificação (Apêndice 1 e Apêndice 3): dividir a população em subpopulações homogêneas reduz a variabilidade interna e permite diminuir o tamanho da amostra mantendo o mesmo risco de amostragem; (2) Anomalia (itens 14 e A19): distorção demonstradamente não representativa de distorções na população NÃO é projetada, mas ainda precisa ser somada às distorções projetadas na avaliação final! A) Incorreta: aumentar a amostra reduz apenas o risco de AMOSTRAGEM (risco não amostral é reduzido por planejamento, supervisão e revisão). B) Incorreta: para populações grandes, o tamanho da população tem efeito INSIGNIFICANTE sobre o tamanho da amostra (Apêndices 2 e 3). D) Incorreta: relação INVERSA — quanto maior a distorção tolerável, MENOR o tamanho da amostra! C) Incorreta: seleção ao acaso (haphazard) NÃO é apropriada para amostragem estatística, e seleção em bloco raramente é adequada para inferir sobre a população."
+  },
+  {
+    "id": "aud-15",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 240 — Responsabilidade do Auditor em Relação a Fraude",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Sobre a responsabilidade relacionada a fraudes e erros no contexto da auditoria das demonstrações contábeis (NBC TA 240 R1), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A responsabilidade primária pela prevenção e detecção de fraudes recai sobre o auditor independente, e não sobre a administração da entidade.",
+      "B": "O risco de o auditor não detectar uma distorção relevante decorrente de erro é superior ao risco de não detectar uma distorção relevante decorrente de fraude perpetrada pela administração.",
+      "C": "A NBC TA 240 estabelece a presunção de existência de riscos de fraude no reconhecimento de receitas e determina que o risco de a administração burlar controles esteja presente em todas as entidades, sendo tratado como risco significativo.",
+      "D": "O fator diferenciador entre fraude e erro reside exclusivamente na materialidade monetária da distorção encontrada.",
+      "E": "Os três elementos do Triângulo da Fraude são: materialidade, controle interno e ceticismo profissional."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Exata previsão da NBC TA 240 (R1), itens 26, 27 e 31: há presunção de risco de fraude no reconhecimento de receitas (se afastada, exige documentação das razões) e o risco de burla de controles pela administração está presente em todas as entidades e é SEMPRE tratado como risco significativo! A) Incorreta: a responsabilidade PRIMÁRIA pela prevenção e detecção de fraudes é da ADMINISTRAÇÃO e dos responsáveis pela governança (item 4). B) Incorreta: é o oposto! O risco de não detectar fraude é MAIOR que erro, e maior ainda na fraude da ADMINISTRAÇÃO (que pode manipular registros e burlar controles diretamente!). D) Incorreta: o fator diferenciador é a INTENÇÃO (ato intencional = fraude; não intencional = erro). E) Incorreta: o Triângulo da Fraude é composto por Incentivo/Pressão, Oportunidade percebida e Racionalização/Atitude."
+  },
+  {
+    "id": "aud-16",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 570 (Continuidade Operacional) e NBC TA 560 (Eventos Subsequentes)",
+    "origem": "Estilo FGV / SEFAZ-PE",
+    "dificuldade": "Difícil",
+    "enunciado": "Considere duas situações independentes avaliadas pelo auditor independente: Situação 1 — O auditor concluiu que o uso do pressuposto de continuidade operacional pela Cia. Alfa é apropriado, mas existe incerteza relevante quanto à continuidade, a qual está adequadamente divulgada na Nota Explicativa 2. Situação 2 — Na Cia. Beta, o auditor concluiu que o uso do pressuposto de continuidade operacional é INADEQUADO (pois a assembleia já decidiu encerrar as operações), mas a administração elaborou as demonstrações contábeis na base normal de continuidade e divulgou o fato em nota explicativa. Segundo a NBC TA 570, o auditor deve emitir, respectivamente, para a Cia. Alfa e para a Cia. Beta:",
+    "alternativas": {
+      "A": "Opinião não modificada com Parágrafo de Ênfase (NBC TA 706); e Opinião com Ressalva.",
+      "B": "Opinião não modificada com seção separada intitulada 'Incerteza relevante relacionada com a continuidade operacional'; e Opinião Adversa.",
+      "C": "Opinião com Ressalva; e Abstenção de Opinião.",
+      "D": "Opinião não modificada com seção separada de continuidade operacional; e Opinião não modificada com Parágrafo de Ênfase.",
+      "E": "Opinião não modificada com Parágrafo de Outros Assuntos; e Opinião Adversa."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Duas regras de ouro da NBC TA 570 (itens 21–22): Situação 1 (pressuposto adequado + incerteza relevante ADEQUADAMENTE divulgada) -> Opinião NÃO modificada + seção separada obrigatória intitulada 'Incerteza relevante relacionada com a continuidade operacional' (NÃO é mais Parágrafo de Ênfase — a FGV adora essa armadilha!). Situação 2 (pressuposto de continuidade INADEQUADO, mas DCs elaboradas como se houvesse continuidade) -> Opinião ADVERSA obrigatória (item 21), independentemente de a administração ter divulgado o fato nas notas explicativas! A, C, D e E) Caem nas pegadinhas clássicas de usar Parágrafo de Ênfase ou opinar com ressalva/abstenção diante de base contábil inadequada."
+  },
+  {
+    "id": "aud-17",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 580 (Representações Formais), NBC TA 540 e NBC TA 550",
+    "origem": "Estilo FGV / SEFAZ-MT",
+    "dificuldade": "Média",
+    "enunciado": "Sobre Representações Formais (NBC TA 580), Estimativas Contábeis (NBC TA 540 R1) e Partes Relacionadas (NBC TA 550), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A carta de representação formal assinada pela diretoria constitui evidência de auditoria suficiente e autônoma, dispensando procedimentos substantivos sobre as afirmações nela declaradas.",
+      "B": "A data das representações formais deve ser sempre posterior à data do relatório do auditor independente, de modo a cobrir a fase de divulgação das demonstrações.",
+      "C": "Caso a administração não forneça as representações formais exigidas sobre suas responsabilidades pela elaboração das demonstrações e pelo fornecimento de informações ao auditor, este deve abster-se de expressar opinião sobre as demonstrações contábeis.",
+      "D": "Transações significativas com partes relacionadas fora do curso normal de negócios são consideradas de baixo risco inerente quando aprovadas pelo diretor presidente.",
+      "E": "A identificação de possível viés da administração na revisão retrospectiva de estimativas contábeis comprova automaticamente a ocorrência de fraude e obriga à emissão imediata de opinião adversa."
+    },
+    "gabarito": "C",
+    "comentario": "Gabarito: C. Exata determinação da NBC TA 580, item 20: se a administração não fornecer uma ou mais das representações formais exigidas sobre suas responsabilidades básicas (itens 10 e 11) ou se houver dúvida suficiente sobre sua integridade que torne as representações não confiáveis, o auditor DEVE ABSTER-SE DE EXPRESSAR OPINIÃO! A) Incorreta: representações formais são evidência NECESSÁRIA, mas NÃO SUFICIENTE isoladamente (item 4). B) Incorreta: a data deve ser o mais próximo possível da data do relatório, mas NUNCA posterior a ela (item 14). D) Incorreta: pela NBC TA 550 (item 18), transações significativas com partes relacionadas fora do curso normal são SEMPRE tratadas como RISCOS SIGNIFICATIVOS! E) Incorreta: pela NBC TA 540 (R1), indicadores de possível viés da administração não constituem automaticamente distorções nem fraude, mas exigem avaliação crítica quanto à possibilidade de fraude."
+  },
+  {
+    "id": "aud-18",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 705 — Matriz de Opiniões Modificadas",
+    "origem": "Estilo FGV / RFB 2023",
+    "dificuldade": "Média",
+    "enunciado": "Um auditor independente auditou duas empresas em X1: (1) na Empresa X, o auditor obteve evidência robusta de que a entidade deixou de constituir provisão trabalhista obrigatória (CPC 25) de valor relevante, porém restrito a uma conta específica e sem efeitos generalizados sobre as demonstrações; (2) na Empresa Y, um incêndio destruiu todos os servidores fiscais e backups contábeis do exercício sem possibilidade de reconstrução por procedimentos alternativos, impedindo o auditor de obter evidência apropriada e suficiente sobre a quase totalidade das receitas, estoques e despesas (efeito relevante e generalizado). Conforme a NBC TA 705, os tipos de opinião que o auditor deve emitir para a Empresa X e para a Empresa Y são, respectivamente:",
+    "alternativas": {
+      "A": "Opinião com Ressalva ('exceto pelos efeitos') e Opinião Adversa.",
+      "B": "Opinião com Ressalva ('exceto pelos efeitos') e Abstenção de Opinião.",
+      "C": "Opinião com Ressalva ('exceto pelos possíveis efeitos') e Abstenção de Opinião.",
+      "D": "Opinião Adversa e Abstenção de Opinião.",
+      "E": "Opinião não modificada com Parágrafo de Ênfase e Opinião com Ressalva."
+    },
+    "gabarito": "B",
+    "comentario": "Gabarito: B. Aplicando a Matriz 2×2 da NBC TA 705: (1) Empresa X: há DISTORÇÃO RELEVANTE comprovada por evidência (desvio do CPC 25), relevante mas NÃO generalizada -> OPINIÃO COM RESSALVA, usando a expressão 'exceto pelos EFEITOS do assunto descrito...'! (2) Empresa Y: há IMPOSSIBILIDADE DE OBTER EVIDÊNCIA apropriada e suficiente (limitação de escopo) com possíveis efeitos relevantes E GENERALIZADOS -> ABSTENÇÃO DE OPINIÃO! A) Cai na pegadinha nº 1 da FGV (confundir limitação generalizada com Opinião Adversa — Adversa só existe quando o auditor TEM evidência de distorção generalizada!). C) Usa 'possíveis efeitos' (redação de limitação de escopo) em caso de distorção comprovada. D e E) Classificam incorretamente a Empresa X."
+  },
+  {
+    "id": "aud-19",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "NBC TA 700, 701 (PAA) e 706 (Ênfase e Outros Assuntos)",
+    "origem": "Estilo FGV / SEFAZ-MG",
+    "dificuldade": "Difícil",
+    "enunciado": "Sobre a estrutura do Relatório do Auditor Independente (NBC TA 700), os Principais Assuntos de Auditoria — PAA (NBC TA 701) e os Parágrafos de Ênfase e de Outros Assuntos (NBC TA 706), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "A primeira seção obrigatória do relatório do auditor é 'Responsabilidades da Administração', vindo a seção 'Opinião' apenas ao final do documento.",
+      "B": "Quando o auditor de uma companhia aberta emite Abstenção de Opinião, permanece obrigado pela NBC TA 701 a incluir a seção de Principais Assuntos de Auditoria (PAA) no relatório.",
+      "C": "Para comunicar que as demonstrações contábeis do exercício anterior foram auditadas por outro auditor independente (assunto não apresentado nas DCs), o auditor deve utilizar um Parágrafo de Ênfase.",
+      "D": "O Parágrafo de Ênfase refere-se a assunto apropriadamente apresentado ou divulgado nas demonstrações contábeis que seja fundamental para o entendimento dos usuários — sem modificar a opinião — e não deve ser utilizado para assunto já comunicado como PAA nem para substituir a seção de continuidade operacional.",
+      "E": "A comunicação de um assunto na seção de PAA substitui a necessidade de emitir opinião modificada quando o auditor identificar distorção relevante não corrigida pela administração."
+    },
+    "gabarito": "D",
+    "comentario": "Gabarito: D. Síntese impecável das NBC TA 706 (itens 7–8) e NBC TA 701 (item 4): o Parágrafo de Ênfase destaca assunto JÁ adequadamente divulgado nas DCs, NÃO modifica a opinião e NÃO deve repetir assunto já tratado como PAA nem substituir a seção de continuidade (NBC TA 570)! A) Incorreta: no modelo vigente da NBC TA 700, a PRIMEIRA seção obrigatória é sempre 'Opinião', seguida imediatamente por 'Base para Opinião'. B) Incorreta: a NBC TA 705, item 29, PROÍBE a inclusão de seção de PAA na Abstenção de Opinião (salvo exigência legal/regulatória). C) Incorreta: auditoria anterior feita por outro auditor NÃO está divulgada nas DCs -> exige Parágrafo de OUTROS ASSUNTOS (NBC TA 706, item 10), e não Parágrafo de Ênfase! E) Incorreta: PAA jamais substitui opinião modificada (NBC TA 701, item 4)."
+  },
+  {
+    "id": "aud-20",
+    "modulo": "Módulo II - Conhecimentos Específicos",
+    "disciplina": "Auditoria",
+    "peso": 2,
+    "topico": "Auditoria Fiscal na RFB — SPED, Passivo Fictício e Presunções Legais",
+    "origem": "Estilo FGV / RFB 2027",
+    "dificuldade": "Difícil",
+    "enunciado": "Durante procedimento de fiscalização com cruzamento de dados da ECD, ECF, NF-e e circularização a credores, um Auditor-Fiscal da Receita Federal apurou na Cia. Comercial Zeta os seguintes fatos em X1: (1) manutenção, na conta Fornecedores em 31/12/X1, de duplicata de R$ 280.000 cuja quitação bancária já havia ocorrido em agosto de X1 sem contabilização; (2) lançamento a débito de Caixa e crédito de Empréstimos de Sócios no valor de R$ 120.000, amparado apenas em contrato particular assinado, sem comprovação da efetiva entrega financeira nem de disponibilidade na DIRPF do sócio; (3) créditos em conta bancária no montante de R$ 90.000 cuja origem não foi comprovada pelo contribuinte após regular intimação; (4) subavaliação proposital do Estoque Final em R$ 60.000 (estoque físico superior ao contabilizado). À luz das técnicas de auditoria fiscal, do RIR/2018 (arts. 293–294) e da Lei nº 9.430/96 (art. 42), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "A": "O item (1) configura Passivo Oculto; o item (2) não gera presunção de omissão porque existe contrato particular assinado.",
+      "B": "O item (1) configura Ativo Fictício e os itens (2) e (3) somente podem ser autuados caso o Auditor-Fiscal comprove individualmente qual cliente comprou mercadoria sem nota fiscal.",
+      "C": "O item (4) indica que a empresa superavaliou seu lucro tributável em R$ 60.000, gerando crédito tributário a restituir ao contribuinte.",
+      "D": "As presunções legais dos itens (1), (2) e (3) são absolutas (juris et de jure), não admitindo prova em contrário pelo contribuinte.",
+      "E": "Os itens (1), (2) e (3) configuram presunções legais relativas (juris tantum) de omissão de receitas — respectivamente Passivo Fictício (R$ 280.000), Suprimento de Caixa Não Comprovado (R$ 120.000) e Depósitos Bancários de Origem Não Comprovada (R$ 90.000), totalizando R$ 490.000 —, enquanto o item (4) inflou artificialmente o CMV, reduzindo indevidamente o lucro tributável em R$ 60.000."
+    },
+    "gabarito": "E",
+    "comentario": "Gabarito: E. Excelente questão integrada de Auditoria Fiscal na RFB! (1) Obrigação já paga mantida em aberto no Passivo = PASSIVO FICTÍCIO (RIR/2018, art. 293, III) -> presunção legal relativa de omissão de receita de R$ 280.000. (2) Suprimento de caixa por sócio sem comprovação CUMULATIVA da origem e da efetiva entrega = presunção legal relativa de omissão de receita (RIR/2018, art. 294) de R$ 120.000 (mero contrato particular NÃO basta!). (3) Depósitos bancários sem comprovação de origem após intimação = presunção legal relativa de omissão de receita (Lei 9.430/96, art. 42) de R$ 90.000. Total das presunções de omissão = 280k + 120k + 90k = R$ 490.000! (4) Pela equação CMV = EI + Compras - EF, subavaliar o Estoque Final em R$ 60.000 AUMENTA o CMV em R$ 60.000 e REDUZ indevidamente o Lucro Bruto e o lucro tributável de IRPJ/CSLL em R$ 60.000! A) Confunde Passivo Fictício com Passivo Oculto e erra no suprimento. C) Inverte o sinal do Estoque Final no CMV. D) As presunções são RELATIVAS (juris tantum), invertendo o ônus da prova ao contribuinte. B) Confunde Passivo Fictício com Ativo Fictício e ignora o efeito de inversão do ônus da presunção legal."
+  }
+]
